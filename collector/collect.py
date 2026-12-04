@@ -363,11 +363,20 @@ def collect_trends():
             log("  trends rss fail", geo, str(e)[:80])
     try:
         from pytrends.request import TrendReq
-        py = TrendReq(hl="en-US", tz=0, timeout=(10, 30), retries=2, backoff_factor=1.5)
+        py = TrendReq(hl="en-US", tz=0, timeout=(10, 30))  # no retries=/backoff_factor=: they break on urllib3 2.x
+        def retry(fn, tries=3):
+            for k in range(tries):
+                try:
+                    return fn()
+                except Exception as e:  # noqa
+                    if k == tries - 1:
+                        raise
+                    time.sleep(8 * (k + 1))
+
         for label, terms in C.TRENDS_GROUPS.items():
             try:
                 py.build_payload(terms, timeframe="today 3-m")
-                df = py.interest_over_time()
+                df = retry(py.interest_over_time)
                 if df.empty:
                     continue
                 out["interest"][label] = dict(
@@ -380,7 +389,7 @@ def collect_trends():
         for seed in C.TRENDS_RELATED_SEED:
             try:
                 py.build_payload([seed], timeframe="today 1-m")
-                rq = py.related_queries()[seed]
+                rq = retry(py.related_queries)[seed]
                 out["related"][seed] = dict(
                     rising=[dict(q=r["query"], v=int(r["value"])) for _, r in (rq["rising"].head(15).iterrows() if rq["rising"] is not None else [])],
                     top=[dict(q=r["query"], v=int(r["value"])) for _, r in (rq["top"].head(15).iterrows() if rq["top"] is not None else [])])
