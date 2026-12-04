@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T21:42:00.926668+00:00",
+ "generated": "2026-12-04T21:55:31.353111+00:00",
  "items_total": 493,
  "items_week": 343,
  "items_24h": 119,
@@ -54,7 +54,7 @@
   },
   "mobile": {
    "label": "AI in mobile",
-   "week": 17
+   "week": 16
   },
   "agents": {
    "label": "Agents & coding",
@@ -224,12 +224,12 @@
    "lift": 1.1
   },
   {
-   "term": "calls",
+   "term": "meta",
    "count": 3,
    "lift": 1.9
   },
   {
-   "term": "meta",
+   "term": "calls",
    "count": 3,
    "lift": 1.9
   },
@@ -485,8 +485,8 @@
   ],
   "monetization": [
    "988369d0ba99",
-   "3692e92c9743",
    "cc76fc8ea4b3",
+   "3692e92c9743",
    "2304f4169379",
    "58a5308cf424",
    "395ef68e91e7",
@@ -524,14 +524,14 @@
    "661c521c0c1d"
   ],
   "mobile": [
-   "3692e92c9743",
    "9331b74f291c",
    "c396f24c53e6",
    "cbc2cf33b288",
    "194a613626d4",
    "3641416636ed",
    "64d9632f8ea2",
-   "e0954489c521"
+   "e0954489c521",
+   "46708f619cea"
   ],
   "agents": [
    "36f215f3e72c",
@@ -586,7 +586,6 @@
    "988369d0ba99",
    "36c9e1ec4903",
    "9b0f60682fb7",
-   "3692e92c9743",
    "cbdd5233b102",
    "502237022c71",
    "9331b74f291c",
@@ -597,6 +596,7 @@
    "ae046a5c276f",
    "78788eb3885d",
    "cc76fc8ea4b3",
+   "3692e92c9743",
    "f46bdc2e5157",
    "c396f24c53e6",
    "1ba4725931ac",
@@ -615,295 +615,20 @@
   ]
  },
  "health": {
-  "ars": {
-   "name": "Ars Technica",
-   "ok": true,
-   "items": 7,
-   "raw": 20,
-   "ms": 356
-  },
-  "techcrunch-ai": {
-   "name": "TechCrunch AI",
-   "ok": true,
-   "items": 20,
-   "raw": 20,
-   "ms": 406
-  },
-  "verge-ai": {
-   "name": "The Verge AI",
-   "ok": true,
-   "items": 10,
-   "raw": 10,
-   "ms": 419
-  },
-  "wired-ai": {
-   "name": "WIRED AI",
-   "ok": true,
-   "items": 10,
-   "raw": 10,
-   "ms": 414
-  },
-  "importai": {
-   "name": "Import AI",
-   "ok": true,
-   "items": 20,
-   "raw": 20,
-   "ms": 439
-  },
-  "mit-tr-ai": {
-   "name": "MIT Technology Review",
-   "ok": true,
-   "items": 10,
-   "raw": 10,
-   "ms": 485
-  },
-  "deepmind": {
-   "name": "Google DeepMind",
-   "ok": false,
-   "error": "not well-formed (invalid token): line 1, column 0",
-   "items": 0
-  },
-  "simonw": {
-   "name": "Simon Willison",
-   "ok": true,
-   "items": 11,
-   "raw": 30,
-   "ms": 183
-  },
-  "marktechpost": {
-   "name": "MarkTechPost",
-   "ok": true,
-   "items": 10,
-   "raw": 10,
-   "ms": 582
-  },
-  "lastweekinai": {
-   "name": "Last Week in AI",
-   "ok": true,
-   "items": 20,
-   "raw": 20,
-   "ms": 205
-  },
-  "openai": {
-   "name": "OpenAI",
-   "ok": true,
-   "items": 40,
-   "raw": 1445,
-   "ms": 235
-  },
-  "google-ai": {
-   "name": "Google AI Blog",
-   "ok": true,
-   "items": 20,
-   "raw": 20,
-   "ms": 183
-  },
-  "bensbites": {
-   "name": "Ben's Bites",
-   "ok": true,
-   "items": 20,
-   "raw": 20,
-   "ms": 301
-  },
-  "hf-blog": {
-   "name": "Hugging Face Blog",
-   "ok": true,
-   "items": 40,
-   "raw": 928,
-   "ms": 201
-  },
-  "nvidia-blog": {
-   "name": "NVIDIA Blog",
-   "ok": true,
-   "items": 18,
-   "raw": 18,
-   "ms": 283
-  },
-  "aws-ml": {
-   "name": "AWS Machine Learning",
-   "ok": true,
-   "items": 20,
-   "raw": 20,
-   "ms": 266
-  },
-  "elevenlabs": {
-   "name": "ElevenLabs",
-   "ok": true,
-   "items": 40,
-   "raw": 50,
-   "ms": 126
-  },
-  "nvidia-dev": {
-   "name": "NVIDIA Developer",
-   "ok": true,
-   "items": 34,
-   "raw": 100,
-   "ms": 338
-  },
-  "mistral": {
-   "name": "Mistral AI",
-   "ok": true,
-   "items": 40,
-   "raw": 100,
-   "ms": 337
-  },
-  "decoder": {
-   "name": "The Decoder",
-   "ok": true,
-   "items": 10,
-   "raw": 10,
-   "ms": 1084
-  },
-  "latent": {
-   "name": "Latent Space",
-   "ok": true,
-   "items": 20,
-   "raw": 20,
-   "ms": 946
-  },
-  "synced": {
-   "name": "Synced Review",
-   "ok": true,
-   "items": 10,
-   "raw": 10,
-   "ms": 305
-  },
-  "meta-ai": {
-   "name": "Meta AI",
-   "ok": false,
-   "error": "not well-formed (invalid token): line 1, column 34957",
-   "items": 0
-  },
-  "stability": {
-   "name": "Stability AI",
-   "ok": false,
-   "error": "syntax error: line 1, column 0",
-   "items": 0
-  },
   "huggingface": {
    "name": "Hugging Face API",
    "ok": true,
    "items": 132
   },
-  "androidauthority": {
-   "name": "Android Authority",
-   "ok": true,
-   "items": 6,
-   "raw": 80,
-   "ms": 276
-  },
-  "scmp-china-tech": {
-   "name": "SCMP China Tech",
-   "ok": true,
-   "items": 32,
-   "raw": 50,
-   "ms": 626
-  },
-  "9to5google": {
-   "name": "9to5Google",
-   "ok": true,
-   "items": 8,
-   "raw": 100,
-   "ms": 260
-  },
   "bilibili": {
    "name": "Bilibili popular",
-   "ok": false,
-   "error": "'data'",
-   "items": 0
-  },
-  "9to5mac": {
-   "name": "9to5Mac",
    "ok": true,
-   "items": 7,
-   "raw": 100,
-   "ms": 245
-  },
-  "ithome": {
-   "name": "IT之家",
-   "ok": true,
-   "items": 13,
-   "raw": 60,
-   "ms": 912
-  },
-  "scmp-tech": {
-   "name": "SCMP Tech",
-   "ok": true,
-   "items": 32,
-   "raw": 50,
-   "ms": 1206
-  },
-  "36kr": {
-   "name": "36Kr",
-   "ok": false,
-   "error": "not well-formed (invalid token): line 10, column 168",
-   "items": 0
-  },
-  "producthunt": {
-   "name": "Product Hunt AI",
-   "ok": true,
-   "items": 40,
-   "raw": 50,
-   "ms": 116
-  },
-  "sifted": {
-   "name": "Sifted",
-   "ok": true,
-   "items": 5,
-   "raw": 24,
-   "ms": 258
-  },
-  "arxiv-ai": {
-   "name": "arXiv cs.AI",
-   "ok": true,
-   "items": 25,
-   "raw": 419,
-   "ms": 244
-  },
-  "jiqizhixin": {
-   "name": "机器之心 Synced (CN)",
-   "ok": false,
-   "error": "not well-formed (invalid token): line 7, column 82",
-   "items": 0
-  },
-  "gsmarena": {
-   "name": "GSMArena",
-   "ok": true,
-   "items": 3,
-   "raw": 20,
-   "ms": 725
-  },
-  "sspai": {
-   "name": "少数派",
-   "ok": true,
-   "items": 2,
-   "raw": 10,
-   "ms": 1379
-  },
-  "qbitai": {
-   "name": "量子位 QbitAI",
-   "ok": true,
-   "items": 10,
-   "raw": 10,
-   "ms": 2584
-  },
-  "venturebeat-ai": {
-   "name": "VentureBeat AI",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests",
-   "items": 0
-  },
-  "ainews": {
-   "name": "AI News",
-   "ok": false,
-   "error": "HTTP Error 502: Bad Gateway",
    "items": 0
   },
   "v2ex": {
    "name": "V2EX",
-   "ok": false,
-   "error": "HTTP Error 404: Not Found",
-   "items": 0
+   "ok": true,
+   "items": 25
   },
   "hn": {
    "name": "Hacker News",
@@ -936,7 +661,250 @@
    "ok": true,
    "items": 90,
    "error": null
+  },
+  "verge-ai": {
+   "name": "The Verge AI",
+   "ok": true,
+   "items": 10,
+   "raw": 10,
+   "ms": 53
+  },
+  "techcrunch-ai": {
+   "name": "TechCrunch AI",
+   "ok": true,
+   "items": 20,
+   "raw": 20,
+   "ms": 63
+  },
+  "wired-ai": {
+   "name": "WIRED AI",
+   "ok": true,
+   "items": 10,
+   "raw": 10,
+   "ms": 73
+  },
+  "ars": {
+   "name": "Ars Technica",
+   "ok": true,
+   "items": 7,
+   "raw": 20,
+   "ms": 77
+  },
+  "mit-tr-ai": {
+   "name": "MIT Technology Review",
+   "ok": true,
+   "items": 10,
+   "raw": 10,
+   "ms": 98
+  },
+  "importai": {
+   "name": "Import AI",
+   "ok": true,
+   "items": 20,
+   "raw": 20,
+   "ms": 96
+  },
+  "marktechpost": {
+   "name": "MarkTechPost",
+   "ok": true,
+   "items": 10,
+   "raw": 10,
+   "ms": 113
+  },
+  "simonw": {
+   "name": "Simon Willison",
+   "ok": true,
+   "items": 11,
+   "raw": 30,
+   "ms": 93
+  },
+  "bensbites": {
+   "name": "Ben's Bites",
+   "ok": true,
+   "items": 20,
+   "raw": 20,
+   "ms": 105
+  },
+  "latent": {
+   "name": "Latent Space",
+   "ok": true,
+   "items": 20,
+   "raw": 20,
+   "ms": 152
+  },
+  "lastweekinai": {
+   "name": "Last Week in AI",
+   "ok": true,
+   "items": 20,
+   "raw": 20,
+   "ms": 137
+  },
+  "nvidia-blog": {
+   "name": "NVIDIA Blog",
+   "ok": true,
+   "items": 18,
+   "raw": 18,
+   "ms": 106
+  },
+  "openai": {
+   "name": "OpenAI",
+   "ok": true,
+   "items": 40,
+   "raw": 1445,
+   "ms": 203
+  },
+  "hf-blog": {
+   "name": "Hugging Face Blog",
+   "ok": true,
+   "items": 40,
+   "raw": 928,
+   "ms": 197
+  },
+  "google-ai": {
+   "name": "Google AI Blog",
+   "ok": true,
+   "items": 20,
+   "raw": 20,
+   "ms": 222
+  },
+  "aws-ml": {
+   "name": "AWS Machine Learning",
+   "ok": true,
+   "items": 20,
+   "raw": 20,
+   "ms": 172
+  },
+  "nvidia-dev": {
+   "name": "NVIDIA Developer",
+   "ok": true,
+   "items": 34,
+   "raw": 100,
+   "ms": 223
+  },
+  "elevenlabs": {
+   "name": "ElevenLabs",
+   "ok": true,
+   "items": 40,
+   "raw": 50,
+   "ms": 174
+  },
+  "mistral": {
+   "name": "Mistral AI",
+   "ok": true,
+   "items": 40,
+   "raw": 100,
+   "ms": 240
+  },
+  "synced": {
+   "name": "Synced Review",
+   "ok": true,
+   "items": 10,
+   "raw": 10,
+   "ms": 187
+  },
+  "androidauthority": {
+   "name": "Android Authority",
+   "ok": true,
+   "items": 6,
+   "raw": 80,
+   "ms": 91
+  },
+  "9to5google": {
+   "name": "9to5Google",
+   "ok": true,
+   "items": 7,
+   "raw": 100,
+   "ms": 71
+  },
+  "9to5mac": {
+   "name": "9to5Mac",
+   "ok": true,
+   "items": 7,
+   "raw": 100,
+   "ms": 74
+  },
+  "sifted": {
+   "name": "Sifted",
+   "ok": true,
+   "items": 5,
+   "raw": 24,
+   "ms": 97
+  },
+  "ithome": {
+   "name": "IT之家",
+   "ok": true,
+   "items": 13,
+   "raw": 60,
+   "ms": 344
+  },
+  "producthunt": {
+   "name": "Product Hunt AI",
+   "ok": true,
+   "items": 40,
+   "raw": 50,
+   "ms": 57
+  },
+  "arxiv-ai": {
+   "name": "arXiv cs.AI",
+   "ok": true,
+   "items": 25,
+   "raw": 419,
+   "ms": 134
+  },
+  "scmp-china-tech": {
+   "name": "SCMP China Tech",
+   "ok": true,
+   "items": 32,
+   "raw": 50,
+   "ms": 550
+  },
+  "decoder": {
+   "name": "The Decoder",
+   "ok": true,
+   "items": 10,
+   "raw": 10,
+   "ms": 931
+  },
+  "scmp-tech": {
+   "name": "SCMP Tech",
+   "ok": true,
+   "items": 32,
+   "raw": 50,
+   "ms": 726
+  },
+  "sspai": {
+   "name": "少数派",
+   "ok": true,
+   "items": 2,
+   "raw": 10,
+   "ms": 899
+  },
+  "gsmarena": {
+   "name": "GSMArena",
+   "ok": true,
+   "items": 3,
+   "raw": 20,
+   "ms": 938
+  },
+  "qbitai": {
+   "name": "量子位 QbitAI",
+   "ok": true,
+   "items": 10,
+   "raw": 10,
+   "ms": 1713
+  },
+  "venturebeat-ai": {
+   "name": "VentureBeat AI",
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests",
+   "items": 0
+  },
+  "ainews": {
+   "name": "AI News",
+   "ok": false,
+   "error": "HTTP Error 502: Bad Gateway",
+   "items": 0
   }
  },
- "sources": 40
+ "sources": 35
 }
