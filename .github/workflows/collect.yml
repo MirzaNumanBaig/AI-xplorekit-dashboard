@@ -1,0 +1,64 @@
+name: Collect & Deploy
+
+on:
+  schedule:
+    - cron: "17 */3 * * *"      # every 3 hours
+  workflow_dispatch:             # "Run workflow" button
+    inputs:
+      only:
+        description: "Steps (comma list): feeds,github,hf,trends,community,agentreach,digest"
+        default: "feeds,github,hf,trends,community,agentreach,digest"
+  push:
+    branches: [main]
+    paths: ["docs/**", "collector/**", ".github/workflows/collect.yml"]
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: collect
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Install pytrends
+        run: pip install pytrends
+      - name: Install Agent Reach (GitHub source, NOT PyPI)
+        run: |
+          pip install uv
+          uv tool install https://github.com/Panniantong/Agent-Reach/archive/refs/tags/v1.6.0.zip
+          echo "$HOME/.local/bin" >> "$GITHUB_PATH"
+      - name: Collect data
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}   # optional: enables AI briefing
+        run: python collector/collect.py --only "${{ github.event.inputs.only || 'feeds,github,hf,trends,community,agentreach,digest' }}"
+      - name: Commit data
+        run: |
+          git config user.name "ai-xplorekit-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add docs/data
+          git diff --cached --quiet || git commit -m "data: refresh $(date -u +%Y-%m-%dT%H:%MZ)"
+          git pull --rebase origin main || true
+          git push origin HEAD:main || true
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with: { path: docs }
+
+  deploy:
+    needs: collect
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.d.outputs.page_url }}
+    steps:
+      - id: d
+        uses: actions/deploy-pages@v4
