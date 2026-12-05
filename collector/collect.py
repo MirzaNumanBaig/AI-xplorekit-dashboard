@@ -163,12 +163,12 @@ def fetch_feed(f):
             when = it["published"] or NOW
             keep.append(dict(
                 id=hashlib.md5(it["url"].encode()).hexdigest()[:12], title=it["title"], url=it["url"],
-                summary=it["summary"], source=f["name"], source_id=f["id"], region=f["region"], group=f["group"],
+                summary=it["summary"], source=f["name"], source_id=f["id"], region=f["region"], group=f["group"], lang=f.get("lang", "en"),
                 published=when.isoformat(), topics=topics_for(blob, f["region"], it["url"])))
-        health[f["id"]] = dict(name=f["name"], ok=True, items=len(keep), raw=len(items), ms=int((time.time() - t0) * 1000))
+        health[f["id"]] = dict(name=f["name"], ok=True, items=len(keep), raw=len(items), ms=int((time.time() - t0) * 1000), lang=f.get("lang", "en"), region=f["region"], group=f["group"], url=f["url"])
         return keep
     except Exception as e:
-        health[f["id"]] = dict(name=f["name"], ok=False, error=str(e)[:120], items=0)
+        health[f["id"]] = dict(name=f["name"], ok=False, error=str(e)[:120], items=0, lang=f.get("lang", "en"), region=f["region"], group=f["group"], url=f["url"])
         return []
 
 
@@ -192,6 +192,9 @@ def collect_feeds():
     new += hn_items()
     new += hf_papers_as_items()
     prior = load_json("feed.json", {}).get("items", [])
+    lang_of = {f["id"]: f.get("lang", "en") for f in C.FEEDS}
+    for it in prior:  # backfill language on items stored before language tagging existed
+        it.setdefault("lang", lang_of.get(it.get("source_id"), "en"))
     cutoff = (NOW - dt.timedelta(days=RETENTION_DAYS)).isoformat()
     merged, seen_url, seen_title = {}, set(), set()
     for it in new + prior:
@@ -218,7 +221,7 @@ def hn_items():
             blob = h["title"]
             out.append(dict(id=hashlib.md5(url.encode()).hexdigest()[:12], title=h["title"], url=url,
                             summary=f"{h.get('points', 0)} points · {h.get('num_comments', 0)} comments on Hacker News",
-                            source="Hacker News", source_id="hn", region="US", group="community",
+                            source="Hacker News", source_id="hn", region="US", group="community", lang="en",
                             published=parse_date(h["created_at"]).isoformat(), topics=topics_for(blob, None, url),
                             points=h.get("points", 0), comments=h.get("num_comments", 0),
                             hn=f"https://news.ycombinator.com/item?id={h['objectID']}"))
@@ -239,7 +242,7 @@ def hf_papers_as_items():
             title = pp.get("title", "")
             out.append(dict(id=hashlib.md5(url.encode()).hexdigest()[:12], title=title, url=url,
                             summary=clean(pp.get("summary", "")), source="HF Daily Papers", source_id="hf-papers",
-                            region="US", group="research", published=parse_date(p.get("publishedAt") or pp.get("publishedAt")).isoformat() if (p.get("publishedAt") or pp.get("publishedAt")) else NOW.isoformat(),
+                            region="US", group="research", lang="en", published=parse_date(p.get("publishedAt") or pp.get("publishedAt")).isoformat() if (p.get("publishedAt") or pp.get("publishedAt")) else NOW.isoformat(),
                             topics=sorted(set(topics_for(title + " " + pp.get("summary", ""), None, url) + ["research"])),
                             points=pp.get("upvotes", 0)))
         health["hf-papers"] = dict(name="HF Daily Papers", ok=True, items=len(out))
@@ -512,7 +515,7 @@ def analytics(items):
     top["_all"] = [i["id"] for i in sorted(week, key=score, reverse=True)[:30]]
     meta = dict(generated=NOW.isoformat(), items_total=len(items), items_week=len(week), items_24h=sum(1 for i in items if age(i) <= 24),
                 topics={k: dict(label=v[0], week=topic_counts.get(k, 0)) for k, v in C.TOPICS.items()},
-                regions=dict(region_counts), groups=dict(group_counts), rising_terms=rising, buzz=buzz, top=top,
+                regions=dict(region_counts), groups=dict(group_counts), languages=dict(Counter(i.get("lang", "en") for i in week)), feed_languages=dict(Counter(f.get("lang", "en") for f in C.FEEDS)), rising_terms=rising, buzz=buzz, top=top,
                 health=health, sources=len(C.FEEDS))
     save_json("meta.json", meta)
     hist = load_json("history.json", [])

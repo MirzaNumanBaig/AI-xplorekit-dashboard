@@ -9,3 +9,9 @@ Goal: a self-refreshing AI-intelligence dashboard hosted on GitHub Pages.
 - Agent Reach (https://github.com/Panniantong/Agent-Reach) is installed in CI **from GitHub, never PyPI** and
   used via `agent-reach youtube|bilibili|github ...` for sources that need a dedicated tool.
 - Never add scrapers that bypass logins/captchas or violate a site's terms; use public feeds/APIs.
+- `writer/write_posts.py` — picks top stories (any language), asks the Claude Code CLI (OAuth tokens from the account pool
+  `CLAUDE_TOKEN_1..5`, never API keys) for ORIGINAL English drafts that cite their sources, writes markdown to the website repo.
+  Rules: facts only from supplied material, no copying, always list sources, default `draft: true`.
+- `.github/workflows/write-blog.yml` — twice a day: write → push to the website repo (`TARGET_REPO` var + `TARGET_REPO_TOKEN` secret)
+  → Cloudflare Pages builds it. `site-template/` is the starter for that website repo.
+- Never print or commit tokens. Status files in `docs/data/pipeline.json` must contain account *labels* only (account-1…).

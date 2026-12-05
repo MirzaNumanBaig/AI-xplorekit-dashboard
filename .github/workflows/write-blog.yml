@@ -1,0 +1,98 @@
+# Writes English blog drafts from the collected stories (any source language) using Claude account tokens,
+# pushes them to the website repo (-> Cloudflare Pages builds it), and refreshes the dashboard's pipeline status.
+name: Write Blog
+
+on:
+  schedule:
+    - cron: "41 5,17 * * *"     # twice a day
+  workflow_dispatch:
+    inputs:
+      max_posts:
+        description: "How many posts to write"
+        default: "3"
+      publish_mode:
+        description: "draft (draft:true, needs your approval) or publish (draft:false, goes live)"
+        default: ""
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: collect          # shared with Collect & Deploy so the two never push at the same time
+  cancel-in-progress: false
+
+jobs:
+  write:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main }
+      - uses: actions/setup-node@v4
+        with: { node-version: "22" }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Install Claude Code CLI
+        run: npm install -g @anthropic-ai/claude-code
+      - name: Install Agent Reach (reads full article text, from GitHub not PyPI)
+        run: |
+          pip install uv
+          uv tool install https://github.com/Panniantong/Agent-Reach/archive/refs/tags/v1.6.0.zip
+          echo "$HOME/.local/bin" >> "$GITHUB_PATH"
+
+      # ---- website repo (optional). Set repo variable TARGET_REPO=owner/name and secret TARGET_REPO_TOKEN ----
+      - name: Check out website repo
+        if: ${{ vars.TARGET_REPO != '' }}
+        uses: actions/checkout@v4
+        with:
+          repository: ${{ vars.TARGET_REPO }}
+          token: ${{ secrets.TARGET_REPO_TOKEN }}
+          ref: ${{ vars.TARGET_BRANCH || 'main' }}
+          path: site-repo
+
+      - name: Write posts with Claude
+        env:
+          CLAUDE_TOKEN_1: ${{ secrets.CLAUDE_TOKEN_1 }}
+          CLAUDE_TOKEN_2: ${{ secrets.CLAUDE_TOKEN_2 }}
+          CLAUDE_TOKEN_3: ${{ secrets.CLAUDE_TOKEN_3 }}
+          CLAUDE_TOKEN_4: ${{ secrets.CLAUDE_TOKEN_4 }}
+          CLAUDE_TOKEN_5: ${{ secrets.CLAUDE_TOKEN_5 }}
+          MAX_POSTS: ${{ github.event.inputs.max_posts || vars.MAX_POSTS || '3' }}
+          PUBLISH_MODE: ${{ github.event.inputs.publish_mode || vars.PUBLISH_MODE || 'draft' }}
+          OUT_DIR: ${{ vars.TARGET_REPO != '' && format('site-repo/{0}', vars.TARGET_DIR || 'content/posts') || 'blog/posts' }}
+          TARGET_CONFIGURED: ${{ vars.TARGET_REPO != '' && '1' || '0' }}
+          TARGET_LABEL: ${{ vars.TARGET_LABEL }}
+          SITE_URL: ${{ vars.SITE_URL }}
+          CLAUDE_MODEL: ${{ vars.CLAUDE_MODEL || 'sonnet' }}
+        run: python writer/write_posts.py
+
+      - name: Push posts to website repo
+        if: ${{ vars.TARGET_REPO != '' }}
+        working-directory: site-repo
+        run: |
+          git config user.name "ai-xplorekit-bot"; git config user.email "bot@users.noreply.github.com"
+          git add -A
+          git diff --cached --quiet || { git commit -m "posts: $(date -u +%F) AI-xplorekit drafts"; git pull --rebase origin "${{ vars.TARGET_BRANCH || 'main' }}" || true; git push origin "HEAD:${{ vars.TARGET_BRANCH || 'main' }}"; }
+
+      - name: Commit pipeline status
+        run: |
+          git config user.name "ai-xplorekit-bot"; git config user.email "bot@users.noreply.github.com"
+          git add docs/data blog 2>/dev/null || git add docs/data
+          git diff --cached --quiet || git commit -m "pipeline: blog status $(date -u +%FT%H:%MZ)"
+          git pull --rebase origin main || true
+          git push origin HEAD:main || true
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with: { path: docs }
+
+  deploy:
+    needs: write
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.d.outputs.page_url }}
+    steps:
+      - id: d
+        uses: actions/deploy-pages@v4

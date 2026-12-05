@@ -6,47 +6,61 @@
 # NOTE: DeepMind, Meta AI, Stability, 36Kr and Jiqizhixin serve bot-block pages to automated clients; removed on purpose.
 FEEDS = [
     # --- AI news (USA / global) ---
-    dict(id="techcrunch-ai", name="TechCrunch AI", url="https://techcrunch.com/category/artificial-intelligence/feed/", region="US", group="news", ai_only=True),
-    dict(id="verge-ai", name="The Verge AI", url="https://www.theverge.com/rss/ai-artificial-intelligence/index.xml", region="US", group="news", ai_only=True),
-    dict(id="venturebeat-ai", name="VentureBeat AI", url="https://venturebeat.com/category/ai/feed/", region="US", group="news", ai_only=True),
-    dict(id="mit-tr-ai", name="MIT Technology Review", url="https://www.technologyreview.com/topic/artificial-intelligence/feed", region="US", group="news", ai_only=True),
-    dict(id="wired-ai", name="WIRED AI", url="https://www.wired.com/feed/tag/ai/latest/rss", region="US", group="news", ai_only=True),
-    dict(id="ars", name="Ars Technica", url="https://feeds.arstechnica.com/arstechnica/technology-lab", region="US", group="news", ai_only=False),
-    dict(id="decoder", name="The Decoder", url="https://the-decoder.com/feed/", region="EU", group="news", ai_only=True),
-    dict(id="marktechpost", name="MarkTechPost", url="https://www.marktechpost.com/feed/", region="US", group="news", ai_only=True),
-    dict(id="ainews", name="AI News", url="https://www.artificialintelligence-news.com/feed/", region="US", group="news", ai_only=True),
+    dict(lang="en", id="techcrunch-ai", name="TechCrunch AI", url="https://techcrunch.com/category/artificial-intelligence/feed/", region="US", group="news", ai_only=True),
+    dict(lang="en", id="verge-ai", name="The Verge AI", url="https://www.theverge.com/rss/ai-artificial-intelligence/index.xml", region="US", group="news", ai_only=True),
+    dict(lang="en", id="venturebeat-ai", name="VentureBeat AI", url="https://venturebeat.com/category/ai/feed/", region="US", group="news", ai_only=True),
+    dict(lang="en", id="mit-tr-ai", name="MIT Technology Review", url="https://www.technologyreview.com/topic/artificial-intelligence/feed", region="US", group="news", ai_only=True),
+    dict(lang="en", id="wired-ai", name="WIRED AI", url="https://www.wired.com/feed/tag/ai/latest/rss", region="US", group="news", ai_only=True),
+    dict(lang="en", id="ars", name="Ars Technica", url="https://feeds.arstechnica.com/arstechnica/technology-lab", region="US", group="news", ai_only=False),
+    dict(lang="en", id="decoder", name="The Decoder", url="https://the-decoder.com/feed/", region="EU", group="news", ai_only=True),
+    dict(lang="en", id="marktechpost", name="MarkTechPost", url="https://www.marktechpost.com/feed/", region="US", group="news", ai_only=True),
+    dict(lang="en", id="ainews", name="AI News", url="https://www.artificialintelligence-news.com/feed/", region="US", group="news", ai_only=True),
     # --- Newsletters / analysts ---
-    dict(id="importai", name="Import AI", url="https://importai.substack.com/feed", region="US", group="insight", ai_only=True),
-    dict(id="latent", name="Latent Space", url="https://www.latent.space/feed", region="US", group="insight", ai_only=True),
-    dict(id="simonw", name="Simon Willison", url="https://simonwillison.net/atom/everything/", region="US", group="insight", ai_only=False),
-    dict(id="lastweekinai", name="Last Week in AI", url="https://lastweekin.ai/feed", region="US", group="insight", ai_only=True),
-    dict(id="bensbites", name="Ben's Bites", url="https://www.bensbites.com/feed", region="US", group="insight", ai_only=True),
+    dict(lang="en", id="importai", name="Import AI", url="https://importai.substack.com/feed", region="US", group="insight", ai_only=True),
+    dict(lang="en", id="latent", name="Latent Space", url="https://www.latent.space/feed", region="US", group="insight", ai_only=True),
+    dict(lang="en", id="simonw", name="Simon Willison", url="https://simonwillison.net/atom/everything/", region="US", group="insight", ai_only=False),
+    dict(lang="en", id="lastweekinai", name="Last Week in AI", url="https://lastweekin.ai/feed", region="US", group="insight", ai_only=True),
+    dict(lang="en", id="bensbites", name="Ben's Bites", url="https://www.bensbites.com/feed", region="US", group="insight", ai_only=True),
     # --- Labs & vendors ---
-    dict(id="openai", name="OpenAI", url="https://openai.com/news/rss.xml", region="US", group="lab", ai_only=True),
-    dict(id="google-ai", name="Google AI Blog", url="https://blog.google/technology/ai/rss/", region="US", group="lab", ai_only=True),
-    dict(id="hf-blog", name="Hugging Face Blog", url="https://huggingface.co/blog/feed.xml", region="US", group="lab", ai_only=True),
-    dict(id="nvidia-blog", name="NVIDIA Blog", url="https://blogs.nvidia.com/feed/", region="US", group="lab", ai_only=False),
-    dict(id="nvidia-dev", name="NVIDIA Developer", url="https://developer.nvidia.com/blog/feed", region="US", group="lab", ai_only=False),
-    dict(id="aws-ml", name="AWS Machine Learning", url="https://aws.amazon.com/blogs/machine-learning/feed/", region="US", group="lab", ai_only=True),
-    dict(id="mistral", name="Mistral AI", url="https://mistral.ai/rss.xml", region="EU", group="lab", ai_only=True),
-    dict(id="elevenlabs", name="ElevenLabs", url="https://elevenlabs.io/blog/rss.xml", region="US", group="lab", ai_only=True),
+    dict(lang="en", id="openai", name="OpenAI", url="https://openai.com/news/rss.xml", region="US", group="lab", ai_only=True),
+    dict(lang="en", id="google-ai", name="Google AI Blog", url="https://blog.google/technology/ai/rss/", region="US", group="lab", ai_only=True),
+    dict(lang="en", id="hf-blog", name="Hugging Face Blog", url="https://huggingface.co/blog/feed.xml", region="US", group="lab", ai_only=True),
+    dict(lang="en", id="nvidia-blog", name="NVIDIA Blog", url="https://blogs.nvidia.com/feed/", region="US", group="lab", ai_only=False),
+    dict(lang="en", id="nvidia-dev", name="NVIDIA Developer", url="https://developer.nvidia.com/blog/feed", region="US", group="lab", ai_only=False),
+    dict(lang="en", id="aws-ml", name="AWS Machine Learning", url="https://aws.amazon.com/blogs/machine-learning/feed/", region="US", group="lab", ai_only=True),
+    dict(lang="en", id="mistral", name="Mistral AI", url="https://mistral.ai/rss.xml", region="EU", group="lab", ai_only=True),
+    dict(lang="en", id="elevenlabs", name="ElevenLabs", url="https://elevenlabs.io/blog/rss.xml", region="US", group="lab", ai_only=True),
     # --- China ---
-    dict(id="synced", name="Synced Review", url="https://syncedreview.com/feed/", region="CN", group="china", ai_only=True),
-    dict(id="qbitai", name="量子位 QbitAI", url="https://www.qbitai.com/feed", region="CN", group="china", ai_only=True),
-    dict(id="scmp-tech", name="SCMP Tech", url="https://www.scmp.com/rss/36/feed", region="CN", group="china", ai_only=False),
-    dict(id="scmp-china-tech", name="SCMP China Tech", url="https://www.scmp.com/rss/320663/feed", region="CN", group="china", ai_only=False),
-    dict(id="ithome", name="IT之家", url="https://www.ithome.com/rss/", region="CN", group="china", ai_only=False),
-    dict(id="sspai", name="少数派", url="https://sspai.com/feed", region="CN", group="china", ai_only=False),
+    dict(lang="en", id="synced", name="Synced Review", url="https://syncedreview.com/feed/", region="CN", group="china", ai_only=True),
+    dict(lang="zh", id="qbitai", name="量子位 QbitAI", url="https://www.qbitai.com/feed", region="CN", group="china", ai_only=True),
+    dict(lang="en", id="scmp-tech", name="SCMP Tech", url="https://www.scmp.com/rss/36/feed", region="CN", group="china", ai_only=False),
+    dict(lang="en", id="scmp-china-tech", name="SCMP China Tech", url="https://www.scmp.com/rss/320663/feed", region="CN", group="china", ai_only=False),
+    dict(lang="zh", id="ithome", name="IT之家", url="https://www.ithome.com/rss/", region="CN", group="china", ai_only=False),
+    dict(lang="zh", id="sspai", name="少数派", url="https://sspai.com/feed", region="CN", group="china", ai_only=False),
     # --- Mobile / consumer ---
-    dict(id="androidauthority", name="Android Authority", url="https://www.androidauthority.com/feed/", region="US", group="mobile", ai_only=False),
-    dict(id="9to5google", name="9to5Google", url="https://9to5google.com/feed/", region="US", group="mobile", ai_only=False),
-    dict(id="9to5mac", name="9to5Mac", url="https://9to5mac.com/feed/", region="US", group="mobile", ai_only=False),
-    dict(id="gsmarena", name="GSMArena", url="https://www.gsmarena.com/rss-news-reviews.php3", region="EU", group="mobile", ai_only=False),
+    dict(lang="en", id="androidauthority", name="Android Authority", url="https://www.androidauthority.com/feed/", region="US", group="mobile", ai_only=False),
+    dict(lang="en", id="9to5google", name="9to5Google", url="https://9to5google.com/feed/", region="US", group="mobile", ai_only=False),
+    dict(lang="en", id="9to5mac", name="9to5Mac", url="https://9to5mac.com/feed/", region="US", group="mobile", ai_only=False),
+    dict(lang="en", id="gsmarena", name="GSMArena", url="https://www.gsmarena.com/rss-news-reviews.php3", region="EU", group="mobile", ai_only=False),
     # --- Business / funding / monetization ---
-    dict(id="sifted", name="Sifted", url="https://sifted.eu/feed", region="EU", group="business", ai_only=False),
-    dict(id="producthunt", name="Product Hunt AI", url="https://www.producthunt.com/feed?category=artificial-intelligence", region="US", group="launch", ai_only=True),
+    dict(lang="en", id="sifted", name="Sifted", url="https://sifted.eu/feed", region="EU", group="business", ai_only=False),
+    dict(lang="en", id="producthunt", name="Product Hunt AI", url="https://www.producthunt.com/feed?category=artificial-intelligence", region="US", group="launch", ai_only=True),
     # --- Research ---
-    dict(id="arxiv-ai", name="arXiv cs.AI", url="http://export.arxiv.org/rss/cs.AI", region="US", group="research", ai_only=True, max_items=25),
+    dict(lang="en", id="arxiv-ai", name="arXiv cs.AI", url="http://export.arxiv.org/rss/cs.AI", region="US", group="research", ai_only=True, max_items=25),
+    # --- Non-English sources (the blog writer translates & rewrites these into English) ---
+    dict(lang="zh", id="ifanr", name="爱范儿 ifanr", url="https://www.ifanr.com/feed", region="CN", group="china", ai_only=False),
+    dict(lang="zh", id="leiphone", name="雷峰网 Leiphone", url="https://www.leiphone.com/feed", region="CN", group="china", ai_only=False),
+    dict(lang="zh", id="geekpark", name="极客公园 GeekPark", url="https://www.geekpark.net/rss", region="CN", group="china", ai_only=False),
+    dict(lang="de", id="heise-de", name="heise online", url="https://www.heise.de/rss/heise-atom.xml", region="EU", group="news", ai_only=False),
+    dict(lang="de", id="t3n-de", name="t3n", url="https://t3n.de/rss.xml", region="EU", group="news", ai_only=False),
+    dict(lang="de", id="golem-de", name="Golem.de", url="https://rss.golem.de/rss.php?feed=RSS2.0", region="EU", group="news", ai_only=False),
+    dict(lang="fr", id="numerama-fr", name="Numerama", url="https://www.numerama.com/feed/", region="EU", group="news", ai_only=False),
+    dict(lang="fr", id="siecle-fr", name="Siècle Digital", url="https://siecledigital.fr/feed/", region="EU", group="news", ai_only=False),
+    dict(lang="ja", id="itmedia-ai-jp", name="ITmedia AI+", url="https://rss.itmedia.co.jp/rss/2.0/aiplus.xml", region="JP", group="news", ai_only=True),
+    dict(lang="ja", id="gigazine-jp", name="GIGAZINE", url="https://gigazine.net/news/rss_2.0/", region="JP", group="news", ai_only=False),
+    dict(lang="ko", id="aitimes-kr", name="AI Times Korea", url="https://www.aitimes.com/rss/allArticle.xml", region="KR", group="news", ai_only=True),
+    dict(lang="ru", id="habr-ru", name="Habr AI", url="https://habr.com/ru/rss/hubs/artificial_intelligence/articles/?fl=ru", region="RU", group="news", ai_only=True),
+    dict(lang="pt", id="tecmundo-br", name="TecMundo", url="https://rss.tecmundo.com.br/feed", region="BR", group="news", ai_only=False),
 ]
 
 # ---- Topic classifier (regex, case-insensitive) --------------------------------------
@@ -71,7 +85,7 @@ TOPICS = {
     "github":       ("GitHub / OSS", r"github|open[- ]source repo|\brepo\b"),
 }
 
-AI_RELEVANCE = r"\bai\b|a\.i\.|artificial intelligence|\bllms?\b|\bgpt|gemini|claude|openai|anthropic|nvidia|machine learning|generative|diffusion|chatbot|neural|copilot|deepseek|qwen|人工智能|大模型|智能体|算力|英伟达|\bAI\b|模型|生成式"
+AI_RELEVANCE = r"\bKI\b|künstliche intelligenz|intelligence artificielle|\bIA\b|inteligência artificial|人工知能|生成AI|生成ai|인공지능|искусственн|нейросет|\bai\b|a\.i\.|artificial intelligence|\bllms?\b|\bgpt|gemini|claude|openai|anthropic|nvidia|machine learning|generative|diffusion|chatbot|neural|copilot|deepseek|qwen|人工智能|大模型|智能体|算力|英伟达|\bAI\b|模型|生成式"
 
 # ---- GitHub topic searches -----------------------------------------------------------
 GITHUB_TOPICS = {

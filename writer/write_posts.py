@@ -1,0 +1,245 @@
+#!/usr/bin/env python3
+"""AI-xplorekit blog writer.
+
+Reads docs/data/feed.json + meta.json, picks the top stories (any language), asks Claude to write ORIGINAL English
+blog drafts that cite their sources, and writes markdown files into OUT_DIR (normally the website repo checked out
+by the workflow). Authentication uses Claude Code OAuth tokens (not API keys) from a pool of accounts.
+
+Env:
+  CLAUDE_TOKENS            tokens separated by newline/comma/space   (or CLAUDE_TOKEN_1 .. CLAUDE_TOKEN_9)
+  MAX_POSTS=3              posts per run
+  PUBLISH_MODE=draft       draft | publish   (draft => front-matter `draft: true`)
+  OUT_DIR=blog/posts       where markdown files go
+  CLAUDE_MODEL=sonnet      model alias passed to `claude --model`
+  CLAUDE_BIN=claude        CLI binary (override for tests)
+  TARGET_CONFIGURED=0/1, TARGET_LABEL, SITE_URL   only shown on the dashboard
+"""
+import datetime as dt, json, os, re, shutil, subprocess, sys, time
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+DATA = ROOT / "docs" / "data"
+NOW = dt.datetime.now(dt.timezone.utc)
+LANG_NAMES = dict(en="English", zh="Chinese", de="German", fr="French", ja="Japanese", ko="Korean", ru="Russian", pt="Portuguese", es="Spanish")
+
+
+def log(*a):
+    print(*a, file=sys.stderr, flush=True)
+
+
+def load(name, default):
+    try:
+        return json.loads((DATA / name).read_text())
+    except Exception:
+        return default
+
+
+def get_tokens():
+    raw = [os.environ.get("CLAUDE_TOKENS", "")] + [os.environ.get(f"CLAUDE_TOKEN_{i}", "") for i in range(1, 10)]
+    toks = []
+    for r in raw:
+        for t in re.split(r"[\s,]+", r.strip()):
+            if t and t not in toks:
+                toks.append(t)
+    return toks
+
+
+class Pool:
+    """Round-robin over accounts; an account that errors (limit/auth) cools down for the rest of the run."""
+    def __init__(self, tokens):
+        self.tokens, self.cool, self.i = tokens, set(), 0
+        self.used = {}
+
+    def label(self, idx):
+        return f"account-{idx + 1}"
+
+    def ask(self, prompt, model, binary):
+        if not self.tokens:
+            raise RuntimeError("no Claude tokens configured")
+        errors = []
+        for _ in range(len(self.tokens)):
+            idx = self.i % len(self.tokens)
+            self.i += 1
+            if idx in self.cool:
+                continue
+            env = {k: v for k, v in os.environ.items() if k not in ("ANTHROPIC_API_KEY", "CLAUDE_TOKENS") and not k.startswith("CLAUDE_TOKEN_")}
+            env["CLAUDE_CODE_OAUTH_TOKEN"] = self.tokens[idx]
+            try:
+                r = subprocess.run([binary, "-p", prompt, "--model", model, "--output-format", "text"], capture_output=True, text=True,
+                                   timeout=420, env=env)
+            except Exception as e:  # noqa
+                errors.append(f"{self.label(idx)}: {type(e).__name__}")
+                self.cool.add(idx)
+                continue
+            out = (r.stdout or "").strip()
+            if r.returncode == 0 and len(out) > 200:
+                self.used[self.label(idx)] = self.used.get(self.label(idx), 0) + 1
+                return out, self.label(idx)
+            msg = self.scrub((r.stderr or out)[:160])
+            errors.append(f"{self.label(idx)}: {msg}")
+            self.cool.add(idx)  # rate limit / auth / empty -> try next account
+        raise RuntimeError("; ".join(errors) or "all accounts cooling down")
+
+    def scrub(self, s):
+        for t in self.tokens:
+            s = s.replace(t, "***")
+        return re.sub(r"sk-ant-[A-Za-z0-9_\-]+", "***", s)
+
+
+def slugify(s):
+    s = re.sub(r"[^a-z0-9]+", "-", s.lower()).strip("-")
+    return s[:70] or "post"
+
+
+def terms(title):
+    return {w for w in re.findall(r"[a-z0-9\.]{4,}", title.lower())}
+
+
+def pick_stories(feed, meta, covered, n):
+    by_id = {i["id"]: i for i in feed["items"]}
+    ranked = [by_id[i] for i in meta["top"]["_all"] if i in by_id]
+    # a few more candidates beyond the top list so non-English stories can surface
+    ranked += [i for i in feed["items"] if i["id"] not in meta["top"]["_all"]][:60]
+    picked, topics_used = [], {}
+    for it in ranked:
+        if it["url"] in covered or it["id"] in covered or it["group"] == "research":
+            continue
+        t = (it["topics"] or ["general"])[0]
+        if topics_used.get(t, 0) >= 1 and len(picked) < n - 1:
+            continue  # diversify topics
+        picked.append(it)
+        topics_used[t] = topics_used.get(t, 0) + 1
+        if len(picked) >= n:
+            break
+    clusters = []
+    for lead in picked:
+        lt = terms(lead["title"])
+        rel = [o for o in feed["items"] if o["id"] != lead["id"] and o["source_id"] != lead["source_id"] and o["url"] not in covered
+               and (set(o["topics"]) & set(lead["topics"])) and len(lt & terms(o["title"])) >= 2][:3]
+        clusters.append([lead] + rel)
+    return clusters
+
+
+def read_article(url):
+    exe = shutil.which("agent-reach") or os.path.expanduser("~/.local/bin/agent-reach")
+    if not os.path.exists(exe):
+        return ""
+    try:
+        r = subprocess.run([exe, "read", url], capture_output=True, text=True, timeout=60)
+        j = json.loads(r.stdout.strip().splitlines()[-1])
+        if j.get("ok") and j.get("items"):
+            return re.sub(r"\s+", " ", j["items"][0].get("text") or "")[:1800]
+    except Exception:
+        pass
+    return ""
+
+
+PROMPT = """You are the editor of an AI-industry blog. Write ONE original English blog post based ONLY on the source material below.
+Today is {today}. Sources may be in other languages ({langs}); translate faithfully, then write in your own words.
+
+Rules:
+- English only. 450-700 words. Clear, concrete, no hype, no filler.
+- Use ONLY facts present in the material. If something is unclear or unconfirmed, say so. Never invent quotes, numbers or names.
+- Do NOT copy sentences from the sources (no more than a few words verbatim). Synthesise and add context.
+- Mention which outlets reported it and (briefly) that a source was originally in {langs_nonen} when relevant.
+- Structure: an engaging H2-free intro paragraph, 2-3 H2 sections, then "## Why it matters" and "## What to watch".
+- Do not include a sources list; it is added automatically.
+
+Output format (exactly):
+TITLE: <headline, max 90 chars>
+DESCRIPTION: <one-sentence meta description, max 155 chars>
+TAGS: <3-5 lowercase tags, comma separated>
+---
+<markdown body>
+
+SOURCE MATERIAL:
+{material}
+"""
+
+
+def build_prompt(cluster):
+    mats, langs = [], []
+    for k, it in enumerate(cluster, 1):
+        lang = LANG_NAMES.get(it.get("lang", "en"), it.get("lang", "en"))
+        langs.append(lang)
+        body = read_article(it["url"]) if k == 1 else ""
+        mats.append(f"[{k}] {it['source']} ({lang}, {it['published'][:10]})\nHeadline: {it['title']}\nSummary: {it['summary']}\n" + (f"Article excerpt: {body}\n" if body else ""))
+    ls = sorted(set(langs))
+    non = [l for l in ls if l != "English"]
+    return PROMPT.format(today=NOW.strftime("%Y-%m-%d"), langs=", ".join(ls), langs_nonen=", ".join(non) or "English", material="\n".join(mats))
+
+
+def parse_output(txt):
+    head, _, body = txt.partition("\n---\n")
+    g = lambda k: (re.search(rf"^{k}:\s*(.+)$", head, re.M | re.I) or [None, ""])[1].strip()
+    title, desc, tags = g("TITLE"), g("DESCRIPTION"), g("TAGS")
+    if not title or len(body.strip()) < 300:
+        raise ValueError("unparseable model output")
+    return title, desc, [t.strip().lower() for t in tags.split(",") if t.strip()][:5], body.strip()
+
+
+def yaml_str(s):
+    return json.dumps(s, ensure_ascii=False)
+
+
+def main():
+    max_posts = int(os.environ.get("MAX_POSTS", "3"))
+    mode = os.environ.get("PUBLISH_MODE", "draft")
+    out_dir = Path(os.environ.get("OUT_DIR", str(ROOT / "blog" / "posts")))
+    out_dir.mkdir(parents=True, exist_ok=True)
+    binary = os.environ.get("CLAUDE_BIN", "claude")
+    model = os.environ.get("CLAUDE_MODEL", "sonnet")
+    feed, meta = load("feed.json", {}), load("meta.json", {})
+    if not feed.get("items") or not meta.get("top"):
+        log("no feed data; run the collector first")
+        return 0
+    index = load("posts_index.json", {"posts": []})
+    covered = {p_url for p in index["posts"] for p_url in p.get("source_urls", [])}
+    tokens = get_tokens()
+    pool = Pool(tokens)
+    errors, written = [], []
+    log(f"accounts: {len(tokens)} · mode: {mode} · out: {out_dir}")
+    for cluster in pick_stories(feed, meta, covered, max_posts):
+        try:
+            txt, acct = pool.ask(build_prompt(cluster), model, binary)
+            title, desc, tags, body = parse_output(txt)
+        except Exception as e:  # noqa
+            msg = pool.scrub(str(e))[:300]
+            errors.append(f"{cluster[0]['title'][:60]}… → {msg}")
+            log("  failed:", msg)
+            if not tokens:
+                break
+            continue
+        date = NOW.strftime("%Y-%m-%d")
+        slug = slugify(title)
+        srcs = [dict(name=i["source"], url=i["url"], lang=i.get("lang", "en")) for i in cluster]
+        fm = ["---", f"title: {yaml_str(title)}", f"date: {NOW.strftime('%Y-%m-%dT%H:%M:%SZ')}", f"description: {yaml_str(desc)}",
+              f"tags: {json.dumps(tags)}", f"draft: {'false' if mode == 'publish' else 'true'}",
+              f"source_languages: {json.dumps(sorted({s['lang'] for s in srcs}))}", f"writer: {yaml_str(acct)}", "generated_by: Claude", "---", ""]
+        refs = ["", "## Sources", ""] + [f"- [{s['name']}]({s['url']}) ({LANG_NAMES.get(s['lang'], s['lang'])})" for s in srcs]
+        path = out_dir / f"{date}-{slug}.md"
+        n = 2
+        while path.exists():
+            path = out_dir / f"{date}-{slug}-{n}.md"
+            n += 1
+        path.write_text("\n".join(fm) + body + "\n" + "\n".join(refs) + "\n")
+        written.append(dict(title=title, slug=slug, date=NOW.isoformat(), draft=mode != "publish", langs=sorted({s["lang"] for s in srcs}),
+                            sources=[s["name"] for s in srcs], source_urls=[s["url"] for s in srcs], account=acct, file=path.name, tags=tags,
+                            description=desc))
+        log("  wrote", path.name, "via", acct)
+        time.sleep(2)
+    index["posts"] = (written + index["posts"])[:300]
+    (DATA / "posts_index.json").write_text(json.dumps(index, ensure_ascii=False, indent=1))
+    prior = load("pipeline.json", {})
+    status = dict(last_run=NOW.isoformat(), mode=mode, accounts_configured=len(tokens), accounts_used=pool.used,
+                  target_configured=os.environ.get("TARGET_CONFIGURED") == "1", target_label=os.environ.get("TARGET_LABEL", ""),
+                  site_url=os.environ.get("SITE_URL", ""), model=model, written_last_run=len(written), errors=errors[:6],
+                  posts_total=len(index["posts"]),
+                  posts=[{k: v for k, v in p.items() if k != "source_urls"} for p in index["posts"][:30]])
+    (DATA / "pipeline.json").write_text(json.dumps(status, ensure_ascii=False, indent=1))
+    log(f"done: {len(written)} written, {len(errors)} failed")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
