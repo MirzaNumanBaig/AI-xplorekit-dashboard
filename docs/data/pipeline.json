@@ -1,27 +1,37 @@
 {
- "last_run": "2026-12-06T19:01:16.668889+00:00",
+ "last_run": "2026-12-06T19:15:47.270411+00:00",
  "run": {
-  "at": "2026-12-06T19:01:16.668889+00:00",
-  "seconds": 203,
-  "written": 3,
-  "failed": 2,
+  "at": "2026-12-06T19:15:47.270411+00:00",
+  "seconds": 159,
+  "written": 5,
+  "failed": 0,
   "accounts": 1,
   "picked": 5,
   "batch": [
    {
-    "title": "Coding benchmark on an RTX 3080 laptop pits Qwen 4 against Inkling 2 Mini",
-    "file": "2026-12-06-coding-benchmark-on-an-rtx-3080-laptop-pits-qwen-4-against-inkling-2.md",
-    "status": "live"
+    "title": "Why LLM hallucinations persist: Habr revisits the Avianca case",
+    "file": "2026-12-06-why-llm-hallucinations-persist-habr-revisits-the-avianca-case.md",
+    "status": "review"
    },
    {
-    "title": "MCP Inspector: How to See What an LLM Gets Back from an MCP Server",
-    "file": "2026-12-06-mcp-inspector-how-to-see-what-an-llm-gets-back-from-an-mcp-server.md",
-    "status": "live"
+    "title": "Hinton's radiologist prediction: how a 2016 AI forecast went wrong",
+    "file": "2026-12-06-hinton-s-radiologist-prediction-how-a-2016-ai-forecast-went-wrong.md",
+    "status": "review"
    },
    {
-    "title": "Managers are turning to an AI coach to prepare for hard conversations",
-    "file": "2026-12-06-managers-are-turning-to-an-ai-coach-to-prepare-for-hard-conversations.md",
-    "status": "live"
+    "title": "One LLM prompting tip: tell chatbots to skip the meta-information",
+    "file": "2026-12-06-one-llm-prompting-tip-tell-chatbots-to-skip-the-meta-information.md",
+    "status": "review"
+   },
+   {
+    "title": "Apple reportedly weighs an AI assistant app store, says Bloomberg's Gurman",
+    "file": "2026-12-06-apple-reportedly-weighs-an-ai-assistant-app-store-says-bloomberg-s.md",
+    "status": "review"
+   },
+   {
+    "title": "US Attorney General Says No Evidence of Crimes by Nvidia's Jensen Huang",
+    "file": "2026-12-06-us-attorney-general-says-no-evidence-of-crimes-by-nvidia-s-jensen.md",
+    "status": "review"
    }
   ]
  },
@@ -90,25 +100,782 @@
      "status": "live"
     }
    ]
+  },
+  {
+   "at": "2026-12-06T19:15:47.270411+00:00",
+   "seconds": 159,
+   "written": 5,
+   "failed": 0,
+   "accounts": 1,
+   "picked": 5,
+   "batch": [
+    {
+     "title": "Why LLM hallucinations persist: Habr revisits the Avianca case",
+     "file": "2026-12-06-why-llm-hallucinations-persist-habr-revisits-the-avianca-case.md",
+     "status": "review"
+    },
+    {
+     "title": "Hinton's radiologist prediction: how a 2016 AI forecast went wrong",
+     "file": "2026-12-06-hinton-s-radiologist-prediction-how-a-2016-ai-forecast-went-wrong.md",
+     "status": "review"
+    },
+    {
+     "title": "One LLM prompting tip: tell chatbots to skip the meta-information",
+     "file": "2026-12-06-one-llm-prompting-tip-tell-chatbots-to-skip-the-meta-information.md",
+     "status": "review"
+    },
+    {
+     "title": "Apple reportedly weighs an AI assistant app store, says Bloomberg's Gurman",
+     "file": "2026-12-06-apple-reportedly-weighs-an-ai-assistant-app-store-says-bloomberg-s.md",
+     "status": "review"
+    },
+    {
+     "title": "US Attorney General Says No Evidence of Crimes by Nvidia's Jensen Huang",
+     "file": "2026-12-06-us-attorney-general-says-no-evidence-of-crimes-by-nvidia-s-jensen.md",
+     "status": "review"
+    }
+   ]
   }
  ],
  "mode": "draft",
  "accounts_configured": 1,
  "accounts_used": {
-  "account-1": 8
+  "account-1": 6
  },
  "target_configured": true,
  "target_label": "",
  "target_repo": "MirzaNumanBaig/AI-xplorekit",
  "site_url": "https://ai.xplorekit.online",
  "model": "sonnet",
- "written_last_run": 3,
- "errors": [
-  "Why you shouldn't blindly trust AI predictions from Silicon … → meta wording in draft: the excerpt",
-  "Магия prompt-инга | Заклинание #1 «МЕТА-ИНФОРМАЦИЯ»… → meta wording in draft: text available"
- ],
- "posts_total": 19,
+ "written_last_run": 5,
+ "errors": [],
+ "posts_total": 24,
  "posts": [
+  {
+   "title": "Why LLM hallucinations persist: Habr revisits the Avianca case",
+   "slug": "why-llm-hallucinations-persist-habr-revisits-the-avianca-case",
+   "date": "2026-12-06T19:15:47.270411+00:00",
+   "draft": true,
+   "status": "review",
+   "flags": [
+    "single source"
+   ],
+   "langs": [
+    "ru"
+   ],
+   "sources": [
+    "Habr AI"
+   ],
+   "account": "account-1",
+   "file": "2026-12-06-why-llm-hallucinations-persist-habr-revisits-the-avianca-case.md",
+   "tags": [
+    "hallucinations",
+    "llm",
+    "chatgpt",
+    "legal ai",
+    "habr"
+   ],
+   "category": "Research & Benchmarks",
+   "writer_name": "AI Xplorekit Team",
+   "description": "Habr AI revisits the 2023 Avianca case to ask why LLM hallucinations persist and why models state invented facts so confidently.",
+   "words": 728,
+   "seo": {
+    "score": 94,
+    "checks": [
+     {
+      "k": "title",
+      "label": "Title (≤ 65 characters)",
+      "ok": true,
+      "note": "62 characters"
+     },
+     {
+      "k": "seo_title",
+      "label": "Meta title (≤ 60 characters)",
+      "ok": true,
+      "note": "52 characters"
+     },
+     {
+      "k": "desc",
+      "label": "Meta description (70–160 characters)",
+      "ok": true,
+      "note": "128 characters"
+     },
+     {
+      "k": "kw",
+      "label": "Focus keyword set",
+      "ok": true,
+      "note": "llm hallucinations"
+     },
+     {
+      "k": "kw_title",
+      "label": "Keyword in title",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_desc",
+      "label": "Keyword in meta description",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_first",
+      "label": "Keyword in first paragraph",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_head",
+      "label": "Keyword in a heading",
+      "ok": false,
+      "note": ""
+     },
+     {
+      "k": "kw_slug",
+      "label": "Keyword in permalink",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "slug",
+      "label": "Permalink short and clean (≤ 80 characters)",
+      "ok": true,
+      "note": "/p/2026-12-06-why-llm-hallucinations-persist-habr-revisits-the-avianca-case"
+     },
+     {
+      "k": "words",
+      "label": "Length (≥ 450 words)",
+      "ok": true,
+      "note": "728 words"
+     },
+     {
+      "k": "cat",
+      "label": "Category assigned",
+      "ok": true,
+      "note": "Research & Benchmarks"
+     },
+     {
+      "k": "aeo_take",
+      "label": "Key takeaways block (AEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "aeo_faq",
+      "label": "FAQ block (AEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "geo_attr",
+      "label": "Sources attributed in text (GEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "img",
+      "label": "Image with credit and alt text",
+      "ok": true,
+      "note": "open-licence image"
+     },
+     {
+      "k": "src",
+      "label": "Sources listed",
+      "ok": true,
+      "note": "1 source(s)"
+     }
+    ]
+   },
+   "image": {
+    "src": "/img/posts/2026-12-06-why-llm-hallucinations-persist-habr-revisits-the-avianca-case.jpg",
+    "credit": "Image: “Advancing Factual Claim Verification and Hallucination Detection with LLM and Wi”, Luisalvaz, CC BY-SA 4.0, via Wikimedia Commons",
+    "crop": "50% 50%",
+    "zoom": "1"
+   },
+   "url": "https://ai.xplorekit.online/p/2026-12-06-why-llm-hallucinations-persist-habr-revisits-the-avianca-case",
+   "live": false,
+   "checked": "2026-12-06T19:15:47.270411+00:00"
+  },
+  {
+   "title": "Hinton's radiologist prediction: how a 2016 AI forecast went wrong",
+   "slug": "hinton-s-radiologist-prediction-how-a-2016-ai-forecast-went-wrong",
+   "date": "2026-12-06T19:15:47.270411+00:00",
+   "draft": true,
+   "status": "review",
+   "flags": [
+    "single source"
+   ],
+   "langs": [
+    "en"
+   ],
+   "sources": [
+    "The Decoder"
+   ],
+   "account": "account-1",
+   "file": "2026-12-06-hinton-s-radiologist-prediction-how-a-2016-ai-forecast-went-wrong.md",
+   "tags": [
+    "geoffrey hinton",
+    "radiology",
+    "ai predictions",
+    "healthcare ai",
+    "silicon valley"
+   ],
+   "category": "Health & Science",
+   "writer_name": "AI Xplorekit Team",
+   "description": "Geoffrey Hinton says his 2016 prediction that AI would replace radiologists rested on one former student, per The Decoder. Why it matters for AI forecasts.",
+   "words": 679,
+   "seo": {
+    "score": 71,
+    "checks": [
+     {
+      "k": "title",
+      "label": "Title (≤ 65 characters)",
+      "ok": false,
+      "note": "66 characters"
+     },
+     {
+      "k": "seo_title",
+      "label": "Meta title (≤ 60 characters)",
+      "ok": true,
+      "note": "48 characters"
+     },
+     {
+      "k": "desc",
+      "label": "Meta description (70–160 characters)",
+      "ok": true,
+      "note": "155 characters"
+     },
+     {
+      "k": "kw",
+      "label": "Focus keyword set",
+      "ok": true,
+      "note": "hinton radiologist prediction"
+     },
+     {
+      "k": "kw_title",
+      "label": "Keyword in title",
+      "ok": false,
+      "note": ""
+     },
+     {
+      "k": "kw_desc",
+      "label": "Keyword in meta description",
+      "ok": false,
+      "note": ""
+     },
+     {
+      "k": "kw_first",
+      "label": "Keyword in first paragraph",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_head",
+      "label": "Keyword in a heading",
+      "ok": false,
+      "note": ""
+     },
+     {
+      "k": "kw_slug",
+      "label": "Keyword in permalink",
+      "ok": false,
+      "note": ""
+     },
+     {
+      "k": "slug",
+      "label": "Permalink short and clean (≤ 80 characters)",
+      "ok": true,
+      "note": "/p/2026-12-06-hinton-s-radiologist-prediction-how-a-2016-ai-forecast-went-wrong"
+     },
+     {
+      "k": "words",
+      "label": "Length (≥ 450 words)",
+      "ok": true,
+      "note": "679 words"
+     },
+     {
+      "k": "cat",
+      "label": "Category assigned",
+      "ok": true,
+      "note": "Health & Science"
+     },
+     {
+      "k": "aeo_take",
+      "label": "Key takeaways block (AEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "aeo_faq",
+      "label": "FAQ block (AEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "geo_attr",
+      "label": "Sources attributed in text (GEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "img",
+      "label": "Image with credit and alt text",
+      "ok": true,
+      "note": "open-licence image"
+     },
+     {
+      "k": "src",
+      "label": "Sources listed",
+      "ok": true,
+      "note": "1 source(s)"
+     }
+    ]
+   },
+   "image": {
+    "src": "/img/posts/2026-12-06-hinton-s-radiologist-prediction-how-a-2016-ai-forecast-went-wrong.jpg",
+    "credit": "Image: “Timeline of artificial intelligence training computation for the last 8 decades”, Our World in Data, CC BY 4.0, via Wikimedia Commons",
+    "crop": "50% 50%",
+    "zoom": "1"
+   },
+   "url": "https://ai.xplorekit.online/p/2026-12-06-hinton-s-radiologist-prediction-how-a-2016-ai-forecast-went-wrong",
+   "live": false,
+   "checked": "2026-12-06T19:15:47.270411+00:00"
+  },
+  {
+   "title": "One LLM prompting tip: tell chatbots to skip the meta-information",
+   "slug": "one-llm-prompting-tip-tell-chatbots-to-skip-the-meta-information",
+   "date": "2026-12-06T19:15:47.270411+00:00",
+   "draft": true,
+   "status": "review",
+   "flags": [
+    "single source"
+   ],
+   "langs": [
+    "ru"
+   ],
+   "sources": [
+    "Habr AI"
+   ],
+   "account": "account-1",
+   "file": "2026-12-06-one-llm-prompting-tip-tell-chatbots-to-skip-the-meta-information.md",
+   "tags": [
+    "prompting",
+    "llm",
+    "habr",
+    "claude",
+    "gemini"
+   ],
+   "category": "Research & Benchmarks",
+   "writer_name": "AI Xplorekit Team",
+   "description": "A Habr author says one LLM prompting tip, asking models to skip \"meta-information\", cuts bloated answers. It is anecdotal and untested.",
+   "words": 700,
+   "seo": {
+    "score": 100,
+    "checks": [
+     {
+      "k": "title",
+      "label": "Title (≤ 65 characters)",
+      "ok": true,
+      "note": "65 characters"
+     },
+     {
+      "k": "seo_title",
+      "label": "Meta title (≤ 60 characters)",
+      "ok": true,
+      "note": "51 characters"
+     },
+     {
+      "k": "desc",
+      "label": "Meta description (70–160 characters)",
+      "ok": true,
+      "note": "135 characters"
+     },
+     {
+      "k": "kw",
+      "label": "Focus keyword set",
+      "ok": true,
+      "note": "llm prompting tip"
+     },
+     {
+      "k": "kw_title",
+      "label": "Keyword in title",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_desc",
+      "label": "Keyword in meta description",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_first",
+      "label": "Keyword in first paragraph",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_head",
+      "label": "Keyword in a heading",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_slug",
+      "label": "Keyword in permalink",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "slug",
+      "label": "Permalink short and clean (≤ 80 characters)",
+      "ok": true,
+      "note": "/p/2026-12-06-one-llm-prompting-tip-tell-chatbots-to-skip-the-meta-information"
+     },
+     {
+      "k": "words",
+      "label": "Length (≥ 450 words)",
+      "ok": true,
+      "note": "700 words"
+     },
+     {
+      "k": "cat",
+      "label": "Category assigned",
+      "ok": true,
+      "note": "Research & Benchmarks"
+     },
+     {
+      "k": "aeo_take",
+      "label": "Key takeaways block (AEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "aeo_faq",
+      "label": "FAQ block (AEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "geo_attr",
+      "label": "Sources attributed in text (GEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "img",
+      "label": "Image with credit and alt text",
+      "ok": true,
+      "note": "open-licence image"
+     },
+     {
+      "k": "src",
+      "label": "Sources listed",
+      "ok": true,
+      "note": "1 source(s)"
+     }
+    ]
+   },
+   "image": {
+    "src": "/img/posts/2026-12-06-one-llm-prompting-tip-tell-chatbots-to-skip-the-meta-information.jpg",
+    "credit": "Image: “Prompting LLMs to respond with quotes directly from pre-training data (Figure 1 ”, Orion Weller, Marc Marone, Nathaniel Weir, Dawn Lawrie, Daniel Khashabi, Benjamin Van Durme, CC BY 4.0, via Wikimedia Commons",
+    "crop": "50% 50%",
+    "zoom": "1"
+   },
+   "url": "https://ai.xplorekit.online/p/2026-12-06-one-llm-prompting-tip-tell-chatbots-to-skip-the-meta-information",
+   "live": false,
+   "checked": "2026-12-06T19:15:47.270411+00:00"
+  },
+  {
+   "title": "Apple reportedly weighs an AI assistant app store, says Bloomberg's Gurman",
+   "slug": "apple-reportedly-weighs-an-ai-assistant-app-store-says-bloomberg-s",
+   "date": "2026-12-06T19:15:47.270411+00:00",
+   "draft": true,
+   "status": "review",
+   "flags": [
+    "single source"
+   ],
+   "langs": [
+    "zh"
+   ],
+   "sources": [
+    "IT之家"
+   ],
+   "account": "account-1",
+   "file": "2026-12-06-apple-reportedly-weighs-an-ai-assistant-app-store-says-bloomberg-s.md",
+   "tags": [
+    "apple",
+    "siri",
+    "ios",
+    "ai assistants",
+    "bloomberg"
+   ],
+   "category": "Enterprise",
+   "writer_name": "AI Xplorekit Team",
+   "description": "Bloomberg's Mark Gurman reports Apple is discussing an AI assistant app store; here is what is known and why it matters for iPhone apps.",
+   "words": 640,
+   "seo": {
+    "score": 94,
+    "checks": [
+     {
+      "k": "title",
+      "label": "Title (≤ 65 characters)",
+      "ok": false,
+      "note": "74 characters"
+     },
+     {
+      "k": "seo_title",
+      "label": "Meta title (≤ 60 characters)",
+      "ok": true,
+      "note": "49 characters"
+     },
+     {
+      "k": "desc",
+      "label": "Meta description (70–160 characters)",
+      "ok": true,
+      "note": "136 characters"
+     },
+     {
+      "k": "kw",
+      "label": "Focus keyword set",
+      "ok": true,
+      "note": "ai assistant app store"
+     },
+     {
+      "k": "kw_title",
+      "label": "Keyword in title",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_desc",
+      "label": "Keyword in meta description",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_first",
+      "label": "Keyword in first paragraph",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_head",
+      "label": "Keyword in a heading",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_slug",
+      "label": "Keyword in permalink",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "slug",
+      "label": "Permalink short and clean (≤ 80 characters)",
+      "ok": true,
+      "note": "/p/2026-12-06-apple-reportedly-weighs-an-ai-assistant-app-store-says-bloomberg-s"
+     },
+     {
+      "k": "words",
+      "label": "Length (≥ 450 words)",
+      "ok": true,
+      "note": "640 words"
+     },
+     {
+      "k": "cat",
+      "label": "Category assigned",
+      "ok": true,
+      "note": "Enterprise"
+     },
+     {
+      "k": "aeo_take",
+      "label": "Key takeaways block (AEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "aeo_faq",
+      "label": "FAQ block (AEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "geo_attr",
+      "label": "Sources attributed in text (GEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "img",
+      "label": "Image with credit and alt text",
+      "ok": true,
+      "note": "open-licence image"
+     },
+     {
+      "k": "src",
+      "label": "Sources listed",
+      "ok": true,
+      "note": "1 source(s)"
+     }
+    ]
+   },
+   "image": {
+    "src": "/img/posts/2026-12-06-apple-reportedly-weighs-an-ai-assistant-app-store-says-bloomberg-s.jpg",
+    "credit": "Image: “Apple TV 4K (3rd Generation, 2022) with Siri Remote (cropped)”, Dillan Payne, CC BY-SA 4.0, via Wikimedia Commons",
+    "crop": "50% 50%",
+    "zoom": "1"
+   },
+   "url": "https://ai.xplorekit.online/p/2026-12-06-apple-reportedly-weighs-an-ai-assistant-app-store-says-bloomberg-s",
+   "live": false,
+   "checked": "2026-12-06T19:15:47.270411+00:00"
+  },
+  {
+   "title": "US Attorney General Says No Evidence of Crimes by Nvidia's Jensen Huang",
+   "slug": "us-attorney-general-says-no-evidence-of-crimes-by-nvidia-s-jensen",
+   "date": "2026-12-06T19:15:47.270411+00:00",
+   "draft": true,
+   "status": "review",
+   "flags": [
+    "single source"
+   ],
+   "langs": [
+    "zh"
+   ],
+   "sources": [
+    "IT之家"
+   ],
+   "account": "account-1",
+   "file": "2026-12-06-us-attorney-general-says-no-evidence-of-crimes-by-nvidia-s-jensen.md",
+   "tags": [
+    "nvidia",
+    "jensen huang",
+    "export controls",
+    "doj",
+    "leadership"
+   ],
+   "category": "Geopolitics",
+   "writer_name": "AI Xplorekit Team",
+   "description": "US Attorney General Todd Blanche says the Justice Department has no evidence Nvidia or Jensen Huang committed crimes, amid export-law probes.",
+   "words": 614,
+   "seo": {
+    "score": 71,
+    "checks": [
+     {
+      "k": "title",
+      "label": "Title (≤ 65 characters)",
+      "ok": false,
+      "note": "71 characters"
+     },
+     {
+      "k": "seo_title",
+      "label": "Meta title (≤ 60 characters)",
+      "ok": true,
+      "note": "50 characters"
+     },
+     {
+      "k": "desc",
+      "label": "Meta description (70–160 characters)",
+      "ok": true,
+      "note": "141 characters"
+     },
+     {
+      "k": "kw",
+      "label": "Focus keyword set",
+      "ok": true,
+      "note": "nvidia jensen huang"
+     },
+     {
+      "k": "kw_title",
+      "label": "Keyword in title",
+      "ok": false,
+      "note": ""
+     },
+     {
+      "k": "kw_desc",
+      "label": "Keyword in meta description",
+      "ok": false,
+      "note": ""
+     },
+     {
+      "k": "kw_first",
+      "label": "Keyword in first paragraph",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_head",
+      "label": "Keyword in a heading",
+      "ok": false,
+      "note": ""
+     },
+     {
+      "k": "kw_slug",
+      "label": "Keyword in permalink",
+      "ok": false,
+      "note": ""
+     },
+     {
+      "k": "slug",
+      "label": "Permalink short and clean (≤ 80 characters)",
+      "ok": true,
+      "note": "/p/2026-12-06-us-attorney-general-says-no-evidence-of-crimes-by-nvidia-s-jensen"
+     },
+     {
+      "k": "words",
+      "label": "Length (≥ 450 words)",
+      "ok": true,
+      "note": "614 words"
+     },
+     {
+      "k": "cat",
+      "label": "Category assigned",
+      "ok": true,
+      "note": "Geopolitics"
+     },
+     {
+      "k": "aeo_take",
+      "label": "Key takeaways block (AEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "aeo_faq",
+      "label": "FAQ block (AEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "geo_attr",
+      "label": "Sources attributed in text (GEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "img",
+      "label": "Image with credit and alt text",
+      "ok": true,
+      "note": "open-licence image"
+     },
+     {
+      "k": "src",
+      "label": "Sources listed",
+      "ok": true,
+      "note": "1 source(s)"
+     }
+    ]
+   },
+   "image": {
+    "src": "/img/posts/2026-12-06-us-attorney-general-says-no-evidence-of-crimes-by-nvidia-s-jensen.jpg",
+    "credit": "Image: “Nvidia CEO Jensen Huang gestikuliert”, Maurizio Pesce, CC BY 2.0, via Wikimedia Commons",
+    "crop": "50% 50%",
+    "zoom": "1"
+   },
+   "url": "https://ai.xplorekit.online/p/2026-12-06-us-attorney-general-says-no-evidence-of-crimes-by-nvidia-s-jensen",
+   "live": false,
+   "checked": "2026-12-06T19:15:47.270411+00:00"
+  },
   {
    "title": "Coding benchmark on an RTX 3080 laptop pits Qwen 4 against Inkling 2 Mini",
    "slug": "coding-benchmark-on-an-rtx-3080-laptop-pits-qwen-4-against-inkling-2",
@@ -248,8 +1015,8 @@
     "zoom": "1"
    },
    "url": "https://ai.xplorekit.online/p/2026-12-06-coding-benchmark-on-an-rtx-3080-laptop-pits-qwen-4-against-inkling-2",
-   "live": false,
-   "checked": "2026-12-06T19:01:16.668889+00:00"
+   "live": true,
+   "checked": "2026-12-06T19:15:47.270411+00:00"
   },
   {
    "title": "MCP Inspector: How to See What an LLM Gets Back from an MCP Server",
@@ -390,8 +1157,8 @@
     "zoom": "1"
    },
    "url": "https://ai.xplorekit.online/p/2026-12-06-mcp-inspector-how-to-see-what-an-llm-gets-back-from-an-mcp-server",
-   "live": false,
-   "checked": "2026-12-06T19:01:16.668889+00:00"
+   "live": true,
+   "checked": "2026-12-06T19:15:47.270411+00:00"
   },
   {
    "title": "Managers are turning to an AI coach to prepare for hard conversations",
@@ -532,8 +1299,8 @@
     "zoom": "1"
    },
    "url": "https://ai.xplorekit.online/p/2026-12-06-managers-are-turning-to-an-ai-coach-to-prepare-for-hard-conversations",
-   "live": false,
-   "checked": "2026-12-06T19:01:16.668889+00:00"
+   "live": true,
+   "checked": "2026-12-06T19:15:47.270411+00:00"
   },
   {
    "title": "YouTube AI music demonetization: fully AI tracks lose subscription payouts",
@@ -676,7 +1443,7 @@
    },
    "url": "https://ai.xplorekit.online/p/2026-12-06-youtube-ai-music-demonetization-fully-ai-tracks-lose-subscription",
    "live": true,
-   "checked": "2026-12-06T19:01:16.668889+00:00"
+   "checked": "2026-12-06T19:15:47.270411+00:00"
   },
   {
    "title": "Napoleon secret code reportedly cracked by OpenAI's GPT-6 Astra",
@@ -818,7 +1585,7 @@
    },
    "url": "https://ai.xplorekit.online/p/2026-12-06-napoleon-secret-code-reportedly-cracked-by-openai-s-gpt-6-astra",
    "live": true,
-   "checked": "2026-12-06T19:01:16.668889+00:00"
+   "checked": "2026-12-06T19:15:47.270411+00:00"
   },
   {
    "title": "LLM cross-checking: Kimi, GLM and Qwen tested as each other's reviewers",
@@ -960,7 +1727,7 @@
    },
    "url": "https://ai.xplorekit.online/p/2026-12-06-llm-cross-checking-kimi-glm-and-qwen-tested-as-each-other-s-reviewers",
    "live": true,
-   "checked": "2026-12-06T19:01:16.668889+00:00"
+   "checked": "2026-12-06T19:15:47.270411+00:00"
   },
   {
    "title": "Pangram CEO Says Its AI Detector Is Not Infallible, Admits Weak Spots",
@@ -1102,7 +1869,7 @@
    },
    "url": "https://ai.xplorekit.online/p/2026-12-06-pangram-ceo-says-its-ai-detector-is-not-infallible-admits-weak-spots",
    "live": true,
-   "checked": "2026-12-06T19:01:16.668889+00:00"
+   "checked": "2026-12-06T19:15:47.270411+00:00"
   },
   {
    "title": "OpenAI and Anthropic Say AI Found Cryptography Weaknesses, Not an Immediate Threat",
@@ -1249,7 +2016,7 @@
    },
    "url": "https://ai.xplorekit.online/p/2026-12-06-openai-and-anthropic-say-ai-found-cryptography-weaknesses-not",
    "live": true,
-   "checked": "2026-12-06T19:01:16.668889+00:00"
+   "checked": "2026-12-06T19:15:47.270411+00:00"
   },
   {
    "title": "Stanford finds hints of a shared factual world across language models",
@@ -1391,7 +2158,7 @@
    },
    "url": "https://ai.xplorekit.online/p/2026-12-06-stanford-finds-hints-of-a-shared-factual-world-across-language-models",
    "live": true,
-   "checked": "2026-12-06T19:01:16.668889+00:00"
+   "checked": "2026-12-06T19:15:47.270411+00:00"
   },
   {
    "title": "Clay Institute hails Riemann proof as historic but withholds the $1 million",
@@ -1418,7 +2185,7 @@
    "description": "The Clay Mathematics Institute calls an Anthropic researcher's formally verified Riemann hypothesis proof historic, but says human understanding must come before any prize.",
    "url": "https://ai.xplorekit.online/p/2026-12-06-clay-institute-hails-riemann-proof-as-historic-but-withholds-the-1",
    "live": true,
-   "checked": "2026-12-06T19:01:16.668889+00:00",
+   "checked": "2026-12-06T19:15:47.270411+00:00",
    "status": "live",
    "words": 564,
    "seo": {
@@ -1525,7 +2292,7 @@
    "description": "A four-part Habr series reaches its latest installment: a personal dashboard, article editor, multi-platform publishing, style guides and a test framework.",
    "url": "https://ai.xplorekit.online/p/2026-12-06-a-habr-author-details-an-editor-seven-site-publishing-and-tests-built",
    "live": true,
-   "checked": "2026-12-06T19:01:16.668889+00:00",
+   "checked": "2026-12-06T19:15:47.270411+00:00",
    "status": "live",
    "words": 566,
    "seo": {
@@ -1632,7 +2399,7 @@
    "description": "Numerama reports that mixture-of-experts architecture now underpins most major open-weight models, letting them grow without compute costs rising as fast.",
    "url": "https://ai.xplorekit.online/p/2026-12-06-mixture-of-experts-the-design-behind-many-open-weight-ai-models",
    "live": true,
-   "checked": "2026-12-06T19:01:16.668889+00:00",
+   "checked": "2026-12-06T19:15:47.270411+00:00",
    "status": "live",
    "words": 593,
    "seo": {
@@ -1738,7 +2505,7 @@
    "description": "OpenAI says more capable models are better at noticing safety evaluations, with its latest model recognizing the test setting in up to 70% of some tests.",
    "url": "https://ai.xplorekit.online/p/2026-12-06-openai-says-its-newest-model-often-recognizes-when-it-is-being-safety",
    "live": true,
-   "checked": "2026-12-06T19:01:16.668889+00:00",
+   "checked": "2026-12-06T19:15:47.270411+00:00",
    "status": "live",
    "words": 602,
    "seo": {
@@ -1845,7 +2612,7 @@
    "description": "Perplexity reports stopping an autonomous AI agent that sent 48,000 requests in 13 minutes to steal credentials; two other targets were reportedly breached.",
    "url": "https://ai.xplorekit.online/p/2026-12-06-perplexity-says-it-blocked-an-autonomous-ai-attacker-that-breached-two",
    "live": true,
-   "checked": "2026-12-06T19:01:16.668889+00:00",
+   "checked": "2026-12-06T19:15:47.270411+00:00",
    "status": "live",
    "words": 521,
    "seo": {
@@ -1952,7 +2719,7 @@
    "description": "Developers reportedly like AWS's Trainium3SR inference system and its Ergo open-weight model, but chip supply and software maturity remain open problems.",
    "url": "https://ai.xplorekit.online/p/2026-12-06-developers-praise-aws-s-trainium3sr-inference-chip-but-supply-is",
    "live": true,
-   "checked": "2026-12-06T19:01:16.668889+00:00",
+   "checked": "2026-12-06T19:15:47.270411+00:00",
    "status": "live",
    "words": 568,
    "seo": {
@@ -2057,7 +2824,7 @@
    "description": "StepFun and Infinigence have reportedly halted Hong Kong listing plans after an anti-graft probe into Chen Jining, a key backer of China's AI push.",
    "url": "https://ai.xplorekit.online/p/2026-12-06-two-chinese-ai-startups-pause-hong-kong-ipos-after-shanghai-s-ex-party",
    "live": false,
-   "checked": "2026-12-06T19:01:16.668889+00:00",
+   "checked": "2026-12-06T19:15:47.270411+00:00",
    "status": "draft",
    "words": 542,
    "seo": {
@@ -2162,7 +2929,7 @@
    "description": "A CNBC analysis, relayed by AI Times Korea, says a Chinese satellite company trained an image-analysis model on Nvidia A800 chips and sold satellites to Iran.",
    "url": "https://ai.xplorekit.online/p/2026-12-06-chinese-satellite-firm-reportedly-trained-military-relevant-ai",
    "live": false,
-   "checked": "2026-12-06T19:01:16.668889+00:00",
+   "checked": "2026-12-06T19:15:47.270411+00:00",
    "status": "draft",
    "words": 546,
    "seo": {
@@ -2269,7 +3036,7 @@
    "description": "Ai2's 4B-parameter DR Tulu 2 was trained in a cheap simulated search environment and beat larger open research agents on nine of 10 tests.",
    "url": "https://ai.xplorekit.online/p/2026-12-06-ai2-trains-a-small-research-agent-in-a-17-52-simulated-web-beating",
    "live": false,
-   "checked": "2026-12-06T19:01:16.668889+00:00",
+   "checked": "2026-12-06T19:15:47.270411+00:00",
    "status": "draft",
    "words": 613,
    "seo": {
@@ -2374,7 +3141,7 @@
    "description": "Alibaba has opened BermudaScope, a Qwen-based research system, to researchers worldwide, with a reported counterexample to a 20-year-old math conjecture.",
    "url": "https://ai.xplorekit.online/p/2026-12-06-alibaba-opens-bermudascope-a-qwen-based-research-ai-said-to-counter-a-",
    "live": true,
-   "checked": "2026-12-06T19:01:16.668889+00:00",
+   "checked": "2026-12-06T19:15:47.270411+00:00",
    "status": "live",
    "words": 635,
    "seo": {
