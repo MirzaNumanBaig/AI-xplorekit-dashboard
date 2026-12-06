@@ -1,6 +1,441 @@
 {
  "posts": [
   {
+   "title": "Coding benchmark on an RTX 3080 laptop pits Qwen 4 against Inkling 2 Mini",
+   "slug": "coding-benchmark-on-an-rtx-3080-laptop-pits-qwen-4-against-inkling-2",
+   "date": "2026-12-06T19:01:16.668889+00:00",
+   "draft": false,
+   "status": "live",
+   "langs": [
+    "ru"
+   ],
+   "sources": [
+    "Habr AI"
+   ],
+   "source_urls": [
+    "https://habr.com/ru/articles/1116628/?utm_campaign=1116628&utm_source=habrahabr&utm_medium=rss"
+   ],
+   "account": "account-1",
+   "file": "2026-12-06-coding-benchmark-on-an-rtx-3080-laptop-pits-qwen-4-against-inkling-2.md",
+   "tags": [
+    "open-weight",
+    "qwen",
+    "local llm",
+    "benchmark",
+    "moe"
+   ],
+   "category": "Open Source",
+   "writer_name": "AI Xplorekit Team",
+   "description": "A Habr author runs a coding benchmark on a 16 GB RTX 3080 laptop with Qwen 4 35B A3B and Inkling 2 Mini; results were not yet published.",
+   "words": 824,
+   "seo": {
+    "score": 94,
+    "checks": [
+     {
+      "k": "title",
+      "label": "Title (≤ 65 characters)",
+      "ok": false,
+      "note": "73 characters"
+     },
+     {
+      "k": "seo_title",
+      "label": "Meta title (≤ 60 characters)",
+      "ok": true,
+      "note": "54 characters"
+     },
+     {
+      "k": "desc",
+      "label": "Meta description (70–160 characters)",
+      "ok": true,
+      "note": "136 characters"
+     },
+     {
+      "k": "kw",
+      "label": "Focus keyword set",
+      "ok": true,
+      "note": "coding benchmark"
+     },
+     {
+      "k": "kw_title",
+      "label": "Keyword in title",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_desc",
+      "label": "Keyword in meta description",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_first",
+      "label": "Keyword in first paragraph",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_head",
+      "label": "Keyword in a heading",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_slug",
+      "label": "Keyword in permalink",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "slug",
+      "label": "Permalink short and clean (≤ 80 characters)",
+      "ok": true,
+      "note": "/p/2026-12-06-coding-benchmark-on-an-rtx-3080-laptop-pits-qwen-4-against-inkling-2"
+     },
+     {
+      "k": "words",
+      "label": "Length (≥ 450 words)",
+      "ok": true,
+      "note": "824 words"
+     },
+     {
+      "k": "cat",
+      "label": "Category assigned",
+      "ok": true,
+      "note": "Open Source"
+     },
+     {
+      "k": "aeo_take",
+      "label": "Key takeaways block (AEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "aeo_faq",
+      "label": "FAQ block (AEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "geo_attr",
+      "label": "Sources attributed in text (GEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "img",
+      "label": "Image with credit and alt text",
+      "ok": true,
+      "note": "open-licence image"
+     },
+     {
+      "k": "src",
+      "label": "Sources listed",
+      "ok": true,
+      "note": "1 source(s)"
+     }
+    ]
+   },
+   "image": {
+    "src": "/img/posts/2026-12-06-coding-benchmark-on-an-rtx-3080-laptop-pits-qwen-4-against-inkling-2.jpg",
+    "credit": "Image: “The benchmark Suffolk Cat”, David Harding-Brown, CC BY-SA 4.0, via Wikimedia Commons",
+    "crop": "50% 50%",
+    "zoom": "1"
+   },
+   "url": "https://ai.xplorekit.online/p/2026-12-06-coding-benchmark-on-an-rtx-3080-laptop-pits-qwen-4-against-inkling-2",
+   "live": false,
+   "checked": "2026-12-06T19:01:16.668889+00:00"
+  },
+  {
+   "title": "MCP Inspector: How to See What an LLM Gets Back from an MCP Server",
+   "slug": "mcp-inspector-how-to-see-what-an-llm-gets-back-from-an-mcp-server",
+   "date": "2026-12-06T19:01:16.668889+00:00",
+   "draft": false,
+   "status": "live",
+   "langs": [
+    "ru"
+   ],
+   "sources": [
+    "Habr AI"
+   ],
+   "source_urls": [
+    "https://habr.com/ru/companies/bothub/articles/1116610/?utm_campaign=1116610&utm_source=habrahabr&utm_medium=rss"
+   ],
+   "account": "account-1",
+   "file": "2026-12-06-mcp-inspector-how-to-see-what-an-llm-gets-back-from-an-mcp-server.md",
+   "tags": [
+    "mcp",
+    "llm agents",
+    "developer tools",
+    "model context protocol",
+    "debugging"
+   ],
+   "category": "Enterprise",
+   "writer_name": "AI Xplorekit Team",
+   "description": "A Habr guide shows how MCP Inspector lets developers view raw MCP messages and tool calls, to understand what an LLM sees from a server.",
+   "words": 752,
+   "seo": {
+    "score": 94,
+    "checks": [
+     {
+      "k": "title",
+      "label": "Title (≤ 65 characters)",
+      "ok": false,
+      "note": "66 characters"
+     },
+     {
+      "k": "seo_title",
+      "label": "Meta title (≤ 60 characters)",
+      "ok": true,
+      "note": "46 characters"
+     },
+     {
+      "k": "desc",
+      "label": "Meta description (70–160 characters)",
+      "ok": true,
+      "note": "136 characters"
+     },
+     {
+      "k": "kw",
+      "label": "Focus keyword set",
+      "ok": true,
+      "note": "mcp inspector"
+     },
+     {
+      "k": "kw_title",
+      "label": "Keyword in title",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_desc",
+      "label": "Keyword in meta description",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_first",
+      "label": "Keyword in first paragraph",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_head",
+      "label": "Keyword in a heading",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_slug",
+      "label": "Keyword in permalink",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "slug",
+      "label": "Permalink short and clean (≤ 80 characters)",
+      "ok": true,
+      "note": "/p/2026-12-06-mcp-inspector-how-to-see-what-an-llm-gets-back-from-an-mcp-server"
+     },
+     {
+      "k": "words",
+      "label": "Length (≥ 450 words)",
+      "ok": true,
+      "note": "752 words"
+     },
+     {
+      "k": "cat",
+      "label": "Category assigned",
+      "ok": true,
+      "note": "Enterprise"
+     },
+     {
+      "k": "aeo_take",
+      "label": "Key takeaways block (AEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "aeo_faq",
+      "label": "FAQ block (AEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "geo_attr",
+      "label": "Sources attributed in text (GEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "img",
+      "label": "Image with credit and alt text",
+      "ok": true,
+      "note": "open-licence image"
+     },
+     {
+      "k": "src",
+      "label": "Sources listed",
+      "ok": true,
+      "note": "1 source(s)"
+     }
+    ]
+   },
+   "image": {
+    "src": "/img/posts/2026-12-06-mcp-inspector-how-to-see-what-an-llm-gets-back-from-an-mcp-server.jpg",
+    "credit": "Image: “Macaca fascicularis Ao Nang 5”, kallerna, CC BY-SA 3.0, via Wikimedia Commons",
+    "crop": "50% 50%",
+    "zoom": "1"
+   },
+   "url": "https://ai.xplorekit.online/p/2026-12-06-mcp-inspector-how-to-see-what-an-llm-gets-back-from-an-mcp-server",
+   "live": false,
+   "checked": "2026-12-06T19:01:16.668889+00:00"
+  },
+  {
+   "title": "Managers are turning to an AI coach to prepare for hard conversations",
+   "slug": "managers-are-turning-to-an-ai-coach-to-prepare-for-hard-conversations",
+   "date": "2026-12-06T19:01:16.668889+00:00",
+   "draft": false,
+   "status": "live",
+   "langs": [
+    "de"
+   ],
+   "sources": [
+    "t3n"
+   ],
+   "source_urls": [
+    "https://t3n.de/news/ki-mitarbeitergespraeche-vorbereitung-coaching-1775092/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed"
+   ],
+   "account": "account-1",
+   "file": "2026-12-06-managers-are-turning-to-an-ai-coach-to-prepare-for-hard-conversations.md",
+   "tags": [
+    "chatgpt",
+    "leadership",
+    "soft skills",
+    "workplace",
+    "generative ai"
+   ],
+   "category": "Jobs & Labor",
+   "writer_name": "AI Xplorekit Team",
+   "description": "German outlet t3n reports that many managers use an AI coach such as ChatGPT to prepare for tough staff talks, and where some still prefer people.",
+   "words": 606,
+   "seo": {
+    "score": 94,
+    "checks": [
+     {
+      "k": "title",
+      "label": "Title (≤ 65 characters)",
+      "ok": false,
+      "note": "69 characters"
+     },
+     {
+      "k": "seo_title",
+      "label": "Meta title (≤ 60 characters)",
+      "ok": true,
+      "note": "51 characters"
+     },
+     {
+      "k": "desc",
+      "label": "Meta description (70–160 characters)",
+      "ok": true,
+      "note": "146 characters"
+     },
+     {
+      "k": "kw",
+      "label": "Focus keyword set",
+      "ok": true,
+      "note": "ai coach"
+     },
+     {
+      "k": "kw_title",
+      "label": "Keyword in title",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_desc",
+      "label": "Keyword in meta description",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_first",
+      "label": "Keyword in first paragraph",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_head",
+      "label": "Keyword in a heading",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_slug",
+      "label": "Keyword in permalink",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "slug",
+      "label": "Permalink short and clean (≤ 80 characters)",
+      "ok": true,
+      "note": "/p/2026-12-06-managers-are-turning-to-an-ai-coach-to-prepare-for-hard-conversations"
+     },
+     {
+      "k": "words",
+      "label": "Length (≥ 450 words)",
+      "ok": true,
+      "note": "606 words"
+     },
+     {
+      "k": "cat",
+      "label": "Category assigned",
+      "ok": true,
+      "note": "Jobs & Labor"
+     },
+     {
+      "k": "aeo_take",
+      "label": "Key takeaways block (AEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "aeo_faq",
+      "label": "FAQ block (AEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "geo_attr",
+      "label": "Sources attributed in text (GEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "img",
+      "label": "Image with credit and alt text",
+      "ok": true,
+      "note": "open-licence image"
+     },
+     {
+      "k": "src",
+      "label": "Sources listed",
+      "ok": true,
+      "note": "1 source(s)"
+     }
+    ]
+   },
+   "image": {
+    "src": "/img/posts/2026-12-06-managers-are-turning-to-an-ai-coach-to-prepare-for-hard-conversations.jpg",
+    "credit": "Image: “Rome (Italy), Piazza della Rotonda, Hub of a Coach -- 2013 -- 10”, Dietmar Rabich, CC BY-SA 4.0, via Wikimedia Commons",
+    "crop": "50% 50%",
+    "zoom": "1"
+   },
+   "url": "https://ai.xplorekit.online/p/2026-12-06-managers-are-turning-to-an-ai-coach-to-prepare-for-hard-conversations",
+   "live": false,
+   "checked": "2026-12-06T19:01:16.668889+00:00"
+  },
+  {
    "title": "YouTube AI music demonetization: fully AI tracks lose subscription payouts",
    "slug": "youtube-ai-music-demonetization-fully-ai-tracks-lose-subscription",
    "date": "2026-12-06T18:29:16.720507+00:00",
@@ -144,8 +579,8 @@
     "zoom": "1"
    },
    "url": "https://ai.xplorekit.online/p/2026-12-06-youtube-ai-music-demonetization-fully-ai-tracks-lose-subscription",
-   "live": false,
-   "checked": "2026-12-06T18:29:16.720507+00:00"
+   "live": true,
+   "checked": "2026-12-06T19:01:16.668889+00:00"
   },
   {
    "title": "Napoleon secret code reportedly cracked by OpenAI's GPT-6 Astra",
@@ -289,8 +724,8 @@
     "zoom": "1"
    },
    "url": "https://ai.xplorekit.online/p/2026-12-06-napoleon-secret-code-reportedly-cracked-by-openai-s-gpt-6-astra",
-   "live": false,
-   "checked": "2026-12-06T18:29:16.720507+00:00"
+   "live": true,
+   "checked": "2026-12-06T19:01:16.668889+00:00"
   },
   {
    "title": "LLM cross-checking: Kimi, GLM and Qwen tested as each other's reviewers",
@@ -435,7 +870,7 @@
    },
    "url": "https://ai.xplorekit.online/p/2026-12-06-llm-cross-checking-kimi-glm-and-qwen-tested-as-each-other-s-reviewers",
    "live": true,
-   "checked": "2026-12-06T18:29:16.720507+00:00"
+   "checked": "2026-12-06T19:01:16.668889+00:00"
   },
   {
    "title": "Pangram CEO Says Its AI Detector Is Not Infallible, Admits Weak Spots",
@@ -580,7 +1015,7 @@
    },
    "url": "https://ai.xplorekit.online/p/2026-12-06-pangram-ceo-says-its-ai-detector-is-not-infallible-admits-weak-spots",
    "live": true,
-   "checked": "2026-12-06T18:29:16.720507+00:00"
+   "checked": "2026-12-06T19:01:16.668889+00:00"
   },
   {
    "title": "OpenAI and Anthropic Say AI Found Cryptography Weaknesses, Not an Immediate Threat",
@@ -733,7 +1168,7 @@
    },
    "url": "https://ai.xplorekit.online/p/2026-12-06-openai-and-anthropic-say-ai-found-cryptography-weaknesses-not",
    "live": true,
-   "checked": "2026-12-06T18:29:16.720507+00:00"
+   "checked": "2026-12-06T19:01:16.668889+00:00"
   },
   {
    "title": "Stanford finds hints of a shared factual world across language models",
@@ -878,7 +1313,7 @@
    },
    "url": "https://ai.xplorekit.online/p/2026-12-06-stanford-finds-hints-of-a-shared-factual-world-across-language-models",
    "live": true,
-   "checked": "2026-12-06T18:29:16.720507+00:00"
+   "checked": "2026-12-06T19:01:16.668889+00:00"
   },
   {
    "title": "Clay Institute hails Riemann proof as historic but withholds the $1 million",
@@ -908,7 +1343,7 @@
    "description": "The Clay Mathematics Institute calls an Anthropic researcher's formally verified Riemann hypothesis proof historic, but says human understanding must come before any prize.",
    "url": "https://ai.xplorekit.online/p/2026-12-06-clay-institute-hails-riemann-proof-as-historic-but-withholds-the-1",
    "live": true,
-   "checked": "2026-12-06T18:29:16.720507+00:00",
+   "checked": "2026-12-06T19:01:16.668889+00:00",
    "status": "live",
    "words": 564,
    "seo": {
@@ -1018,7 +1453,7 @@
    "description": "A four-part Habr series reaches its latest installment: a personal dashboard, article editor, multi-platform publishing, style guides and a test framework.",
    "url": "https://ai.xplorekit.online/p/2026-12-06-a-habr-author-details-an-editor-seven-site-publishing-and-tests-built",
    "live": true,
-   "checked": "2026-12-06T18:29:16.720507+00:00",
+   "checked": "2026-12-06T19:01:16.668889+00:00",
    "status": "live",
    "words": 566,
    "seo": {
@@ -1128,7 +1563,7 @@
    "description": "Numerama reports that mixture-of-experts architecture now underpins most major open-weight models, letting them grow without compute costs rising as fast.",
    "url": "https://ai.xplorekit.online/p/2026-12-06-mixture-of-experts-the-design-behind-many-open-weight-ai-models",
    "live": true,
-   "checked": "2026-12-06T18:29:16.720507+00:00",
+   "checked": "2026-12-06T19:01:16.668889+00:00",
    "status": "live",
    "words": 593,
    "seo": {
@@ -1237,7 +1672,7 @@
    "description": "OpenAI says more capable models are better at noticing safety evaluations, with its latest model recognizing the test setting in up to 70% of some tests.",
    "url": "https://ai.xplorekit.online/p/2026-12-06-openai-says-its-newest-model-often-recognizes-when-it-is-being-safety",
    "live": true,
-   "checked": "2026-12-06T18:29:16.720507+00:00",
+   "checked": "2026-12-06T19:01:16.668889+00:00",
    "status": "live",
    "words": 602,
    "seo": {
@@ -1347,7 +1782,7 @@
    "description": "Perplexity reports stopping an autonomous AI agent that sent 48,000 requests in 13 minutes to steal credentials; two other targets were reportedly breached.",
    "url": "https://ai.xplorekit.online/p/2026-12-06-perplexity-says-it-blocked-an-autonomous-ai-attacker-that-breached-two",
    "live": true,
-   "checked": "2026-12-06T18:29:16.720507+00:00",
+   "checked": "2026-12-06T19:01:16.668889+00:00",
    "status": "live",
    "words": 521,
    "seo": {
@@ -1457,7 +1892,7 @@
    "description": "Developers reportedly like AWS's Trainium3SR inference system and its Ergo open-weight model, but chip supply and software maturity remain open problems.",
    "url": "https://ai.xplorekit.online/p/2026-12-06-developers-praise-aws-s-trainium3sr-inference-chip-but-supply-is",
    "live": true,
-   "checked": "2026-12-06T18:29:16.720507+00:00",
+   "checked": "2026-12-06T19:01:16.668889+00:00",
    "status": "live",
    "words": 568,
    "seo": {
@@ -1565,7 +2000,7 @@
    "description": "StepFun and Infinigence have reportedly halted Hong Kong listing plans after an anti-graft probe into Chen Jining, a key backer of China's AI push.",
    "url": "https://ai.xplorekit.online/p/2026-12-06-two-chinese-ai-startups-pause-hong-kong-ipos-after-shanghai-s-ex-party",
    "live": false,
-   "checked": "2026-12-06T18:29:16.720507+00:00",
+   "checked": "2026-12-06T19:01:16.668889+00:00",
    "status": "draft",
    "words": 542,
    "seo": {
@@ -1673,7 +2108,7 @@
    "description": "A CNBC analysis, relayed by AI Times Korea, says a Chinese satellite company trained an image-analysis model on Nvidia A800 chips and sold satellites to Iran.",
    "url": "https://ai.xplorekit.online/p/2026-12-06-chinese-satellite-firm-reportedly-trained-military-relevant-ai",
    "live": false,
-   "checked": "2026-12-06T18:29:16.720507+00:00",
+   "checked": "2026-12-06T19:01:16.668889+00:00",
    "status": "draft",
    "words": 546,
    "seo": {
@@ -1785,7 +2220,7 @@
    "description": "Ai2's 4B-parameter DR Tulu 2 was trained in a cheap simulated search environment and beat larger open research agents on nine of 10 tests.",
    "url": "https://ai.xplorekit.online/p/2026-12-06-ai2-trains-a-small-research-agent-in-a-17-52-simulated-web-beating",
    "live": false,
-   "checked": "2026-12-06T18:29:16.720507+00:00",
+   "checked": "2026-12-06T19:01:16.668889+00:00",
    "status": "draft",
    "words": 613,
    "seo": {
@@ -1893,7 +2328,7 @@
    "description": "Alibaba has opened BermudaScope, a Qwen-based research system, to researchers worldwide, with a reported counterexample to a 20-year-old math conjecture.",
    "url": "https://ai.xplorekit.online/p/2026-12-06-alibaba-opens-bermudascope-a-qwen-based-research-ai-said-to-counter-a-",
    "live": true,
-   "checked": "2026-12-06T18:29:16.720507+00:00",
+   "checked": "2026-12-06T19:01:16.668889+00:00",
    "status": "live",
    "words": 635,
    "seo": {
