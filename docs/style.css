@@ -106,3 +106,16 @@ dialog{background:#fff;color:var(--tx);border:0;border-radius:18px;padding:0;max
 .nums a.rc{color:inherit;text-decoration:none}.nums a.rc:hover{text-decoration:underline}
 
 .alert{background:#fdecea;border:1px solid #f2b8b5;color:#8a1c14;border-radius:12px;padding:10px 14px;margin:0 0 12px;font-size:13.5px}.alert a{color:#8a1c14;text-decoration:underline}
+
+/* dark mode */
+html[data-theme=dark]{color-scheme:dark;--bg:#14130f;--card:#1e1d18;--soft:#2a2822;--line:#38352c;--tx:#ece9dc;--mu:#9a968a;--mu2:#b9b5a8;--ac:#e0a526;--ok:#4cc38a;--bad:#ff6b5b;--warn:#e0a526}
+html[data-theme=dark] .btn{background:var(--card)}html[data-theme=dark] .btn:hover{background:var(--soft)}
+html[data-theme=dark] .btn.pri{background:var(--ac);color:#14130f}
+html[data-theme=dark] input,html[data-theme=dark] select,html[data-theme=dark] textarea{background:var(--soft);color:var(--tx);border-color:var(--line)}
+html[data-theme=dark] header{background:#14130fee}
+html[data-theme=dark] .tabs a.on,html[data-theme=dark] .tabs details.on summary,html[data-theme=dark] .tabs details>div,html[data-theme=dark] .chip,html[data-theme=dark] .card,html[data-theme=dark] .ac,html[data-theme=dark] .badge,html[data-theme=dark] .hc,html[data-theme=dark] select,html[data-theme=dark] input.q,html[data-theme=dark] input[type=date],html[data-theme=dark] input[type=password],html[data-theme=dark] input[type=text],html[data-theme=dark] .crop,html[data-theme=dark] .cand{background:var(--card);color:var(--tx)}
+html[data-theme=dark] .chip.on{background:var(--ac);color:#14130f;border-color:var(--ac)}
+html[data-theme=dark] .tag:hover{background:var(--line)}
+html[data-theme=dark] .pill{fill:var(--card)}html[data-theme=dark] .board svg text{fill:var(--tx)}
+html[data-theme=dark] .badge.live{background:#173325;border-color:#245c3f}html[data-theme=dark] .badge.review{background:#3a2e12;border-color:#5f4a17}
+html[data-theme=dark] .logo{background:var(--ac);color:#14130f}

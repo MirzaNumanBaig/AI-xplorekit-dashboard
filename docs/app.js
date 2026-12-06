@@ -172,6 +172,8 @@ async function openSetup(){const d=$('#setup'),tok=store.get('gh_token');
    await gh('/contents/config.json',{method:'PUT',body:JSON.stringify({message:'Dashboard: new articles arrive as '+c.new_articles_status,sha:f.sha,content:b64e(JSON.stringify(c,null,2)+'\n')})});say('Saved. New articles will arrive as: '+STL[c.new_articles_status]+'.')}catch(e){say('Could not save: '+e.message)}};
  if(tok)gh('/contents/config.json').then(f=>{try{$('#ns').value=JSON.parse(b64d(f.content)).new_articles_status||'draft'}catch{}}).catch(()=>{})}
 $('#setupbtn').onclick=openSetup;
+{const tb=$('#theme'),set=t=>{document.documentElement.dataset.theme=t;try{localStorage.setItem('theme',t)}catch(e){}tb.textContent=t==='dark'?'☀️':'🌙'};
+set(document.documentElement.dataset.theme||'light');tb.onclick=()=>set(document.documentElement.dataset.theme==='dark'?'light':'dark')}
 $('#run').onclick=async()=>{if(!store.get('gh_token')){openSetup();return}const b=$('#run');b.disabled=true;try{await gh('/actions/workflows/collect.yml/dispatches',{method:'POST',body:JSON.stringify({ref:'main'})});say('Run started: collect, then write (about 5 minutes). The strip above updates live.');setTimeout(liveRuns,4000)}catch(e){say('Could not start: '+e.message)}setTimeout(()=>b.disabled=false,10000)};
 
 /* ---- Articles ---- */

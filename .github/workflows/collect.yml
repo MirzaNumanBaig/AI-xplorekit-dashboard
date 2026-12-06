@@ -19,7 +19,9 @@ permissions:
   id-token: write
 
 concurrency:
-  group: collect
+  # Scheduled/manual runs queue behind each other; every push gets its own slot so a
+  # waiting run is never replaced (replaced runs showed up as red "cancelled").
+  group: collect-${{ github.event_name == 'push' && github.run_id || 'main' }}
   cancel-in-progress: false
 
 jobs:
@@ -47,8 +49,11 @@ jobs:
           git config user.email "bot@users.noreply.github.com"
           git add docs/data
           git diff --cached --quiet || git commit -m "data: refresh $(date -u +%Y-%m-%dT%H:%MZ)"
-          git pull --rebase origin main || true
-          git push origin HEAD:main || true
+          for i in 1 2 3 4; do
+            git pull --rebase origin main && git push origin HEAD:main && break
+            git rebase --abort 2>/dev/null || true
+            sleep $((i*5))
+          done
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v4
         with: { path: docs }
