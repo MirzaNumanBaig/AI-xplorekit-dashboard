@@ -42,7 +42,7 @@ jobs:
         run: npm install -g @anthropic-ai/claude-code
       - name: Install Agent Reach (reads full article text, from GitHub not PyPI)
         run: |
-          pip install uv
+          pip install uv pillow
           uv tool install https://github.com/Panniantong/Agent-Reach/archive/refs/tags/v1.6.0.zip
           echo "$HOME/.local/bin" >> "$GITHUB_PATH"
 

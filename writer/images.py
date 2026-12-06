@@ -128,6 +128,29 @@ def credit_line(c):
     return "Image: " + ", ".join(x for x in (f"“{c['title'][:80]}”" if c.get("title") else "", who, lic, f"via {prov}" if prov else "") if x)
 
 
+FRAME = 1.7  # width / height of the article image frame
+
+
+def crop_to_frame(raw, width=1360):
+    """Centre-crop to the article frame (1.7:1), resize, re-encode as JPEG. Returns bytes, or None if Pillow is unavailable."""
+    try:
+        import io
+        from PIL import Image
+        im = Image.open(io.BytesIO(raw)).convert("RGB")
+        w, h = im.size
+        tw = min(w, int(h * FRAME))
+        th = int(tw / FRAME)
+        x0, y0 = (w - tw) // 2, (h - th) // 2
+        im = im.crop((x0, y0, x0 + tw, y0 + th))
+        if tw > width:
+            im = im.resize((width, int(width / FRAME)))
+        out = io.BytesIO()
+        im.save(out, "JPEG", quality=84, optimize=True)
+        return out.getvalue()
+    except Exception:
+        return None
+
+
 def download(url, dest_dir, stem):
     """Save an image (jpeg/png only, size capped). Returns the file name or None."""
     try:
@@ -137,6 +160,11 @@ def download(url, dest_dir, stem):
         if not ext or len(raw) > MAX_BYTES or len(raw) < 5000:
             return None
         dest_dir.mkdir(parents=True, exist_ok=True)
+        cropped = crop_to_frame(raw)  # the original download is never stored: only the cropped copy is kept
+        if cropped:
+            name = stem + ".jpg"
+            (dest_dir / name).write_bytes(cropped)
+            return name
         name = stem + ext
         (dest_dir / name).write_bytes(raw)
         return name

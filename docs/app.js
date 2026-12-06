@@ -161,15 +161,25 @@ const SITE=()=>String((D.pipeline&&D.pipeline.site_url)||'').replace(/\/+$/,'');
 function chipFor(x){let t=STL[x.status],c=x.status==='live'?'ok':x.status==='review'?'warn':'';if(x.status==='live'&&!x.live&&x.url){t+=' · publishing…';c='warn'}else if(x.status!=='live'&&x.live){t+=' · hiding…';c='warn'}return`<span class="chip2 ${c}">${t}</span>`}
 function seoPanel(x){const s=x.seo;if(!s)return'<p class="muted sm">Not analysed yet. It is checked on the next writer run.</p>';
  return`<div class="seo"><div class="sc ${s.score>=85?'ok':s.score>=60?'warn':'bad'}">${s.score}<span>/100</span></div><table>${s.checks.map(c=>`<tr><td class="${c.ok?'ok':'bad'}">${c.ok?'✓':'✗'}</td><td>${esc(c.label)}</td><td class="muted sm">${esc(c.note||'')}</td></tr>`).join('')}</table></div>`}
-const IMG={};  /* per-post draft state of the image panel: {crop:'50% 50%',zoom:1} */
+async function delRepoFile(path){try{const f=await gh('/contents/'+path,{},WEBREPO());await gh('/contents/'+path,{method:'DELETE',body:JSON.stringify({message:'Dashboard: remove old image',sha:f.sha})},WEBREPO())}catch{}}
+function patchIdx(f,v){const p=(D.posts_index.posts||[]).find(z=>z.file===f);if(p)p.image=v}
+const IMG={};  /* per-post image editor state: {pend:{url|cur,credit,license,page,auto}, crop, zoom, bm} */
+const BM={};
 const imgCredit=c=>'Image: '+[c.title?'“'+String(c.title).slice(0,80)+'”':'',c.author&&c.author!=='Unknown author'?c.author:'',c.license,c.provider?'via '+c.provider.split(' · ')[0]:''].filter(Boolean).join(', ');
-function imgPanel(x){const cur=x.image,st=IMG[x.file]||(IMG[x.file]={crop:cur?cur.crop:'50% 50%',zoom:+(cur&&cur.zoom)||1}),C=(D.images&&D.images[x.file])||[],src=cur?(cur.src.startsWith('/')?SITE()+cur.src:cur.src):'';
- return`<div class="imgp"><div class="imgcur"><div class="crop" id="crop-${esc(x.file)}">${cur?`<img src="${esc(src)}" alt="" style="object-position:${esc(st.crop)};transform:scale(${st.zoom});transform-origin:${esc(st.crop)}">`:'<div class="noimg">No image yet — the website shows its own drawn artwork.</div>'}</div>
- ${cur?`<div class="sm muted">Click the picture to choose the centre of the crop (shape shown is exactly what the article uses).</div><label class="sm">Zoom <input type="range" min="1" max="2" step="0.05" value="${st.zoom}" data-zoom="${esc(x.file)}"></label>
- <div class="sm muted">${esc(cur.credit||'')}</div><div class="ops"><button class="btn sm pri" data-cropsave="${esc(x.file)}">Save crop</button><button class="btn sm" data-noimg="${esc(x.file)}">Use drawn artwork instead</button></div>`:''}</div>
- <h4>Pick another picture <span class="muted sm">free sources; the credit line is added to the caption automatically</span></h4>
+const FR=1.7;
+function drawCrop(cv,bm,crop,zoom){const W=cv.width,H=cv.height,[px,py]=crop.split(' ').map(v=>parseFloat(v)/100),s=Math.max(W/bm.width,H/bm.height)*zoom,ox=(W-bm.width*s)*px,oy=(H-bm.height*s)*py,g=cv.getContext('2d');g.clearRect(0,0,W,H);g.drawImage(bm,ox,oy,bm.width*s,bm.height*s)}
+const ghRaw=async(path,repo)=>{const r=await fetch('https://api.github.com/repos/'+repo+path,{headers:{Authorization:'Bearer '+store.get('gh_token'),Accept:'application/vnd.github.raw'}});if(!r.ok)throw new Error('GitHub '+r.status);return r.blob()};
+async function loadBM(f){const st=IMG[f];if(!st||!st.pend||st.bm||st.loading)return;st.loading=true;
+ try{let blob;if(st.pend.cur){if(!store.get('gh_token')){openSetup();throw new Error('Add a GitHub token to re-crop the current image.')}blob=await ghRaw('/contents/public'+st.pend.cur,WEBREPO())}else{const r=await fetch(st.pend.url);if(!r.ok)throw new Error('HTTP '+r.status);blob=await r.blob()}
+  st.bm=await createImageBitmap(blob)}catch(e){st.err=/Failed to fetch|NetworkError/.test(e.message)?'This picture host does not allow the dashboard to copy it. Open it, save it, and use "my own image" instead — or pick another candidate.':e.message}
+ st.loading=false;if(!location.hash||location.hash.startsWith('#articles')||location.hash==='#blog')V.articles($('#app'))}
+function imgPanel(x){const cur=x.image,st=IMG[x.file],C=(D.images&&D.images[x.file])||[],curSrc=cur?(cur.src.startsWith('/')?SITE()+cur.src:cur.src):'';
+ const stage=st&&st.pend?`<div class="stage"><h4>Crop</h4>${st.err?`<p class="bad sm">${esc(st.err)}</p>`:st.bm?`<canvas class="cropc" id="cc-${esc(x.file)}" width="680" height="400"></canvas><div class="sm muted">Click the picture to choose the centre. Shape shown is exactly what the article uses.</div><label class="sm">Zoom <input type="range" min="1" max="2.5" step="0.05" value="${st.zoom}" data-zoom="${esc(x.file)}"></label>`:'<p class="muted sm">Downloading the picture…</p>'}
+  <div class="ops"><button class="btn sm pri" data-bake="${esc(x.file)}" ${st.bm?'':'disabled'}>Save cropped copy to the website</button><button class="btn sm" data-cancel="${esc(x.file)}">Cancel</button></div><div class="sm muted">A cropped copy is stored in the website repo; no link to the original is kept, so it keeps working if the source removes the file.</div></div>`:'';
+ return`<div class="imgp">${cur&&!(st&&st.pend)?`<div class="imgcur"><div class="crop"><img src="${esc(curSrc)}" alt=""></div><div class="sm muted">${esc(cur.credit||'')}</div><div class="ops"><button class="btn sm" data-recrop="${esc(x.file)}">Re-crop</button><button class="btn sm" data-noimg="${esc(x.file)}">Use drawn artwork instead</button></div></div>`:cur?'':'<div class="noimg">No image yet — the website shows its own drawn artwork.</div>'}${stage}
+ <h4>Pick another picture <span class="muted sm">free sources; the credit line goes in the caption automatically</span></h4>
  <div class="cands">${C.length?C.map((c,i)=>`<div class="cand"><img loading="lazy" src="${esc(c.thumb)}" alt=""><div class="sm"><b>${esc(c.provider)}</b><br>${esc(c.license)}${c.auto?'':' <span class="bad">· permission needed</span>'}</div><button class="btn sm" data-usei="${i}" data-f="${esc(x.file)}">Use this</button></div>`).join(''):'<p class="muted sm">No candidates found for this story. Paste an image link below.</p>'}</div>
- <details class="own"><summary class="sm">Use my own image link</summary><div class="row"><input id="ou-${esc(x.file)}" placeholder="https://… .jpg (you must have the right to use it)"><input id="oc-${esc(x.file)}" placeholder="Credit, e.g. Photo: Name / Source, licence"><button class="btn sm" data-own="${esc(x.file)}">Use</button></div></details></div>`}
+ <details class="own"><summary class="sm">Use my own image link</summary><div class="row"><input id="ou-${esc(x.file)}" placeholder="https://… .jpg (you must have the right to use it)"><input id="oc-${esc(x.file)}" placeholder="Credit, e.g. Photo: Name / Source, licence"><button class="btn sm" data-own="${esc(x.file)}">Next: crop</button></div></details></div>`}
 function acard(x){const live=x.live&&x.url,blob=`https://github.com/${WEBREPO()}/blob/main/content/posts/${encodeURIComponent(x.file||'')}`,sc=x.seo?x.seo.score:null;
  return`<div class="acard"><div class="hd"><h3>${live?`<a target="_blank" href="${esc(x.url)}">${esc(x.title)}</a>`:esc(x.title)}</h3>${chipFor(x)}</div>
  <div class="meta"><span>${esc(x.category||'No category')}</span><span>${esc(x.writer_name||'AI Xplorekit Team')}</span><span>${ago(x.date)}</span>${x.words?`<span>${x.words} words</span>`:''}<span>${(x.sources||[]).length} source${(x.sources||[]).length===1?'':'s'}: ${(x.sources||[]).map(esc).join(' · ')}</span></div>
@@ -188,17 +198,28 @@ V.articles=app=>{const P=posts(),n=s=>P.filter(x=>x.status===s).length,q=AF.q.to
  const op=$('#op');if(op)op.onclick=e=>{e.preventDefault();openSetup()};
  app.querySelectorAll('[data-seo]').forEach(b=>b.onclick=()=>{AF.open[b.dataset.seo]=!AF.open[b.dataset.seo];V.articles(app)});
  const need=()=>{if(!store.get('gh_token')){openSetup();return false}return true};
- const saveImg=async(f,kv,msg)=>{if(!need())return;try{await setPostFields(f,kv);const p=(D.posts_index.posts||[]).find(z=>z.file===f);if(p){p.image=kv.image?{src:kv.image,credit:kv.image_credit,crop:kv.image_crop||'50% 50%',zoom:kv.image_zoom||'1'}:null}delete IMG[f];V.articles(app);say(msg+' The site rebuilds in 1–2 minutes.')}catch(e){say('Could not save: '+e.message)}};
+ const begin=(f,pend)=>{IMG[f]={pend,crop:'50% 50%',zoom:1,bm:null};loadBM(f);V.articles(app)};
  app.querySelectorAll('[data-img]').forEach(b=>b.onclick=()=>{AF.img[b.dataset.img]=!AF.img[b.dataset.img];V.articles(app)});
- app.querySelectorAll('.crop').forEach(c=>c.onclick=e=>{const f=c.id.slice(5),r=c.getBoundingClientRect(),st=IMG[f];if(!st)return;st.crop=Math.round(100*(e.clientX-r.left)/r.width)+'% '+Math.round(100*(e.clientY-r.top)/r.height)+'%';const im=c.querySelector('img');if(im){im.style.objectPosition=st.crop;im.style.transformOrigin=st.crop}});
- app.querySelectorAll('[data-zoom]').forEach(i=>i.oninput=()=>{const st=IMG[i.dataset.zoom];st.zoom=+i.value;const im=i.closest('.imgcur').querySelector('img');if(im)im.style.transform='scale('+st.zoom+')'});
- app.querySelectorAll('[data-cropsave]').forEach(b=>b.onclick=()=>{const f=b.dataset.cropsave,p=posts().find(z=>z.file===f),st=IMG[f];saveImg(f,{image:p.image.src,image_credit:p.image.credit,image_crop:st.crop,image_zoom:st.zoom},'Crop saved.')});
- app.querySelectorAll('[data-noimg]').forEach(b=>b.onclick=()=>saveImg(b.dataset.noimg,{image:'',image_crop:'50% 50%',image_zoom:1},'Back to drawn artwork.'));
- app.querySelectorAll('[data-usei]').forEach(b=>b.onclick=()=>{const f=b.dataset.f,c=D.images[f][+b.dataset.usei],p=posts().find(z=>z.file===f);
+ app.querySelectorAll('canvas.cropc').forEach(cv=>{const f=cv.id.slice(3),st=IMG[f];drawCrop(cv,st.bm,st.crop,st.zoom);cv.onclick=e=>{const r=cv.getBoundingClientRect();st.crop=Math.round(100*(e.clientX-r.left)/r.width)+'% '+Math.round(100*(e.clientY-r.top)/r.height)+'%';drawCrop(cv,st.bm,st.crop,st.zoom)}});
+ app.querySelectorAll('[data-zoom]').forEach(i=>i.oninput=()=>{const f=i.dataset.zoom,st=IMG[f];st.zoom=+i.value;drawCrop($('#cc-'+CSS.escape(f)),st.bm,st.crop,st.zoom)});
+ app.querySelectorAll('[data-cancel]').forEach(b=>b.onclick=()=>{delete IMG[b.dataset.cancel];V.articles(app)});
+ app.querySelectorAll('[data-recrop]').forEach(b=>{if(!need)return;b.onclick=()=>{if(!need())return;const p=posts().find(z=>z.file===b.dataset.recrop);if(!p.image.src.startsWith('/')){say('This image is linked from elsewhere. Pick a candidate or paste a link to make a cropped copy.');return}begin(p.file,{cur:p.image.src,credit:p.image.credit,keep:true})}});
+ app.querySelectorAll('[data-usei]').forEach(b=>b.onclick=()=>{const f=b.dataset.f,c=D.images[f][+b.dataset.usei];
   if(!c.auto&&!confirm('This picture belongs to '+c.author+' and is NOT open-licence. Only continue if you have their permission. Use it?'))return;
-  saveImg(f,{image:c.url,image_alt:p.title,image_credit:imgCredit(c)+(c.auto?'':' (used with permission)'),image_license:c.license,image_source_url:c.page,image_crop:'50% 50%',image_zoom:1},'Image set.')});
- app.querySelectorAll('[data-own]').forEach(b=>b.onclick=()=>{const f=b.dataset.own,u=$('#ou-'+CSS.escape(f)).value.trim(),cr=$('#oc-'+CSS.escape(f)).value.trim(),p=posts().find(z=>z.file===f);
-  if(!/^https:\/\//.test(u)||!cr){say('Add an https image link and a credit line.');return}saveImg(f,{image:u,image_alt:p.title,image_credit:cr,image_license:'Provided by editor',image_source_url:'',image_crop:'50% 50%',image_zoom:1},'Image set.')});
+  begin(f,{url:c.url,credit:imgCredit(c)+(c.auto?'':' (used with permission)'),license:c.license,page:c.page})});
+ app.querySelectorAll('[data-own]').forEach(b=>b.onclick=()=>{const f=b.dataset.own,u=$('#ou-'+CSS.escape(f)).value.trim(),cr=$('#oc-'+CSS.escape(f)).value.trim();
+  if(!/^https:\/\//.test(u)||!cr){say('Add an https image link and a credit line.');return}begin(f,{url:u,credit:cr,license:'Provided by editor',page:''})});
+ app.querySelectorAll('[data-noimg]').forEach(b=>b.onclick=async()=>{if(!need())return;const f=b.dataset.noimg,p=posts().find(z=>z.file===f);try{await setPostFields(f,{image:''});if(p.image.src.startsWith('/'))await delRepoFile('public'+p.image.src);patchIdx(f,null);delete IMG[f];V.articles(app);say('Back to drawn artwork. Image file removed.')}catch(e){say('Could not save: '+e.message)}});
+ app.querySelectorAll('[data-bake]').forEach(b=>b.onclick=async()=>{if(!need())return;const f=b.dataset.bake,st=IMG[f],p=posts().find(z=>z.file===f);b.disabled=true;
+  try{const cv=document.createElement('canvas');cv.width=1360;cv.height=800;drawCrop(cv,st.bm,st.crop,st.zoom);
+   const blob=await new Promise(r=>cv.toBlob(r,'image/jpeg',0.86)),stem=f.replace(/\.md$/,''),path='/img/posts/'+stem+'.jpg';
+   const buf=new Uint8Array(await blob.arrayBuffer());let bin='';for(let i=0;i<buf.length;i+=8192)bin+=String.fromCharCode.apply(null,buf.subarray(i,i+8192));
+   let sha;try{sha=(await gh('/contents/public'+path,{},WEBREPO())).sha}catch{}
+   await gh('/contents/public'+path,{method:'PUT',body:JSON.stringify({message:'Dashboard: cropped image for '+f,content:btoa(bin),...(sha?{sha}:{})})},WEBREPO());
+   const pe=st.pend;await setPostFields(f,{image:path,image_alt:p.title,image_credit:pe.credit,image_license:pe.license||(p.image&&p.image.license)||'',image_source_url:pe.page||'',image_crop:'50% 50%',image_zoom:1});
+   if(p.image&&p.image.src.startsWith('/')&&p.image.src!==path)await delRepoFile('public'+p.image.src);
+   patchIdx(f,{src:path,credit:pe.credit,crop:'50% 50%',zoom:'1'});delete IMG[f];V.articles(app);say('Saved: the cropped copy is in the website repo and the original is not kept. Site rebuilds in 1–2 minutes.')}
+  catch(e){b.disabled=false;say('Could not save: '+e.message)}});
  app.querySelectorAll('select[data-f]').forEach(sel=>sel.onchange=async()=>{const f=sel.dataset.f,v=sel.value;
   if(!store.get('gh_token')){sel.value=posts().find(x=>x.file===f).status;openSetup();return}
   try{OV[f]=v;V.articles(app);strip();await setPostStatus(f,v);say(`Saved: "${STL[v]}". The site rebuilds in 1–2 minutes.`)}catch(e){delete OV[f];V.articles(app);strip();say('Could not save: '+e.message)}})};

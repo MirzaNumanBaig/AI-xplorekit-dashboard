@@ -35,3 +35,16 @@ class Images(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class Crop(unittest.TestCase):
+    def test_crop_ratio(self):
+        import io
+        try:
+            from PIL import Image
+        except ImportError:
+            self.skipTest("no Pillow")
+        b = io.BytesIO(); Image.new("RGB", (2000, 2000), "red").save(b, "PNG")
+        out = I.crop_to_frame(b.getvalue())
+        w, h = Image.open(io.BytesIO(out)).size
+        self.assertAlmostEqual(w / h, 1.7, delta=0.02)
