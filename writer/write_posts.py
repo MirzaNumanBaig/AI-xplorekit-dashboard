@@ -240,7 +240,7 @@ Rules:
 - Do not include a sources list; it is added automatically.
 
 Output format (exactly):
-TITLE: <headline, max 90 chars>
+TITLE: <headline, max 65 chars, contains the focus keyword>
 DESCRIPTION: <one-sentence meta description, max 155 chars>
 SEO_TITLE: <search title, max 58 characters, contains the focus keyword>
 FOCUS_KEYWORD: <the 2-4 word phrase people would search for, lowercase; it MUST appear in TITLE, DESCRIPTION, the first paragraph and at least one ## heading>
@@ -269,7 +269,33 @@ def build_prompt(cluster, related=()):
     return PROMPT.format(categories="; ".join(categories()), today=NOW.strftime("%Y-%m-%d"), langs=", ".join(ls), langs_nonen=", ".join(non) or "English", related="\n".join(f"- {r['title']} -> {r['url']}" for r in related) or "(none yet)", material="\n".join(mats))
 
 
-def parse_output(txt):
+def draft_problems(info):
+    """SEO checklist problems that can be seen before the post is written (the model is asked to rewrite once)."""
+    bad, kw = [], info["focus"]
+    if len(info["title"]) > 65:
+        bad.append(f"TITLE is {len(info['title'])} characters; it must be 65 or fewer")
+    if not 70 <= len(info["desc"]) <= 160:
+        bad.append(f"DESCRIPTION is {len(info['desc'])} characters; it must be 70-160")
+    if not info["seo_title"] or len(info["seo_title"]) > 58:
+        bad.append("SEO_TITLE must be present and at most 58 characters")
+    body = info["body"]
+    paras = [x for x in re.split(r"\n\s*\n", body) if x.strip() and not x.lstrip().startswith("#")]
+    heads = re.findall(r"^##\s+(.*)$", body, re.M)
+    if not (1 <= len(_norm(kw)) <= 5):
+        bad.append("FOCUS_KEYWORD must be 2-4 words")
+    else:
+        for label, text in (("TITLE", info["title"]), ("DESCRIPTION", info["desc"]), ("first paragraph", paras[0] if paras else ""), ("a ## heading", " ".join(heads))):
+            if not _has(kw, text):
+                bad.append(f"the focus keyword '{kw}' is missing from the {label}")
+    low = body.lower()
+    if "## key takeaways" not in low:
+        bad.append("missing the '## Key takeaways' section")
+    if "frequently asked questions" not in low:
+        bad.append("missing the '## Frequently asked questions' section")
+    return bad
+
+
+def parse_output(txt, strict=True):
     head, _, body = txt.partition("\n---\n")
     g = lambda k: (re.search(rf"^{k}:\s*(.+)$", head, re.M | re.I) or [None, ""])[1].strip()
     info = dict(title=g("TITLE"), desc=g("DESCRIPTION"), seo_title=g("SEO_TITLE"), focus=g("FOCUS_KEYWORD").lower(),
@@ -279,6 +305,9 @@ def parse_output(txt):
     leaks = meta_leaks(info["title"] + " " + info["desc"] + " " + body)
     if leaks:
         raise ValueError("meta wording in draft: " + ", ".join(leaks[:5]))
+    probs = draft_problems(info)
+    if probs and strict:
+        raise ValueError("SEO checklist not met: " + "; ".join(probs))
     return info
 
 
@@ -386,8 +415,6 @@ HEDGE = re.compile(r"\b(anonymous|unnamed|people familiar with|according to a si
 def risk_flags(body, srcs, img, category, cat_new):
     """Automatic pre-publish check. Anything returned here sends a would-be live post to 'review' instead."""
     flags = []
-    if len({s["name"] for s in srcs}) < 2 and not all(s.get("group") == "lab" for s in srcs):  # a company's own announcement is a primary source
-        flags.append("single source")
     if not img:
         flags.append("no image")
     if len(HEDGE.findall(body)) >= 2:
@@ -441,7 +468,7 @@ def main():
                 txt, acct, usage = pool.ask(prompt, model, binary)
                 calls.append(dict(account=acct, **usage))
                 try:
-                    info = parse_output(txt)
+                    info = parse_output(txt, strict=attempt == 1)
                     title, desc, tags, body, cat = info["title"], info["desc"], info["tags"], info["body"], info["cat"]
                     break
                 except ValueError as ve:
@@ -504,10 +531,10 @@ def main():
             fm[-2:-2] = [f"slug: {yaml_str(path.stem.lower())}", f"category_slug: {yaml_str(seo.category_slug(category))}",
                          f"jsonld: {yaml_str(_safe_jsonld(fm_d, body, site_url_, path.name, srcs))}"]
             path.write_text("\n".join(fm) + body + "\n" + "\n".join(refs) + "\n")
-            try:
-                sc = seo_checks(path)["score"]
-                if sc < 60:
-                    flags.append(f"SEO score {sc}")
+            try:  # the SEO checklist is the publish gate: every item must pass (internal links only when related posts exist)
+                for c in seo_checks(path)["checks"]:
+                    if not c["ok"] and c["k"] not in ("img", "cat", "src") and not (c["k"] == "int_links" and not rel_all):
+                        flags.append("SEO: " + c["label"])
             except Exception:  # noqa
                 pass
             if flags and status_new == "live":  # auto-check failed: hold for review instead of publishing

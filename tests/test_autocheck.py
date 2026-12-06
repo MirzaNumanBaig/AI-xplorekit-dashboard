@@ -13,7 +13,7 @@ class AutoCheck(unittest.TestCase):
 
     def test_flags(self):
         f = w.risk_flags("X reportedly did it, and was allegedly paid.", [{"name": "A"}], None, "", "Robots")
-        self.assertEqual(f, ["single source", "no image", "secondhand or unconfirmed claims", "new category needs approval"])
+        self.assertEqual(f, ["no image", "secondhand or unconfirmed claims", "new category needs approval"])
 
     def test_meta_filter_no_false_positives(self):
         for ok in ("World War I ended.", "Part I of the series", "The report has been updated.", "the i key"):
@@ -25,9 +25,13 @@ class AutoCheck(unittest.TestCase):
         a = w.make_alt("Vulnerable Keyboard at RSA (6799052200).jpg", "Story")
         self.assertEqual(a, "Vulnerable Keyboard at RSA - illustration for: Story")
 
-    def test_primary_source_single_is_ok(self):
-        self.assertEqual(w.risk_flags("Plain facts.", [{"name": "OpenAI", "group": "lab"}], {"image": "x"}, "Enterprise", ""), [])
-        self.assertIn("single source", w.risk_flags("Plain facts.", [{"name": "Blog", "group": "news"}], {"image": "x"}, "Enterprise", ""))
+    def test_single_source_alone_no_longer_blocks(self):
+        self.assertEqual(w.risk_flags("Plain facts.", [{"name": "Blog", "group": "news"}], {"image": "x"}, "Enterprise", ""), [])
+
+    def test_draft_problems_catch_long_title_and_missing_keyword(self):
+        info = dict(title="x" * 70, desc="short", seo_title="", focus="open source model", body="Intro.\n\n## Other\n\ntext")
+        p = " | ".join(w.draft_problems(info))
+        self.assertIn("TITLE is 70", p); self.assertIn("DESCRIPTION is 5", p); self.assertIn("Key takeaways", p); self.assertIn("focus keyword", p)
 
 
 if __name__ == "__main__":
