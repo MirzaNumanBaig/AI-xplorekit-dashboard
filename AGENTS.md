@@ -15,3 +15,6 @@ Goal: a self-refreshing AI-intelligence dashboard hosted on GitHub Pages.
 - `.github/workflows/write-blog.yml` — twice a day: write → push to the website repo (`TARGET_REPO` var + `TARGET_REPO_TOKEN` secret)
   → Cloudflare Pages builds it. `site-template/` is the starter for that website repo.
 - Never print or commit tokens. Status files in `docs/data/pipeline.json` must contain account *labels* only (account-1…).
+- **Article writer (brief -> article)** — `briefs/<batch>/<topic>.json` → `agents/*.py` → `articles/<batch>-<topic>.md` (`status: pending|skipped` only; publishing is NOT part of this repo's writer).
+  Workflow `.github/workflows/write-articles.yml`; settings in `config.json`; house rules in `prompts/article.md`; style skills in `.claude/skills/*/SKILL.md`; schema in `briefs/README.md`.
+  Uses `anthropics/claude-code-action` with OAuth secrets `CLAUDE_CODE_OAUTH_TOKEN` (+ `_2`, `_3` fallbacks) — never API keys. Tests: `python -m unittest discover -s tests`.

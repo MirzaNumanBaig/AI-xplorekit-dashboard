@@ -1,0 +1,175 @@
+# Brief -> article. WRITER ONLY: saves articles/<batch>-<topic>.md with status: pending. Never approves or publishes.
+# Secrets: CLAUDE_CODE_OAUTH_TOKEN (+ optional _2, _3 as fallbacks when an account hits its usage limit). No API keys.
+name: Write Articles
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "23 */6 * * *"
+
+permissions:
+  contents: write
+  id-token: write
+
+concurrency:
+  group: repo-writes
+  cancel-in-progress: false
+
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      matrix: ${{ steps.q.outputs.matrix }}
+      count: ${{ steps.q.outputs.count }}
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - id: q
+        run: python agents/pending_briefs.py --matrix --github-output
+
+  write:
+    needs: plan
+    if: ${{ needs.plan.outputs.count != '0' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    strategy:
+      max-parallel: 1
+      fail-fast: false
+      matrix: ${{ fromJson(needs.plan.outputs.matrix) }}
+    env:
+      BRIEF: ${{ matrix.brief }}
+      ARTICLE: ${{ matrix.article }}
+      BATCH: ${{ matrix.batch }}
+      TOPIC: ${{ matrix.topic }}
+      UPDATE: ${{ matrix.update }}
+      HAS_T2: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN_2 != '' }}
+      HAS_T3: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN_3 != '' }}
+      HAS_T1: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN != '' }}
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+
+      - name: Fetch readable sources
+        run: |
+          mkdir -p work
+          python agents/fetch_sources.py --brief "$BRIEF" --out "work/$BATCH-$TOPIC"
+          if [ -f agents/link_candidates.py ]; then python agents/link_candidates.py --brief "$BRIEF" --out "work/$BATCH-$TOPIC/links.json" || true; fi
+          if [ "$UPDATE" = "1" ]; then cp "$ARTICLE" work/previous-article.md; fi
+
+      - name: Build the writer prompt
+        run: |
+          D="work/$BATCH-$TOPIC"
+          N=$(sed -n 's/^Readable sources: \([0-9]*\) of.*/\1/p' "$D/sources.md" | head -1); N=${N:-0}
+          ARGS=(--brief "$BRIEF" --sources "$D/sources.md" --article "$ARTICLE")
+          [ -f "$D/links.json" ] && ARGS+=(--links "$D/links.json")
+          if [ "$N" = "1" ]; then
+            ARGS+=(--web); TOOLS="Read,Write,Edit,WebSearch,WebFetch"; TURNS=16
+          else
+            TOOLS="Read,Write,Edit"; TURNS=12
+          fi
+          [ "$UPDATE" = "1" ] && ARGS+=(--update --previous work/previous-article.md)
+          python agents/build_writer_prompt.py "${ARGS[@]}" > "$D/prompt.md"
+          echo "prompt bytes: $(wc -c < "$D/prompt.md"), readable sources: $N, tools: $TOOLS"
+          EOF_TAG="PROMPT_$(date +%s%N)"
+          { echo "WRITER_PROMPT<<$EOF_TAG"; cat "$D/prompt.md"; echo; echo "$EOF_TAG"; } >> "$GITHUB_ENV"
+          echo "WRITER_TOOLS=$TOOLS" >> "$GITHUB_ENV"
+          echo "WRITER_TURNS=$TURNS" >> "$GITHUB_ENV"
+
+      - name: Stash CLAUDE.md, AGENTS.md and .claude/ (re-read every turn; the writer does not need them)
+        run: |
+          mkdir -p "$RUNNER_TEMP/stash"
+          for f in CLAUDE.md AGENTS.md .claude; do [ -e "$f" ] && mv "$f" "$RUNNER_TEMP/stash/" || true; done
+
+      # ---------- writer 1 ----------
+      - name: Writer 1
+        id: w1
+        if: ${{ env.HAS_T1 == 'true' }}
+        continue-on-error: true
+        uses: anthropics/claude-code-action@v1
+        with:
+          claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          prompt: ${{ env.WRITER_PROMPT }}
+          claude_args: --model sonnet --max-turns ${{ env.WRITER_TURNS }} --allowedTools "${{ env.WRITER_TOOLS }}"
+      - name: Writer 1 done?
+        id: d1
+        if: ${{ always() }}
+        run: python agents/article_done.py --article "$ARTICLE" --update "$UPDATE" --previous work/previous-article.md >> "$GITHUB_OUTPUT"
+
+      # ---------- writer 2 (only if 1 is not done) ----------
+      - name: Writer 2
+        id: w2
+        if: ${{ always() && steps.d1.outputs.done != 'true' && env.HAS_T2 == 'true' }}
+        continue-on-error: true
+        uses: anthropics/claude-code-action@v1
+        with:
+          claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN_2 }}
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          prompt: ${{ env.WRITER_PROMPT }}
+          claude_args: --model sonnet --max-turns ${{ env.WRITER_TURNS }} --allowedTools "${{ env.WRITER_TOOLS }}"
+      - name: Writer 2 done?
+        id: d2
+        if: ${{ always() && steps.d1.outputs.done != 'true' }}
+        run: python agents/article_done.py --article "$ARTICLE" --update "$UPDATE" --previous work/previous-article.md >> "$GITHUB_OUTPUT"
+
+      # ---------- writer 3 ----------
+      - name: Writer 3
+        id: w3
+        if: ${{ always() && steps.d1.outputs.done != 'true' && steps.d2.outputs.done != 'true' && env.HAS_T3 == 'true' }}
+        continue-on-error: true
+        uses: anthropics/claude-code-action@v1
+        with:
+          claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN_3 }}
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          prompt: ${{ env.WRITER_PROMPT }}
+          claude_args: --model sonnet --max-turns ${{ env.WRITER_TURNS }} --allowedTools "${{ env.WRITER_TOOLS }}"
+      - name: Writer 3 done?
+        id: d3
+        if: ${{ always() && steps.d1.outputs.done != 'true' && steps.d2.outputs.done != 'true' }}
+        run: python agents/article_done.py --article "$ARTICLE" --update "$UPDATE" --previous work/previous-article.md >> "$GITHUB_OUTPUT"
+      # Optional last fallback (not enabled): openai/codex-action with OPENAI_API_KEY.
+
+      - name: Restore CLAUDE.md, AGENTS.md and .claude/
+        if: ${{ always() }}
+        run: for f in CLAUDE.md AGENTS.md .claude; do [ -e "$RUNNER_TEMP/stash/$f" ] && mv "$RUNNER_TEMP/stash/$f" . || true; done
+
+      - name: Which writer produced the article
+        id: who
+        if: ${{ always() }}
+        run: |
+          W=none; X=""
+          if   [ "${{ steps.d1.outputs.done }}" = "true" ]; then W=writer-1; X="${{ steps.w1.outputs.execution_file }}"
+          elif [ "${{ steps.d2.outputs.done }}" = "true" ]; then W=writer-2; X="${{ steps.w2.outputs.execution_file }}"
+          elif [ "${{ steps.d3.outputs.done }}" = "true" ]; then W=writer-3; X="${{ steps.w3.outputs.execution_file }}"
+          fi
+          echo "writer=$W" >> "$GITHUB_OUTPUT"; echo "exec=$X" >> "$GITHUB_OUTPUT"
+
+      - name: Stamp outlets_n (and finish an update)
+        if: ${{ always() && steps.who.outputs.writer != 'none' }}
+        run: |
+          if [ "$UPDATE" = "1" ]; then python agents/stamp_article.py --article "$ARTICLE" --brief "$BRIEF" --previous work/previous-article.md
+          else python agents/stamp_article.py --article "$ARTICLE" --brief "$BRIEF"; fi
+      - name: Record usage
+        if: ${{ always() }}
+        run: python agents/record_usage.py --article "$ARTICLE" --writer "${{ steps.who.outputs.writer }}" --execution-file "${{ steps.who.outputs.exec }}" --update "$UPDATE"
+      - name: Lint article (warnings only)
+        if: ${{ always() && steps.who.outputs.writer != 'none' }}
+        run: python agents/check_article.py "$ARTICLE"
+
+      - name: Commit articles and usage
+        if: ${{ always() }}
+        run: |
+          git config user.name "ai-xplorekit-bot"; git config user.email "bot@users.noreply.github.com"
+          git add articles data/claude_usage.json
+          git diff --cached --quiet || git commit -m "article: $BATCH-$TOPIC (${{ steps.who.outputs.writer }})"
+          bash agents/git_push_retry.sh
+
+      - name: Fail if no writer produced the article
+        if: ${{ always() && steps.who.outputs.writer == 'none' }}
+        run: |
+          echo "::error::No writer produced $ARTICLE. Likely causes: CLAUDE_CODE_OAUTH_TOKEN missing/expired, usage limit hit on every account, or the writer hit its turn limit."
+          exit 1
