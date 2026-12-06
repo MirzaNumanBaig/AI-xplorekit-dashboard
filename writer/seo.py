@@ -96,14 +96,23 @@ def post_address(fm):
     return derive_address(str(fm.get("title") or ""), str(fm.get("seo_title") or ""), str(fm.get("focus_keyword") or "")) or "story"
 
 
+def site_slug(text):
+    """slugify() of the website (lib/frontmatter.ts): "Research & Benchmarks" -> research-benchmarks (the & is dropped)."""
+    t = unicodedata.normalize("NFKD", str(text or "").lower())
+    t = re.sub(r"[\u0300-\u036f]", "", t)
+    return re.sub(r"[^a-z0-9]+", "-", t).strip("-")
+
+
 def category_path(fm, cats=None):
     """Where the story's category lives: "/semiconductors" or "/parent/child". `cats` is the live site's category list
-    (slug -> path). Without it, the category's own slug is used."""
-    slug = str(fm.get("category_slug") or "") or category_slug(fm.get("category"))
-    if cats and slug in cats:
-        return cats[slug]
-    if cats and category_slug(fm.get("category")) in cats:
-        return cats[category_slug(fm.get("category"))]
+    (slug or earlier name -> path). The category's name is tried first (the site does the same), then its slug field.
+    Without the list, the category's own slug is used."""
+    name, own = fm.get("category"), str(fm.get("category_slug") or "")
+    if cats:
+        for key in (site_slug(name), category_slug(name), own, site_slug(own)):
+            if key and key in cats:
+                return cats[key]
+    slug = own or category_slug(name)
     return "/" + slug if slug else ""
 
 
@@ -134,9 +143,12 @@ def related_posts(posts, title, tags, category, site_url, skip_file="", n=3, leg
     if not site_url:
         return []
     mine, out = _tok(title) | set(tags or []), []
+    on_site = (legacy or {}).get("stories") or {}  # stories the live site really serves right now
     for p in posts:
         if p.get("status") != "live" or not p.get("file") or p.get("file") == skip_file:
             continue
+        if on_site and p["file"][:-3] not in on_site and p["file"][:-3].lower() not in on_site:
+            continue  # approved but not built yet: its final link is not known, so never link to it
         sc = 3 * len(set(p.get("tags") or []) & set(tags or [])) + len(_tok(p.get("title", "")) & mine) + (1 if category and p.get("category") == category else 0)
         if sc >= 2:
             out.append((sc, p))

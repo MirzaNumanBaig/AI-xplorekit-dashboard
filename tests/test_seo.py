@@ -69,9 +69,13 @@ class SeoTests(unittest.TestCase):
                  dict(file="2026-01-02-b.md", title="OpenAI reasoning draft", tags=["openai"], category="Research", status="draft")]
         r = seo.related_posts(posts, "OpenAI reasoning update", ["openai"], "Research", SITE, legacy=LEGACY)
         self.assertEqual([x["url"] for x in r], ["https://s.io/research/openai-reasoning-model"])
+        # a live post the site does not serve yet (just approved, still building) has no known link: it is not offered
+        posts.append(dict(file="2026-01-03-c.md", title="OpenAI reasoning builds", tags=["openai"], category="Research", status="live"))
+        r = seo.related_posts(posts, "OpenAI reasoning update", ["openai"], "Research", SITE, legacy=LEGACY)
+        self.assertEqual([x["url"] for x in r], ["https://s.io/research/openai-reasoning-model"])
         # without the live list the link is built from the post's own address and category
         r = seo.related_posts(posts, "OpenAI reasoning update", ["openai"], "Research", SITE)
-        self.assertEqual([x["url"] for x in r], ["https://s.io/research/openai-reasoning-model"])
+        self.assertEqual([x["url"] for x in r], ["https://s.io/research/openai-reasoning-model", "https://s.io/research/openai-reasoning-builds"])
 
     def test_jsonld_has_article_breadcrumb_faq(self):
         body = "## Frequently asked questions\n\n**Q one?**\nAnswer one.\n"
