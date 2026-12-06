@@ -51,6 +51,8 @@ jobs:
           path: site-repo
 
       - name: Write posts with Claude
+        id: write
+        continue-on-error: true      # still push/commit status below, then fail the run at the end
         env:
           CLAUDE_TOKEN_1: ${{ secrets.CLAUDE_TOKEN_1 }}
           CLAUDE_TOKEN_2: ${{ secrets.CLAUDE_TOKEN_2 }}
@@ -82,3 +84,8 @@ jobs:
           git pull --rebase origin main || true
           git push origin HEAD:main || true
 
+      - name: Fail run if nothing was written
+        if: ${{ steps.write.outcome == 'failure' }}
+        run: |
+          echo "::error::Writer failed - see the 'Write posts with Claude' step (missing tokens or auth/limit errors)"
+          exit 1
