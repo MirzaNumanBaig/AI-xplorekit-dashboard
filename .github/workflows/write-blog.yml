@@ -16,8 +16,6 @@ on:
 
 permissions:
   contents: write
-  pages: write
-  id-token: write
 
 concurrency:
   group: collect          # shared with Collect & Deploy so the two never push at the same time
@@ -83,16 +81,4 @@ jobs:
           git diff --cached --quiet || git commit -m "pipeline: blog status $(date -u +%FT%H:%MZ)"
           git pull --rebase origin main || true
           git push origin HEAD:main || true
-      - uses: actions/configure-pages@v5
-      - uses: actions/upload-pages-artifact@v3
-        with: { path: docs }
 
-  deploy:
-    needs: write
-    runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.d.outputs.page_url }}
-    steps:
-      - id: d
-        uses: actions/deploy-pages@v4

@@ -3,7 +3,7 @@
 Live AI intelligence dashboard — news, Google Trends, GitHub & Hugging Face activity, models (video / image / audio /
 captions / lip-sync / open vs hosted), China, NVIDIA, mobile AI and monetization. Refreshed every 3 hours by GitHub Actions.
 
-**Dashboard:** https://mirzanumanbaig.github.io/AI-xplorekit-dashboard/  
+**Dashboard:** private — served from `docs/` by Cloudflare Pages behind Cloudflare Access (see PRIVATE.md). Not published on GitHub Pages.  
 **Run history / live scraping logs:** the *Actions* tab → *Collect & Deploy*  
 **Raw data:** `docs/data/*.json` (committed on every run, so `git log` shows the data history)
 

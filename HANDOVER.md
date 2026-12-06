@@ -1,3 +1,5 @@
+> **UPDATE (latest): user wants the dashboard NOT public.** GitHub Pages deploy was removed from both workflows; see `PRIVATE.md`. The old public Pages URL stays live until the user clicks Settings → Pages → Unpublish and makes the repo private. Plan: serve `docs/` via Cloudflare Pages + Cloudflare Access. Ignore the 'live dashboard' URLs below.
+
 # HANDOVER — AI-xplorekit Dashboard (session 1 → next session)
 
 Repo: https://github.com/MirzaNumanBaig/AI-xplorekit-dashboard · default branch **main** · working branch `claude/vigilant-pascal-zgrmnh` (kept in sync with main)
