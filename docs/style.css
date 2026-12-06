@@ -102,3 +102,6 @@ dialog{background:#fff;color:var(--tx);border:0;border-radius:18px;padding:0;max
 .toast{background:#1d1c18;color:#fff;border:0}.warnb{background:#fdf3dd;border-color:#f1d9a3}
 .imgp{border:0;padding-top:0}.crop{background:var(--soft)}
 @media(max-width:700px){.nums{margin-left:0}.rows,main,header{padding-left:14px;padding-right:14px}}
+
+.nums .rc{cursor:pointer}.nums .rc:hover{text-decoration:underline}
+#recent{max-width:720px;width:92vw;border:1px solid var(--line);border-radius:14px;padding:0}
