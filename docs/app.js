@@ -104,7 +104,10 @@ const WEBREPO=()=>(D.pipeline&&D.pipeline.target_repo)||'MirzaNumanBaig/AI-xplor
 async function gh(path,opt={},repo=DASH){const t=store.get('gh_token');if(!t)throw new Error('No GitHub token yet. Open Setup and add one.');
  const r=await fetch('https://api.github.com/repos/'+repo+path,{...opt,headers:{Accept:'application/vnd.github+json',Authorization:'Bearer '+t,'X-GitHub-Api-Version':'2022-11-28',...(opt.headers||{})}});
  if(r.status===401){store.set('gh_token','');strip();throw new Error('GitHub rejected the saved token. Add a new one in Setup.')}
- if(!r.ok){let m='';try{m=(await r.json()).message}catch{}throw new Error('GitHub '+r.status+(m?': '+m:''))}return r.status===204?null:r.json()}
+ if(!r.ok){let m='';try{m=(await r.json()).message}catch{}
+  if(r.status===403&&/personal access token/i.test(m))throw new Error('Your token cannot write to '+repo+'. In GitHub → Settings → Developer settings → Fine-grained tokens, add that repository and set Contents + Actions to Read and write, then paste the token again in Setup.');
+  throw new Error('GitHub '+r.status+(m?': '+m:''))}return r.status===204?null:r.json()}
+async function checkWrite(){const bad=[];for(const repo of[DASH,WEBREPO()]){try{const r=await gh('',{},repo);if(!r.permissions||!r.permissions.push)bad.push(repo)}catch{bad.push(repo)}}return bad}
 const b64d=s=>new TextDecoder().decode(Uint8Array.from(atob(s.replace(/\n/g,'')),c=>c.charCodeAt(0)));
 const b64e=s=>{let x='';new TextEncoder().encode(s).forEach(c=>x+=String.fromCharCode(c));return btoa(x)};
 function fmSet(t,k,v){const m=t.match(/^---\n([\s\S]*?)\n---/);if(!m)return t;const re=new RegExp('^'+k+':.*$','m'),line=k+': '+v;const f=re.test(m[1])?m[1].replace(re,()=>line):m[1]+'\n'+line;return'---\n'+f+'\n---'+t.slice(m[0].length)}
@@ -156,7 +159,7 @@ async function openSetup(){const d=$('#setup'),tok=store.get('gh_token');
  $('#tksave').onclick=async()=>{const v=$('#tk').value.trim();if(!v){$('#tkmsg').textContent='Paste a token first.';return}
   try{const r=await fetch('https://api.github.com/user',{headers:{Authorization:'Bearer '+v}});if(!r.ok)throw new Error('GitHub says this token is not valid ('+r.status+').');const u=await r.json();store.set('gh_token',v);
    if(store.get('gh_token')!==v)throw new Error('This browser would not store it (private window or blocked site data).');
-   await gh('/contents/config.json');$('#tkmsg').innerHTML='<span class="ok">Saved. Connected as '+esc(u.login)+'.</span>';strip();liveRuns();render()}catch(e){store.set('gh_token','');$('#tkmsg').innerHTML='<span class="bad">'+esc(e.message)+' (check repository access and Contents permission)</span>';strip()}};
+   await gh('/contents/config.json');const bad=await checkWrite();if(bad.length)throw new Error('Token saved is missing write access to: '+bad.join(', ')+'. Give it Contents: Read and write on both repositories');$('#tkmsg').innerHTML='<span class="ok">Saved. Connected as '+esc(u.login)+'. Write access OK on both repositories.</span>';strip();liveRuns();render()}catch(e){store.set('gh_token','');$('#tkmsg').innerHTML='<span class="bad">'+esc(e.message)+' (check repository access and Contents permission)</span>';strip()}};
  const del=$('#tkdel');if(del)del.onclick=()=>{store.set('gh_token','');strip();d.close();render()};
  $('#nssave').onclick=async()=>{try{const f=await gh('/contents/config.json');const c=JSON.parse(b64d(f.content));c.new_articles_status=$('#ns').value;
    await gh('/contents/config.json',{method:'PUT',body:JSON.stringify({message:'Dashboard: new articles arrive as '+c.new_articles_status,sha:f.sha,content:b64e(JSON.stringify(c,null,2)+'\n')})});say('Saved. New articles will arrive as: '+STL[c.new_articles_status]+'.')}catch(e){say('Could not save: '+e.message)}};
