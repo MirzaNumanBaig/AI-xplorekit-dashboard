@@ -9,6 +9,9 @@ class SeoTests(unittest.TestCase):
         s = seo.keyword_slug("Why the New Open Source Model Is a Big Deal for Developers Everywhere Today", "open source model")
         self.assertTrue(s.startswith("open-source-model") and len(s) <= 60 and "the" not in s.split("-"))
 
+    def test_slug_keeps_keyword_with_stopwords(self):
+        self.assertTrue(seo.keyword_slug("What is new in the model", "what is new").startswith("what-is-new"))
+
     def test_unknown_links_stripped_known_kept(self):
         b = "See [ours](https://s.io/p/a) and [evil](https://evil.com/x)."
         self.assertEqual(seo.clean_links(b, {"https://s.io/p/a"}), "See [ours](https://s.io/p/a) and evil.")

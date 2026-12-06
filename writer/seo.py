@@ -15,8 +15,9 @@ AUTHOR = "AI Xplorekit Team"
 
 def keyword_slug(title, focus="", maxlen=60):
     """Focus-keyword first, filler words dropped, cut on a word boundary."""
-    words = []
-    for w in re.sub(r"[^a-z0-9]+", " ", f"{focus} {title}".lower()).split():
+    kw = re.sub(r"[^a-z0-9]+", " ", focus.lower()).split()
+    words = list(kw)  # the focus keyword stays intact and first, so "keyword in permalink" always passes
+    for w in re.sub(r"[^a-z0-9]+", " ", title.lower()).split():
         if w not in STOP and w not in words:
             words.append(w)
     s = ""
