@@ -61,7 +61,8 @@ V.srclist=app=>{const h=D.meta.health,ents=Object.entries(h);const q=new URLSear
  app.innerHTML=`<h2>Where the data comes from — click a source to see its stories</h2><p class="muted sm">Run at ${new Date(D.meta.generated).toLocaleString()} · ${ents.length} sources in ${Object.keys(byLang).length} languages · workflow <a href="https://github.com/MirzaNumanBaig/AI-xplorekit-dashboard/actions/workflows/collect.yml">Collect &amp; Deploy</a> · raw data <a href="https://github.com/MirzaNumanBaig/AI-xplorekit-dashboard/tree/main/docs/data">docs/data</a> · add a source in <code>collector/config.py</code></p>`+Object.entries(byLang).sort((a,b)=>b[1].length-a[1].length).map(([l,rows])=>`<h2>${LN[l]||l} <span class="muted sm">${rows.filter(r=>r[1].ok).length}/${rows.length} OK${l!=='en'?' · rewritten to English by the blog writer':''}</span></h2><div class="card"><table><tr><th>Source</th><th>Type</th><th>Region</th><th>Status</th><th>Stories (48h)</th><th>Detail</th></tr>${rows.sort((a,b)=>a[1].ok-b[1].ok).map(row).join('')}</table></div>`).join('')};
 const dur=s=>s==null?'–':s<60?s+'s':Math.floor(s/60)+'m '+(s%60)+'s';
 const nextCollect=()=>{const n=new Date();let t=new Date(Date.UTC(n.getUTCFullYear(),n.getUTCMonth(),n.getUTCDate(),0,17));while(t<=n)t=new Date(t.getTime()+3*36e5);return t};
-const until=t=>{const m=Math.max(0,Math.round((t-Date.now())/6e4));return m>=60?`${Math.floor(m/60)}h ${m%60}m`:`${m}m`};
+const until=t=>{const x=Math.max(0,Math.floor((t-Date.now())/1e3)),h=Math.floor(x/3600),m=Math.floor(x%3600/60),sc=x%60;return h?`${h}h ${m}m ${sc}s`:m?`${m}m ${sc}s`:`${sc}s`};
+setInterval(()=>document.querySelectorAll('.cd').forEach(e=>{e.textContent=until(nextCollect())}),1000);
 const REPO='https://github.com/MirzaNumanBaig/AI-xplorekit-dashboard',WEB='https://github.com/MirzaNumanBaig/AI-xplorekit';
 const runTable=(runs,cols)=>runs?.length?`<table><tr>${cols.map(c=>`<th>${c[0]}</th>`).join('')}</tr>${[...runs].reverse().slice(0,12).map(r=>`<tr>${cols.map(c=>`<td>${c[1](r)}</td>`).join('')}</tr>`).join('')}</table>`:'<p class="muted sm">No runs recorded yet — the first one appears after the next run.</p>';
 const postState=x=>x.live?'<span class="tag live-b">LIVE</span>':x.url?'<span class="tag hid-b">HIDDEN · draft</span>':'<span class="tag hid-b">NOT PUBLISHED</span>';
@@ -144,7 +145,7 @@ function strip(){alertBar();const m=D.meta||{},p=D.pipeline||{},P=posts(),n=s=>P
  $('#sub').textContent=`${fmt((D.feed&&D.feed.items||[]).length)} stories · updated ${ago(m.generated)}`;
  $('#strip').innerHTML=`<div class="rowf">${acc===0?pill('bad','No writer account','add CLAUDE_TOKEN_1'):pill(acc===1?'warn':'ok',acc+' writer account'+(acc>1?'s':''),acc===1?'no backup if it hits its limit':'backup ready')}
   ${pill('ok','Claude',`${fmt(d1.reduce((a,e)=>a+tk(e),0))} tokens today · ${d1.filter(e=>e.ok).length} articles · 7 days ${fmt(d7.reduce((a,e)=>a+tk(e),0))}`)}
-  ${PAUSED?pill('warn','Paused','click Resume to run every 3h'):pill('ok','Runs every 3h','next in '+until(nextCollect()))}
+  ${PAUSED?pill('warn','Paused','click Resume to run every 3h'):pill('ok','Runs every 3h','next in <span class="cd">'+until(nextCollect())+'</span>')}
   ${run('Collect & Deploy','Collect',pill(fresh?'ok':'warn','Collect',m.generated?(fresh?'ok':'stale')+' · '+ago(m.generated)+(crun.seconds!=null?' · took '+dur(crun.seconds):''):'no data'))}
   ${run('Write Blog','Write',pill(wrun.at?(wrun.failed&&!wrun.written?'bad':'ok'):'warn','Write',wrun.at?`${wrun.written} written${wrun.failed?', '+wrun.failed+' failed':''} · ${ago(wrun.at)}`:'not run yet'))}
   ${store.get('gh_token')?pill('ok','Controls on','token saved in this browser'):pill('warn','Controls off','add a GitHub token to change things','h-tok')}</div>
