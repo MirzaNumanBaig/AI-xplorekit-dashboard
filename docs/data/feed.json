@@ -1,7 +1,68 @@
 {
- "generated": "2026-12-06T19:53:33.966409+00:00",
- "count": 288,
+ "generated": "2026-12-06T21:07:37.061289+00:00",
+ "count": 287,
  "items": [
+  {
+   "id": "e1b259184cc8",
+   "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
+   "url": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
+   "summary": "This was probably inevitable.",
+   "source": "TechCrunch AI",
+   "source_id": "techcrunch-ai",
+   "region": "US",
+   "group": "news",
+   "lang": "en",
+   "published": "2026-12-06T21:03:40+00:00",
+   "topics": []
+  },
+  {
+   "id": "44ec612337f2",
+   "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+   "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+   "summary": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia.",
+   "source": "TechCrunch AI",
+   "source_id": "techcrunch-ai",
+   "region": "US",
+   "group": "news",
+   "lang": "en",
+   "published": "2026-12-06T20:29:22+00:00",
+   "topics": [
+    "usa",
+    "nvidia"
+   ]
+  },
+  {
+   "id": "c9f45cc7da45",
+   "title": "10 движков для Qwen3.8 Flash-Next на мини-ПК GMKtec EVO-X2 с AMD Ryzen AI Max+ 395",
+   "url": "https://habr.com/ru/articles/1116646/?utm_campaign=1116646&utm_source=habrahabr&utm_medium=rss",
+   "summary": "На моём мини-ПК один и тот же запрос с длинным текстом занял 42 секунды у Halogen и 3 минуты 38 секунд у LM Studio. Я сравнил десять движков и проверил ещё две вещи: сколько придётся ждать при возврате в первый чат и что получится, если модель целиком не помещается в оперативную память. Читать далее",
+   "source": "Habr AI",
+   "source_id": "habr-ru",
+   "region": "RU",
+   "group": "news",
+   "lang": "ru",
+   "published": "2026-12-06T20:29:21+00:00",
+   "topics": [
+    "china",
+    "nvidia"
+   ]
+  },
+  {
+   "id": "22f9eb218fd2",
+   "title": "Claude Code「今後確認しない」の意外なワナ 公開リポジトリ1122件で認証情報の漏えいが発覚した理由",
+   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/07/news009.html",
+   "summary": "AIコーディングエージェントの設定ファイル、作業履歴、プロンプトに残っていた認証情報が、この1カ月で相次いで漏えいした。エージェントに渡した認証情報はどこに保存されるのか、なぜ外部から見つかるのか、そして今できる対策を整理する。",
+   "source": "ITmedia AI+",
+   "source_id": "itmedia-ai-jp",
+   "region": "JP",
+   "group": "news",
+   "lang": "ja",
+   "published": "2026-12-06T20:00:00+00:00",
+   "topics": [
+    "closed",
+    "agents"
+   ]
+  },
   {
    "id": "5021cb99f8d7",
    "title": "Apple could build an App Store for AI agents",
@@ -1706,9 +1767,9 @@
   },
   {
    "id": "86ac1fc81dd8",
-   "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)",
+   "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5)",
    "url": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
-   "summary": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4) A video introduction to Datasette Agent , the AI assistant for Datasette that can help analyze and explore data held in a SQLite database. This demo also shows Datasette Agent's integration with Datasette Charts , including asking t…",
+   "summary": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5) A video introduction to Datasette Agent , the AI assistant for Datasette that can help analyze and explore data held in a SQLite database. This demo also shows Datasette Agent's integration with Datasette Charts , including asking t…",
    "source": "Simon Willison",
    "source_id": "simonw",
    "region": "US",
@@ -4207,83 +4268,6 @@
    "published": "2026-12-04T22:00:00+00:00",
    "topics": [
     "business"
-   ]
-  },
-  {
-   "id": "f46bdc2e5157",
-   "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
-   "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
-   "summary": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
-   "source": "TechCrunch AI",
-   "source_id": "techcrunch-ai",
-   "region": "US",
-   "group": "news",
-   "lang": "en",
-   "published": "2026-12-04T21:02:42+00:00",
-   "topics": [
-    "usa"
-   ]
-  },
-  {
-   "id": "350ab75104e5",
-   "title": "Amazon's next AI chip is set to use Samsung and SK Hynix HBM memory",
-   "url": "https://www.gsmarena.com/amazons_next_ai_chip_is_set_to_use_samsung_and_sk_hynix_hbm_memory-news-75781.php",
-   "summary": "Samsung has already been shipping HBM4 to customers since February, and it started sampling the faster, higher-capacity HBM4E in May. Now Nafea Bshara, Amazon's vice president of semiconductor design, has told The Korea Economic Daily that the company is in talks with Samsung and SK Hynix to put HBM4 and HBM4E memory o…",
-   "source": "GSMArena",
-   "source_id": "gsmarena",
-   "region": "EU",
-   "group": "mobile",
-   "lang": "en",
-   "published": "2026-12-04T20:53:02+00:00",
-   "topics": [
-    "usa",
-    "nvidia"
-   ]
-  },
-  {
-   "id": "9331b74f291c",
-   "title": "Grok Bot adding Apple Health integration in latest update",
-   "url": "https://9to5mac.com/2026/12/04/grok-bot-adding-apple-health-integration-in-latest-update/",
-   "summary": "Grok Bot is gaining the ability to connect to Apple Health on iPhone, letting its AI agents answer questions using health and fitness data you allow it to read. more…",
-   "source": "9to5Mac",
-   "source_id": "9to5mac",
-   "region": "US",
-   "group": "mobile",
-   "lang": "en",
-   "published": "2026-12-04T20:47:51+00:00",
-   "topics": [
-    "closed",
-    "usa",
-    "mobile",
-    "agents"
-   ]
-  },
-  {
-   "id": "158acca2899f",
-   "title": "[Перевод] Модель одна, результат разный: что я взял из разбора 11 агентов для программирования",
-   "url": "https://habr.com/ru/articles/1116160/?utm_campaign=1116160&utm_source=habrahabr&utm_medium=rss",
-   "summary": "Код я сам не пишу. Я работаю в закупках, отвечаю за внедрение ИИ, и всё, что я делаю для коллег, пишет агент на моём ноутбуке. На случай, если с ним что-то случится, настроен запасной агент другого производителя. За несколько месяцев у меня накопился длинный файл правил: что агенту можно трогать, как он проверяет резул…",
-   "source": "Habr AI",
-   "source_id": "habr-ru",
-   "region": "RU",
-   "group": "news",
-   "lang": "ru",
-   "published": "2026-12-04T20:10:16+00:00",
-   "topics": []
-  },
-  {
-   "id": "34b6f45f5e86",
-   "title": "Как проверить сайт для нейросетей: что исправлять по правилам OpenAI, Google и Яндекса",
-   "url": "https://habr.com/ru/articles/1116154/?utm_campaign=1116154&utm_source=habrahabr&utm_medium=rss",
-   "summary": "Я собрал порядок технической проверки сайта по документации OpenAI, Google и Яндекса: от разрешений для роботов до основного адреса страницы. Начинать стоит с того, что получает робот. Если вместо карточки товара ему приходит страница проверки, редактура описания товара проблему не решит. Если описание появляется тольк…",
-   "source": "Habr AI",
-   "source_id": "habr-ru",
-   "region": "RU",
-   "group": "news",
-   "lang": "ru",
-   "published": "2026-12-04T20:04:00+00:00",
-   "topics": [
-    "usa"
    ]
   }
  ]
