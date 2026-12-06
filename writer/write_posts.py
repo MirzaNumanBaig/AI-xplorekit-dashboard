@@ -457,7 +457,7 @@ def main():
     (DATA / "posts_index.json").write_text(json.dumps(index, ensure_ascii=False, indent=1))
     prior = load("pipeline.json", {})
     run = dict(at=NOW.isoformat(), seconds=round(time.time() - t0), written=len(written), failed=len(errors), accounts=len(tokens),
-               picked=len(clusters))
+               picked=len(clusters), batch=[dict(title=x['title'], file=x['file'], status=x['status']) for x in written])
     status = dict(last_run=NOW.isoformat(), run=run, runs=(prior.get("runs", []) + [run])[-40:], mode=mode, accounts_configured=len(tokens), accounts_used=pool.used,
                   target_configured=os.environ.get("TARGET_CONFIGURED") == "1", target_label=os.environ.get("TARGET_LABEL", ""), target_repo=os.environ.get("TARGET_REPO_NAME", ""),
                   site_url=os.environ.get("SITE_URL", ""), model=model, written_last_run=len(written), errors=errors[:6],

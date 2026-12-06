@@ -20,7 +20,7 @@ DATA = ROOT / "docs" / "data"
 DATA.mkdir(parents=True, exist_ok=True)
 UA = "Mozilla/5.0 (compatible; AI-xplorekit/1.0; +https://github.com/MirzaNumanBaig/AI-xplorekit-dashboard)"
 NOW = dt.datetime.now(dt.timezone.utc)
-RETENTION_DAYS = 21
+RETENTION_DAYS = 2  # keep only the last 48 hours of stories
 TOPIC_RE = {k: re.compile(v[1], re.I) for k, v in C.TOPICS.items()}
 AI_RE = re.compile(C.AI_RELEVANCE, re.I)
 health = {}
