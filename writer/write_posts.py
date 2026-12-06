@@ -91,8 +91,12 @@ class Pool:
 
 def slugify(s):
     s = re.sub(r"[^a-z0-9]+", "-", s.lower()).strip("-")
-    if len(s) > 70:  # cut at a word boundary, never mid-word
-        s = s[:70].rsplit("-", 1)[0]
+    if len(s) > 70:  # cut at a word boundary, never mid-word, and never end on a dangling filler word
+        cut = s[:70] if s[70] == "-" else s[:70].rsplit("-", 1)[0]
+        words = cut.strip("-").split("-")
+        while len(words) > 3 and words[-1] in {"a", "an", "the", "to", "of", "in", "on", "for", "and", "or", "as", "at", "by", "with", "said"}:
+            words.pop()
+        s = "-".join(words)
     return s or "post"
 
 
