@@ -25,6 +25,10 @@ class AutoCheck(unittest.TestCase):
         a = w.make_alt("Vulnerable Keyboard at RSA (6799052200).jpg", "Story")
         self.assertEqual(a, "Vulnerable Keyboard at RSA - illustration for: Story")
 
+    def test_primary_source_single_is_ok(self):
+        self.assertEqual(w.risk_flags("Plain facts.", [{"name": "OpenAI", "group": "lab"}], {"image": "x"}, "Enterprise", ""), [])
+        self.assertIn("single source", w.risk_flags("Plain facts.", [{"name": "Blog", "group": "news"}], {"image": "x"}, "Enterprise", ""))
+
 
 if __name__ == "__main__":
     unittest.main()

@@ -28,7 +28,8 @@ concurrency:
 
 jobs:
   write:
-    if: ${{ github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success' }}
+    # only after a scheduled/manual collect: a code push to docs/ must not spend Claude tokens on a new batch of posts
+    if: ${{ github.event_name != 'workflow_run' || (github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.event != 'push') }}
     runs-on: ubuntu-latest
     timeout-minutes: 40
     steps:

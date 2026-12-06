@@ -386,7 +386,7 @@ HEDGE = re.compile(r"\b(anonymous|unnamed|people familiar with|according to a si
 def risk_flags(body, srcs, img, category, cat_new):
     """Automatic pre-publish check. Anything returned here sends a would-be live post to 'review' instead."""
     flags = []
-    if len({s["name"] for s in srcs}) < 2:
+    if len({s["name"] for s in srcs}) < 2 and not all(s.get("group") == "lab" for s in srcs):  # a company's own announcement is a primary source
         flags.append("single source")
     if not img:
         flags.append("no image")
@@ -464,7 +464,7 @@ def main():
             known = {c.lower(): c for c in categories()}
             cat_new = cat[4:].strip() if cat.upper().startswith("NEW:") else ""
             category = known.get(cat.lower(), "")
-            srcs = [dict(name=i["source"], url=i["url"], lang=i.get("lang", "en")) for i in cluster]
+            srcs = [dict(name=i["source"], url=i["url"], lang=i.get("lang", "en"), group=i.get("group", "")) for i in cluster]
             fm = ["---", f"title: {yaml_str(title)}", f"date: {NOW.strftime('%Y-%m-%dT%H:%M:%SZ')}", f"description: {yaml_str(desc)}",
                   f"seo_title: {yaml_str(info['seo_title'])}", f"focus_keyword: {yaml_str(info['focus'])}",
                   f"tags: {json.dumps(tags)}", f"category: {yaml_str(category)}", f"category_proposed: {yaml_str(cat_new)}", f"author: {yaml_str('AI Xplorekit Team')}", f"status: {status_new}", f"draft: {'false' if status_new == 'live' else 'true'}",
