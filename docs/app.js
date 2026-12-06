@@ -2,7 +2,7 @@ const $=s=>document.querySelector(s), E=(t,c,h)=>{const e=document.createElement
 const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const fmt=n=>n==null?'–':n>=1e6?(n/1e6).toFixed(1)+'M':n>=1e3?(n/1e3).toFixed(1)+'k':n;
 const ago=iso=>{if(!iso)return'';const m=(Date.now()-new Date(iso))/6e4;return m<60?Math.round(m)+'m ago':m<1440?Math.round(m/60)+'h ago':Math.round(m/1440)+'d ago'};
-const D={};const files=['meta','feed','trends','github','hf','community','agentreach','history','pipeline','posts_index','usage'];
+const D={};const files=['meta','feed','trends','github','hf','community','agentreach','history','pipeline','posts_index','usage','images'];
 const MAIN=[['articles','Articles'],['pipeline','Pipeline'],['usage','Usage']];
 const MORE=[['overview','Overview'],['news','News'],['trends','Google Trends'],['models','Models & Tools'],['github','GitHub'],['hf','Hugging Face'],['china','China'],['money','Money'],['mobile','Mobile & Chips'],['videos','Videos'],['sources','Sources']];
 async function load(){await Promise.all(files.map(async f=>{try{D[f]=await (await fetch(`data/${f}.json?t=${Date.now()}`)).json()}catch{D[f]=null}}));
@@ -108,6 +108,9 @@ async function gh(path,opt={},repo=DASH){const t=store.get('gh_token');if(!t)thr
 const b64d=s=>new TextDecoder().decode(Uint8Array.from(atob(s.replace(/\n/g,'')),c=>c.charCodeAt(0)));
 const b64e=s=>{let x='';new TextEncoder().encode(s).forEach(c=>x+=String.fromCharCode(c));return btoa(x)};
 function fmSet(t,k,v){const m=t.match(/^---\n([\s\S]*?)\n---/);if(!m)return t;const re=new RegExp('^'+k+':.*$','m'),line=k+': '+v;const f=re.test(m[1])?m[1].replace(re,()=>line):m[1]+'\n'+line;return'---\n'+f+'\n---'+t.slice(m[0].length)}
+async function setPostFields(file,kv){const path='content/posts/'+encodeURIComponent(file);
+ const f=await gh('/contents/'+path,{},WEBREPO());let t=b64d(f.content);for(const[k,v]of Object.entries(kv))t=fmSet(t,k,JSON.stringify(String(v)));
+ await gh('/contents/'+path,{method:'PUT',body:JSON.stringify({message:'Dashboard: update image for '+file,sha:f.sha,content:b64e(t)})},WEBREPO())}
 async function setPostStatus(file,status){const path='content/posts/'+encodeURIComponent(file);
  const f=await gh('/contents/'+path,{},WEBREPO());let t=fmSet(fmSet(b64d(f.content),'status',status),'draft',status==='live'?'false':'true');
  await gh('/contents/'+path,{method:'PUT',body:JSON.stringify({message:'Dashboard: set '+file+' to '+status,sha:f.sha,content:b64e(t)})},WEBREPO())}
@@ -152,20 +155,29 @@ $('#setupbtn').onclick=openSetup;
 $('#run').onclick=async()=>{if(!store.get('gh_token')){openSetup();return}const b=$('#run');b.disabled=true;try{await gh('/actions/workflows/collect.yml/dispatches',{method:'POST',body:JSON.stringify({ref:'main'})});say('Run started: collect, then write (about 5 minutes). The strip above updates live.');setTimeout(liveRuns,4000)}catch(e){say('Could not start: '+e.message)}setTimeout(()=>b.disabled=false,10000)};
 
 /* ---- Articles ---- */
-const OV={};let AF={st:'all',q:'',open:{}};
+const OV={};let AF={st:'all',q:'',open:{},img:{}};
 function posts(){return (((D.posts_index&&D.posts_index.posts)||(D.pipeline&&D.pipeline.posts)||[])).map(p=>({...p,status:OV[p.file]||p.status||(p.draft===false?'live':'draft')}))}
 const SITE=()=>String((D.pipeline&&D.pipeline.site_url)||'').replace(/\/+$/,'');
 function chipFor(x){let t=STL[x.status],c=x.status==='live'?'ok':x.status==='review'?'warn':'';if(x.status==='live'&&!x.live&&x.url){t+=' · publishing…';c='warn'}else if(x.status!=='live'&&x.live){t+=' · hiding…';c='warn'}return`<span class="chip2 ${c}">${t}</span>`}
 function seoPanel(x){const s=x.seo;if(!s)return'<p class="muted sm">Not analysed yet. It is checked on the next writer run.</p>';
  return`<div class="seo"><div class="sc ${s.score>=85?'ok':s.score>=60?'warn':'bad'}">${s.score}<span>/100</span></div><table>${s.checks.map(c=>`<tr><td class="${c.ok?'ok':'bad'}">${c.ok?'✓':'✗'}</td><td>${esc(c.label)}</td><td class="muted sm">${esc(c.note||'')}</td></tr>`).join('')}</table></div>`}
+const IMG={};  /* per-post draft state of the image panel: {crop:'50% 50%',zoom:1} */
+const imgCredit=c=>'Image: '+[c.title?'“'+String(c.title).slice(0,80)+'”':'',c.author&&c.author!=='Unknown author'?c.author:'',c.license,c.provider?'via '+c.provider.split(' · ')[0]:''].filter(Boolean).join(', ');
+function imgPanel(x){const cur=x.image,st=IMG[x.file]||(IMG[x.file]={crop:cur?cur.crop:'50% 50%',zoom:+(cur&&cur.zoom)||1}),C=(D.images&&D.images[x.file])||[],src=cur?(cur.src.startsWith('/')?SITE()+cur.src:cur.src):'';
+ return`<div class="imgp"><div class="imgcur"><div class="crop" id="crop-${esc(x.file)}">${cur?`<img src="${esc(src)}" alt="" style="object-position:${esc(st.crop)};transform:scale(${st.zoom});transform-origin:${esc(st.crop)}">`:'<div class="noimg">No image yet — the website shows its own drawn artwork.</div>'}</div>
+ ${cur?`<div class="sm muted">Click the picture to choose the centre of the crop (shape shown is exactly what the article uses).</div><label class="sm">Zoom <input type="range" min="1" max="2" step="0.05" value="${st.zoom}" data-zoom="${esc(x.file)}"></label>
+ <div class="sm muted">${esc(cur.credit||'')}</div><div class="ops"><button class="btn sm pri" data-cropsave="${esc(x.file)}">Save crop</button><button class="btn sm" data-noimg="${esc(x.file)}">Use drawn artwork instead</button></div>`:''}</div>
+ <h4>Pick another picture <span class="muted sm">free sources; the credit line is added to the caption automatically</span></h4>
+ <div class="cands">${C.length?C.map((c,i)=>`<div class="cand"><img loading="lazy" src="${esc(c.thumb)}" alt=""><div class="sm"><b>${esc(c.provider)}</b><br>${esc(c.license)}${c.auto?'':' <span class="bad">· permission needed</span>'}</div><button class="btn sm" data-usei="${i}" data-f="${esc(x.file)}">Use this</button></div>`).join(''):'<p class="muted sm">No candidates found for this story. Paste an image link below.</p>'}</div>
+ <details class="own"><summary class="sm">Use my own image link</summary><div class="row"><input id="ou-${esc(x.file)}" placeholder="https://… .jpg (you must have the right to use it)"><input id="oc-${esc(x.file)}" placeholder="Credit, e.g. Photo: Name / Source, licence"><button class="btn sm" data-own="${esc(x.file)}">Use</button></div></details></div>`}
 function acard(x){const live=x.live&&x.url,blob=`https://github.com/${WEBREPO()}/blob/main/content/posts/${encodeURIComponent(x.file||'')}`,sc=x.seo?x.seo.score:null;
  return`<div class="acard"><div class="hd"><h3>${live?`<a target="_blank" href="${esc(x.url)}">${esc(x.title)}</a>`:esc(x.title)}</h3>${chipFor(x)}</div>
  <div class="meta"><span>${esc(x.category||'No category')}</span><span>${esc(x.writer_name||'AI Xplorekit Team')}</span><span>${ago(x.date)}</span>${x.words?`<span>${x.words} words</span>`:''}<span>${(x.sources||[]).length} source${(x.sources||[]).length===1?'':'s'}: ${(x.sources||[]).map(esc).join(' · ')}</span></div>
  ${x.description?`<p class="ds">${esc(x.description)}</p>`:''}
  <div class="ops"><label class="sel">Status <select data-f="${esc(x.file)}">${['draft','review','live'].map(v=>`<option value="${v}"${v===x.status?' selected':''}>${STL[v]}</option>`).join('')}</select></label>
  ${live?`<a class="btn sm" target="_blank" href="${esc(x.url)}">View live ↗</a>`:''}<a class="btn sm" target="_blank" href="${blob}">Open file ↗</a>
- <button class="btn sm" data-seo="${esc(x.file)}">SEO ${sc==null?'':'<b class="'+(sc>=85?'ok':sc>=60?'up':'bad')+'">'+sc+'</b>'} ${AF.open[x.file]?'▲':'▼'}</button></div>
- ${AF.open[x.file]?seoPanel(x):''}${x.url&&!live?`<div class="sm muted" style="margin-top:6px">Permalink: ${esc(x.url)}</div>`:''}</div>`}
+ <button class="btn sm" data-img="${esc(x.file)}">Image ${x.image?'✓':''} ${AF.img&&AF.img[x.file]?'▲':'▼'}</button><button class="btn sm" data-seo="${esc(x.file)}">SEO ${sc==null?'':'<b class="'+(sc>=85?'ok':sc>=60?'up':'bad')+'">'+sc+'</b>'} ${AF.open[x.file]?'▲':'▼'}</button></div>
+ ${AF.img&&AF.img[x.file]?imgPanel(x):''}${AF.open[x.file]?seoPanel(x):''}${x.url&&!live?`<div class="sm muted" style="margin-top:6px">Permalink: ${esc(x.url)}</div>`:''}</div>`}
 V.articles=app=>{const P=posts(),n=s=>P.filter(x=>x.status===s).length,q=AF.q.toLowerCase();
  const list=P.filter(x=>(AF.st==='all'||x.status===AF.st)&&(!q||(x.title+' '+(x.category||'')).toLowerCase().includes(q)));
  app.innerHTML=`<div class="chips">${[['all','All',P.length],['review','Pending review',n('review')],['draft','Drafts',n('draft')],['live','Live',n('live')]].map(([k,l,c])=>`<button class="chip ${AF.st===k?'on':''}" data-st="${k}">${l} <b>${c}</b></button>`).join('')}<input class="q" id="aq" placeholder="Search title or category" value="${esc(AF.q)}" style="max-width:260px;margin-left:auto"></div>
@@ -175,6 +187,18 @@ V.articles=app=>{const P=posts(),n=s=>P.filter(x=>x.status===s).length,q=AF.q.to
  const q$=$('#aq');q$.oninput=()=>{AF.q=q$.value;const pos=q$.selectionStart;V.articles(app);const e=$('#aq');e.focus();e.setSelectionRange(pos,pos)};
  const op=$('#op');if(op)op.onclick=e=>{e.preventDefault();openSetup()};
  app.querySelectorAll('[data-seo]').forEach(b=>b.onclick=()=>{AF.open[b.dataset.seo]=!AF.open[b.dataset.seo];V.articles(app)});
+ const need=()=>{if(!store.get('gh_token')){openSetup();return false}return true};
+ const saveImg=async(f,kv,msg)=>{if(!need())return;try{await setPostFields(f,kv);const p=(D.posts_index.posts||[]).find(z=>z.file===f);if(p){p.image=kv.image?{src:kv.image,credit:kv.image_credit,crop:kv.image_crop||'50% 50%',zoom:kv.image_zoom||'1'}:null}delete IMG[f];V.articles(app);say(msg+' The site rebuilds in 1–2 minutes.')}catch(e){say('Could not save: '+e.message)}};
+ app.querySelectorAll('[data-img]').forEach(b=>b.onclick=()=>{AF.img[b.dataset.img]=!AF.img[b.dataset.img];V.articles(app)});
+ app.querySelectorAll('.crop').forEach(c=>c.onclick=e=>{const f=c.id.slice(5),r=c.getBoundingClientRect(),st=IMG[f];if(!st)return;st.crop=Math.round(100*(e.clientX-r.left)/r.width)+'% '+Math.round(100*(e.clientY-r.top)/r.height)+'%';const im=c.querySelector('img');if(im){im.style.objectPosition=st.crop;im.style.transformOrigin=st.crop}});
+ app.querySelectorAll('[data-zoom]').forEach(i=>i.oninput=()=>{const st=IMG[i.dataset.zoom];st.zoom=+i.value;const im=i.closest('.imgcur').querySelector('img');if(im)im.style.transform='scale('+st.zoom+')'});
+ app.querySelectorAll('[data-cropsave]').forEach(b=>b.onclick=()=>{const f=b.dataset.cropsave,p=posts().find(z=>z.file===f),st=IMG[f];saveImg(f,{image:p.image.src,image_credit:p.image.credit,image_crop:st.crop,image_zoom:st.zoom},'Crop saved.')});
+ app.querySelectorAll('[data-noimg]').forEach(b=>b.onclick=()=>saveImg(b.dataset.noimg,{image:'',image_crop:'50% 50%',image_zoom:1},'Back to drawn artwork.'));
+ app.querySelectorAll('[data-usei]').forEach(b=>b.onclick=()=>{const f=b.dataset.f,c=D.images[f][+b.dataset.usei],p=posts().find(z=>z.file===f);
+  if(!c.auto&&!confirm('This picture belongs to '+c.author+' and is NOT open-licence. Only continue if you have their permission. Use it?'))return;
+  saveImg(f,{image:c.url,image_alt:p.title,image_credit:imgCredit(c)+(c.auto?'':' (used with permission)'),image_license:c.license,image_source_url:c.page,image_crop:'50% 50%',image_zoom:1},'Image set.')});
+ app.querySelectorAll('[data-own]').forEach(b=>b.onclick=()=>{const f=b.dataset.own,u=$('#ou-'+CSS.escape(f)).value.trim(),cr=$('#oc-'+CSS.escape(f)).value.trim(),p=posts().find(z=>z.file===f);
+  if(!/^https:\/\//.test(u)||!cr){say('Add an https image link and a credit line.');return}saveImg(f,{image:u,image_alt:p.title,image_credit:cr,image_license:'Provided by editor',image_source_url:'',image_crop:'50% 50%',image_zoom:1},'Image set.')});
  app.querySelectorAll('select[data-f]').forEach(sel=>sel.onchange=async()=>{const f=sel.dataset.f,v=sel.value;
   if(!store.get('gh_token')){sel.value=posts().find(x=>x.file===f).status;openSetup();return}
   try{OV[f]=v;V.articles(app);strip();await setPostStatus(f,v);say(`Saved: "${STL[v]}". The site rebuilds in 1–2 minutes.`)}catch(e){delete OV[f];V.articles(app);strip();say('Could not save: '+e.message)}})};

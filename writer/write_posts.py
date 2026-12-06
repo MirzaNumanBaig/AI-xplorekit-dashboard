@@ -18,6 +18,9 @@ import datetime as dt, json, os, re, shutil, subprocess, sys, tempfile, time, ur
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import images as imgs  # noqa: E402
+
 DATA = ROOT / "docs" / "data"
 NOW = dt.datetime.now(dt.timezone.utc)
 LANG_NAMES = dict(en="English", zh="Chinese", de="German", fr="French", ja="Japanese", ko="Korean", ru="Russian", pt="Portuguese", es="Spanish")
@@ -115,10 +118,10 @@ def _usage_row(title, file, calls, ok):
                 cache_read_tokens=tot("cache_read_tokens"), cache_creation_tokens=tot("cache_creation_tokens"))
 
 
-def save_usage(rows):
+def save_usage(rows, image_rows=()):
     db = load("usage.json", {"entries": [], "images": []})
     db["entries"] = (db.get("entries", []) + rows)[-3000:]
-    db.setdefault("images", [])
+    db["images"] = (db.get("images", []) + list(image_rows))[-1000:]
     (DATA / "usage.json").write_text(json.dumps(db, ensure_ascii=False, indent=1))
 
 
@@ -342,6 +345,7 @@ def seo_checks(path):
     add("aeo_take", "Key takeaways block (AEO)", "## key takeaways" in low)
     add("aeo_faq", "FAQ block (AEO)", "frequently asked questions" in low)
     add("geo_attr", "Sources attributed in text (GEO)", r["sources"] >= 1 and any(w in low for w in ("according to", "reported", "told ", "said ")))
+    add("img", "Image with credit and alt text", fm.get("image") and fm.get("image_credit") and fm.get("image_alt"), "open-licence image" if fm.get("image") else "none yet - site draws its own art")
     add("src", "Sources listed", r["sources"] >= 1, f"{r['sources']} source(s)")
     return dict(status=r["status"], words=r["words"], checks=c, score=round(100 * sum(1 for x in c if x["ok"]) / len(c)))
 
@@ -371,7 +375,7 @@ def main():
     errors, written = [], []
     log(f"accounts: {len(tokens)} · mode: {mode} · out: {out_dir}")
     clusters = pick_stories(feed, meta, covered, max_posts)
-    usage_rows = []
+    usage_rows, image_rows, cand_db = [], [], load("images.json", {})
     status_new = new_status(mode)
     for cluster in clusters:
         calls = []
@@ -408,6 +412,16 @@ def main():
               f"seo_title: {yaml_str(info['seo_title'])}", f"focus_keyword: {yaml_str(info['focus'])}",
               f"tags: {json.dumps(tags)}", f"category: {yaml_str(category)}", f"category_proposed: {yaml_str(cat_new)}", f"author: {yaml_str('AI Xplorekit Team')}", f"status: {status_new}", f"draft: {'false' if status_new == 'live' else 'true'}",
               f"source_languages: {json.dumps(sorted({s['lang'] for s in srcs}))}", f"writer: {yaml_str(acct)}", "generated_by: Claude", "---", ""]
+        img, cands = None, []
+        try:
+            qs = [info["focus"], " ".join(tags[:2]), imgs.TOPIC_QUERIES.get(category.lower(), "artificial intelligence technology")]
+            ddir = out_dir.parent.parent / "public" / "img" / "posts" if out_dir.name == "posts" and out_dir.parent.name == "content" else out_dir / "img"
+            img, cands = imgs.pick_and_save(qs, [(s_["name"], s_["url"]) for s_ in srcs], ddir, f"{date}-{slug}", used={r.get("page") for r in load("usage.json", {}).get("images", [])} | {r["page"] for r in image_rows})
+        except Exception as e:  # noqa
+            log("  image step failed:", type(e).__name__)
+        if img:
+            fm[-2:-2] = [f"image: {yaml_str(img['image'])}", f"image_alt: {yaml_str(title)}", f"image_credit: {yaml_str(img['credit'])}",
+                         f"image_license: {yaml_str(img['license'])}", f"image_source_url: {yaml_str(img['page'])}", 'image_crop: "50% 50%"']
         refs = ["", "## Sources", ""] + [f"- [{s['name']}]({s['url']}) ({LANG_NAMES.get(s['lang'], s['lang'])})" for s in srcs]
         path = out_dir / f"{date}-{slug}.md"
         n = 2
@@ -419,6 +433,9 @@ def main():
                             sources=[s["name"] for s in srcs], source_urls=[s["url"] for s in srcs], account=acct, file=path.name, tags=tags, category=category or cat_new, writer_name="AI Xplorekit Team",
                             description=desc))
         usage_rows.append(_usage_row(title, path.name, calls, ok=True))
+        cand_db[path.name] = [{k: c[k] for k in ("provider", "title", "thumb", "url", "author", "license", "license_url", "page", "auto")} for c in cands[:10]]
+        if img:
+            image_rows.append(dict(at=NOW.isoformat(), post=title[:100], file=path.name, source=img["provider"], license=img["license"], credit=img["credit"], page=img["page"]))
         log("  wrote", path.name, "via", acct)
         time.sleep(2)
     index["posts"] = (written + index["posts"])[:300]
@@ -428,11 +445,15 @@ def main():
         if f.exists():
             try:
                 seo = seo_checks(f)
-                p.update(status=seo["status"], draft=seo["status"] != "live", words=seo["words"], seo=dict(score=seo["score"], checks=seo["checks"]))
+                fm = read_post(f)["fm"]
+                p.update(status=seo["status"], draft=seo["status"] != "live", words=seo["words"], seo=dict(score=seo["score"], checks=seo["checks"]),
+                         image=dict(src=fm["image"], credit=fm.get("image_credit", ""), crop=fm.get("image_crop", "50% 50%"), zoom=fm.get("image_zoom", "1")) if fm.get("image") else None)
             except Exception as e:  # noqa
                 log("seo check failed for", f.name, type(e).__name__)
     check_live(index["posts"], site_url)
-    save_usage(usage_rows)
+    save_usage(usage_rows, image_rows)
+    keep = {p["file"] for p in index["posts"]}
+    (DATA / "images.json").write_text(json.dumps({k: v for k, v in cand_db.items() if k in keep}, ensure_ascii=False, indent=1))
     (DATA / "posts_index.json").write_text(json.dumps(index, ensure_ascii=False, indent=1))
     prior = load("pipeline.json", {})
     run = dict(at=NOW.isoformat(), seconds=round(time.time() - t0), written=len(written), failed=len(errors), accounts=len(tokens),
