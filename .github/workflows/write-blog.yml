@@ -19,6 +19,8 @@ on:
 
 permissions:
   contents: write
+  pages: write
+  id-token: write
 
 concurrency:
   group: collect          # shared with Collect & Deploy so the two never push at the same time
@@ -89,8 +91,25 @@ jobs:
           git pull --rebase origin main || true
           git push origin HEAD:main || true
 
+      - uses: actions/configure-pages@v5
+        if: ${{ always() }}
+      - uses: actions/upload-pages-artifact@v4
+        if: ${{ always() }}
+        with: { path: docs }
+
       - name: Fail run if nothing was written
         if: ${{ steps.write.outcome == 'failure' }}
         run: |
           echo "::error::Writer failed - see the 'Write posts with Claude' step (missing tokens or auth/limit errors)"
           exit 1
+
+  deploy:
+    needs: write
+    if: ${{ always() && needs.write.result != 'cancelled' && needs.write.result != 'skipped' }}
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.d.outputs.page_url }}
+    steps:
+      - id: d
+        uses: actions/deploy-pages@v4
