@@ -7,8 +7,8 @@ const MAIN=[['articles','Articles'],['pipeline','Pipeline'],['usage','Usage']];
 const MORE=[['overview','Overview'],['news','News'],['trends','Google Trends'],['models','Models & Tools'],['github','GitHub'],['hf','Hugging Face'],['china','China'],['money','Money'],['mobile','Mobile & Chips'],['videos','Videos'],['sources','Sources']];
 async function load(){await Promise.all(files.map(async f=>{try{D[f]=await (await fetch(`data/${f}.json?t=${Date.now()}`)).json()}catch{D[f]=null}}));
  D.byId=Object.fromEntries((D.feed?.items||[]).map(i=>[i.id,i]));
- $('#nav').innerHTML=MAIN.map(([k,l])=>`<a href="#${k}" data-k="${k}">${l}</a>`).join('')+`<details class="more"><summary>Research ▾</summary><div>${MORE.map(([k,l])=>`<a href="#${k}" data-k="${k}">${l}</a>`).join('')}</div></details>`;strip();route()}
-function route(){const k=(location.hash||'#articles').slice(1).split('?')[0];document.querySelectorAll('nav a').forEach(a=>a.classList.toggle('on',a.dataset.k===k));document.querySelectorAll('nav details').forEach(d=>{d.open=false;d.classList.toggle('on',!!d.querySelector('a.on'))});const app=$('#app');app.innerHTML='';(V[k]||V.articles)(app)}
+ $('#nav').innerHTML=MAIN.map(([k,l])=>`<a href="#${k}" data-k="${k}">${l}</a>`).join('')+`<details class="more"><summary>More ▾</summary><div>${MORE.map(([k,l])=>`<a href="#${k}" data-k="${k}">${l}</a>`).join('')}</div></details>`;strip();route()}
+function route(){const k=(location.hash||'#articles').slice(1).split('?')[0];document.querySelectorAll('#nav a').forEach(a=>a.classList.toggle('on',a.dataset.k===k));document.querySelectorAll('nav details').forEach(d=>{d.open=false;d.classList.toggle('on',!!d.querySelector('a.on'))});const app=$('#app');app.innerHTML='';(V[k]||V.articles)(app)}
 addEventListener('hashchange',route);
 
 const item=i=>`<div class="item"><a class="t" href="${esc(i.url)}" target="_blank" rel="noopener">${esc(i.title)}</a><div class="meta"><span class="src">${esc(i.source)}</span><span>${i.region}</span>${i.lang&&i.lang!=='en'?`<span class="tag" style="cursor:default">${i.lang.toUpperCase()} → EN</span>`:''}<span>${ago(i.published)}</span>${i.points?`<span>▲${i.points}</span>`:''}${i.hn?`<a href="${i.hn}" target="_blank">HN thread</a>`:''}${(i.topics||[]).slice(0,3).map(t=>`<span class="tag" data-t="${t}">${esc(D.meta.topics[t]?.label||t)}</span>`).join('')}</div>${i.summary&&i.group!=='community'?`<div class="sm muted">${esc(i.summary.slice(0,180))}</div>`:''}</div>`;
@@ -119,18 +119,28 @@ const STL={draft:'Draft',review:'Pending review',live:'Live'};
 
 /* ---- status strip (what is happening, in one row) ---- */
 let RUNS=null;
-function strip(){const m=D.meta||{},p=D.pipeline||{},P=posts(),n=s=>P.filter(x=>x.status===s).length,crun=m.run||{},wrun=p.run||{};
- const chip=(cls,b,t,id)=>`<${id?'button id="'+id+'"':'span'} class="hc ${cls}"><i></i><b>${b}</b><span class="muted">${t}</span></${id?'button':'span'}>`;
- const fresh=m.generated&&(Date.now()-new Date(m.generated))<4*36e5;
+let CFG={};
+async function loadCfg(){try{const r=await fetch('https://api.github.com/repos/'+DASH+'/contents/config.json');if(r.ok){CFG=JSON.parse(b64d((await r.json()).content))}}catch{}strip()}
+async function setNewStatus(v){if(!store.get('gh_token')){openSetup();strip();return}
+ try{const f=await gh('/contents/config.json');const c=JSON.parse(b64d(f.content));c.new_articles_status=v;
+  await gh('/contents/config.json',{method:'PUT',body:JSON.stringify({message:'Dashboard: new articles arrive as '+v,sha:f.sha,content:b64e(JSON.stringify(c,null,2)+'\n')})});CFG=c;say('New articles will arrive as: '+STL[v]+'.')}catch(e){say('Could not save: '+e.message)}strip()}
+function strip(){const m=D.meta||{},p=D.pipeline||{},P=posts(),n=s=>P.filter(x=>x.status===s).length,crun=m.run||{},wrun=p.run||{},U=(D.usage&&D.usage.entries)||[],now=Date.now();
+ const pill=(cls,b,t,id)=>`<${id?'button id="'+id+'"':'span'} class="hc ${cls}"><i></i><b>${b}</b><span class="muted">${t}</span></${id?'button':'span'}>`;
+ const tk=e=>(+e.input_tokens||0)+(+e.output_tokens||0)+(+e.cache_read_tokens||0)+(+e.cache_creation_tokens||0),d1=U.filter(e=>now-new Date(e.at)<864e5),d7=U.filter(e=>now-new Date(e.at)<7*864e5);
+ const fresh=m.generated&&(now-new Date(m.generated))<4*36e5;
  const run=(name,label,fallback)=>{const r=RUNS&&RUNS.find(x=>x.name===name);if(!r)return fallback;const going=r.status!=='completed',ok=r.conclusion==='success';
-  return chip(going?'run':ok?'ok':'bad',label,going?'running · '+ago(r.run_started_at||r.created_at):(ok?'passed':'failed')+' · '+ago(r.updated_at))};
- const h=[chip('ok','Schedule','every 3h · next in '+until(nextCollect())),
-  run('Collect & Deploy','Collect',chip(fresh?'ok':'warn','Collect',m.generated?(fresh?'ok':'stale')+' · '+ago(m.generated)+(crun.seconds!=null?' · took '+dur(crun.seconds):''):'no data')),
-  run('Write Blog','Write',chip(wrun.at?(wrun.failed&&!wrun.written?'bad':'ok'):'warn','Write',wrun.at?`${wrun.written} written${wrun.failed?', '+wrun.failed+' failed':''} · ${ago(wrun.at)} · took ${dur(wrun.seconds)}`:'not run yet')),
-  (p.accounts_configured||0)===0?chip('bad','No writer account','add CLAUDE_TOKEN_1'):(p.accounts_configured===1?chip('warn','1 writer account','no backup if it hits its limit'):chip('ok',p.accounts_configured+' writer accounts','backup ready')),
-  chip('ok','Website',`${n('live')} live · ${n('review')} to review · ${n('draft')} drafts`)];
- h.push(store.get('gh_token')?chip('ok','Controls on','token saved in this browser'):chip('warn','Controls off','add a GitHub token','h-tok'));
- $('#strip').innerHTML=h.join('');const b=$('#h-tok');if(b)b.onclick=openSetup}
+  return pill(going?'run':ok?'ok':'bad',label,going?'running · '+ago(r.run_started_at||r.created_at):(ok?'passed':'failed')+' · '+ago(r.updated_at))};
+ const acc=p.accounts_configured||0,cur=CFG.new_articles_status||'draft';
+ $('#sub').textContent=`${fmt((D.feed&&D.feed.items||[]).length)} stories · updated ${ago(m.generated)}`;
+ $('#strip').innerHTML=`<div class="rowf">${acc===0?pill('bad','No writer account','add CLAUDE_TOKEN_1'):pill(acc===1?'warn':'ok',acc+' writer account'+(acc>1?'s':''),acc===1?'no backup if it hits its limit':'backup ready')}
+  ${pill('ok','Claude',`${fmt(d1.reduce((a,e)=>a+tk(e),0))} tokens today · ${d1.filter(e=>e.ok).length} articles · 7 days ${fmt(d7.reduce((a,e)=>a+tk(e),0))}`)}
+  ${pill('ok','Runs every 3h','next in '+until(nextCollect()))}
+  ${run('Collect & Deploy','Collect',pill(fresh?'ok':'warn','Collect',m.generated?(fresh?'ok':'stale')+' · '+ago(m.generated)+(crun.seconds!=null?' · took '+dur(crun.seconds):''):'no data'))}
+  ${run('Write Blog','Write',pill(wrun.at?(wrun.failed&&!wrun.written?'bad':'ok'):'warn','Write',wrun.at?`${wrun.written} written${wrun.failed?', '+wrun.failed+' failed':''} · ${ago(wrun.at)}`:'not run yet'))}
+  ${store.get('gh_token')?pill('ok','Controls on','token saved in this browser'):pill('warn','Controls off','add a GitHub token to change things','h-tok')}</div>
+ <div class="rowf"><label class="ctl">New articles go to <select id="nsel">${['draft','review','live'].map(v=>`<option value="${v}"${v===cur?' selected':''}>${{draft:'Draft (hidden)',review:'Pending review (hidden)',live:'Published (live)'}[v]}</option>`).join('')}</select></label>
+  <div class="nums"><span><b>${n('review')}</b>to approve</span><span><b>${n('draft')}</b>drafts on site</span><span><b class="ok">${n('live')}</b>published</span></div></div>`;
+ const b=$('#h-tok');if(b)b.onclick=openSetup;const ns=$('#nsel');if(ns)ns.onchange=()=>setNewStatus(ns.value)}
 async function liveRuns(){if(!store.get('gh_token'))return;try{RUNS=(await gh('/actions/runs?per_page=10')).workflow_runs;strip();if(RUNS.some(r=>r.status!=='completed'))setTimeout(liveRuns,20000)}catch{}}
 
 /* ---- setup dialog ---- */
@@ -155,12 +165,12 @@ $('#setupbtn').onclick=openSetup;
 $('#run').onclick=async()=>{if(!store.get('gh_token')){openSetup();return}const b=$('#run');b.disabled=true;try{await gh('/actions/workflows/collect.yml/dispatches',{method:'POST',body:JSON.stringify({ref:'main'})});say('Run started: collect, then write (about 5 minutes). The strip above updates live.');setTimeout(liveRuns,4000)}catch(e){say('Could not start: '+e.message)}setTimeout(()=>b.disabled=false,10000)};
 
 /* ---- Articles ---- */
-const OV={};let AF={st:'all',q:'',open:{},img:{}};
+const OV={};let AF={st:'all',q:'',cat:'',dlg:null};
 function posts(){return (((D.posts_index&&D.posts_index.posts)||(D.pipeline&&D.pipeline.posts)||[])).map(p=>({...p,status:OV[p.file]||p.status||(p.draft===false?'live':'draft')}))}
 const SITE=()=>String((D.pipeline&&D.pipeline.site_url)||'').replace(/\/+$/,'');
 function chipFor(x){let t=STL[x.status],c=x.status==='live'?'ok':x.status==='review'?'warn':'';if(x.status==='live'&&!x.live&&x.url){t+=' · publishing…';c='warn'}else if(x.status!=='live'&&x.live){t+=' · hiding…';c='warn'}return`<span class="chip2 ${c}">${t}</span>`}
-function seoPanel(x){const s=x.seo;if(!s)return'<p class="muted sm">Not analysed yet. It is checked on the next writer run.</p>';
- return`<div class="seo"><div class="sc ${s.score>=85?'ok':s.score>=60?'warn':'bad'}">${s.score}<span>/100</span></div><table>${s.checks.map(c=>`<tr><td class="${c.ok?'ok':'bad'}">${c.ok?'✓':'✗'}</td><td>${esc(c.label)}</td><td class="muted sm">${esc(c.note||'')}</td></tr>`).join('')}</table></div>`}
+function seoPanel(x){const q=x.seo;if(!q)return'<p class="muted sm">Not analysed yet. It is checked on the next writer run.</p>';
+ return`<div><span class="sc2 ${q.score>=85?'ok':q.score>=60?'warn':'bad'}">SEO ${q.score}/100</span></div><div class="seog">${q.checks.map(c=>`<div class="${c.ok?'y':'n'}"><i>${c.ok?'✓':'✗'}</i><span>${esc(c.label)} <small>${esc(c.note||'')}</small></span></div>`).join('')}</div>`}
 async function delRepoFile(path){try{const f=await gh('/contents/'+path,{},WEBREPO());await gh('/contents/'+path,{method:'DELETE',body:JSON.stringify({message:'Dashboard: remove old image',sha:f.sha})},WEBREPO())}catch{}}
 function patchIdx(f,v){const p=(D.posts_index.posts||[]).find(z=>z.file===f);if(p)p.image=v}
 const IMG={};  /* per-post image editor state: {pend:{url|cur,credit,license,page,auto}, crop, zoom, bm} */
@@ -180,26 +190,28 @@ function imgPanel(x){const cur=x.image,st=IMG[x.file],C=(D.images&&D.images[x.fi
  <h4>Pick another picture <span class="muted sm">free sources; the credit line goes in the caption automatically</span></h4>
  <div class="cands">${C.length?C.map((c,i)=>`<div class="cand"><img loading="lazy" src="${esc(c.thumb)}" alt=""><div class="sm"><b>${esc(c.provider)}</b><br>${esc(c.license)}${c.auto?'':' <span class="bad">· permission needed</span>'}</div><button class="btn sm" data-usei="${i}" data-f="${esc(x.file)}">Use this</button></div>`).join(''):'<p class="muted sm">No candidates found for this story. Paste an image link below.</p>'}</div>
  <details class="own"><summary class="sm">Use my own image link</summary><div class="row"><input id="ou-${esc(x.file)}" placeholder="https://… .jpg (you must have the right to use it)"><input id="oc-${esc(x.file)}" placeholder="Credit, e.g. Photo: Name / Source, licence"><button class="btn sm" data-own="${esc(x.file)}">Next: crop</button></div></details></div>`}
-function acard(x){const live=x.live&&x.url,blob=`https://github.com/${WEBREPO()}/blob/main/content/posts/${encodeURIComponent(x.file||'')}`,sc=x.seo?x.seo.score:null;
- return`<div class="acard"><div class="hd"><h3>${live?`<a target="_blank" href="${esc(x.url)}">${esc(x.title)}</a>`:esc(x.title)}</h3>${chipFor(x)}</div>
- <div class="meta"><span>${esc(x.category||'No category')}</span><span>${esc(x.writer_name||'AI Xplorekit Team')}</span><span>${ago(x.date)}</span>${x.words?`<span>${x.words} words</span>`:''}<span>${(x.sources||[]).length} source${(x.sources||[]).length===1?'':'s'}: ${(x.sources||[]).map(esc).join(' · ')}</span></div>
- ${x.description?`<p class="ds">${esc(x.description)}</p>`:''}
- <div class="ops"><label class="sel">Status <select data-f="${esc(x.file)}">${['draft','review','live'].map(v=>`<option value="${v}"${v===x.status?' selected':''}>${STL[v]}</option>`).join('')}</select></label>
- ${live?`<a class="btn sm" target="_blank" href="${esc(x.url)}">View live ↗</a>`:''}<a class="btn sm" target="_blank" href="${blob}">Open file ↗</a>
- <button class="btn sm" data-img="${esc(x.file)}">Image ${x.image?'✓':''} ${AF.img&&AF.img[x.file]?'▲':'▼'}</button><button class="btn sm" data-seo="${esc(x.file)}">SEO ${sc==null?'':'<b class="'+(sc>=85?'ok':sc>=60?'up':'bad')+'">'+sc+'</b>'} ${AF.open[x.file]?'▲':'▼'}</button></div>
- ${AF.img&&AF.img[x.file]?imgPanel(x):''}${AF.open[x.file]?seoPanel(x):''}${x.url&&!live?`<div class="sm muted" style="margin-top:6px">Permalink: ${esc(x.url)}</div>`:''}</div>`}
-V.articles=app=>{const P=posts(),n=s=>P.filter(x=>x.status===s).length,q=AF.q.toLowerCase();
- const list=P.filter(x=>(AF.st==='all'||x.status===AF.st)&&(!q||(x.title+' '+(x.category||'')).toLowerCase().includes(q)));
- app.innerHTML=`<div class="chips">${[['all','All',P.length],['review','Pending review',n('review')],['draft','Drafts',n('draft')],['live','Live',n('live')]].map(([k,l,c])=>`<button class="chip ${AF.st===k?'on':''}" data-st="${k}">${l} <b>${c}</b></button>`).join('')}<input class="q" id="aq" placeholder="Search title or category" value="${esc(AF.q)}" style="max-width:260px;margin-left:auto"></div>
- ${store.get('gh_token')?'':'<div class="card warnb"><b>Controls are off.</b> You can read everything, but to change a status add a GitHub token in <a href="#" id="op">Setup</a>.</div>'}
- <div class="alist">${list.length?list.map(acard).join(''):'<div class="card muted">No posts here yet.</div>'}</div>`;
+function acard(x){const live=x.live&&x.url,sc=x.seo?x.seo.score:null,cur=x.image,src=cur?(cur.src.startsWith('/')?SITE()+cur.src:cur.src):'';
+ const lbl={live:'Live',review:'Pending review',draft:'Draft'}[x.status]+(x.status==='live'&&!x.live?' · publishing…':'');
+ return`<div class="ac"><div class="pic">${src?`<img loading="lazy" src="${esc(src)}" alt="">`:`<div class="ph">drawn artwork on the site</div>`}<span class="badge ${x.status}">${lbl}</span></div>
+ <div class="bd"><div class="by"><b>${esc(x.category||'No category')}</b> · ${ago(x.date)} · ${esc(x.writer_name||'AI Xplorekit Team')}</div><h3>${live?`<a target="_blank" href="${esc(x.url)}">${esc(x.title)}</a>`:esc(x.title)}</h3>${x.description?`<div class="sm muted">${esc(x.description)}</div>`:''}</div>
+ <div class="ft"><select data-f="${esc(x.file)}">${['draft','review','live'].map(v=>`<option value="${v}"${v===x.status?' selected':''}>${STL[v]}</option>`).join('')}</select>${sc==null?'':`<span class="sc2 ${sc>=85?'ok':sc>=60?'warn':'bad'}">SEO ${sc}</span>`}<button class="btn sm" data-open="${esc(x.file)}">Edit</button></div></div>`}
+function dlg(x){const live=x.live&&x.url,blob=`https://github.com/${WEBREPO()}/blob/main/content/posts/${encodeURIComponent(x.file||'')}`;
+ return`<dialog id="pd"><div class="dlg"><div class="rowf"><h2 style="flex:1">${esc(x.title)}</h2><button class="btn sm" data-close>Close</button></div>
+ <div class="sm muted">${esc(x.category||'No category')} · ${esc(x.writer_name||'AI Xplorekit Team')} · ${(x.sources||[]).length} source(s): ${(x.sources||[]).map(esc).join(' · ')}${x.words?' · '+x.words+' words':''}</div>
+ <div class="rowf">${live?`<a class="btn sm" target="_blank" href="${esc(x.url)}">View live ↗</a>`:''}<a class="btn sm" target="_blank" href="${blob}">Open file ↗</a>${x.url&&!live?`<span class="sm muted">Permalink when live: ${esc(x.url)}</span>`:''}</div>
+ <h4>SEO · AEO · GEO checks</h4>${seoPanel(x)}<h4>Image</h4>${imgPanel(x)}</div></dialog>`}
+V.articles=app=>{const P=posts(),n=s=>P.filter(x=>x.status===s).length,q=AF.q.toLowerCase(),cats=[...new Set(P.map(x=>x.category).filter(Boolean))];
+ const list=P.filter(x=>(AF.st==='all'||x.status===AF.st)&&(!AF.cat||x.category===AF.cat)&&(!q||(x.title+' '+(x.category||'')).toLowerCase().includes(q))),open=AF.dlg&&P.find(x=>x.file===AF.dlg);
+ app.innerHTML=`<div class="chips">${[['all','All',P.length],['review','Pending review',n('review')],['draft','Drafts',n('draft')],['live','Live',n('live')]].map(([k,l,c])=>`<button class="chip ${AF.st===k?'on':''}" data-st="${k}">${l}<b>${c}</b></button>`).join('')}</div>
+ <div class="chips">${cats.map(c=>`<button class="chip ${AF.cat===c?'on':''}" data-cat="${esc(c)}">${esc(c)}</button>`).join('')}<input class="q" id="aq" placeholder="Search headlines" value="${esc(AF.q)}" style="max-width:260px;margin-left:auto"></div>
+ <div class="cards">${list.length?list.map(acard).join(''):'<div class="card muted">No posts here yet.</div>'}</div>${open?dlg(open):''}`;
+ app.querySelectorAll('[data-cat]').forEach(b=>b.onclick=()=>{AF.cat=AF.cat===b.dataset.cat?'':b.dataset.cat;V.articles(app)});
+ app.querySelectorAll('[data-open]').forEach(b=>b.onclick=()=>{AF.dlg=b.dataset.open;V.articles(app)});
+ const pd=$('#pd');if(pd){pd.showModal();pd.addEventListener('close',()=>{AF.dlg=null;delete IMG[open.file]});pd.querySelector('[data-close]').onclick=()=>pd.close()}
  app.querySelectorAll('[data-st]').forEach(b=>b.onclick=()=>{AF.st=b.dataset.st;V.articles(app)});
  const q$=$('#aq');q$.oninput=()=>{AF.q=q$.value;const pos=q$.selectionStart;V.articles(app);const e=$('#aq');e.focus();e.setSelectionRange(pos,pos)};
- const op=$('#op');if(op)op.onclick=e=>{e.preventDefault();openSetup()};
- app.querySelectorAll('[data-seo]').forEach(b=>b.onclick=()=>{AF.open[b.dataset.seo]=!AF.open[b.dataset.seo];V.articles(app)});
  const need=()=>{if(!store.get('gh_token')){openSetup();return false}return true};
  const begin=(f,pend)=>{IMG[f]={pend,crop:'50% 50%',zoom:1,bm:null};loadBM(f);V.articles(app)};
- app.querySelectorAll('[data-img]').forEach(b=>b.onclick=()=>{AF.img[b.dataset.img]=!AF.img[b.dataset.img];V.articles(app)});
  app.querySelectorAll('canvas.cropc').forEach(cv=>{const f=cv.id.slice(3),st=IMG[f];drawCrop(cv,st.bm,st.crop,st.zoom);cv.onclick=e=>{const r=cv.getBoundingClientRect();st.crop=Math.round(100*(e.clientX-r.left)/r.width)+'% '+Math.round(100*(e.clientY-r.top)/r.height)+'%';drawCrop(cv,st.bm,st.crop,st.zoom)}});
  app.querySelectorAll('[data-zoom]').forEach(i=>i.oninput=()=>{const f=i.dataset.zoom,st=IMG[f];st.zoom=+i.value;drawCrop($('#cc-'+CSS.escape(f)),st.bm,st.crop,st.zoom)});
  app.querySelectorAll('[data-cancel]').forEach(b=>b.onclick=()=>{delete IMG[b.dataset.cancel];V.articles(app)});
@@ -234,14 +246,15 @@ V.usage=app=>{const U=D.usage||{entries:[],images:[]},now=Date.now(),day=864e5;
  const tok=sum('input_tokens')+sum('output_tokens')+sum('cache_read_tokens')+sum('cache_creation_tokens'),maxd=Math.max(1,...Object.values(byDay).map(x=>x.tok));
  const IM=(U.images||[]).filter(i=>{const t=new Date(i.at).getTime();return t>=from&&t<to});
  app.innerHTML=`<div class="chips">${[['24h','Last 24 hours'],['7d','Last 7 days'],['30d','Last 30 days'],['all','All time'],['custom','Custom']].map(([k,l])=>`<button class="chip ${UR.p===k?'on':''}" data-p="${k}">${l}</button>`).join('')}${UR.p==='custom'?`<input type="date" id="uf" value="${UR.from}"> to <input type="date" id="ut" value="${UR.to}">`:''}</div>
- <div class="grid kp"><div class="card"><div class="kpi">${ok.length}</div><div class="muted">articles written${E.length-ok.length?` · ${E.length-ok.length} failed`:''}</div></div><div class="card"><div class="kpi">${fmt(tok)}</div><div class="muted">tokens used (in + out + cache)</div></div><div class="card"><div class="kpi">$${sum('cost_usd').toFixed(2)}</div><div class="muted">API-equivalent cost estimate · your plan is a flat subscription, not billed per token</div></div><div class="card"><div class="kpi">${ok.length?dur(Math.round(sum('seconds')/ok.length)):'–'}</div><div class="muted">average time per article${ok.length?` · ${(sum('turns')/ok.length).toFixed(1)} turns`:''}</div></div></div>
+ <div class="stat"><div class="card"><div class="kpi">${ok.length}</div><div class="muted">articles written${E.length-ok.length?` · ${E.length-ok.length} failed`:''}</div></div><div class="card"><div class="kpi">${fmt(tok)}</div><div class="muted">tokens used (in + out + cache)</div></div><div class="card"><div class="kpi">$${sum('cost_usd').toFixed(2)}</div><div class="muted">API-equivalent cost estimate · your plan is a flat subscription, not billed per token</div></div><div class="card"><div class="kpi">${ok.length?dur(Math.round(sum('seconds')/ok.length)):'–'}</div><div class="muted">average time per article${ok.length?` · ${(sum('turns')/ok.length).toFixed(1)} turns`:''}</div></div></div>
  ${E.length?'':'<div class="card muted" style="margin-top:12px">Nothing recorded in this period yet. Usage is recorded on every writer run from now on.</div>'}
  <div class="grid g2" style="margin-top:14px"><div class="card"><h3>By writer account</h3>${Object.entries(byAcc).map(([a,v])=>`<div class="item"><b>${esc(a)}</b> <span class="muted sm">${v.n} call${v.n>1?'s':''} · ${fmt(v.tok)} tokens · $${v.cost.toFixed(2)}</span></div>`).join('')||'<p class="muted sm">–</p>'}</div>
  <div class="card"><h3>By day</h3>${Object.entries(byDay).sort().reverse().slice(0,14).map(([d,v])=>`<div class="item"><span class="sm">${d}</span> <span class="muted sm">${v.n} article${v.n===1?'':'s'} · ${fmt(v.tok)} tokens · $${v.cost.toFixed(2)}</span><div class="bar" style="width:${Math.max(2,Math.round(100*v.tok/maxd))}%"></div></div>`).join('')||'<p class="muted sm">–</p>'}</div></div>
- <h2>Images used <span class="muted sm">source and licence of every picture</span></h2><div class="card">${IM.length?`<table><tr><th>When</th><th>Post</th><th>Source</th><th>Licence</th></tr>${IM.map(i=>`<tr><td class="sm">${ago(i.at)}</td><td>${esc(i.post||'')}</td><td>${esc(i.source||'')}</td><td>${esc(i.license||'')}</td></tr>`).join('')}</table>`:'<p class="muted">No images tracked yet. Posts currently use the site\'s built-in drawn artwork. Open-licence images will be listed here once that step is added.</p>'}</div>
- <h2>Every call <span class="muted sm">newest first</span></h2><div class="card">${E.length?`<table><tr><th>When</th><th>Post</th><th>Account</th><th>Turns</th><th>Time</th><th>Tokens</th><th>Cost</th></tr>${[...E].reverse().slice(0,60).map(e=>`<tr><td class="sm">${ago(e.at)}</td><td>${esc(e.title)}${e.ok?'':' <span class="bad sm">(failed)</span>'}</td><td class="sm">${esc(e.account||'')}</td><td>${e.turns??'–'}</td><td>${e.seconds!=null?dur(Math.round(e.seconds)):'–'}</td><td>${fmt((+e.input_tokens||0)+(+e.output_tokens||0)+(+e.cache_read_tokens||0)+(+e.cache_creation_tokens||0))}</td><td>${e.cost_usd!=null?'$'+(+e.cost_usd).toFixed(3):'–'}</td></tr>`).join('')}</table>`:'<p class="muted">–</p>'}</div>`;
+ <h2>Images used <span class="muted sm">source and licence of every picture</span></h2><div class="card">${IM.length?`${IM.map(i=>`<div class="line2"><span>${esc(i.post||'')}</span><span>${esc(i.source||'')} · ${esc(i.license||'')} · ${ago(i.at)}</span></div>`).join('')}`:'<p class="muted">No images tracked yet. Posts currently use the site\'s built-in drawn artwork. Open-licence images will be listed here once that step is added.</p>'}</div>
+ <h2>Recent calls <span class="muted sm">newest first</span></h2><div class="card">${E.length?`${[...E].reverse().slice(0,25).map(e=>`<div class="line2"><span>${esc(e.title)}${e.ok?'':' <b class="bad">failed</b>'}</span><span>${esc(e.account||'')} · ${e.seconds!=null?dur(Math.round(e.seconds)):'–'} · ${fmt((+e.input_tokens||0)+(+e.output_tokens||0)+(+e.cache_read_tokens||0)+(+e.cache_creation_tokens||0))} tokens · ${ago(e.at)}</span></div>`).join('')}`:'<p class="muted">–</p>'}</div>`;
  app.querySelectorAll('[data-p]').forEach(b=>b.onclick=()=>{UR.p=b.dataset.p;V.usage(app)});const uf=$('#uf'),ut=$('#ut');if(uf)uf.onchange=()=>{UR.from=uf.value;V.usage(app)};if(ut)ut.onchange=()=>{UR.to=ut.value;V.usage(app)}};
 
 V.blog=app=>V.articles(app);
 liveRuns();
+loadCfg();
 load();
