@@ -23,16 +23,30 @@ class E2E(unittest.TestCase):
             stub = t / "claude"
             stub.write_text("#!/bin/sh\ncat >/dev/null\ncat <<'EOF'\n" + BODY + "EOF\n"); stub.chmod(stub.stat().st_mode | stat.S_IEXEC)
             out = t / "posts"
-            old = (W.DATA, dict(os.environ))
+            old = (W.DATA, dict(os.environ), W.load_legacy)
             W.DATA = data
+            # the live site's list of addresses (/legacy-urls.json); no network in tests
+            legacy = dict(stories={"2026-12-05-old": "/open-source/acme-coding-model-earlier"}, categories={"open-source": "/open-source"})
+            W.load_legacy = lambda site_url: legacy
             os.environ.update(CLAUDE_TOKEN_1="tok", CLAUDE_BIN=str(stub), OUT_DIR=str(out), SITE_URL="https://s.io", MAX_POSTS="1")
             try:
                 rc = W.main()
             finally:
-                W.DATA = old[0]; os.environ.clear(); os.environ.update(old[1])
+                W.DATA = old[0]; W.load_legacy = old[2]; os.environ.clear(); os.environ.update(old[1])
             self.assertEqual(rc, 0)
             f = next(out.glob("*.md")); txt = f.read_text()
-            self.assertIn("jsonld:", txt); self.assertIn('rel="nofollow', txt); self.assertIn("/p/2026-12-05-old", txt)
+            self.assertIn("jsonld:", txt); self.assertIn('rel="nofollow', txt)
+            # the internal link is the earlier story's real address: /<category>/<address>, not /p/<file name>
+            self.assertIn("https://s.io/open-source/acme-coding-model-earlier", txt)
+            self.assertNotIn("/p/", txt)
+            # the new story pins its own address (a few keywords, no date) and names its category
+            fm = W.read_post(f)["fm"]
+            self.assertEqual(fm["address"], "open-source-model-acme-coders")
+            self.assertEqual(fm["category_slug"], "open-source")
+            self.assertNotRegex(fm["address"], r"\d{4}")
+            post = next(x for x in json.loads((data / "pipeline.json").read_text())["posts"] if x["file"] == f.name)
+            self.assertEqual(post["address"], "open-source-model-acme-coders")
+            self.assertEqual(post["url"], "https://s.io/open-source/open-source-model-acme-coders")  # what the dashboard shows and opens
             self.assertTrue((data / "pipeline.json").exists())
             self.assertFalse(list(data.glob("*.tmp")))
 

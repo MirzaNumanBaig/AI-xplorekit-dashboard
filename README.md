@@ -24,6 +24,11 @@ Dashboard tab **Pipeline** shows each stage live + a setup checklist; **Blog** l
 
 Website repo starter: `site-template/` (see its README for the Cloudflare Pages settings).
 
+**Story links.** The website serves a story at `<SITE_URL>/<category>/<address>` (or `/<category>/<subcategory>/<address>`): a few keywords, no date, no `/p/`.
+The writer pins that address in each new story's `address:` front-matter line (same rules as the website's `lib/address.ts`) and the dashboard builds every
+link, "View live" button, related link and schema URL from it. When the site is reachable the dashboard also reads the site's own `/legacy-urls.json` (file name → path),
+so the link it shows is always the one the site really serves, even after a story was renamed or moved in the admin portal. New stories link only to earlier stories that the live list confirms; when the site cannot be reached, a new story simply gets no related links rather than a guessed one. The old `/p/<file name>` links still work: the website redirects them.
+
 ## One-time setup
 1. Settings → Pages → Source: **GitHub Actions**
 2. (optional) Settings → Secrets → `ANTHROPIC_API_KEY` to enable the AI-written weekly briefing.
