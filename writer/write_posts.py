@@ -216,7 +216,7 @@ Rules:
 - SEO: put the focus keyword naturally in the title, the first sentence and one ## heading; DESCRIPTION is 110-155 characters, a plain answer to "what happened and why does it matter".
 - Structure: an engaging H2-free intro paragraph that answers the question directly in its first two sentences (answer-engine friendly), then "## Key takeaways" (3-4 short bullet points, each a complete standalone fact), 2-3 H2 sections (phrase at least one heading as a question people ask), "## Why it matters", "## What to watch", and finally "## Frequently asked questions" with 2-3 questions, each as a bold line followed by a 1-2 sentence answer.
 - GEO: name the entities (companies, people, products, dates, figures) explicitly and attribute every claim to the outlet that reported it, so AI assistants can cite it accurately.
-- Write as the publication, for readers. NEVER refer to "the material", "the summary I have", "the excerpt", "I", "my sources" or this prompt.
+- Write as the publication, for readers. NEVER refer to "the material", "the summary I have", "the excerpt" (never use the word "excerpt" at all), "I", "my sources" or this prompt.
   Say "the report does not say ..." / "it is not yet known whether ..." instead of "the material I have does not say ...".
 - Claims about named people or alleged wrongdoing: attribute them exactly ("X told Y", "according to ...") and never go beyond what the sources say.
   If a claim comes from anonymous sources or a single secondhand report, say so in the text.
@@ -263,8 +263,8 @@ def parse_output(txt):
 
 
 META = re.compile(
-    r"(\bI\b(?! (?:Corps|Co\b))|\bmy sources\b|\bthe (?:excerpt|excerpts)\b|\bexcerpt (?:available|I)\b|\bavailable to me\b|"
-    r"\b(?:material|summary|text|details|reports?|information|snippet)s? (?:I |we )?(?:have|has|available|provided|supplied|reviewed|worked from)\b|"
+    r"((?-i:\bI\b(?= (?:am|was|have|had|will|would|can|could|think|believe|read|reviewed|found|used|do|did|cannot|could not)\b)|\bI['\u2019](?:m|ve|ll|d)\b)|\bmy sources\b|\bthe excerpts?\b|\bexcerpt (?:available|I)\b|\bavailable to me\b|"
+    r"\b(?:material|summary|snippet)s? (?:I |we )?(?:have|has|available|provided|supplied|reviewed|worked from)\b|\b(?:I|we) (?:have|had) (?:the |only )?(?:text|details|information)\b|"
     r"\bsupplied (?:material|sources?)\b|\bthe (?:material|summary) (?:provided|supplied|above)\b|\bsource material\b|\btruncated\b)", re.I)
 
 
@@ -350,6 +350,30 @@ def seo_checks(path):
     return dict(status=r["status"], words=r["words"], checks=c, score=round(100 * sum(1 for x in c if x["ok"]) / len(c)))
 
 
+def make_alt(img_title, title):
+    """Descriptive alt text: what the photo shows (cleaned file title) + which story it illustrates."""
+    t = re.sub(r"\.(jpe?g|png|webp|gif|tiff?)$", "", str(img_title or ""), flags=re.I)
+    t = re.sub(r"\s*\(\d{6,}\)\s*", " ", t.replace("_", " ")).strip(" -")
+    return f"{t} - illustration for: {title}"[:220] if t else str(title)
+
+
+HEDGE = re.compile(r"\b(anonymous|unnamed|people familiar with|according to a single|reportedly|allegedly|alleged|rumou?rs?)\b", re.I)
+
+
+def risk_flags(body, srcs, img, category, cat_new):
+    """Automatic pre-publish check. Anything returned here sends a would-be live post to 'review' instead."""
+    flags = []
+    if len({s["name"] for s in srcs}) < 2:
+        flags.append("single source")
+    if not img:
+        flags.append("no image")
+    if len(HEDGE.findall(body)) >= 2:
+        flags.append("secondhand or unconfirmed claims")
+    if cat_new and not category:
+        flags.append("new category needs approval")
+    return flags
+
+
 def yaml_str(s):
     return json.dumps(s, ensure_ascii=False)
 
@@ -420,7 +444,7 @@ def main():
         except Exception as e:  # noqa
             log("  image step failed:", type(e).__name__)
         if img:
-            fm[-2:-2] = [f"image: {yaml_str(img['image'])}", f"image_alt: {yaml_str(title)}", f"image_credit: {yaml_str(img['credit'])}",
+            fm[-2:-2] = [f"image: {yaml_str(img['image'])}", f"image_alt: {yaml_str(make_alt(img['title'], title))}", f"image_credit: {yaml_str(img['credit'])}",
                          f"image_license: {yaml_str(img['license'])}", f"image_source_url: {yaml_str(img['page'])}", 'image_crop: "50% 50%"']
         refs = ["", "## Sources", ""] + [f"- [{s['name']}]({s['url']}) ({LANG_NAMES.get(s['lang'], s['lang'])})" for s in srcs]
         path = out_dir / f"{date}-{slug}.md"
@@ -428,8 +452,20 @@ def main():
         while path.exists():
             path = out_dir / f"{date}-{slug}-{n}.md"
             n += 1
+        flags = risk_flags(body, srcs, img, category, cat_new)
         path.write_text("\n".join(fm) + body + "\n" + "\n".join(refs) + "\n")
-        written.append(dict(title=title, slug=slug, date=NOW.isoformat(), draft=status_new != "live", status=status_new, langs=sorted({s["lang"] for s in srcs}),
+        try:
+            sc = seo_checks(path)["score"]
+            if sc < 60:
+                flags.append(f"SEO score {sc}")
+        except Exception:  # noqa
+            pass
+        if flags and status_new == "live":  # auto-check failed: hold for review instead of publishing
+            txt_ = path.read_text().replace("\nstatus: live\n", "\nstatus: review\n", 1).replace("\ndraft: false\n", "\ndraft: true\n", 1)
+            path.write_text(txt_)
+            log("  held for review:", "; ".join(flags))
+        status_post = "review" if flags and status_new == "live" else status_new
+        written.append(dict(title=title, slug=slug, date=NOW.isoformat(), draft=status_post != "live", status=status_post, flags=flags, langs=sorted({s["lang"] for s in srcs}),
                             sources=[s["name"] for s in srcs], source_urls=[s["url"] for s in srcs], account=acct, file=path.name, tags=tags, category=category or cat_new, writer_name="AI Xplorekit Team",
                             description=desc))
         usage_rows.append(_usage_row(title, path.name, calls, ok=True))

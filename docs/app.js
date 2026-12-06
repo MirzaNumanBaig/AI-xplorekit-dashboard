@@ -128,7 +128,13 @@ async function loadCfg(){try{const r=await fetch('https://api.github.com/repos/'
 async function setNewStatus(v){if(!store.get('gh_token')){openSetup();strip();return}
  try{const f=await gh('/contents/config.json');const c=JSON.parse(b64d(f.content));c.new_articles_status=v;
   await gh('/contents/config.json',{method:'PUT',body:JSON.stringify({message:'Dashboard: new articles arrive as '+v,sha:f.sha,content:b64e(JSON.stringify(c,null,2)+'\n')})});CFG=c;say('New articles will arrive as: '+STL[v]+'.')}catch(e){say('Could not save: '+e.message)}strip()}
-function strip(){const m=D.meta||{},p=D.pipeline||{},P=posts(),n=s=>P.filter(x=>x.status===s).length,crun=m.run||{},wrun=p.run||{},U=(D.usage&&D.usage.entries)||[],now=Date.now();
+function alertBar(){const el=$('#alert');if(!el)return;const out=[],m=D.meta||{};
+ const last=n=>(RUNS||[]).filter(r=>r.name===n&&r.status==='completed')[0];
+ for(const n of['Collect & Deploy','Write Blog']){const r=last(n);if(r&&r.conclusion==='failure')out.push(`<b>${n}</b> failed ${ago(r.updated_at)} · <a target="_blank" href="${r.html_url}">open the log</a>`)}
+ const age=(Date.now()-new Date(m.generated))/36e5;if(m.generated&&age>5&&!PAUSED)out.push(`<b>Collector is stale</b> · last data ${Math.round(age)}h ago (expected every 3h)`);
+ if(PAUSED)out.push('<b>Schedule is paused</b> · nothing runs until you click Resume');
+ el.hidden=!out.length;el.innerHTML=out.map(x=>`<div>⚠ ${x}</div>`).join('')}
+function strip(){alertBar();const m=D.meta||{},p=D.pipeline||{},P=posts(),n=s=>P.filter(x=>x.status===s).length,crun=m.run||{},wrun=p.run||{},U=(D.usage&&D.usage.entries)||[],now=Date.now();
  const pill=(cls,b,t,id)=>`<${id?'button id="'+id+'"':'span'} class="hc ${cls}"><i></i><b>${b}</b><span class="muted">${t}</span></${id?'button':'span'}>`;
  const tk=e=>(+e.input_tokens||0)+(+e.output_tokens||0)+(+e.cache_read_tokens||0)+(+e.cache_creation_tokens||0),d1=U.filter(e=>now-new Date(e.at)<864e5),d7=U.filter(e=>now-new Date(e.at)<7*864e5);
  const fresh=m.generated&&(now-new Date(m.generated))<4*36e5;
@@ -145,7 +151,7 @@ function strip(){const m=D.meta||{},p=D.pipeline||{},P=posts(),n=s=>P.filter(x=>
  <div class="rowf"><label class="ctl">New articles go to <select id="nsel">${['draft','review','live'].map(v=>`<option value="${v}"${v===cur?' selected':''}>${{draft:'Draft (hidden)',review:'Pending review (hidden)',live:'Published (live)'}[v]}</option>`).join('')}</select></label>
   <div class="nums"><a class="rc" href="#latest"><b>${(D.feed?.items||[]).filter(i=>now-new Date(i.published)<108e5).length}</b>new stories in 3h</a><a class="rc" href="#latest"><b class="ok">${P.filter(x=>x.status==='live'&&now-new Date(x.date)<108e5).length}</b>posts live in 3h</a><span><b>${n('review')}</b>to approve</span><span><b>${n('draft')}</b>drafts on site</span><span><b class="ok">${n('live')}</b>published</span></div></div>`;
  const b=$('#h-tok');if(b)b.onclick=openSetup;const ns=$('#nsel');if(ns)ns.onchange=()=>setNewStatus(ns.value)}
-async function liveRuns(){if(!store.get('gh_token'))return;try{RUNS=(await gh('/actions/runs?per_page=10')).workflow_runs;strip();if(RUNS.some(r=>r.status!=='completed'))setTimeout(liveRuns,20000)}catch{}}
+async function liveRuns(){try{const j=store.get('gh_token')?await gh('/actions/runs?per_page=10'):await (await fetch('https://api.github.com/repos/'+DASH+'/actions/runs?per_page=10')).json();RUNS=j.workflow_runs||null;strip();if(RUNS.some(r=>r.status!=='completed'))setTimeout(liveRuns,20000)}catch{}}
 
 /* ---- setup dialog ---- */
 async function openSetup(){const d=$('#setup'),tok=store.get('gh_token');
@@ -228,7 +234,7 @@ V.articles=app=>{const P=posts(),n=s=>P.filter(x=>x.status===s).length,q=AF.q.to
  const list=P.filter(x=>(AF.st==='all'||x.status===AF.st)&&(!AF.cat||x.category===AF.cat)&&(!q||(x.title+' '+(x.category||'')).toLowerCase().includes(q))),open=AF.dlg&&P.find(x=>x.file===AF.dlg);
  app.innerHTML=`<div class="chips">${[['all','All',P.length],['review','Pending review',n('review')],['draft','Drafts',n('draft')],['live','Live',n('live')]].map(([k,l,c])=>`<button class="chip ${AF.st===k?'on':''}" data-st="${k}">${l}<b>${c}</b></button>`).join('')}</div>
  <div class="chips">${cats.map(c=>`<button class="chip ${AF.cat===c?'on':''}" data-cat="${esc(c)}">${esc(c)}</button>`).join('')} <button class="chip ${AF.view==='cards'?'on':''}" data-view="cards" style="margin-left:auto">Cards</button><button class="chip ${AF.view==='list'?'on':''}" data-view="list">List</button><input class="q" id="aq" placeholder="Search headlines" value="${esc(AF.q)}" style="max-width:260px"></div>
- ${AF.view==='list'?`<div class="card"><table><tr><th>Post</th><th>Status</th><th>Category</th><th>SEO</th><th>Written</th><th></th></tr>${list.map(x=>`<tr><td>${esc(x.title)}</td><td>${chipFor(x)}</td><td>${esc(x.category||'–')}</td><td>${x.seo?x.seo.score:'–'}</td><td class="sm">${ago(x.date)}</td><td><button class="btn sm" data-open="${esc(x.file)}">Edit</button></td></tr>`).join('')||'<tr><td class="muted">No posts here yet.</td></tr>'}</table></div>`:`<div class="cards">${list.length?list.map(acard).join(''):'<div class="card muted">No posts here yet.</div>'}</div>`}${open?dlg(open):''}`;
+ ${AF.view==='list'?`<div class="card"><table><tr><th>Post</th><th>Status</th><th>Category</th><th>SEO</th><th>Written</th><th></th></tr>${list.map(x=>`<tr><td>${esc(x.title)}</td><td>${chipFor(x)}${x.flags&&x.flags.length?`<div class="sm" style="color:#a15c00">${esc(x.flags.join(' · '))}</div>`:''}</td><td>${esc(x.category||'–')}</td><td>${x.seo?x.seo.score:'–'}</td><td class="sm">${ago(x.date)}</td><td><button class="btn sm" data-open="${esc(x.file)}">Edit</button></td></tr>`).join('')||'<tr><td class="muted">No posts here yet.</td></tr>'}</table></div>`:`<div class="cards">${list.length?list.map(acard).join(''):'<div class="card muted">No posts here yet.</div>'}</div>`}${open?dlg(open):''}`;
  app.querySelectorAll('[data-view]').forEach(b=>b.onclick=()=>{AF.view=b.dataset.view;V.articles(app)});
  app.querySelectorAll('[data-cat]').forEach(b=>b.onclick=()=>{AF.cat=AF.cat===b.dataset.cat?'':b.dataset.cat;V.articles(app)});
  app.querySelectorAll('[data-open]').forEach(b=>b.onclick=()=>{AF.dlg=b.dataset.open;V.articles(app)});
@@ -253,7 +259,7 @@ V.articles=app=>{const P=posts(),n=s=>P.filter(x=>x.status===s).length,q=AF.q.to
    const buf=new Uint8Array(await blob.arrayBuffer());let bin='';for(let i=0;i<buf.length;i+=8192)bin+=String.fromCharCode.apply(null,buf.subarray(i,i+8192));
    let sha;try{sha=(await gh('/contents/public'+path,{},WEBREPO())).sha}catch{}
    await gh('/contents/public'+path,{method:'PUT',body:JSON.stringify({message:'Dashboard: cropped image for '+f,content:btoa(bin),...(sha?{sha}:{})})},WEBREPO());
-   const pe=st.pend;await setPostFields(f,{image:path,image_alt:p.title,image_credit:pe.credit,image_license:pe.license||(p.image&&p.image.license)||'',image_source_url:pe.page||'',image_crop:'50% 50%',image_zoom:1});
+   const pe=st.pend;await setPostFields(f,{image:path,image_alt:(String(pe.title||'').replace(/\.(jpe?g|png|webp|gif)$/i,'').replace(/_/g,' ').replace(/\s*\(\d{6,}\)/,'').trim()||'Image')+' - illustration for: '+p.title,image_credit:pe.credit,image_license:pe.license||(p.image&&p.image.license)||'',image_source_url:pe.page||'',image_crop:'50% 50%',image_zoom:1});
    if(p.image&&p.image.src.startsWith('/')&&p.image.src!==path)await delRepoFile('public'+p.image.src);
    patchIdx(f,{src:path,credit:pe.credit,crop:'50% 50%',zoom:'1'});delete IMG[f];V.articles(app);say('Saved: the cropped copy is in the website repo and the original is not kept. Site rebuilds in 1–2 minutes.')}
   catch(e){b.disabled=false;say('Could not save: '+e.message)}});
@@ -300,7 +306,7 @@ V.website=app=>V.articles(app);
 let LW=3;
 V.latest=app=>{const now=Date.now(),H=LW*36e5,P=posts().filter(x=>x.date&&now-new Date(x.date)<H),S=(D.feed?.items||[]).filter(i=>now-new Date(i.published)<H).sort((a,b)=>b.published.localeCompare(a.published));
  const bySrc={};S.forEach(i=>bySrc[i.source]=(bySrc[i.source]||0)+1);
- const pr=x=>`<div class="item"><a class="t" ${x.status==='live'&&x.url?`href="${esc(x.url)}" target="_blank"`:`href="#website"`}>${esc(x.title)}</a><div class="meta">${chipFor(x)}<span>${esc(x.category||'')}</span><span>${ago(x.date)}</span></div></div>`;
+ const pr=x=>`<div class="item"><a class="t" ${x.status==='live'&&x.url?`href="${esc(x.url)}" target="_blank"`:`href="#website"`}>${esc(x.title)}</a><div class="meta">${chipFor(x)}<span>${esc(x.category||'')}</span><span>${ago(x.date)}</span></div>${x.flags&&x.flags.length?`<div class="sm" style="color:#a15c00">Held by auto-check: ${esc(x.flags.join(' · '))}</div>`:''}</div>`;
  app.innerHTML=`<div class="chips">${[3,24,48].map(h=>`<button class="chip ${LW===h?'on':''}" data-w="${h}">Last ${h}h</button>`).join('')}</div>
  <div class="grid g2"><div>${card(`Articles written <span class="muted sm">· ${P.length} · ${P.filter(x=>x.status==='live').length} live</span>`,P.map(pr).join('')||'<p class="muted sm">No articles in this window.</p>')}</div>
  <div>${card(`New stories <span class="muted sm">· ${S.length} from ${Object.keys(bySrc).length} sources</span>`,S.slice(0,80).map(item).join('')||'<p class="muted sm">Nothing new in this window.</p>')}</div></div>`;
