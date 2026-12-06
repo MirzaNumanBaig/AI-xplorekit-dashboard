@@ -1,0 +1,37 @@
+# Manual only. Applies the on-page SEO pass (internal links, nofollow source links, schema) to EXISTING posts in the website repo.
+# Leave "write" off first: the run only lists what would change. Nothing happens unless you start it.
+name: SEO backfill (existing posts)
+on:
+  workflow_dispatch:
+    inputs:
+      write:
+        description: "true = commit the changes to the website repo, false = dry run"
+        default: "false"
+permissions:
+  contents: read
+concurrency:
+  group: seo-backfill
+  cancel-in-progress: false
+jobs:
+  backfill:
+    if: ${{ vars.TARGET_REPO != '' }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/checkout@v5
+        with:
+          repository: ${{ vars.TARGET_REPO }}
+          token: ${{ secrets.TARGET_REPO_TOKEN }}
+          ref: ${{ vars.TARGET_BRANCH || 'main' }}
+          path: site-repo
+      - uses: actions/setup-python@v6
+        with: { python-version: "3.12" }
+      - name: Apply SEO pass
+        run: python writer/seo_backfill.py "site-repo/${{ vars.TARGET_DIR || 'content/posts' }}" --site-url "${{ vars.SITE_URL }}" ${{ github.event.inputs.write == 'true' && '--write' || '' }}
+      - name: Commit to website repo
+        if: ${{ github.event.inputs.write == 'true' }}
+        working-directory: site-repo
+        run: |
+          git config user.name "ai-xplorekit-bot"; git config user.email "bot@users.noreply.github.com"
+          git add -A
+          git diff --cached --quiet || { git commit -m "seo: internal links, nofollow source links, schema for existing posts"; git pull --rebase origin "${{ vars.TARGET_BRANCH || 'main' }}" && git push origin "HEAD:${{ vars.TARGET_BRANCH || 'main' }}"; }

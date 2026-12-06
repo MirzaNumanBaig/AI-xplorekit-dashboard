@@ -20,6 +20,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import images as imgs  # noqa: E402
+import seo  # noqa: E402
 
 DATA = ROOT / "docs" / "data"
 NOW = dt.datetime.now(dt.timezone.utc)
@@ -220,6 +221,7 @@ Rules:
   Say "the report does not say ..." / "it is not yet known whether ..." instead of "the material I have does not say ...".
 - Claims about named people or alleged wrongdoing: attribute them exactly ("X told Y", "according to ...") and never go beyond what the sources say.
   If a claim comes from anonymous sources or a single secondhand report, say so in the text.
+- Internal links: if RELATED POSTS are listed below, link 1-3 of them inline with natural anchor text, as markdown links using ONLY the URLs listed. Add no other links at all (outlet links and the sources list are added automatically).
 - Do not include a sources list; it is added automatically.
 
 Output format (exactly):
@@ -232,12 +234,15 @@ CATEGORY: <exactly one name from this list: {categories}. Only if none fits at a
 ---
 <markdown body>
 
+RELATED POSTS (our earlier articles you may link to):
+{related}
+
 SOURCE MATERIAL:
 {material}
 """
 
 
-def build_prompt(cluster):
+def build_prompt(cluster, related=()):
     mats, langs = [], []
     for k, it in enumerate(cluster, 1):
         lang = LANG_NAMES.get(it.get("lang", "en"), it.get("lang", "en"))
@@ -246,7 +251,7 @@ def build_prompt(cluster):
         mats.append(f"[{k}] {it['source']} ({lang}, {it['published'][:10]})\nHeadline: {it['title']}\nSummary: {it['summary']}\n" + (f"Article excerpt: {body}\n" if body else ""))
     ls = sorted(set(langs))
     non = [l for l in ls if l != "English"]
-    return PROMPT.format(categories="; ".join(categories()), today=NOW.strftime("%Y-%m-%d"), langs=", ".join(ls), langs_nonen=", ".join(non) or "English", material="\n".join(mats))
+    return PROMPT.format(categories="; ".join(categories()), today=NOW.strftime("%Y-%m-%d"), langs=", ".join(ls), langs_nonen=", ".join(non) or "English", related="\n".join(f"- {r['title']} -> {r['url']}" for r in related) or "(none yet)", material="\n".join(mats))
 
 
 def parse_output(txt):
@@ -313,7 +318,7 @@ def read_post(path):
     status = fm.get("status") or ("draft" if str(fm.get("draft", "true")).lower() != "false" else "live")
     return dict(fm=fm, body=main, status=status if status in STATUSES else "draft", words=len(re.findall(r"[\w'’-]+", main)),
                 first_para=paras[0] if paras else "", headings=re.findall(r"^##\s+(.*)$", main, re.M),
-                sources=len(re.findall(r"^- \[", body.split("\n## Sources")[1], re.M)) if "\n## Sources" in body else 0)
+                sources=len(re.findall(r"^- (?:\[|<a )", body.split("\n## Sources")[1], re.M)) if "\n## Sources" in body else 0)
 
 
 def seo_checks(path):
@@ -345,6 +350,9 @@ def seo_checks(path):
     add("aeo_take", "Key takeaways block (AEO)", "## key takeaways" in low)
     add("aeo_faq", "FAQ block (AEO)", "frequently asked questions" in low)
     add("geo_attr", "Sources attributed in text (GEO)", r["sources"] >= 1 and any(w in low for w in ("according to", "reported", "told ", "said ")))
+    add("int_links", "Internal links to earlier posts", bool(re.search(r"\]\(https?://[^)]*/p/", body)), "links to related posts")
+    add("ext_nofollow", "Source links are nofollow", 'rel="nofollow' in Path(path).read_text(), "outlet links carry rel=nofollow")
+    add("schema", "Schema markup (JSON-LD)", bool(fm.get("jsonld")), "NewsArticle + Breadcrumb + FAQ" if fm.get("jsonld") else "missing")
     add("img", "Image with credit and alt text", fm.get("image") and fm.get("image_credit") and fm.get("image_alt"), "open-licence image" if fm.get("image") else "none yet - site draws its own art")
     add("src", "Sources listed", r["sources"] >= 1, f"{r['sources']} source(s)")
     return dict(status=r["status"], words=r["words"], checks=c, score=round(100 * sum(1 for x in c if x["ok"]) / len(c)))
@@ -404,7 +412,9 @@ def main():
     for cluster in clusters:
         calls = []
         try:
-            prompt = build_prompt(cluster)
+            site_url_ = os.environ.get("SITE_URL", "")
+            related = seo.related_posts(index["posts"], cluster[0]["title"], [], "", site_url_, n=4) if site_url_ else []
+            prompt = build_prompt(cluster, related)
             for attempt in (1, 2):  # one retry if the model ignored the output format or leaked meta wording
                 txt, acct, usage = pool.ask(prompt, model, binary)
                 calls.append(dict(account=acct, **usage))
@@ -427,7 +437,7 @@ def main():
                 break
             continue
         date = NOW.strftime("%Y-%m-%d")
-        slug = slugify(title)
+        slug = seo.keyword_slug(title, info['focus'])
         known = {c.lower(): c for c in categories()}
         cat_new = cat[4:].strip() if cat.upper().startswith("NEW:") else ""
         category = known.get(cat.lower(), "")
@@ -446,13 +456,24 @@ def main():
         if img:
             fm[-2:-2] = [f"image: {yaml_str(img['image'])}", f"image_alt: {yaml_str(make_alt(img['title'], title))}", f"image_credit: {yaml_str(img['credit'])}",
                          f"image_license: {yaml_str(img['license'])}", f"image_source_url: {yaml_str(img['page'])}", 'image_crop: "50% 50%"']
-        refs = ["", "## Sources", ""] + [f"- [{s['name']}]({s['url']}) ({LANG_NAMES.get(s['lang'], s['lang'])})" for s in srcs]
+        # --- on-page SEO: internal links, nofollow source links, related reading, schema ---
+        site_url_ = os.environ.get("SITE_URL", "")
+        rel_all = seo.related_posts(index["posts"], title, tags, category, site_url_, n=3)
+        body = seo.clean_links(body, {r["url"] for r in rel_all} | {r["url"] for r in related})
+        have = {r["url"] for r in rel_all if r["url"] in body}
+        body = seo.link_sources(body, srcs)
+        if len(have) < 2 and rel_all:
+            body = body.rstrip() + seo.related_block([r for r in rel_all if r["url"] not in have][: 3 - len(have)])
+        refs = seo.sources_block(srcs, LANG_NAMES).split("\n")
         path = out_dir / f"{date}-{slug}.md"
         n = 2
         while path.exists():
             path = out_dir / f"{date}-{slug}-{n}.md"
             n += 1
         flags = risk_flags(body, srcs, img, category, cat_new)
+        fm_d = dict(title=title, date=NOW.strftime("%Y-%m-%dT%H:%M:%SZ"), description=desc, tags=tags, category=category, author="AI Xplorekit Team", image=img["image"] if img else "")
+        fm[-2:-2] = [f"slug: {yaml_str(path.stem.lower())}", f"category_slug: {yaml_str(seo.category_slug(category))}",
+                     f"jsonld: {yaml_str(seo.jsonld(fm_d, body, site_url_, path.name, srcs))}"]
         path.write_text("\n".join(fm) + body + "\n" + "\n".join(refs) + "\n")
         try:
             sc = seo_checks(path)["score"]
