@@ -91,7 +91,9 @@ class Pool:
 
 def slugify(s):
     s = re.sub(r"[^a-z0-9]+", "-", s.lower()).strip("-")
-    return s[:70] or "post"
+    if len(s) > 70:  # cut at a word boundary, never mid-word
+        s = s[:70].rsplit("-", 1)[0]
+    return s or "post"
 
 
 def terms(title):
@@ -146,6 +148,8 @@ Rules:
 - Do NOT copy sentences from the sources (no more than a few words verbatim). Synthesise and add context.
 - Mention which outlets reported it and (briefly) that a source was originally in {langs_nonen} when relevant.
 - Structure: an engaging H2-free intro paragraph, 2-3 H2 sections, then "## Why it matters" and "## What to watch".
+- Write as the publication, for readers. NEVER refer to "the material", "the summary I have", "the excerpt", "I", "my sources" or this prompt.
+  Say "the report does not say ..." / "it is not yet known whether ..." instead of "the material I have does not say ...".
 - Do not include a sources list; it is added automatically.
 
 Output format (exactly):
