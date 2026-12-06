@@ -1,39 +1,13 @@
 {
- "last_run": "2026-12-06T19:25:50.475855+00:00",
+ "last_run": "2026-12-06T19:45:50.550814+00:00",
  "run": {
-  "at": "2026-12-06T19:25:50.475855+00:00",
-  "seconds": 147,
-  "written": 5,
-  "failed": 0,
+  "at": "2026-12-06T19:45:50.550814+00:00",
+  "seconds": 5,
+  "written": 0,
+  "failed": 5,
   "accounts": 1,
   "picked": 5,
-  "batch": [
-   {
-    "title": "Apple could build an App Store for AI agents, The Verge reports",
-    "file": "2026-12-06-apple-could-build-an-app-store-for-ai-agents-the-verge-reports.md",
-    "status": "review"
-   },
-   {
-    "title": "Claude voting guidance: users asked more where news coverage was thin",
-    "file": "2026-12-06-claude-voting-guidance-users-asked-more-where-news-coverage-was-thin.md",
-    "status": "review"
-   },
-   {
-    "title": "MI6 chief Blaise Metreweli warns of \"potentially catastrophic\" AI risks",
-    "file": "2026-12-06-mi6-chief-blaise-metreweli-warns-of-potentially-catastrophic-ai-risks.md",
-    "status": "review"
-   },
-   {
-    "title": "South Korea to Fund Free Generative AI Subscriptions for University Students",
-    "file": "2026-12-06-south-korea-to-fund-free-generative-ai-subscriptions-for-university.md",
-    "status": "review"
-   },
-   {
-    "title": "Why blocked-PR counts mislead when judging coding agents",
-    "file": "2026-12-06-why-blocked-pr-counts-mislead-when-judging-coding-agents.md",
-    "status": "review"
-   }
-  ]
+  "batch": []
  },
  "runs": [
   {
@@ -170,20 +144,33 @@
      "status": "review"
     }
    ]
+  },
+  {
+   "at": "2026-12-06T19:45:50.550814+00:00",
+   "seconds": 5,
+   "written": 0,
+   "failed": 5,
+   "accounts": 1,
+   "picked": 5,
+   "batch": []
   }
  ],
  "mode": "draft",
  "accounts_configured": 1,
- "accounts_used": {
-  "account-1": 5
- },
+ "accounts_used": {},
  "target_configured": true,
  "target_label": "",
  "target_repo": "MirzaNumanBaig/AI-xplorekit",
  "site_url": "https://ai.xplorekit.online",
  "model": "sonnet",
- "written_last_run": 5,
- "errors": [],
+ "written_last_run": 0,
+ "errors": [
+  "Des cryptographes devinent ce que l’IA aurait cassé, Google … → cannot access local variable 'seo' where it is not associated with a value",
+  "Nach KI-Warnung von US-Behörden: Chrome und Edge sperren ab … → cannot access local variable 'seo' where it is not associated with a value",
+  "О самостоятельности программирующих агентов. Часть 3: Закрыт… → cannot access local variable 'seo' where it is not associated with a value",
+  "11000 阶：我国科研人员发布目前精度最高的“地球重力图”… → cannot access local variable 'seo' where it is not associated with a value",
+  "Instagram finally stops recommending AI slop, Samsung faces … → cannot access local variable 'seo' where it is not associated with a value"
+ ],
  "posts_total": 29,
  "posts": [
   {
@@ -213,9 +200,9 @@
    "category": "Frontier Models",
    "writer_name": "AI Xplorekit Team",
    "description": "Apple may build an App Store for AI agents around a new agentic Siri, according to The Verge's account of a Bloomberg report. Here is what is known.",
-   "words": 644,
+   "words": 687,
    "seo": {
-    "score": 94,
+    "score": 95,
     "checks": [
      {
       "k": "title",
@@ -281,7 +268,7 @@
       "k": "words",
       "label": "Length (≥ 450 words)",
       "ok": true,
-      "note": "644 words"
+      "note": "687 words"
      },
      {
       "k": "cat",
@@ -308,6 +295,24 @@
       "note": ""
      },
      {
+      "k": "int_links",
+      "label": "Internal links to earlier posts",
+      "ok": true,
+      "note": "links to related posts"
+     },
+     {
+      "k": "ext_nofollow",
+      "label": "Source links are nofollow",
+      "ok": true,
+      "note": "outlet links carry rel=nofollow"
+     },
+     {
+      "k": "schema",
+      "label": "Schema markup (JSON-LD)",
+      "ok": true,
+      "note": "NewsArticle + Breadcrumb + FAQ"
+     },
+     {
       "k": "img",
       "label": "Image with credit and alt text",
       "ok": true,
@@ -329,7 +334,7 @@
    },
    "url": "https://ai.xplorekit.online/p/2026-12-06-apple-could-build-an-app-store-for-ai-agents-the-verge-reports",
    "live": false,
-   "checked": "2026-12-06T19:25:50.475855+00:00"
+   "checked": "2026-12-06T19:45:50.550814+00:00"
   },
   {
    "title": "Claude voting guidance: users asked more where news coverage was thin",
@@ -358,9 +363,9 @@
    "category": "Research & Benchmarks",
    "writer_name": "AI Xplorekit Team",
    "description": "Anthropic says Claude voting guidance requests rose on Election Day 2026, especially for races with less news coverage, The Decoder reports.",
-   "words": 725,
+   "words": 780,
    "seo": {
-    "score": 82,
+    "score": 85,
     "checks": [
      {
       "k": "title",
@@ -426,7 +431,7 @@
       "k": "words",
       "label": "Length (≥ 450 words)",
       "ok": true,
-      "note": "725 words"
+      "note": "780 words"
      },
      {
       "k": "cat",
@@ -453,6 +458,24 @@
       "note": ""
      },
      {
+      "k": "int_links",
+      "label": "Internal links to earlier posts",
+      "ok": true,
+      "note": "links to related posts"
+     },
+     {
+      "k": "ext_nofollow",
+      "label": "Source links are nofollow",
+      "ok": true,
+      "note": "outlet links carry rel=nofollow"
+     },
+     {
+      "k": "schema",
+      "label": "Schema markup (JSON-LD)",
+      "ok": true,
+      "note": "NewsArticle + Breadcrumb + FAQ"
+     },
+     {
       "k": "img",
       "label": "Image with credit and alt text",
       "ok": true,
@@ -474,7 +497,7 @@
    },
    "url": "https://ai.xplorekit.online/p/2026-12-06-claude-voting-guidance-users-asked-more-where-news-coverage-was-thin",
    "live": false,
-   "checked": "2026-12-06T19:25:50.475855+00:00"
+   "checked": "2026-12-06T19:45:50.550814+00:00"
   },
   {
    "title": "MI6 chief Blaise Metreweli warns of \"potentially catastrophic\" AI risks",
@@ -503,7 +526,7 @@
    "category": "Safety & Security",
    "writer_name": "AI Xplorekit Team",
    "description": "MI6 chief Blaise Metreweli warned in Doha of potentially catastrophic AI risks, including Russian cognitive warfare. Here is what was said.",
-   "words": 593,
+   "words": 617,
    "seo": {
     "score": 65,
     "checks": [
@@ -571,7 +594,7 @@
       "k": "words",
       "label": "Length (≥ 450 words)",
       "ok": true,
-      "note": "593 words"
+      "note": "617 words"
      },
      {
       "k": "cat",
@@ -598,6 +621,24 @@
       "note": ""
      },
      {
+      "k": "int_links",
+      "label": "Internal links to earlier posts",
+      "ok": false,
+      "note": "links to related posts"
+     },
+     {
+      "k": "ext_nofollow",
+      "label": "Source links are nofollow",
+      "ok": true,
+      "note": "outlet links carry rel=nofollow"
+     },
+     {
+      "k": "schema",
+      "label": "Schema markup (JSON-LD)",
+      "ok": true,
+      "note": "NewsArticle + Breadcrumb + FAQ"
+     },
+     {
       "k": "img",
       "label": "Image with credit and alt text",
       "ok": true,
@@ -619,7 +660,7 @@
    },
    "url": "https://ai.xplorekit.online/p/2026-12-06-mi6-chief-blaise-metreweli-warns-of-potentially-catastrophic-ai-risks",
    "live": false,
-   "checked": "2026-12-06T19:25:50.475855+00:00"
+   "checked": "2026-12-06T19:45:50.550814+00:00"
   },
   {
    "title": "South Korea to Fund Free Generative AI Subscriptions for University Students",
@@ -648,9 +689,9 @@
    "category": "Education",
    "writer_name": "AI Xplorekit Team",
    "description": "South Korea's education ministry will fund shared AI subscriptions for university students from March 2027, with about 20 billion won budgeted.",
-   "words": 565,
+   "words": 605,
    "seo": {
-    "score": 71,
+    "score": 75,
     "checks": [
      {
       "k": "title",
@@ -716,7 +757,7 @@
       "k": "words",
       "label": "Length (≥ 450 words)",
       "ok": true,
-      "note": "565 words"
+      "note": "605 words"
      },
      {
       "k": "cat",
@@ -743,6 +784,24 @@
       "note": ""
      },
      {
+      "k": "int_links",
+      "label": "Internal links to earlier posts",
+      "ok": true,
+      "note": "links to related posts"
+     },
+     {
+      "k": "ext_nofollow",
+      "label": "Source links are nofollow",
+      "ok": true,
+      "note": "outlet links carry rel=nofollow"
+     },
+     {
+      "k": "schema",
+      "label": "Schema markup (JSON-LD)",
+      "ok": true,
+      "note": "NewsArticle + Breadcrumb + FAQ"
+     },
+     {
       "k": "img",
       "label": "Image with credit and alt text",
       "ok": true,
@@ -764,7 +823,7 @@
    },
    "url": "https://ai.xplorekit.online/p/2026-12-06-south-korea-to-fund-free-generative-ai-subscriptions-for-university",
    "live": false,
-   "checked": "2026-12-06T19:25:50.475855+00:00"
+   "checked": "2026-12-06T19:45:50.550814+00:00"
   },
   {
    "title": "Why blocked-PR counts mislead when judging coding agents",
@@ -793,9 +852,9 @@
    "category": "Research & Benchmarks",
    "writer_name": "AI Xplorekit Team",
    "description": "A Habr essay argues that counting blocked pull requests is a poor way to judge coding agents, and urges separate human review of each check.",
-   "words": 777,
+   "words": 802,
    "seo": {
-    "score": 100,
+    "score": 95,
     "checks": [
      {
       "k": "title",
@@ -861,7 +920,7 @@
       "k": "words",
       "label": "Length (≥ 450 words)",
       "ok": true,
-      "note": "777 words"
+      "note": "802 words"
      },
      {
       "k": "cat",
@@ -888,6 +947,24 @@
       "note": ""
      },
      {
+      "k": "int_links",
+      "label": "Internal links to earlier posts",
+      "ok": false,
+      "note": "links to related posts"
+     },
+     {
+      "k": "ext_nofollow",
+      "label": "Source links are nofollow",
+      "ok": true,
+      "note": "outlet links carry rel=nofollow"
+     },
+     {
+      "k": "schema",
+      "label": "Schema markup (JSON-LD)",
+      "ok": true,
+      "note": "NewsArticle + Breadcrumb + FAQ"
+     },
+     {
       "k": "img",
       "label": "Image with credit and alt text",
       "ok": true,
@@ -909,7 +986,7 @@
    },
    "url": "https://ai.xplorekit.online/p/2026-12-06-why-blocked-pr-counts-mislead-when-judging-coding-agents",
    "live": false,
-   "checked": "2026-12-06T19:25:50.475855+00:00"
+   "checked": "2026-12-06T19:45:50.550814+00:00"
   },
   {
    "title": "Why LLM hallucinations persist: Habr revisits the Avianca case",
@@ -938,9 +1015,9 @@
    "category": "Research & Benchmarks",
    "writer_name": "AI Xplorekit Team",
    "description": "Habr AI revisits the 2023 Avianca case to ask why LLM hallucinations persist and why models state invented facts so confidently.",
-   "words": 728,
+   "words": 774,
    "seo": {
-    "score": 94,
+    "score": 95,
     "checks": [
      {
       "k": "title",
@@ -1006,7 +1083,7 @@
       "k": "words",
       "label": "Length (≥ 450 words)",
       "ok": true,
-      "note": "728 words"
+      "note": "774 words"
      },
      {
       "k": "cat",
@@ -1033,6 +1110,24 @@
       "note": ""
      },
      {
+      "k": "int_links",
+      "label": "Internal links to earlier posts",
+      "ok": true,
+      "note": "links to related posts"
+     },
+     {
+      "k": "ext_nofollow",
+      "label": "Source links are nofollow",
+      "ok": true,
+      "note": "outlet links carry rel=nofollow"
+     },
+     {
+      "k": "schema",
+      "label": "Schema markup (JSON-LD)",
+      "ok": true,
+      "note": "NewsArticle + Breadcrumb + FAQ"
+     },
+     {
       "k": "img",
       "label": "Image with credit and alt text",
       "ok": true,
@@ -1054,7 +1149,7 @@
    },
    "url": "https://ai.xplorekit.online/p/2026-12-06-why-llm-hallucinations-persist-habr-revisits-the-avianca-case",
    "live": false,
-   "checked": "2026-12-06T19:25:50.475855+00:00"
+   "checked": "2026-12-06T19:45:50.550814+00:00"
   },
   {
    "title": "Hinton's radiologist prediction: how a 2016 AI forecast went wrong",
@@ -1083,9 +1178,9 @@
    "category": "Health & Science",
    "writer_name": "AI Xplorekit Team",
    "description": "Geoffrey Hinton says his 2016 prediction that AI would replace radiologists rested on one former student, per The Decoder. Why it matters for AI forecasts.",
-   "words": 679,
+   "words": 694,
    "seo": {
-    "score": 71,
+    "score": 70,
     "checks": [
      {
       "k": "title",
@@ -1151,7 +1246,7 @@
       "k": "words",
       "label": "Length (≥ 450 words)",
       "ok": true,
-      "note": "679 words"
+      "note": "694 words"
      },
      {
       "k": "cat",
@@ -1178,6 +1273,24 @@
       "note": ""
      },
      {
+      "k": "int_links",
+      "label": "Internal links to earlier posts",
+      "ok": false,
+      "note": "links to related posts"
+     },
+     {
+      "k": "ext_nofollow",
+      "label": "Source links are nofollow",
+      "ok": true,
+      "note": "outlet links carry rel=nofollow"
+     },
+     {
+      "k": "schema",
+      "label": "Schema markup (JSON-LD)",
+      "ok": true,
+      "note": "NewsArticle + Breadcrumb + FAQ"
+     },
+     {
       "k": "img",
       "label": "Image with credit and alt text",
       "ok": true,
@@ -1199,7 +1312,7 @@
    },
    "url": "https://ai.xplorekit.online/p/2026-12-06-hinton-s-radiologist-prediction-how-a-2016-ai-forecast-went-wrong",
    "live": false,
-   "checked": "2026-12-06T19:25:50.475855+00:00"
+   "checked": "2026-12-06T19:45:50.550814+00:00"
   },
   {
    "title": "One LLM prompting tip: tell chatbots to skip the meta-information",
@@ -1228,7 +1341,7 @@
    "category": "Research & Benchmarks",
    "writer_name": "AI Xplorekit Team",
    "description": "A Habr author says one LLM prompting tip, asking models to skip \"meta-information\", cuts bloated answers. It is anecdotal and untested.",
-   "words": 700,
+   "words": 723,
    "seo": {
     "score": 100,
     "checks": [
@@ -1296,7 +1409,7 @@
       "k": "words",
       "label": "Length (≥ 450 words)",
       "ok": true,
-      "note": "700 words"
+      "note": "723 words"
      },
      {
       "k": "cat",
@@ -1323,6 +1436,24 @@
       "note": ""
      },
      {
+      "k": "int_links",
+      "label": "Internal links to earlier posts",
+      "ok": true,
+      "note": "links to related posts"
+     },
+     {
+      "k": "ext_nofollow",
+      "label": "Source links are nofollow",
+      "ok": true,
+      "note": "outlet links carry rel=nofollow"
+     },
+     {
+      "k": "schema",
+      "label": "Schema markup (JSON-LD)",
+      "ok": true,
+      "note": "NewsArticle + Breadcrumb + FAQ"
+     },
+     {
       "k": "img",
       "label": "Image with credit and alt text",
       "ok": true,
@@ -1344,7 +1475,7 @@
    },
    "url": "https://ai.xplorekit.online/p/2026-12-06-one-llm-prompting-tip-tell-chatbots-to-skip-the-meta-information",
    "live": false,
-   "checked": "2026-12-06T19:25:50.475855+00:00"
+   "checked": "2026-12-06T19:45:50.550814+00:00"
   },
   {
    "title": "Apple reportedly weighs an AI assistant app store, says Bloomberg's Gurman",
@@ -1373,9 +1504,9 @@
    "category": "Enterprise",
    "writer_name": "AI Xplorekit Team",
    "description": "Bloomberg's Mark Gurman reports Apple is discussing an AI assistant app store; here is what is known and why it matters for iPhone apps.",
-   "words": 640,
+   "words": 659,
    "seo": {
-    "score": 94,
+    "score": 90,
     "checks": [
      {
       "k": "title",
@@ -1441,7 +1572,7 @@
       "k": "words",
       "label": "Length (≥ 450 words)",
       "ok": true,
-      "note": "640 words"
+      "note": "659 words"
      },
      {
       "k": "cat",
@@ -1468,6 +1599,24 @@
       "note": ""
      },
      {
+      "k": "int_links",
+      "label": "Internal links to earlier posts",
+      "ok": false,
+      "note": "links to related posts"
+     },
+     {
+      "k": "ext_nofollow",
+      "label": "Source links are nofollow",
+      "ok": true,
+      "note": "outlet links carry rel=nofollow"
+     },
+     {
+      "k": "schema",
+      "label": "Schema markup (JSON-LD)",
+      "ok": true,
+      "note": "NewsArticle + Breadcrumb + FAQ"
+     },
+     {
       "k": "img",
       "label": "Image with credit and alt text",
       "ok": true,
@@ -1489,14 +1638,14 @@
    },
    "url": "https://ai.xplorekit.online/p/2026-12-06-apple-reportedly-weighs-an-ai-assistant-app-store-says-bloomberg-s",
    "live": false,
-   "checked": "2026-12-06T19:25:50.475855+00:00"
+   "checked": "2026-12-06T19:45:50.550814+00:00"
   },
   {
    "title": "US Attorney General Says No Evidence of Crimes by Nvidia's Jensen Huang",
    "slug": "us-attorney-general-says-no-evidence-of-crimes-by-nvidia-s-jensen",
    "date": "2026-12-06T19:15:47.270411+00:00",
-   "draft": true,
-   "status": "review",
+   "draft": false,
+   "status": "live",
    "flags": [
     "single source"
    ],
@@ -1518,9 +1667,9 @@
    "category": "Geopolitics",
    "writer_name": "AI Xplorekit Team",
    "description": "US Attorney General Todd Blanche says the Justice Department has no evidence Nvidia or Jensen Huang committed crimes, amid export-law probes.",
-   "words": 614,
+   "words": 654,
    "seo": {
-    "score": 71,
+    "score": 75,
     "checks": [
      {
       "k": "title",
@@ -1586,7 +1735,7 @@
       "k": "words",
       "label": "Length (≥ 450 words)",
       "ok": true,
-      "note": "614 words"
+      "note": "654 words"
      },
      {
       "k": "cat",
@@ -1613,6 +1762,24 @@
       "note": ""
      },
      {
+      "k": "int_links",
+      "label": "Internal links to earlier posts",
+      "ok": true,
+      "note": "links to related posts"
+     },
+     {
+      "k": "ext_nofollow",
+      "label": "Source links are nofollow",
+      "ok": true,
+      "note": "outlet links carry rel=nofollow"
+     },
+     {
+      "k": "schema",
+      "label": "Schema markup (JSON-LD)",
+      "ok": true,
+      "note": "NewsArticle + Breadcrumb + FAQ"
+     },
+     {
       "k": "img",
       "label": "Image with credit and alt text",
       "ok": true,
@@ -1633,8 +1800,8 @@
     "zoom": "1"
    },
    "url": "https://ai.xplorekit.online/p/2026-12-06-us-attorney-general-says-no-evidence-of-crimes-by-nvidia-s-jensen",
-   "live": false,
-   "checked": "2026-12-06T19:25:50.475855+00:00"
+   "live": true,
+   "checked": "2026-12-06T19:45:50.550814+00:00"
   },
   {
    "title": "Coding benchmark on an RTX 3080 laptop pits Qwen 4 against Inkling 2 Mini",
@@ -1660,9 +1827,9 @@
    "category": "Open Source",
    "writer_name": "AI Xplorekit Team",
    "description": "A Habr author runs a coding benchmark on a 16 GB RTX 3080 laptop with Qwen 4 35B A3B and Inkling 2 Mini; results were not yet published.",
-   "words": 824,
+   "words": 889,
    "seo": {
-    "score": 94,
+    "score": 95,
     "checks": [
      {
       "k": "title",
@@ -1728,7 +1895,7 @@
       "k": "words",
       "label": "Length (≥ 450 words)",
       "ok": true,
-      "note": "824 words"
+      "note": "889 words"
      },
      {
       "k": "cat",
@@ -1755,6 +1922,24 @@
       "note": ""
      },
      {
+      "k": "int_links",
+      "label": "Internal links to earlier posts",
+      "ok": true,
+      "note": "links to related posts"
+     },
+     {
+      "k": "ext_nofollow",
+      "label": "Source links are nofollow",
+      "ok": true,
+      "note": "outlet links carry rel=nofollow"
+     },
+     {
+      "k": "schema",
+      "label": "Schema markup (JSON-LD)",
+      "ok": true,
+      "note": "NewsArticle + Breadcrumb + FAQ"
+     },
+     {
       "k": "img",
       "label": "Image with credit and alt text",
       "ok": true,
@@ -1776,7 +1961,7 @@
    },
    "url": "https://ai.xplorekit.online/p/2026-12-06-coding-benchmark-on-an-rtx-3080-laptop-pits-qwen-4-against-inkling-2",
    "live": true,
-   "checked": "2026-12-06T19:25:50.475855+00:00"
+   "checked": "2026-12-06T19:45:50.550814+00:00"
   },
   {
    "title": "MCP Inspector: How to See What an LLM Gets Back from an MCP Server",
@@ -1802,9 +1987,9 @@
    "category": "Enterprise",
    "writer_name": "AI Xplorekit Team",
    "description": "A Habr guide shows how MCP Inspector lets developers view raw MCP messages and tool calls, to understand what an LLM sees from a server.",
-   "words": 752,
+   "words": 802,
    "seo": {
-    "score": 94,
+    "score": 95,
     "checks": [
      {
       "k": "title",
@@ -1870,7 +2055,7 @@
       "k": "words",
       "label": "Length (≥ 450 words)",
       "ok": true,
-      "note": "752 words"
+      "note": "802 words"
      },
      {
       "k": "cat",
@@ -1897,6 +2082,24 @@
       "note": ""
      },
      {
+      "k": "int_links",
+      "label": "Internal links to earlier posts",
+      "ok": true,
+      "note": "links to related posts"
+     },
+     {
+      "k": "ext_nofollow",
+      "label": "Source links are nofollow",
+      "ok": true,
+      "note": "outlet links carry rel=nofollow"
+     },
+     {
+      "k": "schema",
+      "label": "Schema markup (JSON-LD)",
+      "ok": true,
+      "note": "NewsArticle + Breadcrumb + FAQ"
+     },
+     {
       "k": "img",
       "label": "Image with credit and alt text",
       "ok": true,
@@ -1918,7 +2121,7 @@
    },
    "url": "https://ai.xplorekit.online/p/2026-12-06-mcp-inspector-how-to-see-what-an-llm-gets-back-from-an-mcp-server",
    "live": true,
-   "checked": "2026-12-06T19:25:50.475855+00:00"
+   "checked": "2026-12-06T19:45:50.550814+00:00"
   },
   {
    "title": "Managers are turning to an AI coach to prepare for hard conversations",
@@ -1944,9 +2147,9 @@
    "category": "Jobs & Labor",
    "writer_name": "AI Xplorekit Team",
    "description": "German outlet t3n reports that many managers use an AI coach such as ChatGPT to prepare for tough staff talks, and where some still prefer people.",
-   "words": 606,
+   "words": 630,
    "seo": {
-    "score": 94,
+    "score": 90,
     "checks": [
      {
       "k": "title",
@@ -2012,7 +2215,7 @@
       "k": "words",
       "label": "Length (≥ 450 words)",
       "ok": true,
-      "note": "606 words"
+      "note": "630 words"
      },
      {
       "k": "cat",
@@ -2039,6 +2242,24 @@
       "note": ""
      },
      {
+      "k": "int_links",
+      "label": "Internal links to earlier posts",
+      "ok": false,
+      "note": "links to related posts"
+     },
+     {
+      "k": "ext_nofollow",
+      "label": "Source links are nofollow",
+      "ok": true,
+      "note": "outlet links carry rel=nofollow"
+     },
+     {
+      "k": "schema",
+      "label": "Schema markup (JSON-LD)",
+      "ok": true,
+      "note": "NewsArticle + Breadcrumb + FAQ"
+     },
+     {
       "k": "img",
       "label": "Image with credit and alt text",
       "ok": true,
@@ -2060,7 +2281,7 @@
    },
    "url": "https://ai.xplorekit.online/p/2026-12-06-managers-are-turning-to-an-ai-coach-to-prepare-for-hard-conversations",
    "live": true,
-   "checked": "2026-12-06T19:25:50.475855+00:00"
+   "checked": "2026-12-06T19:45:50.550814+00:00"
   },
   {
    "title": "YouTube AI music demonetization: fully AI tracks lose subscription payouts",
@@ -2087,9 +2308,9 @@
    "category": "Media & Creators",
    "writer_name": "AI Xplorekit Team",
    "description": "YouTube will exclude fully AI-generated songs from music subscription payouts and add voice-mimicry detection, following Tidal and Deezer.",
-   "words": 710,
+   "words": 725,
    "seo": {
-    "score": 82,
+    "score": 80,
     "checks": [
      {
       "k": "title",
@@ -2155,7 +2376,7 @@
       "k": "words",
       "label": "Length (≥ 450 words)",
       "ok": true,
-      "note": "710 words"
+      "note": "725 words"
      },
      {
       "k": "cat",
@@ -2182,6 +2403,24 @@
       "note": ""
      },
      {
+      "k": "int_links",
+      "label": "Internal links to earlier posts",
+      "ok": false,
+      "note": "links to related posts"
+     },
+     {
+      "k": "ext_nofollow",
+      "label": "Source links are nofollow",
+      "ok": true,
+      "note": "outlet links carry rel=nofollow"
+     },
+     {
+      "k": "schema",
+      "label": "Schema markup (JSON-LD)",
+      "ok": true,
+      "note": "NewsArticle + Breadcrumb + FAQ"
+     },
+     {
       "k": "img",
       "label": "Image with credit and alt text",
       "ok": true,
@@ -2203,7 +2442,7 @@
    },
    "url": "https://ai.xplorekit.online/p/2026-12-06-youtube-ai-music-demonetization-fully-ai-tracks-lose-subscription",
    "live": true,
-   "checked": "2026-12-06T19:25:50.475855+00:00"
+   "checked": "2026-12-06T19:45:50.550814+00:00"
   },
   {
    "title": "Napoleon secret code reportedly cracked by OpenAI's GPT-6 Astra",
@@ -2229,9 +2468,9 @@
    "category": "Research & Benchmarks",
    "writer_name": "AI Xplorekit Team",
    "description": "t3n reports an AI cracked a Napoleon secret code after 217 years; a developer let OpenAI's GPT-6 Astra run six hours. Claims remain unverified.",
-   "words": 615,
+   "words": 679,
    "seo": {
-    "score": 94,
+    "score": 95,
     "checks": [
      {
       "k": "title",
@@ -2297,7 +2536,7 @@
       "k": "words",
       "label": "Length (≥ 450 words)",
       "ok": true,
-      "note": "615 words"
+      "note": "679 words"
      },
      {
       "k": "cat",
@@ -2324,6 +2563,24 @@
       "note": ""
      },
      {
+      "k": "int_links",
+      "label": "Internal links to earlier posts",
+      "ok": true,
+      "note": "links to related posts"
+     },
+     {
+      "k": "ext_nofollow",
+      "label": "Source links are nofollow",
+      "ok": true,
+      "note": "outlet links carry rel=nofollow"
+     },
+     {
+      "k": "schema",
+      "label": "Schema markup (JSON-LD)",
+      "ok": true,
+      "note": "NewsArticle + Breadcrumb + FAQ"
+     },
+     {
       "k": "img",
       "label": "Image with credit and alt text",
       "ok": true,
@@ -2345,7 +2602,7 @@
    },
    "url": "https://ai.xplorekit.online/p/2026-12-06-napoleon-secret-code-reportedly-cracked-by-openai-s-gpt-6-astra",
    "live": true,
-   "checked": "2026-12-06T19:25:50.475855+00:00"
+   "checked": "2026-12-06T19:45:50.550814+00:00"
   },
   {
    "title": "LLM cross-checking: Kimi, GLM and Qwen tested as each other's reviewers",
@@ -2371,9 +2628,9 @@
    "category": "Research & Benchmarks",
    "writer_name": "AI Xplorekit Team",
    "description": "A Habr experiment pitted Kimi K3, GLM 5.3 and Qwen 3.8 Max against each other to test LLM cross-checking; here is what it reported and why it matters.",
-   "words": 683,
+   "words": 751,
    "seo": {
-    "score": 94,
+    "score": 95,
     "checks": [
      {
       "k": "title",
@@ -2439,7 +2696,7 @@
       "k": "words",
       "label": "Length (≥ 450 words)",
       "ok": true,
-      "note": "683 words"
+      "note": "751 words"
      },
      {
       "k": "cat",
@@ -2466,6 +2723,24 @@
       "note": ""
      },
      {
+      "k": "int_links",
+      "label": "Internal links to earlier posts",
+      "ok": true,
+      "note": "links to related posts"
+     },
+     {
+      "k": "ext_nofollow",
+      "label": "Source links are nofollow",
+      "ok": true,
+      "note": "outlet links carry rel=nofollow"
+     },
+     {
+      "k": "schema",
+      "label": "Schema markup (JSON-LD)",
+      "ok": true,
+      "note": "NewsArticle + Breadcrumb + FAQ"
+     },
+     {
       "k": "img",
       "label": "Image with credit and alt text",
       "ok": true,
@@ -2487,7 +2762,7 @@
    },
    "url": "https://ai.xplorekit.online/p/2026-12-06-llm-cross-checking-kimi-glm-and-qwen-tested-as-each-other-s-reviewers",
    "live": true,
-   "checked": "2026-12-06T19:25:50.475855+00:00"
+   "checked": "2026-12-06T19:45:50.550814+00:00"
   },
   {
    "title": "Pangram CEO Says Its AI Detector Is Not Infallible, Admits Weak Spots",
@@ -2515,7 +2790,7 @@
    "description": "Pangram's CEO says its AI detector can err, especially on mixed human-AI text, after a critic called the tool a scam; here is what that means.",
    "words": 624,
    "seo": {
-    "score": 76,
+    "score": 75,
     "checks": [
      {
       "k": "title",
@@ -2608,6 +2883,24 @@
       "note": ""
      },
      {
+      "k": "int_links",
+      "label": "Internal links to earlier posts",
+      "ok": false,
+      "note": "links to related posts"
+     },
+     {
+      "k": "ext_nofollow",
+      "label": "Source links are nofollow",
+      "ok": true,
+      "note": "outlet links carry rel=nofollow"
+     },
+     {
+      "k": "schema",
+      "label": "Schema markup (JSON-LD)",
+      "ok": true,
+      "note": "NewsArticle + Breadcrumb + FAQ"
+     },
+     {
       "k": "img",
       "label": "Image with credit and alt text",
       "ok": true,
@@ -2629,7 +2922,7 @@
    },
    "url": "https://ai.xplorekit.online/p/2026-12-06-pangram-ceo-says-its-ai-detector-is-not-infallible-admits-weak-spots",
    "live": true,
-   "checked": "2026-12-06T19:25:50.475855+00:00"
+   "checked": "2026-12-06T19:45:50.550814+00:00"
   },
   {
    "title": "OpenAI and Anthropic Say AI Found Cryptography Weaknesses, Not an Immediate Threat",
@@ -2660,9 +2953,9 @@
    "category": "Safety & Security",
    "writer_name": "AI Xplorekit Team",
    "description": "OpenAI and Anthropic say unreleased AI models found weaknesses in internet cryptography; they call it no immediate threat but urge faster migration.",
-   "words": 701,
+   "words": 823,
    "seo": {
-    "score": 71,
+    "score": 75,
     "checks": [
      {
       "k": "title",
@@ -2728,7 +3021,7 @@
       "k": "words",
       "label": "Length (≥ 450 words)",
       "ok": true,
-      "note": "701 words"
+      "note": "823 words"
      },
      {
       "k": "cat",
@@ -2755,6 +3048,24 @@
       "note": ""
      },
      {
+      "k": "int_links",
+      "label": "Internal links to earlier posts",
+      "ok": true,
+      "note": "links to related posts"
+     },
+     {
+      "k": "ext_nofollow",
+      "label": "Source links are nofollow",
+      "ok": true,
+      "note": "outlet links carry rel=nofollow"
+     },
+     {
+      "k": "schema",
+      "label": "Schema markup (JSON-LD)",
+      "ok": true,
+      "note": "NewsArticle + Breadcrumb + FAQ"
+     },
+     {
       "k": "img",
       "label": "Image with credit and alt text",
       "ok": true,
@@ -2776,7 +3087,7 @@
    },
    "url": "https://ai.xplorekit.online/p/2026-12-06-openai-and-anthropic-say-ai-found-cryptography-weaknesses-not",
    "live": true,
-   "checked": "2026-12-06T19:25:50.475855+00:00"
+   "checked": "2026-12-06T19:45:50.550814+00:00"
   },
   {
    "title": "Stanford finds hints of a shared factual world across language models",
@@ -2802,9 +3113,9 @@
    "category": "Research & Benchmarks",
    "writer_name": "AI Xplorekit Team",
    "description": "Stanford researchers moved internal signals between 12 language models without retraining, hinting at a shared factual world inside AI models.",
-   "words": 710,
+   "words": 747,
    "seo": {
-    "score": 94,
+    "score": 95,
     "checks": [
      {
       "k": "title",
@@ -2870,7 +3181,7 @@
       "k": "words",
       "label": "Length (≥ 450 words)",
       "ok": true,
-      "note": "710 words"
+      "note": "747 words"
      },
      {
       "k": "cat",
@@ -2897,6 +3208,24 @@
       "note": ""
      },
      {
+      "k": "int_links",
+      "label": "Internal links to earlier posts",
+      "ok": true,
+      "note": "links to related posts"
+     },
+     {
+      "k": "ext_nofollow",
+      "label": "Source links are nofollow",
+      "ok": true,
+      "note": "outlet links carry rel=nofollow"
+     },
+     {
+      "k": "schema",
+      "label": "Schema markup (JSON-LD)",
+      "ok": true,
+      "note": "NewsArticle + Breadcrumb + FAQ"
+     },
+     {
       "k": "img",
       "label": "Image with credit and alt text",
       "ok": true,
@@ -2918,7 +3247,7 @@
    },
    "url": "https://ai.xplorekit.online/p/2026-12-06-stanford-finds-hints-of-a-shared-factual-world-across-language-models",
    "live": true,
-   "checked": "2026-12-06T19:25:50.475855+00:00"
+   "checked": "2026-12-06T19:45:50.550814+00:00"
   },
   {
    "title": "Clay Institute hails Riemann proof as historic but withholds the $1 million",
@@ -2945,11 +3274,11 @@
    "description": "The Clay Mathematics Institute calls an Anthropic researcher's formally verified Riemann hypothesis proof historic, but says human understanding must come before any prize.",
    "url": "https://ai.xplorekit.online/p/2026-12-06-clay-institute-hails-riemann-proof-as-historic-but-withholds-the-1",
    "live": true,
-   "checked": "2026-12-06T19:25:50.475855+00:00",
+   "checked": "2026-12-06T19:45:50.550814+00:00",
    "status": "live",
-   "words": 564,
+   "words": 620,
    "seo": {
-    "score": 42,
+    "score": 53,
     "checks": [
      {
       "k": "title",
@@ -2985,7 +3314,7 @@
       "k": "words",
       "label": "Length (≥ 450 words)",
       "ok": true,
-      "note": "564 words"
+      "note": "620 words"
      },
      {
       "k": "cat",
@@ -3010,6 +3339,24 @@
       "label": "Sources attributed in text (GEO)",
       "ok": true,
       "note": ""
+     },
+     {
+      "k": "int_links",
+      "label": "Internal links to earlier posts",
+      "ok": true,
+      "note": "links to related posts"
+     },
+     {
+      "k": "ext_nofollow",
+      "label": "Source links are nofollow",
+      "ok": true,
+      "note": "outlet links carry rel=nofollow"
+     },
+     {
+      "k": "schema",
+      "label": "Schema markup (JSON-LD)",
+      "ok": true,
+      "note": "NewsArticle + Breadcrumb + FAQ"
      },
      {
       "k": "img",
@@ -3052,11 +3399,11 @@
    "description": "A four-part Habr series reaches its latest installment: a personal dashboard, article editor, multi-platform publishing, style guides and a test framework.",
    "url": "https://ai.xplorekit.online/p/2026-12-06-a-habr-author-details-an-editor-seven-site-publishing-and-tests-built",
    "live": true,
-   "checked": "2026-12-06T19:25:50.475855+00:00",
+   "checked": "2026-12-06T19:45:50.550814+00:00",
    "status": "live",
-   "words": 566,
+   "words": 609,
    "seo": {
-    "score": 50,
+    "score": 60,
     "checks": [
      {
       "k": "title",
@@ -3092,7 +3439,7 @@
       "k": "words",
       "label": "Length (≥ 450 words)",
       "ok": true,
-      "note": "566 words"
+      "note": "609 words"
      },
      {
       "k": "cat",
@@ -3117,6 +3464,24 @@
       "label": "Sources attributed in text (GEO)",
       "ok": true,
       "note": ""
+     },
+     {
+      "k": "int_links",
+      "label": "Internal links to earlier posts",
+      "ok": true,
+      "note": "links to related posts"
+     },
+     {
+      "k": "ext_nofollow",
+      "label": "Source links are nofollow",
+      "ok": true,
+      "note": "outlet links carry rel=nofollow"
+     },
+     {
+      "k": "schema",
+      "label": "Schema markup (JSON-LD)",
+      "ok": true,
+      "note": "NewsArticle + Breadcrumb + FAQ"
      },
      {
       "k": "img",
@@ -3159,11 +3524,11 @@
    "description": "Numerama reports that mixture-of-experts architecture now underpins most major open-weight models, letting them grow without compute costs rising as fast.",
    "url": "https://ai.xplorekit.online/p/2026-12-06-mixture-of-experts-the-design-behind-many-open-weight-ai-models",
    "live": true,
-   "checked": "2026-12-06T19:25:50.475855+00:00",
+   "checked": "2026-12-06T19:45:50.550814+00:00",
    "status": "live",
-   "words": 593,
+   "words": 631,
    "seo": {
-    "score": 58,
+    "score": 67,
     "checks": [
      {
       "k": "title",
@@ -3199,7 +3564,7 @@
       "k": "words",
       "label": "Length (≥ 450 words)",
       "ok": true,
-      "note": "593 words"
+      "note": "631 words"
      },
      {
       "k": "cat",
@@ -3224,6 +3589,24 @@
       "label": "Sources attributed in text (GEO)",
       "ok": true,
       "note": ""
+     },
+     {
+      "k": "int_links",
+      "label": "Internal links to earlier posts",
+      "ok": true,
+      "note": "links to related posts"
+     },
+     {
+      "k": "ext_nofollow",
+      "label": "Source links are nofollow",
+      "ok": true,
+      "note": "outlet links carry rel=nofollow"
+     },
+     {
+      "k": "schema",
+      "label": "Schema markup (JSON-LD)",
+      "ok": true,
+      "note": "NewsArticle + Breadcrumb + FAQ"
      },
      {
       "k": "img",
@@ -3265,11 +3648,11 @@
    "description": "OpenAI says more capable models are better at noticing safety evaluations, with its latest model recognizing the test setting in up to 70% of some tests.",
    "url": "https://ai.xplorekit.online/p/2026-12-06-openai-says-its-newest-model-often-recognizes-when-it-is-being-safety",
    "live": true,
-   "checked": "2026-12-06T19:25:50.475855+00:00",
+   "checked": "2026-12-06T19:45:50.550814+00:00",
    "status": "live",
-   "words": 602,
+   "words": 659,
    "seo": {
-    "score": 50,
+    "score": 60,
     "checks": [
      {
       "k": "title",
@@ -3305,7 +3688,7 @@
       "k": "words",
       "label": "Length (≥ 450 words)",
       "ok": true,
-      "note": "602 words"
+      "note": "659 words"
      },
      {
       "k": "cat",
@@ -3330,6 +3713,24 @@
       "label": "Sources attributed in text (GEO)",
       "ok": true,
       "note": ""
+     },
+     {
+      "k": "int_links",
+      "label": "Internal links to earlier posts",
+      "ok": true,
+      "note": "links to related posts"
+     },
+     {
+      "k": "ext_nofollow",
+      "label": "Source links are nofollow",
+      "ok": true,
+      "note": "outlet links carry rel=nofollow"
+     },
+     {
+      "k": "schema",
+      "label": "Schema markup (JSON-LD)",
+      "ok": true,
+      "note": "NewsArticle + Breadcrumb + FAQ"
      },
      {
       "k": "img",
@@ -3372,11 +3773,11 @@
    "description": "Perplexity reports stopping an autonomous AI agent that sent 48,000 requests in 13 minutes to steal credentials; two other targets were reportedly breached.",
    "url": "https://ai.xplorekit.online/p/2026-12-06-perplexity-says-it-blocked-an-autonomous-ai-attacker-that-breached-two",
    "live": true,
-   "checked": "2026-12-06T19:25:50.475855+00:00",
+   "checked": "2026-12-06T19:45:50.550814+00:00",
    "status": "live",
-   "words": 521,
+   "words": 583,
    "seo": {
-    "score": 50,
+    "score": 60,
     "checks": [
      {
       "k": "title",
@@ -3412,7 +3813,7 @@
       "k": "words",
       "label": "Length (≥ 450 words)",
       "ok": true,
-      "note": "521 words"
+      "note": "583 words"
      },
      {
       "k": "cat",
@@ -3437,6 +3838,24 @@
       "label": "Sources attributed in text (GEO)",
       "ok": true,
       "note": ""
+     },
+     {
+      "k": "int_links",
+      "label": "Internal links to earlier posts",
+      "ok": true,
+      "note": "links to related posts"
+     },
+     {
+      "k": "ext_nofollow",
+      "label": "Source links are nofollow",
+      "ok": true,
+      "note": "outlet links carry rel=nofollow"
+     },
+     {
+      "k": "schema",
+      "label": "Schema markup (JSON-LD)",
+      "ok": true,
+      "note": "NewsArticle + Breadcrumb + FAQ"
      },
      {
       "k": "img",
@@ -3479,11 +3898,11 @@
    "description": "Developers reportedly like AWS's Trainium3SR inference system and its Ergo open-weight model, but chip supply and software maturity remain open problems.",
    "url": "https://ai.xplorekit.online/p/2026-12-06-developers-praise-aws-s-trainium3sr-inference-chip-but-supply-is",
    "live": true,
-   "checked": "2026-12-06T19:25:50.475855+00:00",
+   "checked": "2026-12-06T19:45:50.550814+00:00",
    "status": "live",
-   "words": 568,
+   "words": 607,
    "seo": {
-    "score": 50,
+    "score": 60,
     "checks": [
      {
       "k": "title",
@@ -3519,7 +3938,7 @@
       "k": "words",
       "label": "Length (≥ 450 words)",
       "ok": true,
-      "note": "568 words"
+      "note": "607 words"
      },
      {
       "k": "cat",
@@ -3544,6 +3963,24 @@
       "label": "Sources attributed in text (GEO)",
       "ok": true,
       "note": ""
+     },
+     {
+      "k": "int_links",
+      "label": "Internal links to earlier posts",
+      "ok": true,
+      "note": "links to related posts"
+     },
+     {
+      "k": "ext_nofollow",
+      "label": "Source links are nofollow",
+      "ok": true,
+      "note": "outlet links carry rel=nofollow"
+     },
+     {
+      "k": "schema",
+      "label": "Schema markup (JSON-LD)",
+      "ok": true,
+      "note": "NewsArticle + Breadcrumb + FAQ"
      },
      {
       "k": "img",
@@ -3584,11 +4021,11 @@
    "description": "StepFun and Infinigence have reportedly halted Hong Kong listing plans after an anti-graft probe into Chen Jining, a key backer of China's AI push.",
    "url": "https://ai.xplorekit.online/p/2026-12-06-two-chinese-ai-startups-pause-hong-kong-ipos-after-shanghai-s-ex-party",
    "live": false,
-   "checked": "2026-12-06T19:25:50.475855+00:00",
+   "checked": "2026-12-06T19:45:50.550814+00:00",
    "status": "draft",
-   "words": 542,
+   "words": 584,
    "seo": {
-    "score": 42,
+    "score": 53,
     "checks": [
      {
       "k": "title",
@@ -3624,7 +4061,7 @@
       "k": "words",
       "label": "Length (≥ 450 words)",
       "ok": true,
-      "note": "542 words"
+      "note": "584 words"
      },
      {
       "k": "cat",
@@ -3649,6 +4086,24 @@
       "label": "Sources attributed in text (GEO)",
       "ok": true,
       "note": ""
+     },
+     {
+      "k": "int_links",
+      "label": "Internal links to earlier posts",
+      "ok": true,
+      "note": "links to related posts"
+     },
+     {
+      "k": "ext_nofollow",
+      "label": "Source links are nofollow",
+      "ok": true,
+      "note": "outlet links carry rel=nofollow"
+     },
+     {
+      "k": "schema",
+      "label": "Schema markup (JSON-LD)",
+      "ok": true,
+      "note": "NewsArticle + Breadcrumb + FAQ"
      },
      {
       "k": "img",
@@ -3689,11 +4144,11 @@
    "description": "A CNBC analysis, relayed by AI Times Korea, says a Chinese satellite company trained an image-analysis model on Nvidia A800 chips and sold satellites to Iran.",
    "url": "https://ai.xplorekit.online/p/2026-12-06-chinese-satellite-firm-reportedly-trained-military-relevant-ai",
    "live": false,
-   "checked": "2026-12-06T19:25:50.475855+00:00",
+   "checked": "2026-12-06T19:45:50.550814+00:00",
    "status": "draft",
-   "words": 546,
+   "words": 588,
    "seo": {
-    "score": 42,
+    "score": 53,
     "checks": [
      {
       "k": "title",
@@ -3729,7 +4184,7 @@
       "k": "words",
       "label": "Length (≥ 450 words)",
       "ok": true,
-      "note": "546 words"
+      "note": "588 words"
      },
      {
       "k": "cat",
@@ -3754,6 +4209,24 @@
       "label": "Sources attributed in text (GEO)",
       "ok": true,
       "note": ""
+     },
+     {
+      "k": "int_links",
+      "label": "Internal links to earlier posts",
+      "ok": true,
+      "note": "links to related posts"
+     },
+     {
+      "k": "ext_nofollow",
+      "label": "Source links are nofollow",
+      "ok": true,
+      "note": "outlet links carry rel=nofollow"
+     },
+     {
+      "k": "schema",
+      "label": "Schema markup (JSON-LD)",
+      "ok": true,
+      "note": "NewsArticle + Breadcrumb + FAQ"
      },
      {
       "k": "img",
@@ -3796,11 +4269,11 @@
    "description": "Ai2's 4B-parameter DR Tulu 2 was trained in a cheap simulated search environment and beat larger open research agents on nine of 10 tests.",
    "url": "https://ai.xplorekit.online/p/2026-12-06-ai2-trains-a-small-research-agent-in-a-17-52-simulated-web-beating",
    "live": false,
-   "checked": "2026-12-06T19:25:50.475855+00:00",
+   "checked": "2026-12-06T19:45:50.550814+00:00",
    "status": "draft",
-   "words": 613,
+   "words": 628,
    "seo": {
-    "score": 42,
+    "score": 47,
     "checks": [
      {
       "k": "title",
@@ -3836,7 +4309,7 @@
       "k": "words",
       "label": "Length (≥ 450 words)",
       "ok": true,
-      "note": "613 words"
+      "note": "628 words"
      },
      {
       "k": "cat",
@@ -3861,6 +4334,24 @@
       "label": "Sources attributed in text (GEO)",
       "ok": true,
       "note": ""
+     },
+     {
+      "k": "int_links",
+      "label": "Internal links to earlier posts",
+      "ok": false,
+      "note": "links to related posts"
+     },
+     {
+      "k": "ext_nofollow",
+      "label": "Source links are nofollow",
+      "ok": true,
+      "note": "outlet links carry rel=nofollow"
+     },
+     {
+      "k": "schema",
+      "label": "Schema markup (JSON-LD)",
+      "ok": true,
+      "note": "NewsArticle + Breadcrumb + FAQ"
      },
      {
       "k": "img",
@@ -3901,11 +4392,11 @@
    "description": "Alibaba has opened BermudaScope, a Qwen-based research system, to researchers worldwide, with a reported counterexample to a 20-year-old math conjecture.",
    "url": "https://ai.xplorekit.online/p/2026-12-06-alibaba-opens-bermudascope-a-qwen-based-research-ai-said-to-counter-a-",
    "live": true,
-   "checked": "2026-12-06T19:25:50.475855+00:00",
+   "checked": "2026-12-06T19:45:50.550814+00:00",
    "status": "live",
-   "words": 635,
+   "words": 715,
    "seo": {
-    "score": 42,
+    "score": 53,
     "checks": [
      {
       "k": "title",
@@ -3941,7 +4432,7 @@
       "k": "words",
       "label": "Length (≥ 450 words)",
       "ok": true,
-      "note": "635 words"
+      "note": "715 words"
      },
      {
       "k": "cat",
@@ -3966,6 +4457,24 @@
       "label": "Sources attributed in text (GEO)",
       "ok": true,
       "note": ""
+     },
+     {
+      "k": "int_links",
+      "label": "Internal links to earlier posts",
+      "ok": true,
+      "note": "links to related posts"
+     },
+     {
+      "k": "ext_nofollow",
+      "label": "Source links are nofollow",
+      "ok": true,
+      "note": "outlet links carry rel=nofollow"
+     },
+     {
+      "k": "schema",
+      "label": "Schema markup (JSON-LD)",
+      "ok": true,
+      "note": "NewsArticle + Breadcrumb + FAQ"
      },
      {
       "k": "img",
