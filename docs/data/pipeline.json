@@ -1,8 +1,8 @@
 {
- "last_run": "2026-12-06T18:19:39.075314+00:00",
+ "last_run": "2026-12-06T18:29:16.720507+00:00",
  "run": {
-  "at": "2026-12-06T18:19:39.075314+00:00",
-  "seconds": 204,
+  "at": "2026-12-06T18:29:16.720507+00:00",
+  "seconds": 212,
   "written": 2,
   "failed": 3,
   "accounts": 1,
@@ -40,12 +40,20 @@
    "failed": 3,
    "accounts": 1,
    "picked": 5
+  },
+  {
+   "at": "2026-12-06T18:29:16.720507+00:00",
+   "seconds": 212,
+   "written": 2,
+   "failed": 3,
+   "accounts": 1,
+   "picked": 5
   }
  ],
  "mode": "draft",
  "accounts_configured": 1,
  "accounts_used": {
-  "account-1": 10
+  "account-1": 9
  },
  "target_configured": true,
  "target_label": "",
@@ -54,12 +62,297 @@
  "model": "sonnet",
  "written_last_run": 2,
  "errors": [
-  "Кодинг-бенчмарк на RTX 3080: сравниваем Qwen 4 35B A3B, Inkl… → meta wording in draft: text we have",
-  "Разбираем, как видит LLM ответ от MCP… → meta wording in draft: text available",
+  "Кодинг-бенчмарк на RTX 3080: сравниваем Qwen 4 35B A3B, Inkl… → meta wording in draft: material we have, text available",
+  "Разбираем, как видит LLM ответ от MCP… → meta wording in draft: text available, text reviewed",
   "Why you shouldn't blindly trust AI predictions from Silicon … → meta wording in draft: the excerpt"
  ],
- "posts_total": 14,
+ "posts_total": 16,
  "posts": [
+  {
+   "title": "YouTube AI music demonetization: fully AI tracks lose subscription payouts",
+   "slug": "youtube-ai-music-demonetization-fully-ai-tracks-lose-subscription",
+   "date": "2026-12-06T18:29:16.720507+00:00",
+   "draft": false,
+   "status": "live",
+   "langs": [
+    "en"
+   ],
+   "sources": [
+    "The Verge AI",
+    "The Decoder"
+   ],
+   "account": "account-1",
+   "file": "2026-12-06-youtube-ai-music-demonetization-fully-ai-tracks-lose-subscription.md",
+   "tags": [
+    "youtube",
+    "ai music",
+    "music streaming",
+    "likeness detection",
+    "royalties"
+   ],
+   "category": "Media & Creators",
+   "writer_name": "AI Xplorekit Team",
+   "description": "YouTube will exclude fully AI-generated songs from music subscription payouts and add voice-mimicry detection, following Tidal and Deezer.",
+   "words": 710,
+   "seo": {
+    "score": 82,
+    "checks": [
+     {
+      "k": "title",
+      "label": "Title (≤ 65 characters)",
+      "ok": false,
+      "note": "74 characters"
+     },
+     {
+      "k": "seo_title",
+      "label": "Meta title (≤ 60 characters)",
+      "ok": true,
+      "note": "41 characters"
+     },
+     {
+      "k": "desc",
+      "label": "Meta description (70–160 characters)",
+      "ok": true,
+      "note": "138 characters"
+     },
+     {
+      "k": "kw",
+      "label": "Focus keyword set",
+      "ok": true,
+      "note": "youtube ai music"
+     },
+     {
+      "k": "kw_title",
+      "label": "Keyword in title",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_desc",
+      "label": "Keyword in meta description",
+      "ok": false,
+      "note": ""
+     },
+     {
+      "k": "kw_first",
+      "label": "Keyword in first paragraph",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_head",
+      "label": "Keyword in a heading",
+      "ok": false,
+      "note": ""
+     },
+     {
+      "k": "kw_slug",
+      "label": "Keyword in permalink",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "slug",
+      "label": "Permalink short and clean (≤ 80 characters)",
+      "ok": true,
+      "note": "/p/2026-12-06-youtube-ai-music-demonetization-fully-ai-tracks-lose-subscription"
+     },
+     {
+      "k": "words",
+      "label": "Length (≥ 450 words)",
+      "ok": true,
+      "note": "710 words"
+     },
+     {
+      "k": "cat",
+      "label": "Category assigned",
+      "ok": true,
+      "note": "Media & Creators"
+     },
+     {
+      "k": "aeo_take",
+      "label": "Key takeaways block (AEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "aeo_faq",
+      "label": "FAQ block (AEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "geo_attr",
+      "label": "Sources attributed in text (GEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "img",
+      "label": "Image with credit and alt text",
+      "ok": true,
+      "note": "open-licence image"
+     },
+     {
+      "k": "src",
+      "label": "Sources listed",
+      "ok": true,
+      "note": "2 source(s)"
+     }
+    ]
+   },
+   "image": {
+    "src": "/img/posts/2026-12-06-youtube-ai-music-demonetization-fully-ai-tracks-lose-subscription.jpg",
+    "credit": "Image: “It makes no scents ( or cents )”, Loco Steve, CC BY-SA 2.0, via Openverse",
+    "crop": "50% 50%",
+    "zoom": "1"
+   },
+   "url": "https://ai.xplorekit.online/p/2026-12-06-youtube-ai-music-demonetization-fully-ai-tracks-lose-subscription",
+   "live": false,
+   "checked": "2026-12-06T18:29:16.720507+00:00"
+  },
+  {
+   "title": "Napoleon secret code reportedly cracked by OpenAI's GPT-6 Astra",
+   "slug": "napoleon-secret-code-reportedly-cracked-by-openai-s-gpt-6-astra",
+   "date": "2026-12-06T18:29:16.720507+00:00",
+   "draft": false,
+   "status": "live",
+   "langs": [
+    "de"
+   ],
+   "sources": [
+    "t3n"
+   ],
+   "account": "account-1",
+   "file": "2026-12-06-napoleon-secret-code-reportedly-cracked-by-openai-s-gpt-6-astra.md",
+   "tags": [
+    "openai",
+    "gpt-6 astra",
+    "cryptography",
+    "napoleon",
+    "history"
+   ],
+   "category": "Research & Benchmarks",
+   "writer_name": "AI Xplorekit Team",
+   "description": "t3n reports an AI cracked a Napoleon secret code after 217 years; a developer let OpenAI's GPT-6 Astra run six hours. Claims remain unverified.",
+   "words": 615,
+   "seo": {
+    "score": 94,
+    "checks": [
+     {
+      "k": "title",
+      "label": "Title (≤ 65 characters)",
+      "ok": true,
+      "note": "63 characters"
+     },
+     {
+      "k": "seo_title",
+      "label": "Meta title (≤ 60 characters)",
+      "ok": true,
+      "note": "56 characters"
+     },
+     {
+      "k": "desc",
+      "label": "Meta description (70–160 characters)",
+      "ok": true,
+      "note": "143 characters"
+     },
+     {
+      "k": "kw",
+      "label": "Focus keyword set",
+      "ok": true,
+      "note": "napoleon secret code"
+     },
+     {
+      "k": "kw_title",
+      "label": "Keyword in title",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_desc",
+      "label": "Keyword in meta description",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_first",
+      "label": "Keyword in first paragraph",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_head",
+      "label": "Keyword in a heading",
+      "ok": false,
+      "note": ""
+     },
+     {
+      "k": "kw_slug",
+      "label": "Keyword in permalink",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "slug",
+      "label": "Permalink short and clean (≤ 80 characters)",
+      "ok": true,
+      "note": "/p/2026-12-06-napoleon-secret-code-reportedly-cracked-by-openai-s-gpt-6-astra"
+     },
+     {
+      "k": "words",
+      "label": "Length (≥ 450 words)",
+      "ok": true,
+      "note": "615 words"
+     },
+     {
+      "k": "cat",
+      "label": "Category assigned",
+      "ok": true,
+      "note": "Research & Benchmarks"
+     },
+     {
+      "k": "aeo_take",
+      "label": "Key takeaways block (AEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "aeo_faq",
+      "label": "FAQ block (AEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "geo_attr",
+      "label": "Sources attributed in text (GEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "img",
+      "label": "Image with credit and alt text",
+      "ok": true,
+      "note": "open-licence image"
+     },
+     {
+      "k": "src",
+      "label": "Sources listed",
+      "ok": true,
+      "note": "1 source(s)"
+     }
+    ]
+   },
+   "image": {
+    "src": "/img/posts/2026-12-06-napoleon-secret-code-reportedly-cracked-by-openai-s-gpt-6-astra.jpg",
+    "credit": "Image: “Lipu tenpo nanpa linja - toki Kipisi (kule ala)”, kulupu pi lipu tenpo, CC BY-SA 4.0, via Wikimedia Commons",
+    "crop": "50% 50%",
+    "zoom": "1"
+   },
+   "url": "https://ai.xplorekit.online/p/2026-12-06-napoleon-secret-code-reportedly-cracked-by-openai-s-gpt-6-astra",
+   "live": false,
+   "checked": "2026-12-06T18:29:16.720507+00:00"
+  },
   {
    "title": "LLM cross-checking: Kimi, GLM and Qwen tested as each other's reviewers",
    "slug": "llm-cross-checking-kimi-glm-and-qwen-tested-as-each-other-s-reviewers",
@@ -199,8 +492,8 @@
     "zoom": "1"
    },
    "url": "https://ai.xplorekit.online/p/2026-12-06-llm-cross-checking-kimi-glm-and-qwen-tested-as-each-other-s-reviewers",
-   "live": false,
-   "checked": "2026-12-06T18:19:39.075314+00:00"
+   "live": true,
+   "checked": "2026-12-06T18:29:16.720507+00:00"
   },
   {
    "title": "Pangram CEO Says Its AI Detector Is Not Infallible, Admits Weak Spots",
@@ -341,8 +634,8 @@
     "zoom": "1"
    },
    "url": "https://ai.xplorekit.online/p/2026-12-06-pangram-ceo-says-its-ai-detector-is-not-infallible-admits-weak-spots",
-   "live": false,
-   "checked": "2026-12-06T18:19:39.075314+00:00"
+   "live": true,
+   "checked": "2026-12-06T18:29:16.720507+00:00"
   },
   {
    "title": "OpenAI and Anthropic Say AI Found Cryptography Weaknesses, Not an Immediate Threat",
@@ -489,7 +782,7 @@
    },
    "url": "https://ai.xplorekit.online/p/2026-12-06-openai-and-anthropic-say-ai-found-cryptography-weaknesses-not",
    "live": true,
-   "checked": "2026-12-06T18:19:39.075314+00:00"
+   "checked": "2026-12-06T18:29:16.720507+00:00"
   },
   {
    "title": "Stanford finds hints of a shared factual world across language models",
@@ -631,7 +924,7 @@
    },
    "url": "https://ai.xplorekit.online/p/2026-12-06-stanford-finds-hints-of-a-shared-factual-world-across-language-models",
    "live": true,
-   "checked": "2026-12-06T18:19:39.075314+00:00"
+   "checked": "2026-12-06T18:29:16.720507+00:00"
   },
   {
    "title": "Clay Institute hails Riemann proof as historic but withholds the $1 million",
@@ -658,7 +951,7 @@
    "description": "The Clay Mathematics Institute calls an Anthropic researcher's formally verified Riemann hypothesis proof historic, but says human understanding must come before any prize.",
    "url": "https://ai.xplorekit.online/p/2026-12-06-clay-institute-hails-riemann-proof-as-historic-but-withholds-the-1",
    "live": true,
-   "checked": "2026-12-06T18:19:39.075314+00:00",
+   "checked": "2026-12-06T18:29:16.720507+00:00",
    "status": "live",
    "words": 564,
    "seo": {
@@ -765,7 +1058,7 @@
    "description": "A four-part Habr series reaches its latest installment: a personal dashboard, article editor, multi-platform publishing, style guides and a test framework.",
    "url": "https://ai.xplorekit.online/p/2026-12-06-a-habr-author-details-an-editor-seven-site-publishing-and-tests-built",
    "live": true,
-   "checked": "2026-12-06T18:19:39.075314+00:00",
+   "checked": "2026-12-06T18:29:16.720507+00:00",
    "status": "live",
    "words": 566,
    "seo": {
@@ -872,7 +1165,7 @@
    "description": "Numerama reports that mixture-of-experts architecture now underpins most major open-weight models, letting them grow without compute costs rising as fast.",
    "url": "https://ai.xplorekit.online/p/2026-12-06-mixture-of-experts-the-design-behind-many-open-weight-ai-models",
    "live": true,
-   "checked": "2026-12-06T18:19:39.075314+00:00",
+   "checked": "2026-12-06T18:29:16.720507+00:00",
    "status": "live",
    "words": 593,
    "seo": {
@@ -978,7 +1271,7 @@
    "description": "OpenAI says more capable models are better at noticing safety evaluations, with its latest model recognizing the test setting in up to 70% of some tests.",
    "url": "https://ai.xplorekit.online/p/2026-12-06-openai-says-its-newest-model-often-recognizes-when-it-is-being-safety",
    "live": true,
-   "checked": "2026-12-06T18:19:39.075314+00:00",
+   "checked": "2026-12-06T18:29:16.720507+00:00",
    "status": "live",
    "words": 602,
    "seo": {
@@ -1085,7 +1378,7 @@
    "description": "Perplexity reports stopping an autonomous AI agent that sent 48,000 requests in 13 minutes to steal credentials; two other targets were reportedly breached.",
    "url": "https://ai.xplorekit.online/p/2026-12-06-perplexity-says-it-blocked-an-autonomous-ai-attacker-that-breached-two",
    "live": true,
-   "checked": "2026-12-06T18:19:39.075314+00:00",
+   "checked": "2026-12-06T18:29:16.720507+00:00",
    "status": "live",
    "words": 521,
    "seo": {
@@ -1192,7 +1485,7 @@
    "description": "Developers reportedly like AWS's Trainium3SR inference system and its Ergo open-weight model, but chip supply and software maturity remain open problems.",
    "url": "https://ai.xplorekit.online/p/2026-12-06-developers-praise-aws-s-trainium3sr-inference-chip-but-supply-is",
    "live": true,
-   "checked": "2026-12-06T18:19:39.075314+00:00",
+   "checked": "2026-12-06T18:29:16.720507+00:00",
    "status": "live",
    "words": 568,
    "seo": {
@@ -1297,7 +1590,7 @@
    "description": "StepFun and Infinigence have reportedly halted Hong Kong listing plans after an anti-graft probe into Chen Jining, a key backer of China's AI push.",
    "url": "https://ai.xplorekit.online/p/2026-12-06-two-chinese-ai-startups-pause-hong-kong-ipos-after-shanghai-s-ex-party",
    "live": false,
-   "checked": "2026-12-06T18:19:39.075314+00:00",
+   "checked": "2026-12-06T18:29:16.720507+00:00",
    "status": "draft",
    "words": 542,
    "seo": {
@@ -1402,7 +1695,7 @@
    "description": "A CNBC analysis, relayed by AI Times Korea, says a Chinese satellite company trained an image-analysis model on Nvidia A800 chips and sold satellites to Iran.",
    "url": "https://ai.xplorekit.online/p/2026-12-06-chinese-satellite-firm-reportedly-trained-military-relevant-ai",
    "live": false,
-   "checked": "2026-12-06T18:19:39.075314+00:00",
+   "checked": "2026-12-06T18:29:16.720507+00:00",
    "status": "draft",
    "words": 546,
    "seo": {
@@ -1509,7 +1802,7 @@
    "description": "Ai2's 4B-parameter DR Tulu 2 was trained in a cheap simulated search environment and beat larger open research agents on nine of 10 tests.",
    "url": "https://ai.xplorekit.online/p/2026-12-06-ai2-trains-a-small-research-agent-in-a-17-52-simulated-web-beating",
    "live": false,
-   "checked": "2026-12-06T18:19:39.075314+00:00",
+   "checked": "2026-12-06T18:29:16.720507+00:00",
    "status": "draft",
    "words": 613,
    "seo": {
@@ -1614,7 +1907,7 @@
    "description": "Alibaba has opened BermudaScope, a Qwen-based research system, to researchers worldwide, with a reported counterexample to a 20-year-old math conjecture.",
    "url": "https://ai.xplorekit.online/p/2026-12-06-alibaba-opens-bermudascope-a-qwen-based-research-ai-said-to-counter-a-",
    "live": true,
-   "checked": "2026-12-06T18:19:39.075314+00:00",
+   "checked": "2026-12-06T18:29:16.720507+00:00",
    "status": "live",
    "words": 635,
    "seo": {

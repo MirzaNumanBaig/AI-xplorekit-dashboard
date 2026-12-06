@@ -149,6 +149,81 @@
    "output_tokens": 3013,
    "cache_read_tokens": 1298,
    "cache_creation_tokens": 7764
+  },
+  {
+   "at": "2026-12-06T18:29:16.720507+00:00",
+   "title": "Кодинг-бенчмарк на RTX 3080: сравниваем Qwen 4 35B A3B, Inkling 2 Mini и Qwen3.8 Flash Next",
+   "file": "",
+   "ok": false,
+   "attempts": 2,
+   "account": "account-1",
+   "turns": 2,
+   "seconds": 37.0,
+   "cost_usd": 0.0884,
+   "input_tokens": 4,
+   "output_tokens": 5262,
+   "cache_read_tokens": 1298,
+   "cache_creation_tokens": 8915
+  },
+  {
+   "at": "2026-12-06T18:29:16.720507+00:00",
+   "title": "Разбираем, как видит LLM ответ от MCP",
+   "file": "",
+   "ok": false,
+   "attempts": 2,
+   "account": "account-1",
+   "turns": 2,
+   "seconds": 32.9,
+   "cost_usd": 0.0736,
+   "input_tokens": 4,
+   "output_tokens": 4061,
+   "cache_read_tokens": 1298,
+   "cache_creation_tokens": 8218
+  },
+  {
+   "at": "2026-12-06T18:29:16.720507+00:00",
+   "title": "Why you shouldn't blindly trust AI predictions from Silicon Valley",
+   "file": "",
+   "ok": false,
+   "attempts": 2,
+   "account": "account-1",
+   "turns": 2,
+   "seconds": 29.0,
+   "cost_usd": 0.0687,
+   "input_tokens": 4,
+   "output_tokens": 3568,
+   "cache_read_tokens": 1298,
+   "cache_creation_tokens": 8222
+  },
+  {
+   "at": "2026-12-06T18:29:16.720507+00:00",
+   "title": "YouTube AI music demonetization: fully AI tracks lose subscription payouts",
+   "file": "2026-12-06-youtube-ai-music-demonetization-fully-ai-tracks-lose-subscription.md",
+   "ok": true,
+   "attempts": 1,
+   "account": "account-1",
+   "turns": 1,
+   "seconds": 12.5,
+   "cost_usd": 0.0323,
+   "input_tokens": 2,
+   "output_tokens": 1589,
+   "cache_read_tokens": 649,
+   "cache_creation_tokens": 4080
+  },
+  {
+   "at": "2026-12-06T18:29:16.720507+00:00",
+   "title": "Napoleon secret code reportedly cracked by OpenAI's GPT-6 Astra",
+   "file": "2026-12-06-napoleon-secret-code-reportedly-cracked-by-openai-s-gpt-6-astra.md",
+   "ok": true,
+   "attempts": 2,
+   "account": "account-1",
+   "turns": 2,
+   "seconds": 32.8,
+   "cost_usd": 0.066,
+   "input_tokens": 4,
+   "output_tokens": 3930,
+   "cache_read_tokens": 1298,
+   "cache_creation_tokens": 6643
   }
  ],
  "images": [
@@ -187,6 +262,24 @@
    "license": "Public domain",
    "credit": "Image: “Pangram training process diagram”, Bradley Emi and Max Spero, Public domain, via Wikimedia Commons",
    "page": "https://commons.wikimedia.org/wiki/File:Pangram_training_process_diagram.png"
+  },
+  {
+   "at": "2026-12-06T18:29:16.720507+00:00",
+   "post": "YouTube AI music demonetization: fully AI tracks lose subscription payouts",
+   "file": "2026-12-06-youtube-ai-music-demonetization-fully-ai-tracks-lose-subscription.md",
+   "source": "Openverse · flickr",
+   "license": "CC BY-SA 2.0",
+   "credit": "Image: “It makes no scents ( or cents )”, Loco Steve, CC BY-SA 2.0, via Openverse",
+   "page": "https://www.flickr.com/photos/36989019@N08/53585188584"
+  },
+  {
+   "at": "2026-12-06T18:29:16.720507+00:00",
+   "post": "Napoleon secret code reportedly cracked by OpenAI's GPT-6 Astra",
+   "file": "2026-12-06-napoleon-secret-code-reportedly-cracked-by-openai-s-gpt-6-astra.md",
+   "source": "Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "credit": "Image: “Lipu tenpo nanpa linja - toki Kipisi (kule ala)”, kulupu pi lipu tenpo, CC BY-SA 4.0, via Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Lipu_tenpo_nanpa_linja_-_toki_Kipisi_(kule_ala).png"
   }
  ]
 }
