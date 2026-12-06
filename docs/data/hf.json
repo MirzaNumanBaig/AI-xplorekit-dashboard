@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T19:40:31.090070+00:00",
+ "generated": "2026-12-06T19:53:33.966409+00:00",
  "models": {
   "text-to-video": [
    {
@@ -9,6 +9,14 @@
     "likes": 1119,
     "trending": 25,
     "created": "2025-07-18T09:35:44.000Z"
+   },
+   {
+    "id": "SulphurAI/Sulphur-2-base",
+    "url": "https://huggingface.co/SulphurAI/Sulphur-2-base",
+    "downloads": 70263,
+    "likes": 2222,
+    "trending": 9,
+    "created": "2026-05-03T00:33:24.000Z"
    },
    {
     "id": "larryvrh/MiniMax-H3-Turbo-Lora",
@@ -43,18 +51,10 @@
     "created": "2025-02-25T11:13:48.000Z"
    },
    {
-    "id": "SulphurAI/Sulphur-2-base",
-    "url": "https://huggingface.co/SulphurAI/Sulphur-2-base",
-    "downloads": 70263,
-    "likes": 2221,
-    "trending": 8,
-    "created": "2026-05-03T00:33:24.000Z"
-   },
-   {
     "id": "Lightricks/LTX-2.5-Diffusers",
     "url": "https://huggingface.co/Lightricks/LTX-2.5-Diffusers",
     "downloads": 41301,
-    "likes": 171,
+    "likes": 172,
     "trending": 8,
     "created": "2026-07-26T06:42:34.000Z"
    },
@@ -231,20 +231,20 @@
     "created": "2024-07-31T21:13:44.000Z"
    },
    {
-    "id": "krea/Krea-2-Raw",
-    "url": "https://huggingface.co/krea/Krea-2-Raw",
-    "downloads": 88108,
-    "likes": 1552,
-    "trending": 36,
-    "created": "2026-06-18T05:24:15.000Z"
-   },
-   {
     "id": "krea/Krea-2-Turbo",
     "url": "https://huggingface.co/krea/Krea-2-Turbo",
     "downloads": 87855,
     "likes": 2161,
     "trending": 35,
     "created": "2026-06-18T04:50:10.000Z"
+   },
+   {
+    "id": "krea/Krea-2-Raw",
+    "url": "https://huggingface.co/krea/Krea-2-Raw",
+    "downloads": 88108,
+    "likes": 1552,
+    "trending": 35,
+    "created": "2026-06-18T05:24:15.000Z"
    },
    {
     "id": "black-forest-labs/FLUX.1-schnell",
@@ -398,8 +398,8 @@
     "id": "pyannote/speaker-diarization-community-1",
     "url": "https://huggingface.co/pyannote/speaker-diarization-community-1",
     "downloads": 4754666,
-    "likes": 5242,
-    "trending": 61.5,
+    "likes": 5243,
+    "trending": 62,
     "created": "2025-04-15T21:31:35.000Z"
    },
    {
@@ -594,16 +594,16 @@
     "id": "Qwen/Qwen4-35B-A3B",
     "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
     "downloads": 102783,
-    "likes": 5731,
-    "trending": 5034,
+    "likes": 5737,
+    "trending": 5040,
     "created": "2026-12-03T02:45:46.000Z"
    },
    {
     "id": "unsloth/Qwen4-35B-A3B-GGUF",
     "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
     "downloads": 11246009,
-    "likes": 2058,
-    "trending": 1845,
+    "likes": 2059,
+    "trending": 1846,
     "created": "2026-12-03T04:11:31.000Z"
    },
    {
@@ -626,8 +626,8 @@
     "id": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
     "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
     "downloads": 1876298,
-    "likes": 1028,
-    "trending": 534.1,
+    "likes": 1031,
+    "trending": 535.5,
     "created": "2026-12-04T06:23:33.000Z"
    },
    {
@@ -642,7 +642,7 @@
     "id": "ibm-granite/granite-docling-v2-2b",
     "url": "https://huggingface.co/ibm-granite/granite-docling-v2-2b",
     "downloads": 12872,
-    "likes": 652,
+    "likes": 653,
     "trending": 221.5,
     "created": "2026-11-23T14:03:57.000Z"
    },
@@ -650,8 +650,8 @@
     "id": "OpenUncensored/Qwen4-35B-A3B-Uncensored",
     "url": "https://huggingface.co/OpenUncensored/Qwen4-35B-A3B-Uncensored",
     "downloads": 4712,
-    "likes": 357,
-    "trending": 172.89999999999998,
+    "likes": 360,
+    "trending": 174.29999999999998,
     "created": "2026-12-04T03:04:45.000Z"
    },
    {
@@ -692,48 +692,48 @@
     "id": "Amazon-FMR/Ergo",
     "url": "https://huggingface.co/Amazon-FMR/Ergo",
     "downloads": 22534,
-    "likes": 2468,
-    "trending": 1992,
+    "likes": 2469,
+    "trending": 1993,
     "created": "2026-11-23T19:59:25.000Z"
    },
    {
     "id": "google/cellgemma-e4b",
     "url": "https://huggingface.co/google/cellgemma-e4b",
     "downloads": 14517,
-    "likes": 617,
-    "trending": 416,
+    "likes": 618,
+    "trending": 417,
     "created": "2026-09-27T03:08:55.000Z"
    },
    {
     "id": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
     "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
     "downloads": 1163594,
-    "likes": 1322,
-    "trending": 388,
+    "likes": 1323,
+    "trending": 389,
     "created": "2026-11-24T16:32:20.000Z"
    },
    {
     "id": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
     "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
     "downloads": 0,
-    "likes": 347,
-    "trending": 322,
+    "likes": 356,
+    "trending": 326,
     "created": "2026-12-05T18:27:15.000Z"
    },
    {
     "id": "openbmb/MiniCPM5-15B-A2.5B",
     "url": "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B",
     "downloads": 11332,
-    "likes": 863,
-    "trending": 227.5,
+    "likes": 865,
+    "trending": 228.5,
     "created": "2026-11-18T12:49:58.000Z"
    },
    {
     "id": "strata-engine/Qwen4-35B-A3B-Strata",
     "url": "https://huggingface.co/strata-engine/Qwen4-35B-A3B-Strata",
     "downloads": 593545,
-    "likes": 276,
-    "trending": 208,
+    "likes": 277,
+    "trending": 209,
     "created": "2026-12-04T05:44:10.000Z"
    },
    {
@@ -806,8 +806,8 @@
     "id": "higurashi-ai/Haru-122B-A10B-Preview",
     "url": "https://huggingface.co/higurashi-ai/Haru-122B-A10B-Preview",
     "downloads": 345,
-    "likes": 173,
-    "trending": 53,
+    "likes": 174,
+    "trending": 53.5,
     "created": "2026-11-25T13:44:34.000Z"
    },
    {
@@ -846,8 +846,8 @@
     "id": "higurashi-ai/Haru-122B-A10B-Preview-NVFP4",
     "url": "https://huggingface.co/higurashi-ai/Haru-122B-A10B-Preview-NVFP4",
     "downloads": 361,
-    "likes": 12,
-    "trending": 12,
+    "likes": 13,
+    "trending": 13,
     "created": "2026-11-25T15:00:52.000Z"
    },
    {
@@ -1152,7 +1152,7 @@
   {
    "id": "harness-hub/harness-leaderboard",
    "url": "https://huggingface.co/spaces/harness-hub/harness-leaderboard",
-   "likes": 623,
+   "likes": 624,
    "sdk": "docker",
    "title": null
   },
