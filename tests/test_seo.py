@@ -73,9 +73,9 @@ class SeoTests(unittest.TestCase):
         posts.append(dict(file="2026-01-03-c.md", title="OpenAI reasoning builds", tags=["openai"], category="Research", status="live"))
         r = seo.related_posts(posts, "OpenAI reasoning update", ["openai"], "Research", SITE, legacy=LEGACY)
         self.assertEqual([x["url"] for x in r], ["https://s.io/research/openai-reasoning-model"])
-        # without the live list the link is built from the post's own address and category
-        r = seo.related_posts(posts, "OpenAI reasoning update", ["openai"], "Research", SITE)
-        self.assertEqual([x["url"] for x in r], ["https://s.io/research/openai-reasoning-model", "https://s.io/research/openai-reasoning-builds"])
+        # without the live list (site unreachable) no link is offered: a guessed link would be written into the story for good
+        self.assertEqual(seo.related_posts(posts, "OpenAI reasoning update", ["openai"], "Research", SITE), [])
+        self.assertEqual(seo.related_posts(posts, "OpenAI reasoning update", ["openai"], "Research", SITE, legacy={}), [])
 
     def test_jsonld_has_article_breadcrumb_faq(self):
         body = "## Frequently asked questions\n\n**Q one?**\nAnswer one.\n"
@@ -103,6 +103,22 @@ class SeoTests(unittest.TestCase):
             f.write_text(txt.replace("(https://s.io/research/openai-reasoning-model)", "(https://other.example/x)"), encoding="utf-8")
             c = {x["k"]: x for x in W.seo_checks(f, SITE, LEGACY)["checks"]}
             self.assertFalse(c["int_links"]["ok"])  # a link to another site is not an internal link
+
+    def test_keyword_with_filler_words_still_counts_as_in_the_permalink(self):
+        # the address drops filler words ("ai for coders" -> ai-coders-...); the publish gate must not hold such posts
+        for kw, title in [("what is new", "What is new in the model"), ("ai for coders", "AI for coders gets a boost"),
+                          ("the best open source models", "The best open source models of the year")]:
+            txt = f'---\ntitle: "{title}"\nseo_title: "{title}"\nfocus_keyword: "{kw}"\ncategory: "Research"\nstatus: live\ndraft: false\n---\nbody\n'
+            with tempfile.TemporaryDirectory() as t:
+                f = Path(t) / "2026-12-07-x.md"
+                f.write_text(txt, encoding="utf-8")
+                c = {x["k"]: x for x in W.seo_checks(f, SITE, {})["checks"]}
+                self.assertTrue(c["kw_slug"]["ok"], (kw, seo.post_address(W.read_post(f)["fm"])))
+        # ... and a pinned address without the keyword still fails
+        with tempfile.TemporaryDirectory() as t:
+            f = Path(t) / "2026-12-07-x.md"
+            f.write_text(txt.replace('focus_keyword: "the best open source models"', 'focus_keyword: "the best open source models"\naddress: "unrelated-words"'), encoding="utf-8")
+            self.assertFalse({x["k"]: x for x in W.seo_checks(f, SITE, {})["checks"]}["kw_slug"]["ok"])
 
     def test_taken_addresses_cover_the_site_and_the_files(self):
         with tempfile.TemporaryDirectory() as t:

@@ -373,6 +373,12 @@ def _has(kw, text):
     return bool(k) and " ".join(k) in t
 
 
+def _has_address(kw, address):
+    """Is the focus keyword in the story's address? The address drops filler words ("ai for coders" -> ai-coders-...), so the keyword is compared the same way."""
+    words = seo._addr_keywords(kw)
+    return bool(words) and " ".join(words) in " ".join(address.split("-"))
+
+
 def read_post(path):
     """Front matter + body facts used by the dashboard's SEO panel."""
     txt = Path(path).read_text()
@@ -417,7 +423,7 @@ def seo_checks(path, site_url=None, legacy=None):
         add("kw_desc", "Keyword in meta description", _has(kw, desc))
         add("kw_first", "Keyword in first paragraph", _has(kw, r["first_para"]))
         add("kw_head", "Keyword in a heading", any(_has(kw, h) for h in r["headings"]))
-        add("kw_slug", "Keyword in permalink", _has(kw, slug))
+        add("kw_slug", "Keyword in permalink", _has_address(kw, slug))
     add("slug", "Permalink short and clean (≤ 60 characters)", len(slug) <= seo.ADDRESS_ADVISED, link)
     add("words", "Length (≥ 450 words)", r["words"] >= 450, f"{r['words']} words")
     add("cat", "Category assigned", fm.get("category"), str(fm.get("category") or "missing"))

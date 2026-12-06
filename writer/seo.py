@@ -140,14 +140,14 @@ def _tok(s):
 
 def related_posts(posts, title, tags, category, site_url, skip_file="", n=3, legacy=None):
     """Best earlier live posts by shared tags / category / title words. Returns [{title,url}]."""
-    if not site_url:
-        return []
+    on_site = (legacy or {}).get("stories") or {}  # stories the live site really serves right now (its /legacy-urls.json)
+    if not site_url or not on_site:
+        return []  # without the site's own list a link would be a guess, and a guessed link is written into the story for good
     mine, out = _tok(title) | set(tags or []), []
-    on_site = (legacy or {}).get("stories") or {}  # stories the live site really serves right now
     for p in posts:
         if p.get("status") != "live" or not p.get("file") or p.get("file") == skip_file:
             continue
-        if on_site and p["file"][:-3] not in on_site and p["file"][:-3].lower() not in on_site:
+        if p["file"][:-3] not in on_site and p["file"][:-3].lower() not in on_site:
             continue  # approved but not built yet: its final link is not known, so never link to it
         sc = 3 * len(set(p.get("tags") or []) & set(tags or [])) + len(_tok(p.get("title", "")) & mine) + (1 if category and p.get("category") == category else 0)
         if sc >= 2:
