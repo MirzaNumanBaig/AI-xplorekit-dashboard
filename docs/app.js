@@ -2,13 +2,13 @@ const $=s=>document.querySelector(s), E=(t,c,h)=>{const e=document.createElement
 const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const fmt=n=>n==null?'–':n>=1e6?(n/1e6).toFixed(1)+'M':n>=1e3?(n/1e3).toFixed(1)+'k':n;
 const ago=iso=>{if(!iso)return'';const m=(Date.now()-new Date(iso))/6e4;return m<60?Math.round(m)+'m ago':m<1440?Math.round(m/60)+'h ago':Math.round(m/1440)+'d ago'};
-const D={};const files=['meta','feed','trends','github','hf','community','agentreach','history','pipeline'];
-const TABS=[['overview','Overview'],['pipeline','Pipeline'],['blog','Blog'],['news','News'],['trends','Google Trends'],['models','Models & Tools'],['github','GitHub'],['hf','Hugging Face'],['china','China'],['money','Money'],['mobile','Mobile & Chips'],['videos','Videos'],['sources','Sources']];
+const D={};const files=['meta','feed','trends','github','hf','community','agentreach','history','pipeline','posts_index','usage'];
+const MAIN=[['articles','Articles'],['pipeline','Pipeline'],['usage','Usage']];
+const MORE=[['overview','Overview'],['news','News'],['trends','Google Trends'],['models','Models & Tools'],['github','GitHub'],['hf','Hugging Face'],['china','China'],['money','Money'],['mobile','Mobile & Chips'],['videos','Videos'],['sources','Sources']];
 async function load(){await Promise.all(files.map(async f=>{try{D[f]=await (await fetch(`data/${f}.json?t=${Date.now()}`)).json()}catch{D[f]=null}}));
  D.byId=Object.fromEntries((D.feed?.items||[]).map(i=>[i.id,i]));
- $('#stamp').textContent=D.meta?`Updated ${ago(D.meta.generated)} · ${D.meta.items_total} items · ${Object.values(D.meta.health).filter(h=>h.ok).length}/${Object.keys(D.meta.health).length} sources OK`:'no data yet';
- $('#nav').innerHTML=TABS.map(([k,l])=>`<a href="#${k}" data-k="${k}">${l}</a>`).join('');route()}
-function route(){const k=(location.hash||'#overview').slice(1).split('?')[0];document.querySelectorAll('nav a').forEach(a=>a.classList.toggle('on',a.dataset.k===k));const app=$('#app');app.innerHTML='';(V[k]||V.overview)(app)}
+ $('#nav').innerHTML=MAIN.map(([k,l])=>`<a href="#${k}" data-k="${k}">${l}</a>`).join('')+`<details class="more"><summary>Research ▾</summary><div>${MORE.map(([k,l])=>`<a href="#${k}" data-k="${k}">${l}</a>`).join('')}</div></details>`;strip();route()}
+function route(){const k=(location.hash||'#articles').slice(1).split('?')[0];document.querySelectorAll('nav a').forEach(a=>a.classList.toggle('on',a.dataset.k===k));document.querySelectorAll('nav details').forEach(d=>{d.open=false;d.classList.toggle('on',!!d.querySelector('a.on'))});const app=$('#app');app.innerHTML='';(V[k]||V.articles)(app)}
 addEventListener('hashchange',route);
 
 const item=i=>`<div class="item"><a class="t" href="${esc(i.url)}" target="_blank" rel="noopener">${esc(i.title)}</a><div class="meta"><span class="src">${esc(i.source)}</span><span>${i.region}</span>${i.lang&&i.lang!=='en'?`<span class="tag" style="cursor:default">${i.lang.toUpperCase()} → EN</span>`:''}<span>${ago(i.published)}</span>${i.points?`<span>▲${i.points}</span>`:''}${i.hn?`<a href="${i.hn}" target="_blank">HN thread</a>`:''}${(i.topics||[]).slice(0,3).map(t=>`<span class="tag" data-t="${t}">${esc(D.meta.topics[t]?.label||t)}</span>`).join('')}</div>${i.summary&&i.group!=='community'?`<div class="sm muted">${esc(i.summary.slice(0,180))}</div>`:''}</div>`;
@@ -96,7 +96,107 @@ V.pipeline=app=>{const m=D.meta,p=D.pipeline||{},hl=Object.entries(m.health),ok=
  app.innerHTML=`<div class="grid kp"><div class="card"><div class="kpi">${until(nc)}</div><div class="muted">until next collection (every 3h) — the writer starts right after</div></div><div class="card"><div class="kpi">${dur(crun.seconds)}</div><div class="muted">last collector run · ${ago(m.generated)}</div></div><div class="card"><div class="kpi">${wrun.at?dur(wrun.seconds):'–'}</div><div class="muted">last writer run · ${wrun.at?ago(wrun.at)+' · '+wrun.written+' written':'not run yet'}</div></div><div class="card"><div class="kpi"><span class="ok">${live}</span> / ${posts.length}</div><div class="muted">posts live / total · rest are drafts</div></div></div><p class="muted sm" style="margin:10px 0">Click any circle to open its details. Green = healthy, yellow = needs attention, dashed = not set up.</p><div class="boardwrap"><div class="board">${svg}${NODES.map(nodeHtml).join('')}</div></div><div class="card" id="detail" style="margin-top:14px"><h3>Details</h3><p class="muted">Select a circle above.</p></div><h2>Latest posts <span class="muted sm">newest first · live links are checked automatically</span></h2><div class="card">${posts.length?postRows(posts,10):'<p class="muted">No posts yet.</p>'}</div>`;
  const sel=id=>{app.querySelectorAll('.mnode').forEach(x=>x.classList.toggle('sel',x.dataset.n===id));const n=by[id];$('#detail').innerHTML=`<h3>${n.icon} ${n.t}</h3>${n.d()}`;sessionStorage.pn=id};
  app.querySelectorAll('.mnode').forEach(el=>el.onclick=()=>sel(el.dataset.n));if(sessionStorage.pn&&by[sessionStorage.pn])sel(sessionStorage.pn)};
-V.blog=app=>{const p=D.pipeline;if(!p||!p.posts?.length){app.innerHTML=`<h2>Blog drafts</h2><div class="card"><p>No posts written yet.</p><p class="muted sm">Add a Claude token (secret <code>CLAUDE_TOKEN_1</code>), then run the <b>Write Blog</b> workflow. See the <a href="#pipeline">Pipeline</a> tab for the checklist.</p></div>`;return}
- app.innerHTML=`<h2>Blog posts <span class="muted sm">${p.posts_total} total · last run ${ago(p.last_run)} · mode: ${p.mode}</span></h2>${p.errors?.length?`<div class="card" style="border-color:var(--bad)"><b class="bad">Last run problems</b>${p.errors.map(e=>`<div class="sm muted">${esc(e)}</div>`).join('')}</div>`:''}<div class="card">${postRows(p.posts,50)}</div>`};
 document.addEventListener('click',e=>{if(e.target.dataset?.t){location.hash='news?t='+e.target.dataset.t}});
+/* ====================== controls: GitHub token, status strip, articles, usage ====================== */
+const store={get:k=>{try{return localStorage.getItem(k)||''}catch{return''}},set:(k,v)=>{try{v?localStorage.setItem(k,v):localStorage.removeItem(k)}catch{}}};
+const DASH='MirzaNumanBaig/AI-xplorekit-dashboard';
+const WEBREPO=()=>(D.pipeline&&D.pipeline.target_repo)||'MirzaNumanBaig/AI-xplorekit';
+async function gh(path,opt={},repo=DASH){const t=store.get('gh_token');if(!t)throw new Error('No GitHub token yet. Open Setup and add one.');
+ const r=await fetch('https://api.github.com/repos/'+repo+path,{...opt,headers:{Accept:'application/vnd.github+json',Authorization:'Bearer '+t,'X-GitHub-Api-Version':'2022-11-28',...(opt.headers||{})}});
+ if(r.status===401){store.set('gh_token','');strip();throw new Error('GitHub rejected the saved token. Add a new one in Setup.')}
+ if(!r.ok){let m='';try{m=(await r.json()).message}catch{}throw new Error('GitHub '+r.status+(m?': '+m:''))}return r.status===204?null:r.json()}
+const b64d=s=>new TextDecoder().decode(Uint8Array.from(atob(s.replace(/\n/g,'')),c=>c.charCodeAt(0)));
+const b64e=s=>{let x='';new TextEncoder().encode(s).forEach(c=>x+=String.fromCharCode(c));return btoa(x)};
+function fmSet(t,k,v){const m=t.match(/^---\n([\s\S]*?)\n---/);if(!m)return t;const re=new RegExp('^'+k+':.*$','m'),line=k+': '+v;const f=re.test(m[1])?m[1].replace(re,()=>line):m[1]+'\n'+line;return'---\n'+f+'\n---'+t.slice(m[0].length)}
+async function setPostStatus(file,status){const path='content/posts/'+encodeURIComponent(file);
+ const f=await gh('/contents/'+path,{},WEBREPO());let t=fmSet(fmSet(b64d(f.content),'status',status),'draft',status==='live'?'false':'true');
+ await gh('/contents/'+path,{method:'PUT',body:JSON.stringify({message:'Dashboard: set '+file+' to '+status,sha:f.sha,content:b64e(t)})},WEBREPO())}
+let toastT;const say=m=>{const t=$('#toast');t.textContent=m;t.hidden=false;clearTimeout(toastT);toastT=setTimeout(()=>t.hidden=true,6000)};
+const STL={draft:'Draft',review:'Pending review',live:'Live'};
+
+/* ---- status strip (what is happening, in one row) ---- */
+let RUNS=null;
+function strip(){const m=D.meta||{},p=D.pipeline||{},P=posts(),n=s=>P.filter(x=>x.status===s).length,crun=m.run||{},wrun=p.run||{};
+ const chip=(cls,b,t,id)=>`<${id?'button id="'+id+'"':'span'} class="hc ${cls}"><i></i><b>${b}</b><span class="muted">${t}</span></${id?'button':'span'}>`;
+ const fresh=m.generated&&(Date.now()-new Date(m.generated))<4*36e5;
+ const run=(name,label,fallback)=>{const r=RUNS&&RUNS.find(x=>x.name===name);if(!r)return fallback;const going=r.status!=='completed',ok=r.conclusion==='success';
+  return chip(going?'run':ok?'ok':'bad',label,going?'running · '+ago(r.run_started_at||r.created_at):(ok?'passed':'failed')+' · '+ago(r.updated_at))};
+ const h=[chip('ok','Schedule','every 3h · next in '+until(nextCollect())),
+  run('Collect & Deploy','Collect',chip(fresh?'ok':'warn','Collect',m.generated?(fresh?'ok':'stale')+' · '+ago(m.generated)+(crun.seconds!=null?' · took '+dur(crun.seconds):''):'no data')),
+  run('Write Blog','Write',chip(wrun.at?(wrun.failed&&!wrun.written?'bad':'ok'):'warn','Write',wrun.at?`${wrun.written} written${wrun.failed?', '+wrun.failed+' failed':''} · ${ago(wrun.at)} · took ${dur(wrun.seconds)}`:'not run yet')),
+  (p.accounts_configured||0)===0?chip('bad','No writer account','add CLAUDE_TOKEN_1'):(p.accounts_configured===1?chip('warn','1 writer account','no backup if it hits its limit'):chip('ok',p.accounts_configured+' writer accounts','backup ready')),
+  chip('ok','Website',`${n('live')} live · ${n('review')} to review · ${n('draft')} drafts`)];
+ h.push(store.get('gh_token')?chip('ok','Controls on','token saved in this browser'):chip('warn','Controls off','add a GitHub token','h-tok'));
+ $('#strip').innerHTML=h.join('');const b=$('#h-tok');if(b)b.onclick=openSetup}
+async function liveRuns(){if(!store.get('gh_token'))return;try{RUNS=(await gh('/actions/runs?per_page=10')).workflow_runs;strip();if(RUNS.some(r=>r.status!=='completed'))setTimeout(liveRuns,20000)}catch{}}
+
+/* ---- setup dialog ---- */
+async function openSetup(){const d=$('#setup'),tok=store.get('gh_token');
+ d.innerHTML=`<form method="dialog" class="sd"><div class="sdh"><h2>Setup</h2><button class="btn sm" value="x">Close</button></div>
+ <h3>1 · GitHub token <span class="muted sm">(lets this page change post status and start runs)</span></h3>
+ <p class="sm muted">It stays in <b>this browser only</b>. Create a <a target="_blank" href="https://github.com/settings/personal-access-tokens/new">fine-grained token</a>: repositories <code>AI-xplorekit-dashboard</code> and <code>AI-xplorekit</code>; permissions <b>Contents: read &amp; write</b> and <b>Actions: read &amp; write</b>.</p>
+ <div class="row"><input id="tk" type="password" placeholder="${tok?'saved ('+'•'.repeat(8)+tok.slice(-4)+') — paste a new one to replace':'github_pat_…'}" autocomplete="off"><button type="button" class="btn pri" id="tksave">Save &amp; verify</button>${tok?'<button type="button" class="btn" id="tkdel">Remove</button>':''}</div><p id="tkmsg" class="sm muted"></p>
+ <h3>2 · New articles arrive as</h3>
+ <div class="row"><select id="ns"><option value="draft">Draft (hidden)</option><option value="review">Pending review (hidden, you approve)</option><option value="live">Live (published right away)</option></select><button type="button" class="btn pri" id="nssave">Save</button></div><p class="sm muted">Applies to posts the writer creates from now on. Change any single post from the Articles tab.</p>
+ <h3>3 · Schedule</h3><p class="sm muted">Collection runs every 3 hours; the writer starts automatically after it. Later we can switch to twice a day.</p></form>`;
+ d.showModal();
+ $('#tksave').onclick=async()=>{const v=$('#tk').value.trim();if(!v){$('#tkmsg').textContent='Paste a token first.';return}
+  try{const r=await fetch('https://api.github.com/user',{headers:{Authorization:'Bearer '+v}});if(!r.ok)throw new Error('GitHub says this token is not valid ('+r.status+').');const u=await r.json();store.set('gh_token',v);
+   if(store.get('gh_token')!==v)throw new Error('This browser would not store it (private window or blocked site data).');
+   await gh('/contents/config.json');$('#tkmsg').innerHTML='<span class="ok">Saved. Connected as '+esc(u.login)+'.</span>';strip();liveRuns();render()}catch(e){store.set('gh_token','');$('#tkmsg').innerHTML='<span class="bad">'+esc(e.message)+' (check repository access and Contents permission)</span>';strip()}};
+ const del=$('#tkdel');if(del)del.onclick=()=>{store.set('gh_token','');strip();d.close();render()};
+ $('#nssave').onclick=async()=>{try{const f=await gh('/contents/config.json');const c=JSON.parse(b64d(f.content));c.new_articles_status=$('#ns').value;
+   await gh('/contents/config.json',{method:'PUT',body:JSON.stringify({message:'Dashboard: new articles arrive as '+c.new_articles_status,sha:f.sha,content:b64e(JSON.stringify(c,null,2)+'\n')})});say('Saved. New articles will arrive as: '+STL[c.new_articles_status]+'.')}catch(e){say('Could not save: '+e.message)}};
+ if(tok)gh('/contents/config.json').then(f=>{try{$('#ns').value=JSON.parse(b64d(f.content)).new_articles_status||'draft'}catch{}}).catch(()=>{})}
+$('#setupbtn').onclick=openSetup;
+$('#run').onclick=async()=>{if(!store.get('gh_token')){openSetup();return}const b=$('#run');b.disabled=true;try{await gh('/actions/workflows/collect.yml/dispatches',{method:'POST',body:JSON.stringify({ref:'main'})});say('Run started: collect, then write (about 5 minutes). The strip above updates live.');setTimeout(liveRuns,4000)}catch(e){say('Could not start: '+e.message)}setTimeout(()=>b.disabled=false,10000)};
+
+/* ---- Articles ---- */
+const OV={};let AF={st:'all',q:'',open:{}};
+function posts(){return (((D.posts_index&&D.posts_index.posts)||(D.pipeline&&D.pipeline.posts)||[])).map(p=>({...p,status:OV[p.file]||p.status||(p.draft===false?'live':'draft')}))}
+const SITE=()=>String((D.pipeline&&D.pipeline.site_url)||'').replace(/\/+$/,'');
+function chipFor(x){let t=STL[x.status],c=x.status==='live'?'ok':x.status==='review'?'warn':'';if(x.status==='live'&&!x.live&&x.url){t+=' · publishing…';c='warn'}else if(x.status!=='live'&&x.live){t+=' · hiding…';c='warn'}return`<span class="chip2 ${c}">${t}</span>`}
+function seoPanel(x){const s=x.seo;if(!s)return'<p class="muted sm">Not analysed yet. It is checked on the next writer run.</p>';
+ return`<div class="seo"><div class="sc ${s.score>=85?'ok':s.score>=60?'warn':'bad'}">${s.score}<span>/100</span></div><table>${s.checks.map(c=>`<tr><td class="${c.ok?'ok':'bad'}">${c.ok?'✓':'✗'}</td><td>${esc(c.label)}</td><td class="muted sm">${esc(c.note||'')}</td></tr>`).join('')}</table></div>`}
+function acard(x){const live=x.live&&x.url,blob=`https://github.com/${WEBREPO()}/blob/main/content/posts/${encodeURIComponent(x.file||'')}`,sc=x.seo?x.seo.score:null;
+ return`<div class="acard"><div class="hd"><h3>${live?`<a target="_blank" href="${esc(x.url)}">${esc(x.title)}</a>`:esc(x.title)}</h3>${chipFor(x)}</div>
+ <div class="meta"><span>${esc(x.category||'No category')}</span><span>${esc(x.writer_name||'AI Xplorekit Team')}</span><span>${ago(x.date)}</span>${x.words?`<span>${x.words} words</span>`:''}<span>${(x.sources||[]).length} source${(x.sources||[]).length===1?'':'s'}: ${(x.sources||[]).map(esc).join(' · ')}</span></div>
+ ${x.description?`<p class="ds">${esc(x.description)}</p>`:''}
+ <div class="ops"><label class="sel">Status <select data-f="${esc(x.file)}">${['draft','review','live'].map(v=>`<option value="${v}"${v===x.status?' selected':''}>${STL[v]}</option>`).join('')}</select></label>
+ ${live?`<a class="btn sm" target="_blank" href="${esc(x.url)}">View live ↗</a>`:''}<a class="btn sm" target="_blank" href="${blob}">Open file ↗</a>
+ <button class="btn sm" data-seo="${esc(x.file)}">SEO ${sc==null?'':'<b class="'+(sc>=85?'ok':sc>=60?'up':'bad')+'">'+sc+'</b>'} ${AF.open[x.file]?'▲':'▼'}</button></div>
+ ${AF.open[x.file]?seoPanel(x):''}${x.url&&!live?`<div class="sm muted" style="margin-top:6px">Permalink: ${esc(x.url)}</div>`:''}</div>`}
+V.articles=app=>{const P=posts(),n=s=>P.filter(x=>x.status===s).length,q=AF.q.toLowerCase();
+ const list=P.filter(x=>(AF.st==='all'||x.status===AF.st)&&(!q||(x.title+' '+(x.category||'')).toLowerCase().includes(q)));
+ app.innerHTML=`<div class="chips">${[['all','All',P.length],['review','Pending review',n('review')],['draft','Drafts',n('draft')],['live','Live',n('live')]].map(([k,l,c])=>`<button class="chip ${AF.st===k?'on':''}" data-st="${k}">${l} <b>${c}</b></button>`).join('')}<input class="q" id="aq" placeholder="Search title or category" value="${esc(AF.q)}" style="max-width:260px;margin-left:auto"></div>
+ ${store.get('gh_token')?'':'<div class="card warnb"><b>Controls are off.</b> You can read everything, but to change a status add a GitHub token in <a href="#" id="op">Setup</a>.</div>'}
+ <div class="alist">${list.length?list.map(acard).join(''):'<div class="card muted">No posts here yet.</div>'}</div>`;
+ app.querySelectorAll('[data-st]').forEach(b=>b.onclick=()=>{AF.st=b.dataset.st;V.articles(app)});
+ const q$=$('#aq');q$.oninput=()=>{AF.q=q$.value;const pos=q$.selectionStart;V.articles(app);const e=$('#aq');e.focus();e.setSelectionRange(pos,pos)};
+ const op=$('#op');if(op)op.onclick=e=>{e.preventDefault();openSetup()};
+ app.querySelectorAll('[data-seo]').forEach(b=>b.onclick=()=>{AF.open[b.dataset.seo]=!AF.open[b.dataset.seo];V.articles(app)});
+ app.querySelectorAll('select[data-f]').forEach(sel=>sel.onchange=async()=>{const f=sel.dataset.f,v=sel.value;
+  if(!store.get('gh_token')){sel.value=posts().find(x=>x.file===f).status;openSetup();return}
+  try{OV[f]=v;V.articles(app);strip();await setPostStatus(f,v);say(`Saved: "${STL[v]}". The site rebuilds in 1–2 minutes.`)}catch(e){delete OV[f];V.articles(app);strip();say('Could not save: '+e.message)}})};
+
+/* ---- Usage (Claude tokens/cost per post, images) with a date range ---- */
+let UR={p:'7d',from:'',to:''};
+V.usage=app=>{const U=D.usage||{entries:[],images:[]},now=Date.now(),day=864e5;
+ let from=0,to=now+day;if(UR.p==='24h')from=now-day;else if(UR.p==='7d')from=now-7*day;else if(UR.p==='30d')from=now-30*day;else if(UR.p==='custom'){from=UR.from?new Date(UR.from).getTime():0;to=UR.to?new Date(UR.to).getTime()+day:to}
+ const E=(U.entries||[]).filter(e=>{const t=new Date(e.at).getTime();return t>=from&&t<to}),ok=E.filter(e=>e.ok),sum=k=>E.reduce((a,e)=>a+(+e[k]||0),0);
+ const byAcc={},byDay={};E.forEach(e=>{const a=e.account||'(none)';(byAcc[a]??={n:0,cost:0,tok:0}).n++;byAcc[a].cost+=+e.cost_usd||0;byAcc[a].tok+=(+e.input_tokens||0)+(+e.output_tokens||0)+(+e.cache_read_tokens||0)+(+e.cache_creation_tokens||0);
+  const d=String(e.at).slice(0,10);(byDay[d]??={n:0,tok:0,cost:0}).n+=e.ok?1:0;byDay[d].tok+=(+e.input_tokens||0)+(+e.output_tokens||0)+(+e.cache_read_tokens||0)+(+e.cache_creation_tokens||0);byDay[d].cost+=+e.cost_usd||0});
+ const tok=sum('input_tokens')+sum('output_tokens')+sum('cache_read_tokens')+sum('cache_creation_tokens'),maxd=Math.max(1,...Object.values(byDay).map(x=>x.tok));
+ const IM=(U.images||[]).filter(i=>{const t=new Date(i.at).getTime();return t>=from&&t<to});
+ app.innerHTML=`<div class="chips">${[['24h','Last 24 hours'],['7d','Last 7 days'],['30d','Last 30 days'],['all','All time'],['custom','Custom']].map(([k,l])=>`<button class="chip ${UR.p===k?'on':''}" data-p="${k}">${l}</button>`).join('')}${UR.p==='custom'?`<input type="date" id="uf" value="${UR.from}"> to <input type="date" id="ut" value="${UR.to}">`:''}</div>
+ <div class="grid kp"><div class="card"><div class="kpi">${ok.length}</div><div class="muted">articles written${E.length-ok.length?` · ${E.length-ok.length} failed`:''}</div></div><div class="card"><div class="kpi">${fmt(tok)}</div><div class="muted">tokens used (in + out + cache)</div></div><div class="card"><div class="kpi">$${sum('cost_usd').toFixed(2)}</div><div class="muted">API-equivalent cost estimate · your plan is a flat subscription, not billed per token</div></div><div class="card"><div class="kpi">${ok.length?dur(Math.round(sum('seconds')/ok.length)):'–'}</div><div class="muted">average time per article${ok.length?` · ${(sum('turns')/ok.length).toFixed(1)} turns`:''}</div></div></div>
+ ${E.length?'':'<div class="card muted" style="margin-top:12px">Nothing recorded in this period yet. Usage is recorded on every writer run from now on.</div>'}
+ <div class="grid g2" style="margin-top:14px"><div class="card"><h3>By writer account</h3>${Object.entries(byAcc).map(([a,v])=>`<div class="item"><b>${esc(a)}</b> <span class="muted sm">${v.n} call${v.n>1?'s':''} · ${fmt(v.tok)} tokens · $${v.cost.toFixed(2)}</span></div>`).join('')||'<p class="muted sm">–</p>'}</div>
+ <div class="card"><h3>By day</h3>${Object.entries(byDay).sort().reverse().slice(0,14).map(([d,v])=>`<div class="item"><span class="sm">${d}</span> <span class="muted sm">${v.n} article${v.n===1?'':'s'} · ${fmt(v.tok)} tokens · $${v.cost.toFixed(2)}</span><div class="bar" style="width:${Math.max(2,Math.round(100*v.tok/maxd))}%"></div></div>`).join('')||'<p class="muted sm">–</p>'}</div></div>
+ <h2>Images used <span class="muted sm">source and licence of every picture</span></h2><div class="card">${IM.length?`<table><tr><th>When</th><th>Post</th><th>Source</th><th>Licence</th></tr>${IM.map(i=>`<tr><td class="sm">${ago(i.at)}</td><td>${esc(i.post||'')}</td><td>${esc(i.source||'')}</td><td>${esc(i.license||'')}</td></tr>`).join('')}</table>`:'<p class="muted">No images tracked yet. Posts currently use the site\'s built-in drawn artwork. Open-licence images will be listed here once that step is added.</p>'}</div>
+ <h2>Every call <span class="muted sm">newest first</span></h2><div class="card">${E.length?`<table><tr><th>When</th><th>Post</th><th>Account</th><th>Turns</th><th>Time</th><th>Tokens</th><th>Cost</th></tr>${[...E].reverse().slice(0,60).map(e=>`<tr><td class="sm">${ago(e.at)}</td><td>${esc(e.title)}${e.ok?'':' <span class="bad sm">(failed)</span>'}</td><td class="sm">${esc(e.account||'')}</td><td>${e.turns??'–'}</td><td>${e.seconds!=null?dur(Math.round(e.seconds)):'–'}</td><td>${fmt((+e.input_tokens||0)+(+e.output_tokens||0)+(+e.cache_read_tokens||0)+(+e.cache_creation_tokens||0))}</td><td>${e.cost_usd!=null?'$'+(+e.cost_usd).toFixed(3):'–'}</td></tr>`).join('')}</table>`:'<p class="muted">–</p>'}</div>`;
+ app.querySelectorAll('[data-p]').forEach(b=>b.onclick=()=>{UR.p=b.dataset.p;V.usage(app)});const uf=$('#uf'),ut=$('#ut');if(uf)uf.onchange=()=>{UR.from=uf.value;V.usage(app)};if(ut)ut.onchange=()=>{UR.to=ut.value;V.usage(app)}};
+
+V.blog=app=>V.articles(app);
+liveRuns();
 load();

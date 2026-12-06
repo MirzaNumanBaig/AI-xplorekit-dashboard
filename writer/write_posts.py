@@ -73,7 +73,7 @@ class Pool:
             env["CLAUDE_CODE_OAUTH_TOKEN"] = self.tokens[idx]
             # Source text is untrusted web content: no tools, no session files, empty cwd (so no repo instructions load),
             # prompt via stdin (no argv size limit, not visible in `ps`).
-            cmd = [binary, "-p", "--model", model, "--output-format", "text", "--tools", "", "--no-session-persistence"]
+            cmd = [binary, "-p", "--model", model, "--output-format", "json", "--tools", "", "--no-session-persistence"]
             try:
                 with tempfile.TemporaryDirectory() as cwd:
                     r = subprocess.run(cmd, input=prompt, capture_output=True, text=True, timeout=420, env=env, cwd=cwd)
@@ -81,10 +81,20 @@ class Pool:
                 errors.append(f"{self.label(idx)}: {type(e).__name__}")
                 self.cool.add(idx)
                 continue
-            out = (r.stdout or "").strip()
-            if r.returncode == 0 and len(out) > 200:
+            raw = (r.stdout or "").strip()
+            out, usage, is_err = raw, {}, False
+            try:  # `--output-format json`: {"result": text, "usage": {...}, "total_cost_usd": ..., "num_turns": ...}
+                j = json.loads(raw)
+                u = j.get("usage") or {}
+                out, is_err = (j.get("result") or "").strip(), bool(j.get("is_error"))
+                usage = dict(turns=j.get("num_turns"), seconds=round((j.get("duration_ms") or 0) / 1000, 1), cost_usd=j.get("total_cost_usd"),
+                             input_tokens=u.get("input_tokens"), output_tokens=u.get("output_tokens"),
+                             cache_read_tokens=u.get("cache_read_input_tokens"), cache_creation_tokens=u.get("cache_creation_input_tokens"))
+            except Exception:  # plain text (older CLI / test stub)
+                pass
+            if r.returncode == 0 and not is_err and len(out) > 200:
                 self.used[self.label(idx)] = self.used.get(self.label(idx), 0) + 1
-                return out, self.label(idx)
+                return out, self.label(idx), usage
             msg = self.scrub((r.stderr or out)[:160])
             errors.append(f"{self.label(idx)}: {msg}")
             self.cool.add(idx)  # rate limit / auth / empty -> try next account
@@ -94,6 +104,22 @@ class Pool:
         for t in self.tokens:
             s = s.replace(t, "***")
         return re.sub(r"sk-ant-[A-Za-z0-9_\-]+", "***", s)
+
+
+def _usage_row(title, file, calls, ok):
+    def tot(k):
+        v = [c.get(k) for c in calls if isinstance(c.get(k), (int, float))]
+        return round(sum(v), 4) if v else None
+    return dict(at=NOW.isoformat(), title=title[:120], file=file, ok=ok, attempts=len(calls), account=(calls[-1]["account"] if calls else ""),
+                turns=tot("turns"), seconds=tot("seconds"), cost_usd=tot("cost_usd"), input_tokens=tot("input_tokens"), output_tokens=tot("output_tokens"),
+                cache_read_tokens=tot("cache_read_tokens"), cache_creation_tokens=tot("cache_creation_tokens"))
+
+
+def save_usage(rows):
+    db = load("usage.json", {"entries": [], "images": []})
+    db["entries"] = (db.get("entries", []) + rows)[-3000:]
+    db.setdefault("images", [])
+    (DATA / "usage.json").write_text(json.dumps(db, ensure_ascii=False, indent=1))
 
 
 def post_url(site_url, file):
@@ -184,6 +210,7 @@ Rules:
 - Use ONLY facts present in the material. If something is unclear or unconfirmed, say so. Never invent quotes, numbers or names.
 - Do NOT copy sentences from the sources (no more than a few words verbatim). Synthesise and add context.
 - Mention which outlets reported it and (briefly) that a source was originally in {langs_nonen} when relevant.
+- SEO: put the focus keyword naturally in the title, the first sentence and one ## heading; DESCRIPTION is 110-155 characters, a plain answer to "what happened and why does it matter".
 - Structure: an engaging H2-free intro paragraph, 2-3 H2 sections, then "## Why it matters" and "## What to watch".
 - Write as the publication, for readers. NEVER refer to "the material", "the summary I have", "the excerpt", "I", "my sources" or this prompt.
   Say "the report does not say ..." / "it is not yet known whether ..." instead of "the material I have does not say ...".
@@ -194,6 +221,8 @@ Rules:
 Output format (exactly):
 TITLE: <headline, max 90 chars>
 DESCRIPTION: <one-sentence meta description, max 155 chars>
+SEO_TITLE: <search title, max 58 characters, contains the focus keyword>
+FOCUS_KEYWORD: <the 2-4 word phrase people would search for, lowercase; it MUST appear in TITLE, DESCRIPTION, the first paragraph and at least one ## heading>
 TAGS: <3-5 lowercase tags, comma separated>
 CATEGORY: <exactly one name from this list: {categories}. Only if none fits at all, write NEW: <short proposed category name>>
 ---
@@ -219,14 +248,14 @@ def build_prompt(cluster):
 def parse_output(txt):
     head, _, body = txt.partition("\n---\n")
     g = lambda k: (re.search(rf"^{k}:\s*(.+)$", head, re.M | re.I) or [None, ""])[1].strip()
-    title, desc, tags = g("TITLE"), g("DESCRIPTION"), g("TAGS")
-    cat = g("CATEGORY")
-    if not title or len(body.strip()) < 300:
+    info = dict(title=g("TITLE"), desc=g("DESCRIPTION"), seo_title=g("SEO_TITLE"), focus=g("FOCUS_KEYWORD").lower(),
+                tags=[t.strip().lower() for t in g("TAGS").split(",") if t.strip()][:5], body=body.strip(), cat=g("CATEGORY"))
+    if not info["title"] or len(body.strip()) < 300:
         raise ValueError("unparseable model output")
-    leaks = meta_leaks(title + " " + desc + " " + body)
+    leaks = meta_leaks(info["title"] + " " + info["desc"] + " " + body)
     if leaks:
         raise ValueError("meta wording in draft: " + ", ".join(leaks[:5]))
-    return title, desc, [t.strip().lower() for t in tags.split(",") if t.strip()][:5], body.strip(), cat
+    return info
 
 
 META = re.compile(
@@ -237,6 +266,78 @@ META = re.compile(
 
 def meta_leaks(text):
     return sorted({m.group(0).lower() for m in META.finditer(text)})
+
+
+STATUSES = ("draft", "review", "live")
+
+
+def new_status(default):
+    """Status for new posts: the dashboard's setting (config.json: new_articles_status) wins over the PUBLISH_MODE variable."""
+    try:
+        v = json.loads((ROOT / "config.json").read_text()).get("new_articles_status")
+    except Exception:
+        v = None
+    v = {"publish": "live", "published": "live", "pending": "review"}.get(str(v or default).lower(), str(v or default).lower())
+    return v if v in STATUSES else "draft"
+
+
+def _norm(t):
+    return re.sub(r"[^a-z0-9 ]+", " ", str(t).lower().replace("-", " ")).split()
+
+
+def _has(kw, text):
+    k, t = _norm(kw), " ".join(_norm(text))
+    return bool(k) and " ".join(k) in t
+
+
+def read_post(path):
+    """Front matter + body facts used by the dashboard's SEO panel."""
+    txt = Path(path).read_text()
+    m = re.match(r"---\n(.*?)\n---\n?", txt, re.S)
+    fm = {}
+    for line in (m.group(1) if m else "").splitlines():
+        kv = re.match(r"^([A-Za-z_][\w-]*):\s*(.*)$", line)
+        if kv:
+            v = kv.group(2).strip()
+            try:
+                fm[kv.group(1)] = json.loads(v) if v[:1] in '"[' else v
+            except Exception:
+                fm[kv.group(1)] = v
+    body = txt[m.end():] if m else txt
+    main = body.split("\n## Sources")[0]
+    paras = [p for p in re.split(r"\n\s*\n", main.strip()) if p.strip() and not p.lstrip().startswith("#")]
+    status = fm.get("status") or ("draft" if str(fm.get("draft", "true")).lower() != "false" else "live")
+    return dict(fm=fm, status=status if status in STATUSES else "draft", words=len(re.findall(r"[\w'’-]+", main)),
+                first_para=paras[0] if paras else "", headings=re.findall(r"^##\s+(.*)$", main, re.M),
+                sources=len(re.findall(r"^- \[", body.split("\n## Sources")[1], re.M)) if "\n## Sources" in body else 0)
+
+
+def seo_checks(path):
+    """Plain pass/fail checks for one post (title, meta title, meta description, focus keyword, permalink ...)."""
+    r = read_post(path)
+    fm = r["fm"]
+    title, st, desc, kw = (str(fm.get(k, "")) for k in ("title", "seo_title", "description", "focus_keyword"))
+    slug = re.sub(r"^\d{4}-\d{2}-\d{2}-", "", Path(path).stem)
+    c = []
+
+    def add(key, label, ok, note=""):
+        c.append(dict(k=key, label=label, ok=bool(ok), note=note))
+
+    add("title", "Title (≤ 65 characters)", title and len(title) <= 65, f"{len(title)} characters")
+    add("seo_title", "Meta title (≤ 60 characters)", st and len(st) <= 60, f"{len(st)} characters" if st else "missing")
+    add("desc", "Meta description (70–160 characters)", 70 <= len(desc) <= 160, f"{len(desc)} characters")
+    add("kw", "Focus keyword set", 1 <= len(_norm(kw)) <= 5, kw or "missing")
+    if kw:
+        add("kw_title", "Keyword in title", _has(kw, title))
+        add("kw_desc", "Keyword in meta description", _has(kw, desc))
+        add("kw_first", "Keyword in first paragraph", _has(kw, r["first_para"]))
+        add("kw_head", "Keyword in a heading", any(_has(kw, h) for h in r["headings"]))
+        add("kw_slug", "Keyword in permalink", _has(kw, slug))
+    add("slug", "Permalink short and clean (≤ 80 characters)", len(slug) <= 80, "/p/" + Path(path).stem)
+    add("words", "Length (≥ 450 words)", r["words"] >= 450, f"{r['words']} words")
+    add("cat", "Category assigned", fm.get("category"), str(fm.get("category") or "missing"))
+    add("src", "Sources listed", r["sources"] >= 1, f"{r['sources']} source(s)")
+    return dict(status=r["status"], words=r["words"], checks=c, score=round(100 * sum(1 for x in c if x["ok"]) / len(c)))
 
 
 def yaml_str(s):
@@ -264,13 +365,18 @@ def main():
     errors, written = [], []
     log(f"accounts: {len(tokens)} · mode: {mode} · out: {out_dir}")
     clusters = pick_stories(feed, meta, covered, max_posts)
+    usage_rows = []
+    status_new = new_status(mode)
     for cluster in clusters:
+        calls = []
         try:
             prompt = build_prompt(cluster)
             for attempt in (1, 2):  # one retry if the model ignored the output format or leaked meta wording
-                txt, acct = pool.ask(prompt, model, binary)
+                txt, acct, usage = pool.ask(prompt, model, binary)
+                calls.append(dict(account=acct, **usage))
                 try:
-                    title, desc, tags, body, cat = parse_output(txt)
+                    info = parse_output(txt)
+                    title, desc, tags, body, cat = info["title"], info["desc"], info["tags"], info["body"], info["cat"]
                     break
                 except ValueError as ve:
                     if attempt == 2:
@@ -281,6 +387,7 @@ def main():
         except Exception as e:  # noqa
             msg = pool.scrub(str(e))[:300]
             errors.append(f"{cluster[0]['title'][:60]}… → {msg}")
+            usage_rows.append(_usage_row(cluster[0]["title"], "", calls, ok=False))
             log("  failed:", msg)
             if not tokens:
                 break
@@ -292,7 +399,8 @@ def main():
         category = known.get(cat.lower(), "")
         srcs = [dict(name=i["source"], url=i["url"], lang=i.get("lang", "en")) for i in cluster]
         fm = ["---", f"title: {yaml_str(title)}", f"date: {NOW.strftime('%Y-%m-%dT%H:%M:%SZ')}", f"description: {yaml_str(desc)}",
-              f"tags: {json.dumps(tags)}", f"category: {yaml_str(category)}", f"category_proposed: {yaml_str(cat_new)}", f"author: {yaml_str('AI Xplorekit Team')}", f"draft: {'false' if mode == 'publish' else 'true'}",
+              f"seo_title: {yaml_str(info['seo_title'])}", f"focus_keyword: {yaml_str(info['focus'])}",
+              f"tags: {json.dumps(tags)}", f"category: {yaml_str(category)}", f"category_proposed: {yaml_str(cat_new)}", f"author: {yaml_str('AI Xplorekit Team')}", f"status: {status_new}", f"draft: {'false' if status_new == 'live' else 'true'}",
               f"source_languages: {json.dumps(sorted({s['lang'] for s in srcs}))}", f"writer: {yaml_str(acct)}", "generated_by: Claude", "---", ""]
         refs = ["", "## Sources", ""] + [f"- [{s['name']}]({s['url']}) ({LANG_NAMES.get(s['lang'], s['lang'])})" for s in srcs]
         path = out_dir / f"{date}-{slug}.md"
@@ -301,14 +409,24 @@ def main():
             path = out_dir / f"{date}-{slug}-{n}.md"
             n += 1
         path.write_text("\n".join(fm) + body + "\n" + "\n".join(refs) + "\n")
-        written.append(dict(title=title, slug=slug, date=NOW.isoformat(), draft=mode != "publish", langs=sorted({s["lang"] for s in srcs}),
+        written.append(dict(title=title, slug=slug, date=NOW.isoformat(), draft=status_new != "live", status=status_new, langs=sorted({s["lang"] for s in srcs}),
                             sources=[s["name"] for s in srcs], source_urls=[s["url"] for s in srcs], account=acct, file=path.name, tags=tags, category=category or cat_new, writer_name="AI Xplorekit Team",
                             description=desc))
+        usage_rows.append(_usage_row(title, path.name, calls, ok=True))
         log("  wrote", path.name, "via", acct)
         time.sleep(2)
     index["posts"] = (written + index["posts"])[:300]
     site_url = os.environ.get("SITE_URL", "")
+    for p in index["posts"]:  # refresh status + SEO checks from the real files (the dashboard may have changed a status)
+        f = out_dir / str(p.get("file", ""))
+        if f.exists():
+            try:
+                seo = seo_checks(f)
+                p.update(status=seo["status"], draft=seo["status"] != "live", words=seo["words"], seo=dict(score=seo["score"], checks=seo["checks"]))
+            except Exception as e:  # noqa
+                log("seo check failed for", f.name, type(e).__name__)
     check_live(index["posts"], site_url)
+    save_usage(usage_rows)
     (DATA / "posts_index.json").write_text(json.dumps(index, ensure_ascii=False, indent=1))
     prior = load("pipeline.json", {})
     run = dict(at=NOW.isoformat(), seconds=round(time.time() - t0), written=len(written), failed=len(errors), accounts=len(tokens),
