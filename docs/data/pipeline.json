@@ -1,36 +1,36 @@
 {
- "last_run": "2026-12-06T19:15:47.270411+00:00",
+ "last_run": "2026-12-06T19:25:50.475855+00:00",
  "run": {
-  "at": "2026-12-06T19:15:47.270411+00:00",
-  "seconds": 159,
+  "at": "2026-12-06T19:25:50.475855+00:00",
+  "seconds": 147,
   "written": 5,
   "failed": 0,
   "accounts": 1,
   "picked": 5,
   "batch": [
    {
-    "title": "Why LLM hallucinations persist: Habr revisits the Avianca case",
-    "file": "2026-12-06-why-llm-hallucinations-persist-habr-revisits-the-avianca-case.md",
+    "title": "Apple could build an App Store for AI agents, The Verge reports",
+    "file": "2026-12-06-apple-could-build-an-app-store-for-ai-agents-the-verge-reports.md",
     "status": "review"
    },
    {
-    "title": "Hinton's radiologist prediction: how a 2016 AI forecast went wrong",
-    "file": "2026-12-06-hinton-s-radiologist-prediction-how-a-2016-ai-forecast-went-wrong.md",
+    "title": "Claude voting guidance: users asked more where news coverage was thin",
+    "file": "2026-12-06-claude-voting-guidance-users-asked-more-where-news-coverage-was-thin.md",
     "status": "review"
    },
    {
-    "title": "One LLM prompting tip: tell chatbots to skip the meta-information",
-    "file": "2026-12-06-one-llm-prompting-tip-tell-chatbots-to-skip-the-meta-information.md",
+    "title": "MI6 chief Blaise Metreweli warns of \"potentially catastrophic\" AI risks",
+    "file": "2026-12-06-mi6-chief-blaise-metreweli-warns-of-potentially-catastrophic-ai-risks.md",
     "status": "review"
    },
    {
-    "title": "Apple reportedly weighs an AI assistant app store, says Bloomberg's Gurman",
-    "file": "2026-12-06-apple-reportedly-weighs-an-ai-assistant-app-store-says-bloomberg-s.md",
+    "title": "South Korea to Fund Free Generative AI Subscriptions for University Students",
+    "file": "2026-12-06-south-korea-to-fund-free-generative-ai-subscriptions-for-university.md",
     "status": "review"
    },
    {
-    "title": "US Attorney General Says No Evidence of Crimes by Nvidia's Jensen Huang",
-    "file": "2026-12-06-us-attorney-general-says-no-evidence-of-crimes-by-nvidia-s-jensen.md",
+    "title": "Why blocked-PR counts mislead when judging coding agents",
+    "file": "2026-12-06-why-blocked-pr-counts-mislead-when-judging-coding-agents.md",
     "status": "review"
    }
   ]
@@ -135,12 +135,47 @@
      "status": "review"
     }
    ]
+  },
+  {
+   "at": "2026-12-06T19:25:50.475855+00:00",
+   "seconds": 147,
+   "written": 5,
+   "failed": 0,
+   "accounts": 1,
+   "picked": 5,
+   "batch": [
+    {
+     "title": "Apple could build an App Store for AI agents, The Verge reports",
+     "file": "2026-12-06-apple-could-build-an-app-store-for-ai-agents-the-verge-reports.md",
+     "status": "review"
+    },
+    {
+     "title": "Claude voting guidance: users asked more where news coverage was thin",
+     "file": "2026-12-06-claude-voting-guidance-users-asked-more-where-news-coverage-was-thin.md",
+     "status": "review"
+    },
+    {
+     "title": "MI6 chief Blaise Metreweli warns of \"potentially catastrophic\" AI risks",
+     "file": "2026-12-06-mi6-chief-blaise-metreweli-warns-of-potentially-catastrophic-ai-risks.md",
+     "status": "review"
+    },
+    {
+     "title": "South Korea to Fund Free Generative AI Subscriptions for University Students",
+     "file": "2026-12-06-south-korea-to-fund-free-generative-ai-subscriptions-for-university.md",
+     "status": "review"
+    },
+    {
+     "title": "Why blocked-PR counts mislead when judging coding agents",
+     "file": "2026-12-06-why-blocked-pr-counts-mislead-when-judging-coding-agents.md",
+     "status": "review"
+    }
+   ]
   }
  ],
  "mode": "draft",
  "accounts_configured": 1,
  "accounts_used": {
-  "account-1": 6
+  "account-1": 5
  },
  "target_configured": true,
  "target_label": "",
@@ -149,8 +184,733 @@
  "model": "sonnet",
  "written_last_run": 5,
  "errors": [],
- "posts_total": 24,
+ "posts_total": 29,
  "posts": [
+  {
+   "title": "Apple could build an App Store for AI agents, The Verge reports",
+   "slug": "apple-could-build-an-app-store-for-ai-agents-the-verge-reports",
+   "date": "2026-12-06T19:25:50.475855+00:00",
+   "draft": true,
+   "status": "review",
+   "flags": [
+    "single source"
+   ],
+   "langs": [
+    "en"
+   ],
+   "sources": [
+    "The Verge AI"
+   ],
+   "account": "account-1",
+   "file": "2026-12-06-apple-could-build-an-app-store-for-ai-agents-the-verge-reports.md",
+   "tags": [
+    "apple",
+    "siri",
+    "ai agents",
+    "app store",
+    "bloomberg"
+   ],
+   "category": "Frontier Models",
+   "writer_name": "AI Xplorekit Team",
+   "description": "Apple may build an App Store for AI agents around a new agentic Siri, according to The Verge's account of a Bloomberg report. Here is what is known.",
+   "words": 644,
+   "seo": {
+    "score": 94,
+    "checks": [
+     {
+      "k": "title",
+      "label": "Title (≤ 65 characters)",
+      "ok": true,
+      "note": "63 characters"
+     },
+     {
+      "k": "seo_title",
+      "label": "Meta title (≤ 60 characters)",
+      "ok": true,
+      "note": "45 characters"
+     },
+     {
+      "k": "desc",
+      "label": "Meta description (70–160 characters)",
+      "ok": true,
+      "note": "148 characters"
+     },
+     {
+      "k": "kw",
+      "label": "Focus keyword set",
+      "ok": true,
+      "note": "app store for ai agents"
+     },
+     {
+      "k": "kw_title",
+      "label": "Keyword in title",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_desc",
+      "label": "Keyword in meta description",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_first",
+      "label": "Keyword in first paragraph",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_head",
+      "label": "Keyword in a heading",
+      "ok": false,
+      "note": ""
+     },
+     {
+      "k": "kw_slug",
+      "label": "Keyword in permalink",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "slug",
+      "label": "Permalink short and clean (≤ 80 characters)",
+      "ok": true,
+      "note": "/p/2026-12-06-apple-could-build-an-app-store-for-ai-agents-the-verge-reports"
+     },
+     {
+      "k": "words",
+      "label": "Length (≥ 450 words)",
+      "ok": true,
+      "note": "644 words"
+     },
+     {
+      "k": "cat",
+      "label": "Category assigned",
+      "ok": true,
+      "note": "Frontier Models"
+     },
+     {
+      "k": "aeo_take",
+      "label": "Key takeaways block (AEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "aeo_faq",
+      "label": "FAQ block (AEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "geo_attr",
+      "label": "Sources attributed in text (GEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "img",
+      "label": "Image with credit and alt text",
+      "ok": true,
+      "note": "open-licence image"
+     },
+     {
+      "k": "src",
+      "label": "Sources listed",
+      "ok": true,
+      "note": "1 source(s)"
+     }
+    ]
+   },
+   "image": {
+    "src": "/img/posts/2026-12-06-apple-could-build-an-app-store-for-ai-agents-the-verge-reports.jpg",
+    "credit": "Image: “Filio web media and reporting workspace illustration”, Filio Corp, CC BY-SA 4.0, via Wikimedia Commons",
+    "crop": "50% 50%",
+    "zoom": "1"
+   },
+   "url": "https://ai.xplorekit.online/p/2026-12-06-apple-could-build-an-app-store-for-ai-agents-the-verge-reports",
+   "live": false,
+   "checked": "2026-12-06T19:25:50.475855+00:00"
+  },
+  {
+   "title": "Claude voting guidance: users asked more where news coverage was thin",
+   "slug": "claude-voting-guidance-users-asked-more-where-news-coverage-was-thin",
+   "date": "2026-12-06T19:25:50.475855+00:00",
+   "draft": true,
+   "status": "review",
+   "flags": [
+    "single source"
+   ],
+   "langs": [
+    "en"
+   ],
+   "sources": [
+    "The Decoder"
+   ],
+   "account": "account-1",
+   "file": "2026-12-06-claude-voting-guidance-users-asked-more-where-news-coverage-was-thin.md",
+   "tags": [
+    "anthropic",
+    "claude",
+    "elections",
+    "midterms",
+    "ai usage"
+   ],
+   "category": "Research & Benchmarks",
+   "writer_name": "AI Xplorekit Team",
+   "description": "Anthropic says Claude voting guidance requests rose on Election Day 2026, especially for races with less news coverage, The Decoder reports.",
+   "words": 725,
+   "seo": {
+    "score": 82,
+    "checks": [
+     {
+      "k": "title",
+      "label": "Title (≤ 65 characters)",
+      "ok": false,
+      "note": "69 characters"
+     },
+     {
+      "k": "seo_title",
+      "label": "Meta title (≤ 60 characters)",
+      "ok": true,
+      "note": "46 characters"
+     },
+     {
+      "k": "desc",
+      "label": "Meta description (70–160 characters)",
+      "ok": true,
+      "note": "140 characters"
+     },
+     {
+      "k": "kw",
+      "label": "Focus keyword set",
+      "ok": true,
+      "note": "claude voting guidance"
+     },
+     {
+      "k": "kw_title",
+      "label": "Keyword in title",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_desc",
+      "label": "Keyword in meta description",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_first",
+      "label": "Keyword in first paragraph",
+      "ok": false,
+      "note": ""
+     },
+     {
+      "k": "kw_head",
+      "label": "Keyword in a heading",
+      "ok": false,
+      "note": ""
+     },
+     {
+      "k": "kw_slug",
+      "label": "Keyword in permalink",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "slug",
+      "label": "Permalink short and clean (≤ 80 characters)",
+      "ok": true,
+      "note": "/p/2026-12-06-claude-voting-guidance-users-asked-more-where-news-coverage-was-thin"
+     },
+     {
+      "k": "words",
+      "label": "Length (≥ 450 words)",
+      "ok": true,
+      "note": "725 words"
+     },
+     {
+      "k": "cat",
+      "label": "Category assigned",
+      "ok": true,
+      "note": "Research & Benchmarks"
+     },
+     {
+      "k": "aeo_take",
+      "label": "Key takeaways block (AEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "aeo_faq",
+      "label": "FAQ block (AEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "geo_attr",
+      "label": "Sources attributed in text (GEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "img",
+      "label": "Image with credit and alt text",
+      "ok": true,
+      "note": "open-licence image"
+     },
+     {
+      "k": "src",
+      "label": "Sources listed",
+      "ok": true,
+      "note": "1 source(s)"
+     }
+    ]
+   },
+   "image": {
+    "src": "/img/posts/2026-12-06-claude-voting-guidance-users-asked-more-where-news-coverage-was-thin.jpg",
+    "credit": "Image: “Beer Mythos Chania”, Jebulon, CC0, via Wikimedia Commons",
+    "crop": "50% 50%",
+    "zoom": "1"
+   },
+   "url": "https://ai.xplorekit.online/p/2026-12-06-claude-voting-guidance-users-asked-more-where-news-coverage-was-thin",
+   "live": false,
+   "checked": "2026-12-06T19:25:50.475855+00:00"
+  },
+  {
+   "title": "MI6 chief Blaise Metreweli warns of \"potentially catastrophic\" AI risks",
+   "slug": "mi6-chief-blaise-metreweli-warns-of-potentially-catastrophic-ai-risks",
+   "date": "2026-12-06T19:25:50.475855+00:00",
+   "draft": true,
+   "status": "review",
+   "flags": [
+    "single source"
+   ],
+   "langs": [
+    "de"
+   ],
+   "sources": [
+    "t3n"
+   ],
+   "account": "account-1",
+   "file": "2026-12-06-mi6-chief-blaise-metreweli-warns-of-potentially-catastrophic-ai-risks.md",
+   "tags": [
+    "mi6",
+    "ai security",
+    "cognitive warfare",
+    "russia",
+    "doha forum"
+   ],
+   "category": "Safety & Security",
+   "writer_name": "AI Xplorekit Team",
+   "description": "MI6 chief Blaise Metreweli warned in Doha of potentially catastrophic AI risks, including Russian cognitive warfare. Here is what was said.",
+   "words": 593,
+   "seo": {
+    "score": 65,
+    "checks": [
+     {
+      "k": "title",
+      "label": "Title (≤ 65 characters)",
+      "ok": false,
+      "note": "71 characters"
+     },
+     {
+      "k": "seo_title",
+      "label": "Meta title (≤ 60 characters)",
+      "ok": true,
+      "note": "40 characters"
+     },
+     {
+      "k": "desc",
+      "label": "Meta description (70–160 characters)",
+      "ok": true,
+      "note": "139 characters"
+     },
+     {
+      "k": "kw",
+      "label": "Focus keyword set",
+      "ok": true,
+      "note": "mi6 chief ai warning"
+     },
+     {
+      "k": "kw_title",
+      "label": "Keyword in title",
+      "ok": false,
+      "note": ""
+     },
+     {
+      "k": "kw_desc",
+      "label": "Keyword in meta description",
+      "ok": false,
+      "note": ""
+     },
+     {
+      "k": "kw_first",
+      "label": "Keyword in first paragraph",
+      "ok": false,
+      "note": ""
+     },
+     {
+      "k": "kw_head",
+      "label": "Keyword in a heading",
+      "ok": false,
+      "note": ""
+     },
+     {
+      "k": "kw_slug",
+      "label": "Keyword in permalink",
+      "ok": false,
+      "note": ""
+     },
+     {
+      "k": "slug",
+      "label": "Permalink short and clean (≤ 80 characters)",
+      "ok": true,
+      "note": "/p/2026-12-06-mi6-chief-blaise-metreweli-warns-of-potentially-catastrophic-ai-risks"
+     },
+     {
+      "k": "words",
+      "label": "Length (≥ 450 words)",
+      "ok": true,
+      "note": "593 words"
+     },
+     {
+      "k": "cat",
+      "label": "Category assigned",
+      "ok": true,
+      "note": "Safety & Security"
+     },
+     {
+      "k": "aeo_take",
+      "label": "Key takeaways block (AEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "aeo_faq",
+      "label": "FAQ block (AEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "geo_attr",
+      "label": "Sources attributed in text (GEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "img",
+      "label": "Image with credit and alt text",
+      "ok": true,
+      "note": "open-licence image"
+     },
+     {
+      "k": "src",
+      "label": "Sources listed",
+      "ok": true,
+      "note": "1 source(s)"
+     }
+    ]
+   },
+   "image": {
+    "src": "/img/posts/2026-12-06-mi6-chief-blaise-metreweli-warns-of-potentially-catastrophic-ai-risks.jpg",
+    "credit": "Image: “EU2024BE 240118 Brussels Cybersecurity Summit Square JNZT 0007”, belgium24.eu, CC BY 2.0, via Wikimedia Commons",
+    "crop": "50% 50%",
+    "zoom": "1"
+   },
+   "url": "https://ai.xplorekit.online/p/2026-12-06-mi6-chief-blaise-metreweli-warns-of-potentially-catastrophic-ai-risks",
+   "live": false,
+   "checked": "2026-12-06T19:25:50.475855+00:00"
+  },
+  {
+   "title": "South Korea to Fund Free Generative AI Subscriptions for University Students",
+   "slug": "south-korea-to-fund-free-generative-ai-subscriptions-for-university",
+   "date": "2026-12-06T19:25:50.475855+00:00",
+   "draft": true,
+   "status": "review",
+   "flags": [
+    "single source"
+   ],
+   "langs": [
+    "zh"
+   ],
+   "sources": [
+    "IT之家"
+   ],
+   "account": "account-1",
+   "file": "2026-12-06-south-korea-to-fund-free-generative-ai-subscriptions-for-university.md",
+   "tags": [
+    "south korea",
+    "education policy",
+    "generative ai",
+    "universities",
+    "subscriptions"
+   ],
+   "category": "Education",
+   "writer_name": "AI Xplorekit Team",
+   "description": "South Korea's education ministry will fund shared AI subscriptions for university students from March 2027, with about 20 billion won budgeted.",
+   "words": 565,
+   "seo": {
+    "score": 71,
+    "checks": [
+     {
+      "k": "title",
+      "label": "Title (≤ 65 characters)",
+      "ok": false,
+      "note": "76 characters"
+     },
+     {
+      "k": "seo_title",
+      "label": "Meta title (≤ 60 characters)",
+      "ok": true,
+      "note": "51 characters"
+     },
+     {
+      "k": "desc",
+      "label": "Meta description (70–160 characters)",
+      "ok": true,
+      "note": "143 characters"
+     },
+     {
+      "k": "kw",
+      "label": "Focus keyword set",
+      "ok": true,
+      "note": "generative ai for university students"
+     },
+     {
+      "k": "kw_title",
+      "label": "Keyword in title",
+      "ok": false,
+      "note": ""
+     },
+     {
+      "k": "kw_desc",
+      "label": "Keyword in meta description",
+      "ok": false,
+      "note": ""
+     },
+     {
+      "k": "kw_first",
+      "label": "Keyword in first paragraph",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_head",
+      "label": "Keyword in a heading",
+      "ok": false,
+      "note": ""
+     },
+     {
+      "k": "kw_slug",
+      "label": "Keyword in permalink",
+      "ok": false,
+      "note": ""
+     },
+     {
+      "k": "slug",
+      "label": "Permalink short and clean (≤ 80 characters)",
+      "ok": true,
+      "note": "/p/2026-12-06-south-korea-to-fund-free-generative-ai-subscriptions-for-university"
+     },
+     {
+      "k": "words",
+      "label": "Length (≥ 450 words)",
+      "ok": true,
+      "note": "565 words"
+     },
+     {
+      "k": "cat",
+      "label": "Category assigned",
+      "ok": true,
+      "note": "Education"
+     },
+     {
+      "k": "aeo_take",
+      "label": "Key takeaways block (AEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "aeo_faq",
+      "label": "FAQ block (AEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "geo_attr",
+      "label": "Sources attributed in text (GEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "img",
+      "label": "Image with credit and alt text",
+      "ok": true,
+      "note": "open-licence image"
+     },
+     {
+      "k": "src",
+      "label": "Sources listed",
+      "ok": true,
+      "note": "1 source(s)"
+     }
+    ]
+   },
+   "image": {
+    "src": "/img/posts/2026-12-06-south-korea-to-fund-free-generative-ai-subscriptions-for-university.jpg",
+    "credit": "Image: “Münster, Gievenbeck, Alte Sternwarte -- 2020 -- 0729”, Dietmar Rabich, CC BY-SA 4.0, via Wikimedia Commons",
+    "crop": "50% 50%",
+    "zoom": "1"
+   },
+   "url": "https://ai.xplorekit.online/p/2026-12-06-south-korea-to-fund-free-generative-ai-subscriptions-for-university",
+   "live": false,
+   "checked": "2026-12-06T19:25:50.475855+00:00"
+  },
+  {
+   "title": "Why blocked-PR counts mislead when judging coding agents",
+   "slug": "why-blocked-pr-counts-mislead-when-judging-coding-agents",
+   "date": "2026-12-06T19:25:50.475855+00:00",
+   "draft": true,
+   "status": "review",
+   "flags": [
+    "single source"
+   ],
+   "langs": [
+    "ru"
+   ],
+   "sources": [
+    "Habr AI"
+   ],
+   "account": "account-1",
+   "file": "2026-12-06-why-blocked-pr-counts-mislead-when-judging-coding-agents.md",
+   "tags": [
+    "coding agents",
+    "evaluation",
+    "code review",
+    "ci",
+    "habr"
+   ],
+   "category": "Research & Benchmarks",
+   "writer_name": "AI Xplorekit Team",
+   "description": "A Habr essay argues that counting blocked pull requests is a poor way to judge coding agents, and urges separate human review of each check.",
+   "words": 777,
+   "seo": {
+    "score": 100,
+    "checks": [
+     {
+      "k": "title",
+      "label": "Title (≤ 65 characters)",
+      "ok": true,
+      "note": "56 characters"
+     },
+     {
+      "k": "seo_title",
+      "label": "Meta title (≤ 60 characters)",
+      "ok": true,
+      "note": "45 characters"
+     },
+     {
+      "k": "desc",
+      "label": "Meta description (70–160 characters)",
+      "ok": true,
+      "note": "140 characters"
+     },
+     {
+      "k": "kw",
+      "label": "Focus keyword set",
+      "ok": true,
+      "note": "coding agents"
+     },
+     {
+      "k": "kw_title",
+      "label": "Keyword in title",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_desc",
+      "label": "Keyword in meta description",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_first",
+      "label": "Keyword in first paragraph",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_head",
+      "label": "Keyword in a heading",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_slug",
+      "label": "Keyword in permalink",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "slug",
+      "label": "Permalink short and clean (≤ 80 characters)",
+      "ok": true,
+      "note": "/p/2026-12-06-why-blocked-pr-counts-mislead-when-judging-coding-agents"
+     },
+     {
+      "k": "words",
+      "label": "Length (≥ 450 words)",
+      "ok": true,
+      "note": "777 words"
+     },
+     {
+      "k": "cat",
+      "label": "Category assigned",
+      "ok": true,
+      "note": "Research & Benchmarks"
+     },
+     {
+      "k": "aeo_take",
+      "label": "Key takeaways block (AEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "aeo_faq",
+      "label": "FAQ block (AEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "geo_attr",
+      "label": "Sources attributed in text (GEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "img",
+      "label": "Image with credit and alt text",
+      "ok": true,
+      "note": "open-licence image"
+     },
+     {
+      "k": "src",
+      "label": "Sources listed",
+      "ok": true,
+      "note": "1 source(s)"
+     }
+    ]
+   },
+   "image": {
+    "src": "/img/posts/2026-12-06-why-blocked-pr-counts-mislead-when-judging-coding-agents.jpg",
+    "credit": "Image: “Cursor AI Coding Agent”, LrgFranzones, CC BY-SA 4.0, via Wikimedia Commons",
+    "crop": "50% 50%",
+    "zoom": "1"
+   },
+   "url": "https://ai.xplorekit.online/p/2026-12-06-why-blocked-pr-counts-mislead-when-judging-coding-agents",
+   "live": false,
+   "checked": "2026-12-06T19:25:50.475855+00:00"
+  },
   {
    "title": "Why LLM hallucinations persist: Habr revisits the Avianca case",
    "slug": "why-llm-hallucinations-persist-habr-revisits-the-avianca-case",
@@ -294,7 +1054,7 @@
    },
    "url": "https://ai.xplorekit.online/p/2026-12-06-why-llm-hallucinations-persist-habr-revisits-the-avianca-case",
    "live": false,
-   "checked": "2026-12-06T19:15:47.270411+00:00"
+   "checked": "2026-12-06T19:25:50.475855+00:00"
   },
   {
    "title": "Hinton's radiologist prediction: how a 2016 AI forecast went wrong",
@@ -439,7 +1199,7 @@
    },
    "url": "https://ai.xplorekit.online/p/2026-12-06-hinton-s-radiologist-prediction-how-a-2016-ai-forecast-went-wrong",
    "live": false,
-   "checked": "2026-12-06T19:15:47.270411+00:00"
+   "checked": "2026-12-06T19:25:50.475855+00:00"
   },
   {
    "title": "One LLM prompting tip: tell chatbots to skip the meta-information",
@@ -584,7 +1344,7 @@
    },
    "url": "https://ai.xplorekit.online/p/2026-12-06-one-llm-prompting-tip-tell-chatbots-to-skip-the-meta-information",
    "live": false,
-   "checked": "2026-12-06T19:15:47.270411+00:00"
+   "checked": "2026-12-06T19:25:50.475855+00:00"
   },
   {
    "title": "Apple reportedly weighs an AI assistant app store, says Bloomberg's Gurman",
@@ -729,7 +1489,7 @@
    },
    "url": "https://ai.xplorekit.online/p/2026-12-06-apple-reportedly-weighs-an-ai-assistant-app-store-says-bloomberg-s",
    "live": false,
-   "checked": "2026-12-06T19:15:47.270411+00:00"
+   "checked": "2026-12-06T19:25:50.475855+00:00"
   },
   {
    "title": "US Attorney General Says No Evidence of Crimes by Nvidia's Jensen Huang",
@@ -874,7 +1634,7 @@
    },
    "url": "https://ai.xplorekit.online/p/2026-12-06-us-attorney-general-says-no-evidence-of-crimes-by-nvidia-s-jensen",
    "live": false,
-   "checked": "2026-12-06T19:15:47.270411+00:00"
+   "checked": "2026-12-06T19:25:50.475855+00:00"
   },
   {
    "title": "Coding benchmark on an RTX 3080 laptop pits Qwen 4 against Inkling 2 Mini",
@@ -1016,7 +1776,7 @@
    },
    "url": "https://ai.xplorekit.online/p/2026-12-06-coding-benchmark-on-an-rtx-3080-laptop-pits-qwen-4-against-inkling-2",
    "live": true,
-   "checked": "2026-12-06T19:15:47.270411+00:00"
+   "checked": "2026-12-06T19:25:50.475855+00:00"
   },
   {
    "title": "MCP Inspector: How to See What an LLM Gets Back from an MCP Server",
@@ -1158,7 +1918,7 @@
    },
    "url": "https://ai.xplorekit.online/p/2026-12-06-mcp-inspector-how-to-see-what-an-llm-gets-back-from-an-mcp-server",
    "live": true,
-   "checked": "2026-12-06T19:15:47.270411+00:00"
+   "checked": "2026-12-06T19:25:50.475855+00:00"
   },
   {
    "title": "Managers are turning to an AI coach to prepare for hard conversations",
@@ -1300,7 +2060,7 @@
    },
    "url": "https://ai.xplorekit.online/p/2026-12-06-managers-are-turning-to-an-ai-coach-to-prepare-for-hard-conversations",
    "live": true,
-   "checked": "2026-12-06T19:15:47.270411+00:00"
+   "checked": "2026-12-06T19:25:50.475855+00:00"
   },
   {
    "title": "YouTube AI music demonetization: fully AI tracks lose subscription payouts",
@@ -1443,7 +2203,7 @@
    },
    "url": "https://ai.xplorekit.online/p/2026-12-06-youtube-ai-music-demonetization-fully-ai-tracks-lose-subscription",
    "live": true,
-   "checked": "2026-12-06T19:15:47.270411+00:00"
+   "checked": "2026-12-06T19:25:50.475855+00:00"
   },
   {
    "title": "Napoleon secret code reportedly cracked by OpenAI's GPT-6 Astra",
@@ -1585,7 +2345,7 @@
    },
    "url": "https://ai.xplorekit.online/p/2026-12-06-napoleon-secret-code-reportedly-cracked-by-openai-s-gpt-6-astra",
    "live": true,
-   "checked": "2026-12-06T19:15:47.270411+00:00"
+   "checked": "2026-12-06T19:25:50.475855+00:00"
   },
   {
    "title": "LLM cross-checking: Kimi, GLM and Qwen tested as each other's reviewers",
@@ -1727,7 +2487,7 @@
    },
    "url": "https://ai.xplorekit.online/p/2026-12-06-llm-cross-checking-kimi-glm-and-qwen-tested-as-each-other-s-reviewers",
    "live": true,
-   "checked": "2026-12-06T19:15:47.270411+00:00"
+   "checked": "2026-12-06T19:25:50.475855+00:00"
   },
   {
    "title": "Pangram CEO Says Its AI Detector Is Not Infallible, Admits Weak Spots",
@@ -1869,7 +2629,7 @@
    },
    "url": "https://ai.xplorekit.online/p/2026-12-06-pangram-ceo-says-its-ai-detector-is-not-infallible-admits-weak-spots",
    "live": true,
-   "checked": "2026-12-06T19:15:47.270411+00:00"
+   "checked": "2026-12-06T19:25:50.475855+00:00"
   },
   {
    "title": "OpenAI and Anthropic Say AI Found Cryptography Weaknesses, Not an Immediate Threat",
@@ -2016,7 +2776,7 @@
    },
    "url": "https://ai.xplorekit.online/p/2026-12-06-openai-and-anthropic-say-ai-found-cryptography-weaknesses-not",
    "live": true,
-   "checked": "2026-12-06T19:15:47.270411+00:00"
+   "checked": "2026-12-06T19:25:50.475855+00:00"
   },
   {
    "title": "Stanford finds hints of a shared factual world across language models",
@@ -2158,7 +2918,7 @@
    },
    "url": "https://ai.xplorekit.online/p/2026-12-06-stanford-finds-hints-of-a-shared-factual-world-across-language-models",
    "live": true,
-   "checked": "2026-12-06T19:15:47.270411+00:00"
+   "checked": "2026-12-06T19:25:50.475855+00:00"
   },
   {
    "title": "Clay Institute hails Riemann proof as historic but withholds the $1 million",
@@ -2185,7 +2945,7 @@
    "description": "The Clay Mathematics Institute calls an Anthropic researcher's formally verified Riemann hypothesis proof historic, but says human understanding must come before any prize.",
    "url": "https://ai.xplorekit.online/p/2026-12-06-clay-institute-hails-riemann-proof-as-historic-but-withholds-the-1",
    "live": true,
-   "checked": "2026-12-06T19:15:47.270411+00:00",
+   "checked": "2026-12-06T19:25:50.475855+00:00",
    "status": "live",
    "words": 564,
    "seo": {
@@ -2292,7 +3052,7 @@
    "description": "A four-part Habr series reaches its latest installment: a personal dashboard, article editor, multi-platform publishing, style guides and a test framework.",
    "url": "https://ai.xplorekit.online/p/2026-12-06-a-habr-author-details-an-editor-seven-site-publishing-and-tests-built",
    "live": true,
-   "checked": "2026-12-06T19:15:47.270411+00:00",
+   "checked": "2026-12-06T19:25:50.475855+00:00",
    "status": "live",
    "words": 566,
    "seo": {
@@ -2399,7 +3159,7 @@
    "description": "Numerama reports that mixture-of-experts architecture now underpins most major open-weight models, letting them grow without compute costs rising as fast.",
    "url": "https://ai.xplorekit.online/p/2026-12-06-mixture-of-experts-the-design-behind-many-open-weight-ai-models",
    "live": true,
-   "checked": "2026-12-06T19:15:47.270411+00:00",
+   "checked": "2026-12-06T19:25:50.475855+00:00",
    "status": "live",
    "words": 593,
    "seo": {
@@ -2505,7 +3265,7 @@
    "description": "OpenAI says more capable models are better at noticing safety evaluations, with its latest model recognizing the test setting in up to 70% of some tests.",
    "url": "https://ai.xplorekit.online/p/2026-12-06-openai-says-its-newest-model-often-recognizes-when-it-is-being-safety",
    "live": true,
-   "checked": "2026-12-06T19:15:47.270411+00:00",
+   "checked": "2026-12-06T19:25:50.475855+00:00",
    "status": "live",
    "words": 602,
    "seo": {
@@ -2612,7 +3372,7 @@
    "description": "Perplexity reports stopping an autonomous AI agent that sent 48,000 requests in 13 minutes to steal credentials; two other targets were reportedly breached.",
    "url": "https://ai.xplorekit.online/p/2026-12-06-perplexity-says-it-blocked-an-autonomous-ai-attacker-that-breached-two",
    "live": true,
-   "checked": "2026-12-06T19:15:47.270411+00:00",
+   "checked": "2026-12-06T19:25:50.475855+00:00",
    "status": "live",
    "words": 521,
    "seo": {
@@ -2719,7 +3479,7 @@
    "description": "Developers reportedly like AWS's Trainium3SR inference system and its Ergo open-weight model, but chip supply and software maturity remain open problems.",
    "url": "https://ai.xplorekit.online/p/2026-12-06-developers-praise-aws-s-trainium3sr-inference-chip-but-supply-is",
    "live": true,
-   "checked": "2026-12-06T19:15:47.270411+00:00",
+   "checked": "2026-12-06T19:25:50.475855+00:00",
    "status": "live",
    "words": 568,
    "seo": {
@@ -2824,7 +3584,7 @@
    "description": "StepFun and Infinigence have reportedly halted Hong Kong listing plans after an anti-graft probe into Chen Jining, a key backer of China's AI push.",
    "url": "https://ai.xplorekit.online/p/2026-12-06-two-chinese-ai-startups-pause-hong-kong-ipos-after-shanghai-s-ex-party",
    "live": false,
-   "checked": "2026-12-06T19:15:47.270411+00:00",
+   "checked": "2026-12-06T19:25:50.475855+00:00",
    "status": "draft",
    "words": 542,
    "seo": {
@@ -2929,7 +3689,7 @@
    "description": "A CNBC analysis, relayed by AI Times Korea, says a Chinese satellite company trained an image-analysis model on Nvidia A800 chips and sold satellites to Iran.",
    "url": "https://ai.xplorekit.online/p/2026-12-06-chinese-satellite-firm-reportedly-trained-military-relevant-ai",
    "live": false,
-   "checked": "2026-12-06T19:15:47.270411+00:00",
+   "checked": "2026-12-06T19:25:50.475855+00:00",
    "status": "draft",
    "words": 546,
    "seo": {
@@ -3036,7 +3796,7 @@
    "description": "Ai2's 4B-parameter DR Tulu 2 was trained in a cheap simulated search environment and beat larger open research agents on nine of 10 tests.",
    "url": "https://ai.xplorekit.online/p/2026-12-06-ai2-trains-a-small-research-agent-in-a-17-52-simulated-web-beating",
    "live": false,
-   "checked": "2026-12-06T19:15:47.270411+00:00",
+   "checked": "2026-12-06T19:25:50.475855+00:00",
    "status": "draft",
    "words": 613,
    "seo": {
@@ -3141,7 +3901,7 @@
    "description": "Alibaba has opened BermudaScope, a Qwen-based research system, to researchers worldwide, with a reported counterexample to a 20-year-old math conjecture.",
    "url": "https://ai.xplorekit.online/p/2026-12-06-alibaba-opens-bermudascope-a-qwen-based-research-ai-said-to-counter-a-",
    "live": true,
-   "checked": "2026-12-06T19:15:47.270411+00:00",
+   "checked": "2026-12-06T19:25:50.475855+00:00",
    "status": "live",
    "words": 635,
    "seo": {
