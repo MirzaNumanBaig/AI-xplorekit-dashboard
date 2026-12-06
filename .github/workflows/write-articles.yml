@@ -23,9 +23,9 @@ jobs:
       matrix: ${{ steps.q.outputs.matrix }}
       count: ${{ steps.q.outputs.count }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
         with: { ref: main }
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v6
         with: { python-version: "3.12" }
       - id: q
         run: python agents/pending_briefs.py --matrix --github-output
@@ -49,9 +49,9 @@ jobs:
       HAS_T3: ${{ (secrets.CLAUDE_CODE_OAUTH_TOKEN_3 || secrets.CLAUDE_TOKEN_3) != '' }}
       HAS_T1: ${{ (secrets.CLAUDE_CODE_OAUTH_TOKEN || secrets.CLAUDE_TOKEN_1) != '' }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
         with: { ref: main }
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v6
         with: { python-version: "3.12" }
 
       - name: Fetch readable sources

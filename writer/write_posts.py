@@ -100,8 +100,14 @@ def slugify(s):
     return s or "post"
 
 
+GENERIC = set("""model models open source launches launch releases release announces new agent agents research system tool tools
+introduces unveils trained training using with from that this into says said after about their more most over than year years first
+large language based beats beating outperform outperforms best latest update updates version real time live full""".split())
+
+
 def terms(title):
-    return {w for w in re.findall(r"[a-z0-9\.]{4,}", title.lower())}
+    """Distinctive words of a headline: generic AI-news words are ignored so unrelated stories don't get clustered."""
+    return {w for w in re.findall(r"[a-z0-9\.\-]{4,}", title.lower()) if w not in GENERIC}
 
 
 def pick_stories(feed, meta, covered, n):
@@ -154,6 +160,8 @@ Rules:
 - Structure: an engaging H2-free intro paragraph, 2-3 H2 sections, then "## Why it matters" and "## What to watch".
 - Write as the publication, for readers. NEVER refer to "the material", "the summary I have", "the excerpt", "I", "my sources" or this prompt.
   Say "the report does not say ..." / "it is not yet known whether ..." instead of "the material I have does not say ...".
+- Claims about named people or alleged wrongdoing: attribute them exactly ("X told Y", "according to ...") and never go beyond what the sources say.
+  If a claim comes from anonymous sources or a single secondhand report, say so in the text.
 - Do not include a sources list; it is added automatically.
 
 Output format (exactly):
@@ -186,7 +194,20 @@ def parse_output(txt):
     title, desc, tags = g("TITLE"), g("DESCRIPTION"), g("TAGS")
     if not title or len(body.strip()) < 300:
         raise ValueError("unparseable model output")
+    leaks = meta_leaks(title + " " + desc + " " + body)
+    if leaks:
+        raise ValueError("meta wording in draft: " + ", ".join(leaks[:5]))
     return title, desc, [t.strip().lower() for t in tags.split(",") if t.strip()][:5], body.strip()
+
+
+META = re.compile(
+    r"(\bI\b(?! (?:Corps|Co\b))|\bmy sources\b|\bthe (?:excerpt|excerpts)\b|\bexcerpt (?:available|I)\b|\bavailable to me\b|"
+    r"\b(?:material|summary|text|details|reports?|information|snippet)s? (?:I |we )?(?:have|has|available|provided|supplied|reviewed|worked from)\b|"
+    r"\bsupplied (?:material|sources?)\b|\bthe (?:material|summary) (?:provided|supplied|above)\b|\bsource material\b|\btruncated\b)", re.I)
+
+
+def meta_leaks(text):
+    return sorted({m.group(0).lower() for m in META.finditer(text)})
 
 
 def yaml_str(s):
@@ -215,14 +236,17 @@ def main():
     for cluster in pick_stories(feed, meta, covered, max_posts):
         try:
             prompt = build_prompt(cluster)
-            for attempt in (1, 2):  # one retry if the model ignored the output format
+            for attempt in (1, 2):  # one retry if the model ignored the output format or leaked meta wording
                 txt, acct = pool.ask(prompt, model, binary)
                 try:
                     title, desc, tags, body = parse_output(txt)
                     break
-                except ValueError:
+                except ValueError as ve:
                     if attempt == 2:
                         raise
+                    prompt += ("\n\nREWRITE NEEDED: your previous answer was rejected (" + str(ve) + "). Write it again in the required format, "
+                               "as the publication: no first person, and never mention 'the material', 'the summary', 'the excerpt' or what you were given. "
+                               "Say 'the report does not say ...' instead.\n")
         except Exception as e:  # noqa
             msg = pool.scrub(str(e))[:300]
             errors.append(f"{cluster[0]['title'][:60]}… → {msg}")

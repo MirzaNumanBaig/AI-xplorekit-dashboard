@@ -26,11 +26,11 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 40
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
         with: { ref: main }
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v5
         with: { node-version: "22" }
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v6
         with: { python-version: "3.12" }
       - name: Install Claude Code CLI
         run: npm install -g @anthropic-ai/claude-code
@@ -43,7 +43,7 @@ jobs:
       # ---- website repo (optional). Set repo variable TARGET_REPO=owner/name and secret TARGET_REPO_TOKEN ----
       - name: Check out website repo
         if: ${{ vars.TARGET_REPO != '' }}
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
         with:
           repository: ${{ vars.TARGET_REPO }}
           token: ${{ secrets.TARGET_REPO_TOKEN }}
