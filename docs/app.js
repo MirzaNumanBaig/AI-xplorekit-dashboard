@@ -3,7 +3,7 @@ const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&g
 const fmt=n=>n==null?'–':n>=1e6?(n/1e6).toFixed(1)+'M':n>=1e3?(n/1e3).toFixed(1)+'k':n;
 const ago=iso=>{if(!iso)return'';const m=(Date.now()-new Date(iso))/6e4;return m<60?Math.round(m)+'m ago':m<1440?Math.round(m/60)+'h ago':Math.round(m/1440)+'d ago'};
 const D={};const files=['meta','feed','trends','github','hf','community','agentreach','history','pipeline','posts_index','usage','images'];
-const MAIN=[['sources','Sources'],['website','Website'],['pipeline','Runs'],['usage','Usage']];
+const MAIN=[['sources','Sources'],['latest','Latest'],['website','Website'],['pipeline','Runs'],['usage','Usage']];
 const SUB=[['sources','Sources'],['overview','Overview'],['news','News'],['trends','Google Trends'],['models','Models & Tools'],['github','GitHub'],['hf','Hugging Face'],['china','China'],['money','Money'],['mobile','Mobile & Chips'],['videos','Videos']];
 async function load(){await Promise.all(files.map(async f=>{try{D[f]=await (await fetch(`data/${f}.json?t=${Date.now()}`)).json()}catch{D[f]=null}}));
  D.byId=Object.fromEntries((D.feed?.items||[]).map(i=>[i.id,i]));
@@ -138,12 +138,12 @@ function strip(){const m=D.meta||{},p=D.pipeline||{},P=posts(),n=s=>P.filter(x=>
  $('#sub').textContent=`${fmt((D.feed&&D.feed.items||[]).length)} stories · updated ${ago(m.generated)}`;
  $('#strip').innerHTML=`<div class="rowf">${acc===0?pill('bad','No writer account','add CLAUDE_TOKEN_1'):pill(acc===1?'warn':'ok',acc+' writer account'+(acc>1?'s':''),acc===1?'no backup if it hits its limit':'backup ready')}
   ${pill('ok','Claude',`${fmt(d1.reduce((a,e)=>a+tk(e),0))} tokens today · ${d1.filter(e=>e.ok).length} articles · 7 days ${fmt(d7.reduce((a,e)=>a+tk(e),0))}`)}
-  ${pill('ok','Runs every 3h','next in '+until(nextCollect()))}
+  ${PAUSED?pill('warn','Paused','click Resume to run every 3h'):pill('ok','Runs every 3h','next in '+until(nextCollect()))}
   ${run('Collect & Deploy','Collect',pill(fresh?'ok':'warn','Collect',m.generated?(fresh?'ok':'stale')+' · '+ago(m.generated)+(crun.seconds!=null?' · took '+dur(crun.seconds):''):'no data'))}
   ${run('Write Blog','Write',pill(wrun.at?(wrun.failed&&!wrun.written?'bad':'ok'):'warn','Write',wrun.at?`${wrun.written} written${wrun.failed?', '+wrun.failed+' failed':''} · ${ago(wrun.at)}`:'not run yet'))}
   ${store.get('gh_token')?pill('ok','Controls on','token saved in this browser'):pill('warn','Controls off','add a GitHub token to change things','h-tok')}</div>
  <div class="rowf"><label class="ctl">New articles go to <select id="nsel">${['draft','review','live'].map(v=>`<option value="${v}"${v===cur?' selected':''}>${{draft:'Draft (hidden)',review:'Pending review (hidden)',live:'Published (live)'}[v]}</option>`).join('')}</select></label>
-  <div class="nums"><span class="rc" data-recent="stories" title="Click to see them"><b>${(D.feed?.items||[]).filter(i=>now-new Date(i.published)<108e5).length}</b>new stories in 3h</span><span class="rc" data-recent="posts" title="Click to see them"><b class="ok">${P.filter(x=>x.status==='live'&&now-new Date(x.date)<108e5).length}</b>posts live in 3h</span><span><b>${n('review')}</b>to approve</span><span><b>${n('draft')}</b>drafts on site</span><span><b class="ok">${n('live')}</b>published</span></div></div>`;
+  <div class="nums"><a class="rc" href="#latest"><b>${(D.feed?.items||[]).filter(i=>now-new Date(i.published)<108e5).length}</b>new stories in 3h</a><a class="rc" href="#latest"><b class="ok">${P.filter(x=>x.status==='live'&&now-new Date(x.date)<108e5).length}</b>posts live in 3h</a><span><b>${n('review')}</b>to approve</span><span><b>${n('draft')}</b>drafts on site</span><span><b class="ok">${n('live')}</b>published</span></div></div>`;
  const b=$('#h-tok');if(b)b.onclick=openSetup;const ns=$('#nsel');if(ns)ns.onchange=()=>setNewStatus(ns.value)}
 async function liveRuns(){if(!store.get('gh_token'))return;try{RUNS=(await gh('/actions/runs?per_page=10')).workflow_runs;strip();if(RUNS.some(r=>r.status!=='completed'))setTimeout(liveRuns,20000)}catch{}}
 
@@ -170,7 +170,27 @@ $('#run').onclick=async()=>{if(!store.get('gh_token')){openSetup();return}const 
 
 /* ---- Articles ---- */
 const OV={};let AF={st:'all',q:'',cat:'',dlg:null,view:'cards'};
-function posts(){return (((D.posts_index&&D.posts_index.posts)||(D.pipeline&&D.pipeline.posts)||[])).map(p=>({...p,status:OV[p.file]||p.status||(p.draft===false?'live':'draft')}))}
+let SYNC=null;
+function posts(){const base=(((D.posts_index&&D.posts_index.posts)||(D.pipeline&&D.pipeline.posts)||[])),have=new Set(base.map(p=>p.file));
+ const extra=SYNC?Object.entries(SYNC).filter(([f])=>!have.has(f)).map(([f,x])=>({file:f,title:x.title||f,date:x.date,category:x.category,status:x.status,draft:x.status!=='live',account:'',image:x.image?{src:x.image,credit:x.credit||''}:null})):[];
+ return base.concat(extra).map(p=>({...p,status:OV[p.file]||(SYNC&&SYNC[p.file]&&SYNC[p.file].status)||p.status||(p.draft===false?'live':'draft')}))}
+/* Sync site: read the real front matter from the website repo so counts are never stale */
+async function syncSite(){const b=$('#sync');b.disabled=true;b.textContent='Syncing…';
+ try{const t=store.get('gh_token'),H={Accept:'application/vnd.github.raw'};if(t)H.Authorization='Bearer '+t;
+  const api=p=>fetch('https://api.github.com/repos/'+WEBREPO()+p,{headers:{Accept:'application/vnd.github+json',...(t?{Authorization:'Bearer '+t}:{})}});
+  const r=await api('/contents/content/posts');if(!r.ok)throw new Error('GitHub '+r.status+(r.status===403?' (rate limit - add a token in Setup)':''));
+  const files=(await r.json()).filter(f=>f.name.endsWith('.md')),out={};
+  await Promise.all(files.map(async f=>{const x=await fetch(f.download_url||('https://raw.githubusercontent.com/'+WEBREPO()+'/main/content/posts/'+f.name));if(!x.ok)return;const txt=await x.text(),m=txt.match(/^---\n([\s\S]*?)\n---/);if(!m)return;
+   const g=k=>{const l=m[1].match(new RegExp('^'+k+':\\s*(.*)$','m'));return l?l[1].trim().replace(/^"(.*)"$/,'$1'):''};
+   const st=g('status')||(g('draft')==='false'?'live':'draft');out[f.name]={status:st,title:g('title'),date:g('date'),category:g('category'),image:g('image'),credit:g('image_credit')}}));
+  SYNC=out;const n=Object.values(out);say('Synced with the website: '+n.filter(x=>x.status==='live').length+' live, '+n.filter(x=>x.status!=='live').length+' not live.');strip();route()}
+ catch(e){say('Could not sync: '+e.message)}b.disabled=false;b.textContent='Sync site'}
+/* Pause / resume the schedule (disables the Collect workflow; Write Blog follows Collect, so it stops too) */
+let PAUSED=null;
+async function loadPause(){if(!store.get('gh_token'))return;try{const w=await gh('/actions/workflows/collect.yml');PAUSED=w.state!=='active';pauseBtn();strip()}catch{}}
+function pauseBtn(){const b=$('#pause');if(!b)return;b.textContent=PAUSED?'Resume':'Pause'}
+async function togglePause(){if(!store.get('gh_token')){openSetup();return}const b=$('#pause');b.disabled=true;
+ try{await gh('/actions/workflows/collect.yml/'+(PAUSED?'enable':'disable'),{method:'PUT'});PAUSED=!PAUSED;pauseBtn();strip();say(PAUSED?'Paused: no more scheduled runs until you click Resume.':'Resumed: runs every 3 hours again.')}catch(e){say('Could not change the schedule: '+e.message)}b.disabled=false}
 const SITE=()=>String((D.pipeline&&D.pipeline.site_url)||'').replace(/\/+$/,'');
 function chipFor(x){let t=STL[x.status],c=x.status==='live'?'ok':x.status==='review'?'warn':'';if(x.status==='live'&&!x.live&&x.url){t+=' · publishing…';c='warn'}else if(x.status!=='live'&&x.live){t+=' · hiding…';c='warn'}return`<span class="chip2 ${c}">${t}</span>`}
 function seoPanel(x){const q=x.seo;if(!q)return'<p class="muted sm">Not analysed yet. It is checked on the next writer run.</p>';
@@ -275,10 +295,14 @@ V.website=app=>V.articles(app);
  const batch=r=>r.batch&&r.batch.length?r.batch.map(b=>`<div class="sm">${esc(b.title)} <span class="muted">· ${esc(b.status)}</span></div>`).join(''):`<span class="muted sm">${r.written??0} written${r.failed?' · '+r.failed+' failed':''}</span>`;
  app.insertAdjacentHTML('beforeend',`<h2>Writer batches <span class="muted sm">· what each run published</span></h2><div class="card"><table><tr><th>Run</th><th>Time</th><th>Batch</th></tr>${wr.map(r=>`<tr><td class="sm">${ago(r.at)}</td><td class="sm">${dur(r.seconds)}</td><td>${batch(r)}</td></tr>`).join('')||'<tr><td class="muted sm">No runs yet.</td></tr>'}</table></div><h2>Collector runs <span class="muted sm">· data older than 48 hours is discarded</span></h2><div class="card"><table><tr><th>Run</th><th>Time</th><th>Stories kept</th><th>Sources OK</th></tr>${cr.map(r=>`<tr><td class="sm">${ago(r.at)}</td><td class="sm">${dur(r.seconds)}</td><td>${r.items}</td><td>${r.sources_ok}/${r.sources_total}</td></tr>`).join('')}</table></div>`)}}
 
-/* ---- "What happened in the last 3 hours" ---- */
-document.addEventListener('click',e=>{const r=e.target.closest&&e.target.closest('[data-recent]');if(!r)return;
- const now=Date.now(),H=108e5,P=posts().filter(x=>now-new Date(x.date)<H),S=(D.feed?.items||[]).filter(i=>now-new Date(i.published)<H).sort((a,b)=>b.published.localeCompare(a.published));
- const d=$('#recent'),pr=x=>`<div class="item"><a class="t" ${x.live&&x.url?`href="${esc(x.url)}" target="_blank"`:`href="#website"`}>${esc(x.title)}</a><div class="meta">${chipFor(x)}<span>${esc(x.category||'')}</span><span>${ago(x.date)}</span></div></div>`;
- d.innerHTML=`<form method="dialog" class="sd"><div class="sdh"><h2>Last 3 hours</h2><button class="btn sm" value="x">Close</button></div>
- <h3>Articles written <span class="muted sm">· ${P.length}</span></h3>${P.map(pr).join('')||'<p class="muted sm">No articles in the last 3 hours.</p>'}
- <h3>New stories collected <span class="muted sm">· ${S.length}</span></h3>${S.slice(0,60).map(item).join('')||'<p class="muted sm">Nothing new yet.</p>'}</form>`;d.showModal();if(r.dataset.recent==='stories')d.querySelector('h3:nth-of-type(2)').scrollIntoView()});
+
+/* ---- Latest: what arrived in the last 3h / 24h / 48h, all inside the dashboard ---- */
+let LW=3;
+V.latest=app=>{const now=Date.now(),H=LW*36e5,P=posts().filter(x=>x.date&&now-new Date(x.date)<H),S=(D.feed?.items||[]).filter(i=>now-new Date(i.published)<H).sort((a,b)=>b.published.localeCompare(a.published));
+ const bySrc={};S.forEach(i=>bySrc[i.source]=(bySrc[i.source]||0)+1);
+ const pr=x=>`<div class="item"><a class="t" ${x.status==='live'&&x.url?`href="${esc(x.url)}" target="_blank"`:`href="#website"`}>${esc(x.title)}</a><div class="meta">${chipFor(x)}<span>${esc(x.category||'')}</span><span>${ago(x.date)}</span></div></div>`;
+ app.innerHTML=`<div class="chips">${[3,24,48].map(h=>`<button class="chip ${LW===h?'on':''}" data-w="${h}">Last ${h}h</button>`).join('')}</div>
+ <div class="grid g2"><div>${card(`Articles written <span class="muted sm">· ${P.length} · ${P.filter(x=>x.status==='live').length} live</span>`,P.map(pr).join('')||'<p class="muted sm">No articles in this window.</p>')}</div>
+ <div>${card(`New stories <span class="muted sm">· ${S.length} from ${Object.keys(bySrc).length} sources</span>`,S.slice(0,80).map(item).join('')||'<p class="muted sm">Nothing new in this window.</p>')}</div></div>`;
+ app.querySelectorAll('[data-w]').forEach(b=>b.onclick=()=>{LW=+b.dataset.w;V.latest(app)})};
+$('#sync').onclick=syncSite;$('#pause').onclick=togglePause;loadPause();
