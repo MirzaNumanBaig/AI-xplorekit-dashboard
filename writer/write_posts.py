@@ -141,15 +141,32 @@ def save_usage(rows, image_rows=()):
     save_json("usage.json", db)
 
 
-def post_url(site_url, file):
-    return f"{site_url.rstrip('/')}/p/{file[:-3].lower()}" if site_url and file else ""
+def load_legacy(site_url):
+    """The live site's own list of where every story and category lives now ({"stories": {file stem: path}, "categories": {slug: path}}).
+    Stories are served at /<category>/<address>, so the site is the one source that always knows the final, collision-free address.
+    Empty (and harmless) when the site is unreachable: links are then built from each post's own `address:` and category."""
+    if not site_url:
+        return {}
+    try:
+        req = urllib.request.Request(site_url.rstrip("/") + "/legacy-urls.json", headers={"User-Agent": "AI-xplorekit-dashboard/1.0 (link map)"})
+        with urllib.request.urlopen(req, timeout=15) as r:
+            d = json.loads(r.read().decode("utf-8"))
+        return d if isinstance(d, dict) and isinstance(d.get("stories"), dict) else {}
+    except Exception as e:  # noqa
+        log("link map unavailable:", type(e).__name__)
+        return {}
 
 
-def check_live(posts, site_url, limit=40):
+def post_url(site_url, post, legacy=None):
+    """Public link of one post: /<category>/<address> (never the old /p/<file>). `post` is an index record or a front-matter dict."""
+    return seo.story_url(site_url, post, post.get("file") or "", legacy) if site_url and post.get("file") else ""
+
+
+def check_live(posts, site_url, limit=40, legacy=None):
     """Free check: is each post's public page reachable (HTTP 200)? Draft posts are hidden by the site, so they 404 until published."""
     now = NOW.isoformat()
     for p in posts[:limit]:
-        p["url"] = post_url(site_url, p.get("file"))
+        p["url"] = post_url(site_url, p, legacy)
         if not p["url"]:
             continue
         try:
@@ -159,6 +176,19 @@ def check_live(posts, site_url, limit=40):
         except Exception:
             p["live"] = False
         p["checked"] = now
+
+
+def taken_addresses(out_dir, legacy=None):
+    """Story addresses (the end of a link) already in use on the site, plus category addresses, so a new story never reuses one.
+    Addresses are unique across the whole site: the older story keeps the plain one."""
+    used = {str(v).rstrip("/").rsplit("/", 1)[-1] for v in ((legacy or {}).get("stories") or {}).values()}
+    used |= set((legacy or {}).get("categories") or {})
+    for f in Path(out_dir).glob("*.md"):
+        try:
+            used.add(seo.post_address(read_post(f)["fm"]))
+        except Exception:  # noqa
+            pass
+    return used
 
 
 def slugify(s):
@@ -365,12 +395,14 @@ def read_post(path):
                 sources=len(re.findall(r"^- (?:\[|<a )", body.split("\n## Sources")[1], re.M)) if "\n## Sources" in body else 0)
 
 
-def seo_checks(path):
+def seo_checks(path, site_url=None, legacy=None):
     """Plain pass/fail checks for one post (title, meta title, meta description, focus keyword, permalink ...)."""
     r = read_post(path)
     fm = r["fm"]
     title, st, desc, kw = (str(fm.get(k, "")) for k in ("title", "seo_title", "description", "focus_keyword"))
-    slug = re.sub(r"^\d{4}-\d{2}-\d{2}-", "", Path(path).stem)
+    site = (site_url if site_url is not None else os.environ.get("SITE_URL", "")).rstrip("/")
+    slug = seo.post_address(fm)  # the end of the story's link, e.g. nvidia-earnings-guidance (no date, no category)
+    link = seo.story_path(fm, Path(path).name, legacy) or "/" + slug
     c = []
 
     def add(key, label, ok, note=""):
@@ -386,7 +418,7 @@ def seo_checks(path):
         add("kw_first", "Keyword in first paragraph", _has(kw, r["first_para"]))
         add("kw_head", "Keyword in a heading", any(_has(kw, h) for h in r["headings"]))
         add("kw_slug", "Keyword in permalink", _has(kw, slug))
-    add("slug", "Permalink short and clean (≤ 80 characters)", len(slug) <= 80, "/p/" + Path(path).stem)
+    add("slug", "Permalink short and clean (≤ 60 characters)", len(slug) <= seo.ADDRESS_ADVISED, link)
     add("words", "Length (≥ 450 words)", r["words"] >= 450, f"{r['words']} words")
     add("cat", "Category assigned", fm.get("category"), str(fm.get("category") or "missing"))
     body = r.get("body", "") if isinstance(r, dict) else ""
@@ -394,7 +426,7 @@ def seo_checks(path):
     add("aeo_take", "Key takeaways block (AEO)", "## key takeaways" in low)
     add("aeo_faq", "FAQ block (AEO)", "frequently asked questions" in low)
     add("geo_attr", "Sources attributed in text (GEO)", r["sources"] >= 1 and any(w in low for w in ("according to", "reported", "told ", "said ")))
-    add("int_links", "Internal links to earlier posts", bool(re.search(r"\]\(https?://[^)]*/p/", body)), "links to related posts")
+    add("int_links", "Internal links to earlier posts", bool(site) and bool(re.search(r"\]\(" + re.escape(site) + r"/[^)\s]", body)), "links to related posts")
     add("ext_nofollow", "Source links are nofollow", 'rel="nofollow' in Path(path).read_text(), "outlet links carry rel=nofollow")
     add("schema", "Schema markup (JSON-LD)", bool(fm.get("jsonld")), "NewsArticle + Breadcrumb + FAQ" if fm.get("jsonld") else "missing")
     add("img", "Image with credit and alt text", fm.get("image") and fm.get("image_credit") and fm.get("image_alt"), "open-licence image" if fm.get("image") else "none yet - site draws its own art")
@@ -424,9 +456,9 @@ def risk_flags(body, srcs, img, category, cat_new):
     return flags
 
 
-def _safe_jsonld(*a):
+def _safe_jsonld(*a, **k):
     try:
-        return seo.jsonld(*a)
+        return seo.jsonld(*a, **k)
     except Exception:  # noqa
         return ""
 
@@ -449,6 +481,9 @@ def main():
         return 0
     index = load("posts_index.json", {"posts": []})
     covered = {p_url for p in index["posts"] for p_url in p.get("source_urls", [])}
+    site_url = os.environ.get("SITE_URL", "")
+    legacy = load_legacy(site_url)  # the live site's list of story / category addresses (empty if unreachable)
+    taken_addr = taken_addresses(out_dir, legacy)
     tokens = get_tokens()
     if not tokens:
         log("::error::no Claude tokens found - add repo secrets CLAUDE_TOKEN_1..5 (from `claude setup-token`)")
@@ -462,7 +497,7 @@ def main():
         calls = []
         try:
             site_url_ = os.environ.get("SITE_URL", "")
-            related = seo.related_posts(index["posts"], cluster[0]["title"], [], "", site_url_, n=4) if site_url_ else []
+            related = seo.related_posts(index["posts"], cluster[0]["title"], [], "", site_url_, n=4, legacy=legacy) if site_url_ else []
             prompt = build_prompt(cluster, related)
             for attempt in (1, 2):  # one retry if the model ignored the output format or leaked meta wording
                 txt, acct, usage = pool.ask(prompt, model, binary)
@@ -487,7 +522,9 @@ def main():
             continue
         try:
             date = NOW.strftime("%Y-%m-%d")
-            slug = seo.keyword_slug(title, info['focus'])
+            slug = seo.keyword_slug(title, info['focus'])  # only the file name (the story's id); the public link is made from `address`
+            address = seo.unique_address(seo.derive_address(title, info["seo_title"], info["focus"]), taken_addr, NOW.strftime("%Y%m%d"))
+            taken_addr.add(address)
             known = {c.lower(): c for c in categories()}
             cat_new = cat[4:].strip() if cat.upper().startswith("NEW:") else ""
             category = known.get(cat.lower(), "")
@@ -511,7 +548,7 @@ def main():
             try:  # SEO pass is fail-soft: if it breaks, the post is still written with plain links
                 # --- on-page SEO: internal links, nofollow source links, related reading, schema ---
                 site_url_ = os.environ.get("SITE_URL", "")
-                rel_all = seo.related_posts(index["posts"], title, tags, category, site_url_, n=3)
+                rel_all = seo.related_posts(index["posts"], title, tags, category, site_url_, n=3, legacy=legacy)
                 body = seo.clean_links(body, {r["url"] for r in rel_all} | {r["url"] for r in related})
                 have = {r["url"] for r in rel_all if r["url"] in body}
                 body = seo.link_sources(body, srcs)
@@ -527,12 +564,13 @@ def main():
                 path = out_dir / f"{date}-{slug}-{n}.md"
                 n += 1
             flags = risk_flags(body, srcs, img, category, cat_new)
-            fm_d = dict(title=title, date=NOW.strftime("%Y-%m-%dT%H:%M:%SZ"), description=desc, tags=tags, category=category, author="AI Xplorekit Team", image=img["image"] if img else "")
-            fm[-2:-2] = [f"slug: {yaml_str(path.stem.lower())}", f"category_slug: {yaml_str(seo.category_slug(category))}",
-                         f"jsonld: {yaml_str(_safe_jsonld(fm_d, body, site_url_, path.name, srcs))}"]
+            fm_d = dict(title=title, date=NOW.strftime("%Y-%m-%dT%H:%M:%SZ"), description=desc, tags=tags, category=category, author="AI Xplorekit Team", image=img["image"] if img else "",
+                        address=address, category_slug=seo.category_slug(category))
+            fm[-2:-2] = [f"address: {yaml_str(address)}", f"slug: {yaml_str(path.stem.lower())}", f"category_slug: {yaml_str(seo.category_slug(category))}",
+                         f"jsonld: {yaml_str(_safe_jsonld(fm_d, body, site_url_, path.name, srcs, legacy=legacy))}"]
             path.write_text("\n".join(fm) + body + "\n" + "\n".join(refs) + "\n")
             try:  # the SEO checklist is the publish gate: every item must pass (internal links only when related posts exist)
-                for c in seo_checks(path)["checks"]:
+                for c in seo_checks(path, site_url_, legacy)["checks"]:
                     if not c["ok"] and c["k"] not in ("img", "cat", "src") and not (c["k"] == "int_links" and not rel_all):
                         flags.append("SEO: " + c["label"])
             except Exception:  # noqa
@@ -544,7 +582,7 @@ def main():
             status_post = "review" if flags and status_new == "live" else status_new
             written.append(dict(title=title, slug=slug, date=NOW.isoformat(), draft=status_post != "live", status=status_post, flags=flags, langs=sorted({s["lang"] for s in srcs}),
                                 sources=[s["name"] for s in srcs], source_urls=[s["url"] for s in srcs], account=acct, file=path.name, tags=tags, category=category or cat_new, writer_name="AI Xplorekit Team",
-                                description=desc))
+                                description=desc, address=address, category_slug=seo.category_slug(category)))
             usage_rows.append(_usage_row(title, path.name, calls, ok=True))
             cand_db[path.name] = [{k: c[k] for k in ("provider", "title", "thumb", "url", "author", "license", "license_url", "page", "auto")} for c in cands[:10]]
             if img:
@@ -558,18 +596,18 @@ def main():
             continue
         time.sleep(2)
     index["posts"] = (written + index["posts"])[:300]
-    site_url = os.environ.get("SITE_URL", "")
     for p in index["posts"]:  # refresh status + SEO checks from the real files (the dashboard may have changed a status)
         f = out_dir / str(p.get("file", ""))
         if f.exists():
             try:
-                chk = seo_checks(f)
+                chk = seo_checks(f, site_url, legacy)
                 fm = read_post(f)["fm"]
                 p.update(status=chk["status"], draft=chk["status"] != "live", words=chk["words"], seo=dict(score=chk["score"], checks=chk["checks"]),
+                         address=seo.post_address(fm), category_slug=str(fm.get("category_slug") or seo.category_slug(fm.get("category"))),
                          image=dict(src=fm["image"], credit=fm.get("image_credit", ""), crop=fm.get("image_crop", "50% 50%"), zoom=fm.get("image_zoom", "1")) if fm.get("image") else None)
             except Exception as e:  # noqa
                 log("seo check failed for", f.name, type(e).__name__)
-    check_live(index["posts"], site_url)
+    check_live(index["posts"], site_url, legacy=legacy)
     save_usage(usage_rows, image_rows)
     keep = {p["file"] for p in index["posts"]}
     save_json("images.json", {k: v for k, v in cand_db.items() if k in keep})
