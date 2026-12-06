@@ -1,26 +1,21 @@
 {
- "last_run": "2026-12-06T19:53:32.105624+00:00",
+ "last_run": "2026-12-06T21:08:24.192876+00:00",
  "run": {
-  "at": "2026-12-06T19:53:32.105624+00:00",
-  "seconds": 110,
-  "written": 3,
-  "failed": 0,
+  "at": "2026-12-06T21:08:24.192876+00:00",
+  "seconds": 114,
+  "written": 2,
+  "failed": 1,
   "accounts": 1,
   "picked": 3,
   "batch": [
    {
-    "title": "AI cryptography: experts infer which algorithms AI may have weakened",
-    "file": "2026-12-06-ai-cryptography-experts-infer-which-algorithms-may-have.md",
-    "status": "review"
+    "title": "Mistral Clipstral Multimodal Embedding Model Unveiled",
+    "file": "2026-12-06-multimodal-embedding-model-mistral-clipstral-unveiled.md",
+    "status": "live"
    },
    {
-    "title": "Chrome and Edge will distrust some HTTPS certificates from March 2027",
-    "file": "2026-12-06-https-certificates-chrome-edge-will-distrust-some-march-2027.md",
-    "status": "review"
-   },
-   {
-    "title": "Sharing Proprietary Code With AI Coding Agents: Why Anonymizing Is Not Enough",
-    "file": "2026-12-06-proprietary-code-sharing-ai-coding-agents-anonymizing-not.md",
+    "title": "AI in Medicine: Why Math Wins Don't Mean Medical Cures",
+    "file": "2026-12-06-ai-medicine-math-wins-don-t-mean-medical-cures.md",
     "status": "review"
    }
   ]
@@ -203,22 +198,369 @@
      "status": "review"
     }
    ]
+  },
+  {
+   "at": "2026-12-06T21:08:24.192876+00:00",
+   "seconds": 114,
+   "written": 2,
+   "failed": 1,
+   "accounts": 1,
+   "picked": 3,
+   "batch": [
+    {
+     "title": "Mistral Clipstral Multimodal Embedding Model Unveiled",
+     "file": "2026-12-06-multimodal-embedding-model-mistral-clipstral-unveiled.md",
+     "status": "live"
+    },
+    {
+     "title": "AI in Medicine: Why Math Wins Don't Mean Medical Cures",
+     "file": "2026-12-06-ai-medicine-math-wins-don-t-mean-medical-cures.md",
+     "status": "review"
+    }
+   ]
   }
  ],
  "mode": "draft",
  "accounts_configured": 1,
  "accounts_used": {
-  "account-1": 4
+  "account-1": 5
  },
  "target_configured": true,
  "target_label": "",
  "target_repo": "MirzaNumanBaig/AI-xplorekit",
  "site_url": "https://ai.xplorekit.online",
  "model": "sonnet",
- "written_last_run": 3,
- "errors": [],
- "posts_total": 32,
+ "written_last_run": 2,
+ "errors": [
+  "黄仁勋或许只是开始：消息称美国多家科技公司成立“作战室”，模拟应对质询… → meta wording in draft: summary available"
+ ],
+ "posts_total": 34,
  "posts": [
+  {
+   "title": "Mistral Clipstral Multimodal Embedding Model Unveiled",
+   "slug": "multimodal-embedding-model-mistral-clipstral-unveiled",
+   "date": "2026-12-06T21:08:24.192876+00:00",
+   "draft": false,
+   "status": "live",
+   "flags": [],
+   "langs": [
+    "ko"
+   ],
+   "sources": [
+    "AI Times Korea"
+   ],
+   "account": "account-1",
+   "file": "2026-12-06-multimodal-embedding-model-mistral-clipstral-unveiled.md",
+   "tags": [
+    "mistral",
+    "embeddings",
+    "multimodal",
+    "search",
+    "video"
+   ],
+   "category": "Frontier Models",
+   "writer_name": "AI Xplorekit Team",
+   "description": "Mistral AI released Clipstral, a 1.24B-parameter multimodal embedding model for searching images, video and text together, per AI Times Korea.",
+   "words": 707,
+   "seo": {
+    "score": 100,
+    "checks": [
+     {
+      "k": "title",
+      "label": "Title (≤ 65 characters)",
+      "ok": true,
+      "note": "53 characters"
+     },
+     {
+      "k": "seo_title",
+      "label": "Meta title (≤ 60 characters)",
+      "ok": true,
+      "note": "54 characters"
+     },
+     {
+      "k": "desc",
+      "label": "Meta description (70–160 characters)",
+      "ok": true,
+      "note": "142 characters"
+     },
+     {
+      "k": "kw",
+      "label": "Focus keyword set",
+      "ok": true,
+      "note": "multimodal embedding model"
+     },
+     {
+      "k": "kw_title",
+      "label": "Keyword in title",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_desc",
+      "label": "Keyword in meta description",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_first",
+      "label": "Keyword in first paragraph",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_head",
+      "label": "Keyword in a heading",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_slug",
+      "label": "Keyword in permalink",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "slug",
+      "label": "Permalink short and clean (≤ 80 characters)",
+      "ok": true,
+      "note": "/p/2026-12-06-multimodal-embedding-model-mistral-clipstral-unveiled"
+     },
+     {
+      "k": "words",
+      "label": "Length (≥ 450 words)",
+      "ok": true,
+      "note": "707 words"
+     },
+     {
+      "k": "cat",
+      "label": "Category assigned",
+      "ok": true,
+      "note": "Frontier Models"
+     },
+     {
+      "k": "aeo_take",
+      "label": "Key takeaways block (AEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "aeo_faq",
+      "label": "FAQ block (AEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "geo_attr",
+      "label": "Sources attributed in text (GEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "int_links",
+      "label": "Internal links to earlier posts",
+      "ok": true,
+      "note": "links to related posts"
+     },
+     {
+      "k": "ext_nofollow",
+      "label": "Source links are nofollow",
+      "ok": true,
+      "note": "outlet links carry rel=nofollow"
+     },
+     {
+      "k": "schema",
+      "label": "Schema markup (JSON-LD)",
+      "ok": true,
+      "note": "NewsArticle + Breadcrumb + FAQ"
+     },
+     {
+      "k": "img",
+      "label": "Image with credit and alt text",
+      "ok": true,
+      "note": "open-licence image"
+     },
+     {
+      "k": "src",
+      "label": "Sources listed",
+      "ok": true,
+      "note": "1 source(s)"
+     }
+    ]
+   },
+   "image": {
+    "src": "/img/posts/2026-12-06-multimodal-embedding-model-mistral-clipstral-unveiled.jpg",
+    "credit": "Image: “Aurora australis dancing over an LED illuminated igloo”, Ross Burgener, Public domain, via Wikimedia Commons",
+    "crop": "50% 50%",
+    "zoom": "1"
+   },
+   "url": "https://ai.xplorekit.online/p/2026-12-06-multimodal-embedding-model-mistral-clipstral-unveiled",
+   "live": false,
+   "checked": "2026-12-06T21:08:24.192876+00:00"
+  },
+  {
+   "title": "AI in Medicine: Why Math Wins Don't Mean Medical Cures",
+   "slug": "ai-medicine-math-wins-don-t-mean-medical-cures",
+   "date": "2026-12-06T21:08:24.192876+00:00",
+   "draft": true,
+   "status": "review",
+   "flags": [
+    "SEO: Keyword in a heading",
+    "SEO: Keyword in permalink"
+   ],
+   "langs": [
+    "de"
+   ],
+   "sources": [
+    "t3n"
+   ],
+   "account": "account-1",
+   "file": "2026-12-06-ai-medicine-math-wins-don-t-mean-medical-cures.md",
+   "tags": [
+    "ai in medicine",
+    "healthcare",
+    "ai research",
+    "t3n",
+    "hype"
+   ],
+   "category": "Health & Science",
+   "writer_name": "AI Xplorekit Team",
+   "description": "AI in medicine faces a harder test than math: t3n argues computer proofs alone can't validate cures, despite AI firms' bold disease goals.",
+   "words": 647,
+   "seo": {
+    "score": 90,
+    "checks": [
+     {
+      "k": "title",
+      "label": "Title (≤ 65 characters)",
+      "ok": true,
+      "note": "54 characters"
+     },
+     {
+      "k": "seo_title",
+      "label": "Meta title (≤ 60 characters)",
+      "ok": true,
+      "note": "47 characters"
+     },
+     {
+      "k": "desc",
+      "label": "Meta description (70–160 characters)",
+      "ok": true,
+      "note": "138 characters"
+     },
+     {
+      "k": "kw",
+      "label": "Focus keyword set",
+      "ok": true,
+      "note": "ai in medicine"
+     },
+     {
+      "k": "kw_title",
+      "label": "Keyword in title",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_desc",
+      "label": "Keyword in meta description",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_first",
+      "label": "Keyword in first paragraph",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_head",
+      "label": "Keyword in a heading",
+      "ok": false,
+      "note": ""
+     },
+     {
+      "k": "kw_slug",
+      "label": "Keyword in permalink",
+      "ok": false,
+      "note": ""
+     },
+     {
+      "k": "slug",
+      "label": "Permalink short and clean (≤ 80 characters)",
+      "ok": true,
+      "note": "/p/2026-12-06-ai-medicine-math-wins-don-t-mean-medical-cures"
+     },
+     {
+      "k": "words",
+      "label": "Length (≥ 450 words)",
+      "ok": true,
+      "note": "647 words"
+     },
+     {
+      "k": "cat",
+      "label": "Category assigned",
+      "ok": true,
+      "note": "Health & Science"
+     },
+     {
+      "k": "aeo_take",
+      "label": "Key takeaways block (AEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "aeo_faq",
+      "label": "FAQ block (AEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "geo_attr",
+      "label": "Sources attributed in text (GEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "int_links",
+      "label": "Internal links to earlier posts",
+      "ok": true,
+      "note": "links to related posts"
+     },
+     {
+      "k": "ext_nofollow",
+      "label": "Source links are nofollow",
+      "ok": true,
+      "note": "outlet links carry rel=nofollow"
+     },
+     {
+      "k": "schema",
+      "label": "Schema markup (JSON-LD)",
+      "ok": true,
+      "note": "NewsArticle + Breadcrumb + FAQ"
+     },
+     {
+      "k": "img",
+      "label": "Image with credit and alt text",
+      "ok": true,
+      "note": "open-licence image"
+     },
+     {
+      "k": "src",
+      "label": "Sources listed",
+      "ok": true,
+      "note": "1 source(s)"
+     }
+    ]
+   },
+   "image": {
+    "src": "/img/posts/2026-12-06-ai-medicine-math-wins-don-t-mean-medical-cures.jpg",
+    "credit": "Image: “Aquamarine water pool at Bumpass Hell-8882”, Frank Schulenburg, CC BY-SA 4.0, via Wikimedia Commons",
+    "crop": "50% 50%",
+    "zoom": "1"
+   },
+   "url": "https://ai.xplorekit.online/p/2026-12-06-ai-medicine-math-wins-don-t-mean-medical-cures",
+   "live": false,
+   "checked": "2026-12-06T21:08:24.192876+00:00"
+  },
   {
    "title": "AI cryptography: experts infer which algorithms AI may have weakened",
    "slug": "ai-cryptography-experts-infer-which-algorithms-may-have",
@@ -381,7 +723,7 @@
    },
    "url": "https://ai.xplorekit.online/p/2026-12-06-ai-cryptography-experts-infer-which-algorithms-may-have",
    "live": false,
-   "checked": "2026-12-06T19:53:32.105624+00:00"
+   "checked": "2026-12-06T21:08:24.192876+00:00"
   },
   {
    "title": "Chrome and Edge will distrust some HTTPS certificates from March 2027",
@@ -544,7 +886,7 @@
    },
    "url": "https://ai.xplorekit.online/p/2026-12-06-https-certificates-chrome-edge-will-distrust-some-march-2027",
    "live": false,
-   "checked": "2026-12-06T19:53:32.105624+00:00"
+   "checked": "2026-12-06T21:08:24.192876+00:00"
   },
   {
    "title": "Sharing Proprietary Code With AI Coding Agents: Why Anonymizing Is Not Enough",
@@ -707,7 +1049,7 @@
    },
    "url": "https://ai.xplorekit.online/p/2026-12-06-proprietary-code-sharing-ai-coding-agents-anonymizing-not",
    "live": false,
-   "checked": "2026-12-06T19:53:32.105624+00:00"
+   "checked": "2026-12-06T21:08:24.192876+00:00"
   },
   {
    "title": "Apple could build an App Store for AI agents, The Verge reports",
@@ -870,7 +1212,7 @@
    },
    "url": "https://ai.xplorekit.online/p/2026-12-06-apple-could-build-an-app-store-for-ai-agents-the-verge-reports",
    "live": false,
-   "checked": "2026-12-06T19:53:32.105624+00:00"
+   "checked": "2026-12-06T21:08:24.192876+00:00"
   },
   {
    "title": "Claude voting guidance: users asked more where news coverage was thin",
@@ -1033,7 +1375,7 @@
    },
    "url": "https://ai.xplorekit.online/p/2026-12-06-claude-voting-guidance-users-asked-more-where-news-coverage-was-thin",
    "live": false,
-   "checked": "2026-12-06T19:53:32.105624+00:00"
+   "checked": "2026-12-06T21:08:24.192876+00:00"
   },
   {
    "title": "MI6 chief Blaise Metreweli warns of \"potentially catastrophic\" AI risks",
@@ -1196,7 +1538,7 @@
    },
    "url": "https://ai.xplorekit.online/p/2026-12-06-mi6-chief-blaise-metreweli-warns-of-potentially-catastrophic-ai-risks",
    "live": false,
-   "checked": "2026-12-06T19:53:32.105624+00:00"
+   "checked": "2026-12-06T21:08:24.192876+00:00"
   },
   {
    "title": "South Korea to Fund Free Generative AI Subscriptions for University Students",
@@ -1359,7 +1701,7 @@
    },
    "url": "https://ai.xplorekit.online/p/2026-12-06-south-korea-to-fund-free-generative-ai-subscriptions-for-university",
    "live": false,
-   "checked": "2026-12-06T19:53:32.105624+00:00"
+   "checked": "2026-12-06T21:08:24.192876+00:00"
   },
   {
    "title": "Why blocked-PR counts mislead when judging coding agents",
@@ -1522,7 +1864,7 @@
    },
    "url": "https://ai.xplorekit.online/p/2026-12-06-why-blocked-pr-counts-mislead-when-judging-coding-agents",
    "live": false,
-   "checked": "2026-12-06T19:53:32.105624+00:00"
+   "checked": "2026-12-06T21:08:24.192876+00:00"
   },
   {
    "title": "Why LLM hallucinations persist: Habr revisits the Avianca case",
@@ -1685,7 +2027,7 @@
    },
    "url": "https://ai.xplorekit.online/p/2026-12-06-why-llm-hallucinations-persist-habr-revisits-the-avianca-case",
    "live": false,
-   "checked": "2026-12-06T19:53:32.105624+00:00"
+   "checked": "2026-12-06T21:08:24.192876+00:00"
   },
   {
    "title": "Hinton's radiologist prediction: how a 2016 AI forecast went wrong",
@@ -1848,7 +2190,7 @@
    },
    "url": "https://ai.xplorekit.online/p/2026-12-06-hinton-s-radiologist-prediction-how-a-2016-ai-forecast-went-wrong",
    "live": false,
-   "checked": "2026-12-06T19:53:32.105624+00:00"
+   "checked": "2026-12-06T21:08:24.192876+00:00"
   },
   {
    "title": "One LLM prompting tip: tell chatbots to skip the meta-information",
@@ -2011,7 +2353,7 @@
    },
    "url": "https://ai.xplorekit.online/p/2026-12-06-one-llm-prompting-tip-tell-chatbots-to-skip-the-meta-information",
    "live": false,
-   "checked": "2026-12-06T19:53:32.105624+00:00"
+   "checked": "2026-12-06T21:08:24.192876+00:00"
   },
   {
    "title": "Apple reportedly weighs an AI assistant app store, says Bloomberg's Gurman",
@@ -2174,7 +2516,7 @@
    },
    "url": "https://ai.xplorekit.online/p/2026-12-06-apple-reportedly-weighs-an-ai-assistant-app-store-says-bloomberg-s",
    "live": false,
-   "checked": "2026-12-06T19:53:32.105624+00:00"
+   "checked": "2026-12-06T21:08:24.192876+00:00"
   },
   {
    "title": "US Attorney General Says No Evidence of Crimes by Nvidia's Jensen Huang",
@@ -2337,7 +2679,7 @@
    },
    "url": "https://ai.xplorekit.online/p/2026-12-06-us-attorney-general-says-no-evidence-of-crimes-by-nvidia-s-jensen",
    "live": true,
-   "checked": "2026-12-06T19:53:32.105624+00:00"
+   "checked": "2026-12-06T21:08:24.192876+00:00"
   },
   {
    "title": "Coding benchmark on an RTX 3080 laptop pits Qwen 4 against Inkling 2 Mini",
@@ -2497,7 +2839,7 @@
    },
    "url": "https://ai.xplorekit.online/p/2026-12-06-coding-benchmark-on-an-rtx-3080-laptop-pits-qwen-4-against-inkling-2",
    "live": true,
-   "checked": "2026-12-06T19:53:32.105624+00:00"
+   "checked": "2026-12-06T21:08:24.192876+00:00"
   },
   {
    "title": "MCP Inspector: How to See What an LLM Gets Back from an MCP Server",
@@ -2657,7 +2999,7 @@
    },
    "url": "https://ai.xplorekit.online/p/2026-12-06-mcp-inspector-how-to-see-what-an-llm-gets-back-from-an-mcp-server",
    "live": true,
-   "checked": "2026-12-06T19:53:32.105624+00:00"
+   "checked": "2026-12-06T21:08:24.192876+00:00"
   },
   {
    "title": "Managers are turning to an AI coach to prepare for hard conversations",
@@ -2817,7 +3159,7 @@
    },
    "url": "https://ai.xplorekit.online/p/2026-12-06-managers-are-turning-to-an-ai-coach-to-prepare-for-hard-conversations",
    "live": true,
-   "checked": "2026-12-06T19:53:32.105624+00:00"
+   "checked": "2026-12-06T21:08:24.192876+00:00"
   },
   {
    "title": "YouTube AI music demonetization: fully AI tracks lose subscription payouts",
@@ -2978,7 +3320,7 @@
    },
    "url": "https://ai.xplorekit.online/p/2026-12-06-youtube-ai-music-demonetization-fully-ai-tracks-lose-subscription",
    "live": true,
-   "checked": "2026-12-06T19:53:32.105624+00:00"
+   "checked": "2026-12-06T21:08:24.192876+00:00"
   },
   {
    "title": "Napoleon secret code reportedly cracked by OpenAI's GPT-6 Astra",
@@ -3138,7 +3480,7 @@
    },
    "url": "https://ai.xplorekit.online/p/2026-12-06-napoleon-secret-code-reportedly-cracked-by-openai-s-gpt-6-astra",
    "live": true,
-   "checked": "2026-12-06T19:53:32.105624+00:00"
+   "checked": "2026-12-06T21:08:24.192876+00:00"
   },
   {
    "title": "LLM cross-checking: Kimi, GLM and Qwen tested as each other's reviewers",
@@ -3298,7 +3640,7 @@
    },
    "url": "https://ai.xplorekit.online/p/2026-12-06-llm-cross-checking-kimi-glm-and-qwen-tested-as-each-other-s-reviewers",
    "live": true,
-   "checked": "2026-12-06T19:53:32.105624+00:00"
+   "checked": "2026-12-06T21:08:24.192876+00:00"
   },
   {
    "title": "Pangram CEO Says Its AI Detector Is Not Infallible, Admits Weak Spots",
@@ -3458,7 +3800,7 @@
    },
    "url": "https://ai.xplorekit.online/p/2026-12-06-pangram-ceo-says-its-ai-detector-is-not-infallible-admits-weak-spots",
    "live": true,
-   "checked": "2026-12-06T19:53:32.105624+00:00"
+   "checked": "2026-12-06T21:08:24.192876+00:00"
   },
   {
    "title": "OpenAI and Anthropic Say AI Found Cryptography Weaknesses, Not an Immediate Threat",
@@ -3623,7 +3965,7 @@
    },
    "url": "https://ai.xplorekit.online/p/2026-12-06-openai-and-anthropic-say-ai-found-cryptography-weaknesses-not",
    "live": true,
-   "checked": "2026-12-06T19:53:32.105624+00:00"
+   "checked": "2026-12-06T21:08:24.192876+00:00"
   },
   {
    "title": "Stanford finds hints of a shared factual world across language models",
@@ -3783,7 +4125,7 @@
    },
    "url": "https://ai.xplorekit.online/p/2026-12-06-stanford-finds-hints-of-a-shared-factual-world-across-language-models",
    "live": true,
-   "checked": "2026-12-06T19:53:32.105624+00:00"
+   "checked": "2026-12-06T21:08:24.192876+00:00"
   },
   {
    "title": "Clay Institute hails Riemann proof as historic but withholds the $1 million",
@@ -3810,7 +4152,7 @@
    "description": "The Clay Mathematics Institute calls an Anthropic researcher's formally verified Riemann hypothesis proof historic, but says human understanding must come before any prize.",
    "url": "https://ai.xplorekit.online/p/2026-12-06-clay-institute-hails-riemann-proof-as-historic-but-withholds-the-1",
    "live": true,
-   "checked": "2026-12-06T19:53:32.105624+00:00",
+   "checked": "2026-12-06T21:08:24.192876+00:00",
    "status": "live",
    "words": 620,
    "seo": {
@@ -3935,7 +4277,7 @@
    "description": "A four-part Habr series reaches its latest installment: a personal dashboard, article editor, multi-platform publishing, style guides and a test framework.",
    "url": "https://ai.xplorekit.online/p/2026-12-06-a-habr-author-details-an-editor-seven-site-publishing-and-tests-built",
    "live": true,
-   "checked": "2026-12-06T19:53:32.105624+00:00",
+   "checked": "2026-12-06T21:08:24.192876+00:00",
    "status": "live",
    "words": 609,
    "seo": {
@@ -4060,7 +4402,7 @@
    "description": "Numerama reports that mixture-of-experts architecture now underpins most major open-weight models, letting them grow without compute costs rising as fast.",
    "url": "https://ai.xplorekit.online/p/2026-12-06-mixture-of-experts-the-design-behind-many-open-weight-ai-models",
    "live": true,
-   "checked": "2026-12-06T19:53:32.105624+00:00",
+   "checked": "2026-12-06T21:08:24.192876+00:00",
    "status": "live",
    "words": 631,
    "seo": {
@@ -4184,7 +4526,7 @@
    "description": "OpenAI says more capable models are better at noticing safety evaluations, with its latest model recognizing the test setting in up to 70% of some tests.",
    "url": "https://ai.xplorekit.online/p/2026-12-06-openai-says-its-newest-model-often-recognizes-when-it-is-being-safety",
    "live": true,
-   "checked": "2026-12-06T19:53:32.105624+00:00",
+   "checked": "2026-12-06T21:08:24.192876+00:00",
    "status": "live",
    "words": 659,
    "seo": {
@@ -4309,7 +4651,7 @@
    "description": "Perplexity reports stopping an autonomous AI agent that sent 48,000 requests in 13 minutes to steal credentials; two other targets were reportedly breached.",
    "url": "https://ai.xplorekit.online/p/2026-12-06-perplexity-says-it-blocked-an-autonomous-ai-attacker-that-breached-two",
    "live": true,
-   "checked": "2026-12-06T19:53:32.105624+00:00",
+   "checked": "2026-12-06T21:08:24.192876+00:00",
    "status": "live",
    "words": 583,
    "seo": {
@@ -4434,7 +4776,7 @@
    "description": "Developers reportedly like AWS's Trainium3SR inference system and its Ergo open-weight model, but chip supply and software maturity remain open problems.",
    "url": "https://ai.xplorekit.online/p/2026-12-06-developers-praise-aws-s-trainium3sr-inference-chip-but-supply-is",
    "live": true,
-   "checked": "2026-12-06T19:53:32.105624+00:00",
+   "checked": "2026-12-06T21:08:24.192876+00:00",
    "status": "live",
    "words": 607,
    "seo": {
@@ -4481,252 +4823,6 @@
       "label": "Category assigned",
       "ok": true,
       "note": "Semiconductors"
-     },
-     {
-      "k": "aeo_take",
-      "label": "Key takeaways block (AEO)",
-      "ok": false,
-      "note": ""
-     },
-     {
-      "k": "aeo_faq",
-      "label": "FAQ block (AEO)",
-      "ok": false,
-      "note": ""
-     },
-     {
-      "k": "geo_attr",
-      "label": "Sources attributed in text (GEO)",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "int_links",
-      "label": "Internal links to earlier posts",
-      "ok": true,
-      "note": "links to related posts"
-     },
-     {
-      "k": "ext_nofollow",
-      "label": "Source links are nofollow",
-      "ok": true,
-      "note": "outlet links carry rel=nofollow"
-     },
-     {
-      "k": "schema",
-      "label": "Schema markup (JSON-LD)",
-      "ok": true,
-      "note": "NewsArticle + Breadcrumb + FAQ"
-     },
-     {
-      "k": "img",
-      "label": "Image with credit and alt text",
-      "ok": false,
-      "note": "none yet - site draws its own art"
-     },
-     {
-      "k": "src",
-      "label": "Sources listed",
-      "ok": true,
-      "note": "1 source(s)"
-     }
-    ]
-   },
-   "image": null
-  },
-  {
-   "title": "Two Chinese AI startups pause Hong Kong IPOs after Shanghai's ex-party chief is probed",
-   "slug": "two-chinese-ai-startups-pause-hong-kong-ipos-after-shanghai-s-ex-party",
-   "date": "2026-12-06T13:32:57.089382+00:00",
-   "draft": true,
-   "langs": [
-    "ko"
-   ],
-   "sources": [
-    "AI Times Korea"
-   ],
-   "account": "account-1",
-   "file": "2026-12-06-two-chinese-ai-startups-pause-hong-kong-ipos-after-shanghai-s-ex-party.md",
-   "tags": [
-    "china",
-    "ai startups",
-    "ipo",
-    "stepfun",
-    "infinigence"
-   ],
-   "description": "StepFun and Infinigence have reportedly halted Hong Kong listing plans after an anti-graft probe into Chen Jining, a key backer of China's AI push.",
-   "url": "https://ai.xplorekit.online/p/2026-12-06-two-chinese-ai-startups-pause-hong-kong-ipos-after-shanghai-s-ex-party",
-   "live": false,
-   "checked": "2026-12-06T19:53:32.105624+00:00",
-   "status": "draft",
-   "words": 584,
-   "seo": {
-    "score": 53,
-    "checks": [
-     {
-      "k": "title",
-      "label": "Title (≤ 65 characters)",
-      "ok": false,
-      "note": "86 characters"
-     },
-     {
-      "k": "seo_title",
-      "label": "Meta title (≤ 60 characters)",
-      "ok": false,
-      "note": "missing"
-     },
-     {
-      "k": "desc",
-      "label": "Meta description (70–160 characters)",
-      "ok": true,
-      "note": "147 characters"
-     },
-     {
-      "k": "kw",
-      "label": "Focus keyword set",
-      "ok": false,
-      "note": "missing"
-     },
-     {
-      "k": "slug",
-      "label": "Permalink short and clean (≤ 80 characters)",
-      "ok": true,
-      "note": "/p/2026-12-06-two-chinese-ai-startups-pause-hong-kong-ipos-after-shanghai-s-ex-party"
-     },
-     {
-      "k": "words",
-      "label": "Length (≥ 450 words)",
-      "ok": true,
-      "note": "584 words"
-     },
-     {
-      "k": "cat",
-      "label": "Category assigned",
-      "ok": false,
-      "note": "missing"
-     },
-     {
-      "k": "aeo_take",
-      "label": "Key takeaways block (AEO)",
-      "ok": false,
-      "note": ""
-     },
-     {
-      "k": "aeo_faq",
-      "label": "FAQ block (AEO)",
-      "ok": false,
-      "note": ""
-     },
-     {
-      "k": "geo_attr",
-      "label": "Sources attributed in text (GEO)",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "int_links",
-      "label": "Internal links to earlier posts",
-      "ok": true,
-      "note": "links to related posts"
-     },
-     {
-      "k": "ext_nofollow",
-      "label": "Source links are nofollow",
-      "ok": true,
-      "note": "outlet links carry rel=nofollow"
-     },
-     {
-      "k": "schema",
-      "label": "Schema markup (JSON-LD)",
-      "ok": true,
-      "note": "NewsArticle + Breadcrumb + FAQ"
-     },
-     {
-      "k": "img",
-      "label": "Image with credit and alt text",
-      "ok": false,
-      "note": "none yet - site draws its own art"
-     },
-     {
-      "k": "src",
-      "label": "Sources listed",
-      "ok": true,
-      "note": "1 source(s)"
-     }
-    ]
-   },
-   "image": null
-  },
-  {
-   "title": "Chinese satellite firm reportedly trained military-relevant AI on Nvidia GPUs",
-   "slug": "chinese-satellite-firm-reportedly-trained-military-relevant-ai",
-   "date": "2026-12-06T13:32:57.089382+00:00",
-   "draft": true,
-   "langs": [
-    "ko"
-   ],
-   "sources": [
-    "AI Times Korea"
-   ],
-   "account": "account-1",
-   "file": "2026-12-06-chinese-satellite-firm-reportedly-trained-military-relevant-ai.md",
-   "tags": [
-    "nvidia",
-    "export controls",
-    "china",
-    "satellite imagery",
-    "geopolitics"
-   ],
-   "description": "A CNBC analysis, relayed by AI Times Korea, says a Chinese satellite company trained an image-analysis model on Nvidia A800 chips and sold satellites to Iran.",
-   "url": "https://ai.xplorekit.online/p/2026-12-06-chinese-satellite-firm-reportedly-trained-military-relevant-ai",
-   "live": false,
-   "checked": "2026-12-06T19:53:32.105624+00:00",
-   "status": "draft",
-   "words": 588,
-   "seo": {
-    "score": 53,
-    "checks": [
-     {
-      "k": "title",
-      "label": "Title (≤ 65 characters)",
-      "ok": false,
-      "note": "77 characters"
-     },
-     {
-      "k": "seo_title",
-      "label": "Meta title (≤ 60 characters)",
-      "ok": false,
-      "note": "missing"
-     },
-     {
-      "k": "desc",
-      "label": "Meta description (70–160 characters)",
-      "ok": true,
-      "note": "158 characters"
-     },
-     {
-      "k": "kw",
-      "label": "Focus keyword set",
-      "ok": false,
-      "note": "missing"
-     },
-     {
-      "k": "slug",
-      "label": "Permalink short and clean (≤ 80 characters)",
-      "ok": true,
-      "note": "/p/2026-12-06-chinese-satellite-firm-reportedly-trained-military-relevant-ai"
-     },
-     {
-      "k": "words",
-      "label": "Length (≥ 450 words)",
-      "ok": true,
-      "note": "588 words"
-     },
-     {
-      "k": "cat",
-      "label": "Category assigned",
-      "ok": false,
-      "note": "missing"
      },
      {
       "k": "aeo_take",
