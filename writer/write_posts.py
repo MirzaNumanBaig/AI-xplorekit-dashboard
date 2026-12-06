@@ -211,7 +211,8 @@ Rules:
 - Do NOT copy sentences from the sources (no more than a few words verbatim). Synthesise and add context.
 - Mention which outlets reported it and (briefly) that a source was originally in {langs_nonen} when relevant.
 - SEO: put the focus keyword naturally in the title, the first sentence and one ## heading; DESCRIPTION is 110-155 characters, a plain answer to "what happened and why does it matter".
-- Structure: an engaging H2-free intro paragraph, 2-3 H2 sections, then "## Why it matters" and "## What to watch".
+- Structure: an engaging H2-free intro paragraph that answers the question directly in its first two sentences (answer-engine friendly), then "## Key takeaways" (3-4 short bullet points, each a complete standalone fact), 2-3 H2 sections (phrase at least one heading as a question people ask), "## Why it matters", "## What to watch", and finally "## Frequently asked questions" with 2-3 questions, each as a bold line followed by a 1-2 sentence answer.
+- GEO: name the entities (companies, people, products, dates, figures) explicitly and attribute every claim to the outlet that reported it, so AI assistants can cite it accurately.
 - Write as the publication, for readers. NEVER refer to "the material", "the summary I have", "the excerpt", "I", "my sources" or this prompt.
   Say "the report does not say ..." / "it is not yet known whether ..." instead of "the material I have does not say ...".
 - Claims about named people or alleged wrongdoing: attribute them exactly ("X told Y", "according to ...") and never go beyond what the sources say.
@@ -307,7 +308,7 @@ def read_post(path):
     main = body.split("\n## Sources")[0]
     paras = [p for p in re.split(r"\n\s*\n", main.strip()) if p.strip() and not p.lstrip().startswith("#")]
     status = fm.get("status") or ("draft" if str(fm.get("draft", "true")).lower() != "false" else "live")
-    return dict(fm=fm, status=status if status in STATUSES else "draft", words=len(re.findall(r"[\w'’-]+", main)),
+    return dict(fm=fm, body=main, status=status if status in STATUSES else "draft", words=len(re.findall(r"[\w'’-]+", main)),
                 first_para=paras[0] if paras else "", headings=re.findall(r"^##\s+(.*)$", main, re.M),
                 sources=len(re.findall(r"^- \[", body.split("\n## Sources")[1], re.M)) if "\n## Sources" in body else 0)
 
@@ -336,6 +337,11 @@ def seo_checks(path):
     add("slug", "Permalink short and clean (≤ 80 characters)", len(slug) <= 80, "/p/" + Path(path).stem)
     add("words", "Length (≥ 450 words)", r["words"] >= 450, f"{r['words']} words")
     add("cat", "Category assigned", fm.get("category"), str(fm.get("category") or "missing"))
+    body = r.get("body", "") if isinstance(r, dict) else ""
+    low = body.lower()
+    add("aeo_take", "Key takeaways block (AEO)", "## key takeaways" in low)
+    add("aeo_faq", "FAQ block (AEO)", "frequently asked questions" in low)
+    add("geo_attr", "Sources attributed in text (GEO)", r["sources"] >= 1 and any(w in low for w in ("according to", "reported", "told ", "said ")))
     add("src", "Sources listed", r["sources"] >= 1, f"{r['sources']} source(s)")
     return dict(status=r["status"], words=r["words"], checks=c, score=round(100 * sum(1 for x in c if x["ok"]) / len(c)))
 
