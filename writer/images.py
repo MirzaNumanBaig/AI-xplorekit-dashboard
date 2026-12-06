@@ -183,11 +183,19 @@ TOPIC_QUERIES = {  # broad fallbacks when the story itself is too new/specific t
 
 def pick_and_save(queries, source_urls, dest_dir, stem, url_prefix="/img/posts/", used=()):
     """Returns (chosen_dict_or_None, all_candidates). Chosen has image/credit/license/page fields ready for front matter."""
+    def attempt(cands, skip_used):
+        for c in cands:
+            if not c["auto"] or (skip_used and c["page"] in used):
+                continue
+            name = download(c["url"], dest_dir, stem)
+            if name:
+                return dict(image=url_prefix + name, credit=credit_line(c), license=c["license"], page=c["page"], provider=c["provider"], title=c["title"])
+        return None
+
     cands = candidates(queries, source_urls)
-    for c in cands:
-        if not c["auto"] or c["page"] in used:
-            continue
-        name = download(c["url"], dest_dir, stem)
-        if name:
-            return dict(image=url_prefix + name, credit=credit_line(c), license=c["license"], page=c["page"], provider=c["provider"], title=c["title"]), cands
-    return None, cands
+    got = attempt(cands, True)
+    if not got:  # every post should have a picture: broad open-licence topics, then allow a repeat as a last resort
+        extra = candidates(["artificial intelligence", "computer technology", "data center", "robot"])
+        got = attempt(extra, True) or attempt(cands + extra, False)
+        cands = cands + [c for c in extra if c["url"] not in {x["url"] for x in cands}]
+    return got, cands

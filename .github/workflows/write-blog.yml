@@ -47,6 +47,13 @@ jobs:
           echo "$HOME/.local/bin" >> "$GITHUB_PATH"
 
       # ---- website repo (optional). Set repo variable TARGET_REPO=owner/name and secret TARGET_REPO_TOKEN ----
+      - name: Check website token is present
+        if: ${{ vars.TARGET_REPO != '' }}
+        env:
+          T: ${{ secrets.TARGET_REPO_TOKEN }}
+        run: |
+          if [ -z "$T" ]; then echo "::error::Secret TARGET_REPO_TOKEN is empty or missing. Settings > Secrets and variables > Actions > add a fine-grained token with Contents read/write on ${{ vars.TARGET_REPO }}."; exit 1; fi
+
       - name: Check out website repo
         if: ${{ vars.TARGET_REPO != '' }}
         uses: actions/checkout@v5
