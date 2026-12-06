@@ -1,5 +1,6 @@
 # Brief -> article. WRITER ONLY: saves articles/<batch>-<topic>.md with status: pending. Never approves or publishes.
-# Secrets: CLAUDE_CODE_OAUTH_TOKEN (+ optional _2, _3 as fallbacks when an account hits its usage limit). No API keys.
+# Secrets: the same Claude account tokens as Write Blog: CLAUDE_TOKEN_1..3 (or CLAUDE_CODE_OAUTH_TOKEN[_2/_3] if you prefer those names).
+# Writers 2 and 3 are fallbacks used only when the previous account hits its usage limit. No API keys.
 name: Write Articles
 
 on:
@@ -44,9 +45,9 @@ jobs:
       BATCH: ${{ matrix.batch }}
       TOPIC: ${{ matrix.topic }}
       UPDATE: ${{ matrix.update }}
-      HAS_T2: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN_2 != '' }}
-      HAS_T3: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN_3 != '' }}
-      HAS_T1: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN != '' }}
+      HAS_T2: ${{ (secrets.CLAUDE_CODE_OAUTH_TOKEN_2 || secrets.CLAUDE_TOKEN_2) != '' }}
+      HAS_T3: ${{ (secrets.CLAUDE_CODE_OAUTH_TOKEN_3 || secrets.CLAUDE_TOKEN_3) != '' }}
+      HAS_T1: ${{ (secrets.CLAUDE_CODE_OAUTH_TOKEN || secrets.CLAUDE_TOKEN_1) != '' }}
     steps:
       - uses: actions/checkout@v4
         with: { ref: main }
@@ -91,7 +92,7 @@ jobs:
         continue-on-error: true
         uses: anthropics/claude-code-action@v1
         with:
-          claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN || secrets.CLAUDE_TOKEN_1 }}
           github_token: ${{ secrets.GITHUB_TOKEN }}
           prompt: ${{ env.WRITER_PROMPT }}
           claude_args: --model sonnet --max-turns ${{ env.WRITER_TURNS }} --allowedTools "${{ env.WRITER_TOOLS }}"
@@ -107,7 +108,7 @@ jobs:
         continue-on-error: true
         uses: anthropics/claude-code-action@v1
         with:
-          claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN_2 }}
+          claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN_2 || secrets.CLAUDE_TOKEN_2 }}
           github_token: ${{ secrets.GITHUB_TOKEN }}
           prompt: ${{ env.WRITER_PROMPT }}
           claude_args: --model sonnet --max-turns ${{ env.WRITER_TURNS }} --allowedTools "${{ env.WRITER_TOOLS }}"
@@ -123,7 +124,7 @@ jobs:
         continue-on-error: true
         uses: anthropics/claude-code-action@v1
         with:
-          claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN_3 }}
+          claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN_3 || secrets.CLAUDE_TOKEN_3 }}
           github_token: ${{ secrets.GITHUB_TOKEN }}
           prompt: ${{ env.WRITER_PROMPT }}
           claude_args: --model sonnet --max-turns ${{ env.WRITER_TURNS }} --allowedTools "${{ env.WRITER_TOOLS }}"
