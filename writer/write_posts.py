@@ -14,7 +14,7 @@ Env:
   CLAUDE_BIN=claude        CLI binary (override for tests)
   TARGET_CONFIGURED=0/1, TARGET_LABEL, SITE_URL   only shown on the dashboard
 """
-import datetime as dt, json, os, re, shutil, subprocess, sys, tempfile, time
+import datetime as dt, json, os, re, shutil, subprocess, sys, tempfile, time, urllib.request
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -94,6 +94,26 @@ class Pool:
         for t in self.tokens:
             s = s.replace(t, "***")
         return re.sub(r"sk-ant-[A-Za-z0-9_\-]+", "***", s)
+
+
+def post_url(site_url, file):
+    return f"{site_url.rstrip('/')}/p/{file[:-3].lower()}" if site_url and file else ""
+
+
+def check_live(posts, site_url, limit=40):
+    """Free check: is each post's public page reachable (HTTP 200)? Draft posts are hidden by the site, so they 404 until published."""
+    now = NOW.isoformat()
+    for p in posts[:limit]:
+        p["url"] = post_url(site_url, p.get("file"))
+        if not p["url"]:
+            continue
+        try:
+            req = urllib.request.Request(p["url"], headers={"User-Agent": "AI-xplorekit-dashboard/1.0 (status check)"})
+            with urllib.request.urlopen(req, timeout=15) as r:
+                p["live"] = r.status == 200
+        except Exception:
+            p["live"] = False
+        p["checked"] = now
 
 
 def slugify(s):
@@ -224,6 +244,7 @@ def yaml_str(s):
 
 
 def main():
+    t0 = time.time()
     max_posts = int(os.environ.get("MAX_POSTS", "3"))
     mode = os.environ.get("PUBLISH_MODE", "draft")
     out_dir = Path(os.environ.get("OUT_DIR", str(ROOT / "blog" / "posts")))
@@ -242,7 +263,8 @@ def main():
     pool = Pool(tokens)
     errors, written = [], []
     log(f"accounts: {len(tokens)} · mode: {mode} · out: {out_dir}")
-    for cluster in pick_stories(feed, meta, covered, max_posts):
+    clusters = pick_stories(feed, meta, covered, max_posts)
+    for cluster in clusters:
         try:
             prompt = build_prompt(cluster)
             for attempt in (1, 2):  # one retry if the model ignored the output format or leaked meta wording
@@ -285,10 +307,14 @@ def main():
         log("  wrote", path.name, "via", acct)
         time.sleep(2)
     index["posts"] = (written + index["posts"])[:300]
+    site_url = os.environ.get("SITE_URL", "")
+    check_live(index["posts"], site_url)
     (DATA / "posts_index.json").write_text(json.dumps(index, ensure_ascii=False, indent=1))
     prior = load("pipeline.json", {})
-    status = dict(last_run=NOW.isoformat(), mode=mode, accounts_configured=len(tokens), accounts_used=pool.used,
-                  target_configured=os.environ.get("TARGET_CONFIGURED") == "1", target_label=os.environ.get("TARGET_LABEL", ""),
+    run = dict(at=NOW.isoformat(), seconds=round(time.time() - t0), written=len(written), failed=len(errors), accounts=len(tokens),
+               picked=len(clusters))
+    status = dict(last_run=NOW.isoformat(), run=run, runs=(prior.get("runs", []) + [run])[-40:], mode=mode, accounts_configured=len(tokens), accounts_used=pool.used,
+                  target_configured=os.environ.get("TARGET_CONFIGURED") == "1", target_label=os.environ.get("TARGET_LABEL", ""), target_repo=os.environ.get("TARGET_REPO_NAME", ""),
                   site_url=os.environ.get("SITE_URL", ""), model=model, written_last_run=len(written), errors=errors[:6],
                   posts_total=len(index["posts"]),
                   posts=[{k: v for k, v in p.items() if k != "source_urls"} for p in index["posts"][:30]])

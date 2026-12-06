@@ -526,38 +526,12 @@ def analytics(items):
     return meta
 
 
-def llm_digest(items, meta):
-    key = os.environ.get("ANTHROPIC_API_KEY")
-    if not key:
-        log("digest skipped (no ANTHROPIC_API_KEY)")
-        return
-    log("llm digest…")
-    top = {i["id"]: i for i in items}
-    lines = [f"- [{','.join(top[i]['topics'][:3])}] {top[i]['title']} ({top[i]['source']})" for i in meta["top"]["_all"][:40] if i in top]
-    prompt = ("You are an AI-industry analyst. From these headlines of the last 7 days write a tight briefing as JSON with keys: "
-              "headline (1 sentence), bullets (6 strings, each <=30 words, concrete), watchlist (4 strings: things to watch next week), "
-              "monetization (3 strings: money-making/business takeaways), china (2 strings), video_audio_image (3 strings). "
-              "Only use facts from the headlines. Return JSON only.\n\n" + "\n".join(lines))
-    body = json.dumps(dict(model=os.environ.get("DIGEST_MODEL", "claude-sonnet-5-5"), max_tokens=1500,
-                           messages=[dict(role="user", content=prompt)])).encode()
-    try:
-        req = urllib.request.Request("https://api.anthropic.com/v1/messages", data=body, headers={
-            "x-api-key": key, "anthropic-version": "2023-06-01", "content-type": "application/json"})
-        with urllib.request.urlopen(req, timeout=90) as r:
-            txt = json.loads(r.read())["content"][0]["text"]
-        txt = txt[txt.index("{"): txt.rindex("}") + 1]
-        d = json.loads(txt)
-        d["generated"] = NOW.isoformat()
-        save_json("digest.json", d)
-        health["llm-digest"] = dict(name="LLM digest", ok=True, items=1)
-    except Exception as e:
-        health["llm-digest"] = dict(name="LLM digest", ok=False, error=str(e)[:100], items=0)
-
-
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--only", default="feeds,github,hf,trends,community,agentreach,digest")
+    ap.add_argument("--only", default="feeds,github,hf,trends,community,agentreach")
     only = set(ap.parse_args().only.split(","))
+    t0 = time.time()
+    prev_runs = load_json("meta.json", {}).get("runs", [])
     # preserve previous health for steps we skip
     _feed_ids = {f["id"] for f in C.FEEDS}
     health.update({k: v for k, v in load_json("meta.json", {}).get("health", {}).items()
@@ -572,9 +546,10 @@ def main():
             except Exception as e:
                 log("step failed:", e)
     meta = analytics(items)
-    if "digest" in only:
-        llm_digest(items, meta)
-        save_json("meta.json", {**meta, "health": health})
+    # No paid APIs or LLM calls in collection (feeds / public APIs only). Record how long this run took for the Pipeline board.
+    run = dict(at=dt.datetime.now(dt.timezone.utc).isoformat(), seconds=round(time.time() - t0), items=len(items),
+               sources_ok=sum(1 for h in health.values() if h.get("ok")), sources_total=len(health))
+    save_json("meta.json", {**meta, "health": health, "run": run, "runs": (prev_runs + [run])[-40:]})
     log("done", len(items), "items")
 
 

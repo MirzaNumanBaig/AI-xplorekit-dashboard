@@ -7,8 +7,8 @@ on:
   workflow_dispatch:             # "Run workflow" button
     inputs:
       only:
-        description: "Steps (comma list): feeds,github,hf,trends,community,agentreach,digest"
-        default: "feeds,github,hf,trends,community,agentreach,digest"
+        description: "Steps (comma list): feeds,github,hf,trends,community,agentreach"
+        default: "feeds,github,hf,trends,community,agentreach"
   push:
     branches: [main]
     paths: ["docs/**", "collector/**", ".github/workflows/collect.yml"]
@@ -38,8 +38,7 @@ jobs:
       - name: Collect data
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}   # optional: enables AI briefing
-        run: python collector/collect.py --only "${{ github.event.inputs.only || 'feeds,github,hf,trends,community,agentreach,digest' }}"
+        run: python collector/collect.py --only "${{ github.event.inputs.only || 'feeds,github,hf,trends,community,agentreach' }}"
       - name: Commit data
         run: |
           git config user.name "ai-xplorekit-bot"

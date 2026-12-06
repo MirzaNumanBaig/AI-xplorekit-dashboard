@@ -3,8 +3,11 @@
 name: Write Blog
 
 on:
-  schedule:
-    - cron: "41 5,17 * * *"     # twice a day
+  workflow_run:                  # runs right after every Collect & Deploy (every 3 hours) finishes
+    workflows: ["Collect & Deploy"]
+    types: [completed]
+  # schedule:                    # later, once the trial is done, switch to a fixed schedule instead:
+  #   - cron: "41 5,17 * * *"    # twice a day
   workflow_dispatch:
     inputs:
       max_posts:
@@ -23,6 +26,7 @@ concurrency:
 
 jobs:
   write:
+    if: ${{ github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success' }}
     runs-on: ubuntu-latest
     timeout-minutes: 40
     steps:
@@ -59,11 +63,12 @@ jobs:
           CLAUDE_TOKEN_3: ${{ secrets.CLAUDE_TOKEN_3 }}
           CLAUDE_TOKEN_4: ${{ secrets.CLAUDE_TOKEN_4 }}
           CLAUDE_TOKEN_5: ${{ secrets.CLAUDE_TOKEN_5 }}
-          MAX_POSTS: ${{ github.event.inputs.max_posts || vars.MAX_POSTS || '3' }}
+          MAX_POSTS: ${{ github.event.inputs.max_posts || vars.MAX_POSTS || '5' }}
           PUBLISH_MODE: ${{ github.event.inputs.publish_mode || vars.PUBLISH_MODE || 'draft' }}
           OUT_DIR: ${{ vars.TARGET_REPO != '' && format('site-repo/{0}', vars.TARGET_DIR || 'content/posts') || 'blog/posts' }}
           TARGET_CONFIGURED: ${{ vars.TARGET_REPO != '' && '1' || '0' }}
           TARGET_LABEL: ${{ vars.TARGET_LABEL }}
+          TARGET_REPO_NAME: ${{ vars.TARGET_REPO }}
           SITE_URL: ${{ vars.SITE_URL }}
           CLAUDE_MODEL: ${{ vars.CLAUDE_MODEL || 'sonnet' }}
         run: python writer/write_posts.py
