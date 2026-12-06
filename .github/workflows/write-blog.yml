@@ -105,7 +105,7 @@ jobs:
         if: ${{ always() }}
       - uses: actions/upload-pages-artifact@v4
         if: ${{ always() }}
-        with: { path: docs }
+        with: { path: docs, name: "pages-${{ github.run_attempt }}" }  # unique per attempt: a re-run no longer hits "multiple artifacts named github-pages"
 
       - name: Fail run if nothing was written
         if: ${{ steps.write.outcome == 'failure' }}
@@ -117,9 +117,11 @@ jobs:
     needs: write
     if: ${{ always() && needs.write.result != 'cancelled' && needs.write.result != 'skipped' }}
     runs-on: ubuntu-latest
+    timeout-minutes: 15
     environment:
       name: github-pages
       url: ${{ steps.d.outputs.page_url }}
     steps:
       - id: d
         uses: actions/deploy-pages@v4
+        with: { artifact_name: "pages-${{ github.run_attempt }}" }

@@ -45,6 +45,13 @@ def load(name, default):
         return default
 
 
+def save_json(name, obj):
+    """Atomic write so a crash never leaves a half-written file that breaks the dashboard."""
+    tmp = DATA / (name + ".tmp")
+    tmp.write_text(json.dumps(obj, ensure_ascii=False, indent=1))
+    os.replace(tmp, DATA / name)
+
+
 def get_tokens():
     raw = [os.environ.get("CLAUDE_TOKENS", "")] + [os.environ.get(f"CLAUDE_TOKEN_{i}", "") for i in range(1, 10)]
     toks = []
@@ -78,11 +85,19 @@ class Pool:
             # Source text is untrusted web content: no tools, no session files, empty cwd (so no repo instructions load),
             # prompt via stdin (no argv size limit, not visible in `ps`).
             cmd = [binary, "-p", "--model", model, "--output-format", "json", "--tools", "", "--no-session-persistence"]
-            try:
-                with tempfile.TemporaryDirectory() as cwd:
-                    r = subprocess.run(cmd, input=prompt, capture_output=True, text=True, timeout=420, env=env, cwd=cwd)
-            except Exception as e:  # noqa
-                errors.append(f"{self.label(idx)}: {type(e).__name__}")
+            r = None
+            for attempt in (1, 2):  # a timeout / network blip is retried once on the same account before giving up on it
+                try:
+                    with tempfile.TemporaryDirectory() as cwd:
+                        r = subprocess.run(cmd, input=prompt, capture_output=True, text=True, timeout=420, env=env, cwd=cwd)
+                    break
+                except Exception as e:  # noqa
+                    r = None
+                    if attempt == 2:
+                        errors.append(f"{self.label(idx)}: {type(e).__name__}")
+                    else:
+                        time.sleep(10)
+            if r is None:
                 self.cool.add(idx)
                 continue
             raw = (r.stdout or "").strip()
@@ -123,7 +138,7 @@ def save_usage(rows, image_rows=()):
     db = load("usage.json", {"entries": [], "images": []})
     db["entries"] = (db.get("entries", []) + rows)[-3000:]
     db["images"] = (db.get("images", []) + list(image_rows))[-1000:]
-    (DATA / "usage.json").write_text(json.dumps(db, ensure_ascii=False, indent=1))
+    save_json("usage.json", db)
 
 
 def post_url(site_url, file):
@@ -382,6 +397,13 @@ def risk_flags(body, srcs, img, category, cat_new):
     return flags
 
 
+def _safe_jsonld(*a):
+    try:
+        return seo.jsonld(*a)
+    except Exception:  # noqa
+        return ""
+
+
 def yaml_str(s):
     return json.dumps(s, ensure_ascii=False)
 
@@ -436,64 +458,77 @@ def main():
             if not tokens:
                 break
             continue
-        date = NOW.strftime("%Y-%m-%d")
-        slug = seo.keyword_slug(title, info['focus'])
-        known = {c.lower(): c for c in categories()}
-        cat_new = cat[4:].strip() if cat.upper().startswith("NEW:") else ""
-        category = known.get(cat.lower(), "")
-        srcs = [dict(name=i["source"], url=i["url"], lang=i.get("lang", "en")) for i in cluster]
-        fm = ["---", f"title: {yaml_str(title)}", f"date: {NOW.strftime('%Y-%m-%dT%H:%M:%SZ')}", f"description: {yaml_str(desc)}",
-              f"seo_title: {yaml_str(info['seo_title'])}", f"focus_keyword: {yaml_str(info['focus'])}",
-              f"tags: {json.dumps(tags)}", f"category: {yaml_str(category)}", f"category_proposed: {yaml_str(cat_new)}", f"author: {yaml_str('AI Xplorekit Team')}", f"status: {status_new}", f"draft: {'false' if status_new == 'live' else 'true'}",
-              f"source_languages: {json.dumps(sorted({s['lang'] for s in srcs}))}", f"writer: {yaml_str(acct)}", "generated_by: Claude", "---", ""]
-        img, cands = None, []
         try:
-            qs = [info["focus"], " ".join(tags[:2]), imgs.TOPIC_QUERIES.get(category.lower(), "artificial intelligence technology")]
-            ddir = out_dir.parent.parent / "public" / "img" / "posts" if out_dir.name == "posts" and out_dir.parent.name == "content" else out_dir / "img"
-            img, cands = imgs.pick_and_save(qs, [(s_["name"], s_["url"]) for s_ in srcs], ddir, f"{date}-{slug}", used={r.get("page") for r in load("usage.json", {}).get("images", [])} | {r["page"] for r in image_rows})
-        except Exception as e:  # noqa
-            log("  image step failed:", type(e).__name__)
-        if img:
-            fm[-2:-2] = [f"image: {yaml_str(img['image'])}", f"image_alt: {yaml_str(make_alt(img['title'], title))}", f"image_credit: {yaml_str(img['credit'])}",
-                         f"image_license: {yaml_str(img['license'])}", f"image_source_url: {yaml_str(img['page'])}", 'image_crop: "50% 50%"']
-        # --- on-page SEO: internal links, nofollow source links, related reading, schema ---
-        site_url_ = os.environ.get("SITE_URL", "")
-        rel_all = seo.related_posts(index["posts"], title, tags, category, site_url_, n=3)
-        body = seo.clean_links(body, {r["url"] for r in rel_all} | {r["url"] for r in related})
-        have = {r["url"] for r in rel_all if r["url"] in body}
-        body = seo.link_sources(body, srcs)
-        if len(have) < 2 and rel_all:
-            body = body.rstrip() + seo.related_block([r for r in rel_all if r["url"] not in have][: 3 - len(have)])
-        refs = seo.sources_block(srcs, LANG_NAMES).split("\n")
-        path = out_dir / f"{date}-{slug}.md"
-        n = 2
-        while path.exists():
-            path = out_dir / f"{date}-{slug}-{n}.md"
-            n += 1
-        flags = risk_flags(body, srcs, img, category, cat_new)
-        fm_d = dict(title=title, date=NOW.strftime("%Y-%m-%dT%H:%M:%SZ"), description=desc, tags=tags, category=category, author="AI Xplorekit Team", image=img["image"] if img else "")
-        fm[-2:-2] = [f"slug: {yaml_str(path.stem.lower())}", f"category_slug: {yaml_str(seo.category_slug(category))}",
-                     f"jsonld: {yaml_str(seo.jsonld(fm_d, body, site_url_, path.name, srcs))}"]
-        path.write_text("\n".join(fm) + body + "\n" + "\n".join(refs) + "\n")
-        try:
-            sc = seo_checks(path)["score"]
-            if sc < 60:
-                flags.append(f"SEO score {sc}")
-        except Exception:  # noqa
-            pass
-        if flags and status_new == "live":  # auto-check failed: hold for review instead of publishing
-            txt_ = path.read_text().replace("\nstatus: live\n", "\nstatus: review\n", 1).replace("\ndraft: false\n", "\ndraft: true\n", 1)
-            path.write_text(txt_)
-            log("  held for review:", "; ".join(flags))
-        status_post = "review" if flags and status_new == "live" else status_new
-        written.append(dict(title=title, slug=slug, date=NOW.isoformat(), draft=status_post != "live", status=status_post, flags=flags, langs=sorted({s["lang"] for s in srcs}),
-                            sources=[s["name"] for s in srcs], source_urls=[s["url"] for s in srcs], account=acct, file=path.name, tags=tags, category=category or cat_new, writer_name="AI Xplorekit Team",
-                            description=desc))
-        usage_rows.append(_usage_row(title, path.name, calls, ok=True))
-        cand_db[path.name] = [{k: c[k] for k in ("provider", "title", "thumb", "url", "author", "license", "license_url", "page", "auto")} for c in cands[:10]]
-        if img:
-            image_rows.append(dict(at=NOW.isoformat(), post=title[:100], file=path.name, source=img["provider"], license=img["license"], credit=img["credit"], page=img["page"]))
-        log("  wrote", path.name, "via", acct)
+            date = NOW.strftime("%Y-%m-%d")
+            slug = seo.keyword_slug(title, info['focus'])
+            known = {c.lower(): c for c in categories()}
+            cat_new = cat[4:].strip() if cat.upper().startswith("NEW:") else ""
+            category = known.get(cat.lower(), "")
+            srcs = [dict(name=i["source"], url=i["url"], lang=i.get("lang", "en")) for i in cluster]
+            fm = ["---", f"title: {yaml_str(title)}", f"date: {NOW.strftime('%Y-%m-%dT%H:%M:%SZ')}", f"description: {yaml_str(desc)}",
+                  f"seo_title: {yaml_str(info['seo_title'])}", f"focus_keyword: {yaml_str(info['focus'])}",
+                  f"tags: {json.dumps(tags)}", f"category: {yaml_str(category)}", f"category_proposed: {yaml_str(cat_new)}", f"author: {yaml_str('AI Xplorekit Team')}", f"status: {status_new}", f"draft: {'false' if status_new == 'live' else 'true'}",
+                  f"source_languages: {json.dumps(sorted({s['lang'] for s in srcs}))}", f"writer: {yaml_str(acct)}", "generated_by: Claude", "---", ""]
+            img, cands = None, []
+            try:
+                qs = [info["focus"], " ".join(tags[:2]), imgs.TOPIC_QUERIES.get(category.lower(), "artificial intelligence technology")]
+                ddir = out_dir.parent.parent / "public" / "img" / "posts" if out_dir.name == "posts" and out_dir.parent.name == "content" else out_dir / "img"
+                img, cands = imgs.pick_and_save(qs, [(s_["name"], s_["url"]) for s_ in srcs], ddir, f"{date}-{slug}", used={r.get("page") for r in load("usage.json", {}).get("images", [])} | {r["page"] for r in image_rows})
+            except Exception as e:  # noqa
+                log("  image step failed:", type(e).__name__)
+            if img:
+                fm[-2:-2] = [f"image: {yaml_str(img['image'])}", f"image_alt: {yaml_str(make_alt(img['title'], title))}", f"image_credit: {yaml_str(img['credit'])}",
+                             f"image_license: {yaml_str(img['license'])}", f"image_source_url: {yaml_str(img['page'])}", 'image_crop: "50% 50%"']
+            site_url_ = os.environ.get("SITE_URL", "")
+            refs = ["", "## Sources", ""] + [f"- [{s['name']}]({s['url']}) ({LANG_NAMES.get(s['lang'], s['lang'])})" for s in srcs]
+            try:  # SEO pass is fail-soft: if it breaks, the post is still written with plain links
+                # --- on-page SEO: internal links, nofollow source links, related reading, schema ---
+                site_url_ = os.environ.get("SITE_URL", "")
+                rel_all = seo.related_posts(index["posts"], title, tags, category, site_url_, n=3)
+                body = seo.clean_links(body, {r["url"] for r in rel_all} | {r["url"] for r in related})
+                have = {r["url"] for r in rel_all if r["url"] in body}
+                body = seo.link_sources(body, srcs)
+                if len(have) < 2 and rel_all:
+                    body = body.rstrip() + seo.related_block([r for r in rel_all if r["url"] not in have][: 3 - len(have)])
+                refs = seo.sources_block(srcs, LANG_NAMES).split("\n")
+            except Exception as e:  # noqa
+                log("  seo pass skipped:", type(e).__name__, e)
+                refs = ["", "## Sources", ""] + [f"- [{s['name']}]({s['url']}) ({LANG_NAMES.get(s['lang'], s['lang'])})" for s in srcs]
+            path = out_dir / f"{date}-{slug}.md"
+            n = 2
+            while path.exists():
+                path = out_dir / f"{date}-{slug}-{n}.md"
+                n += 1
+            flags = risk_flags(body, srcs, img, category, cat_new)
+            fm_d = dict(title=title, date=NOW.strftime("%Y-%m-%dT%H:%M:%SZ"), description=desc, tags=tags, category=category, author="AI Xplorekit Team", image=img["image"] if img else "")
+            fm[-2:-2] = [f"slug: {yaml_str(path.stem.lower())}", f"category_slug: {yaml_str(seo.category_slug(category))}",
+                         f"jsonld: {yaml_str(_safe_jsonld(fm_d, body, site_url_, path.name, srcs))}"]
+            path.write_text("\n".join(fm) + body + "\n" + "\n".join(refs) + "\n")
+            try:
+                sc = seo_checks(path)["score"]
+                if sc < 60:
+                    flags.append(f"SEO score {sc}")
+            except Exception:  # noqa
+                pass
+            if flags and status_new == "live":  # auto-check failed: hold for review instead of publishing
+                txt_ = path.read_text().replace("\nstatus: live\n", "\nstatus: review\n", 1).replace("\ndraft: false\n", "\ndraft: true\n", 1)
+                path.write_text(txt_)
+                log("  held for review:", "; ".join(flags))
+            status_post = "review" if flags and status_new == "live" else status_new
+            written.append(dict(title=title, slug=slug, date=NOW.isoformat(), draft=status_post != "live", status=status_post, flags=flags, langs=sorted({s["lang"] for s in srcs}),
+                                sources=[s["name"] for s in srcs], source_urls=[s["url"] for s in srcs], account=acct, file=path.name, tags=tags, category=category or cat_new, writer_name="AI Xplorekit Team",
+                                description=desc))
+            usage_rows.append(_usage_row(title, path.name, calls, ok=True))
+            cand_db[path.name] = [{k: c[k] for k in ("provider", "title", "thumb", "url", "author", "license", "license_url", "page", "auto")} for c in cands[:10]]
+            if img:
+                image_rows.append(dict(at=NOW.isoformat(), post=title[:100], file=path.name, source=img["provider"], license=img["license"], credit=img["credit"], page=img["page"]))
+            log("  wrote", path.name, "via", acct)
+        except Exception as e:  # noqa - one bad post must not stop the others
+            msg = pool.scrub(f"{type(e).__name__}: {e}")[:300]
+            errors.append(f"{title[:60]}… → {msg}")
+            usage_rows.append(_usage_row(title, "", calls, ok=False))
+            log("  post step failed:", msg)
+            continue
         time.sleep(2)
     index["posts"] = (written + index["posts"])[:300]
     site_url = os.environ.get("SITE_URL", "")
@@ -501,17 +536,17 @@ def main():
         f = out_dir / str(p.get("file", ""))
         if f.exists():
             try:
-                seo = seo_checks(f)
+                chk = seo_checks(f)
                 fm = read_post(f)["fm"]
-                p.update(status=seo["status"], draft=seo["status"] != "live", words=seo["words"], seo=dict(score=seo["score"], checks=seo["checks"]),
+                p.update(status=chk["status"], draft=chk["status"] != "live", words=chk["words"], seo=dict(score=chk["score"], checks=chk["checks"]),
                          image=dict(src=fm["image"], credit=fm.get("image_credit", ""), crop=fm.get("image_crop", "50% 50%"), zoom=fm.get("image_zoom", "1")) if fm.get("image") else None)
             except Exception as e:  # noqa
                 log("seo check failed for", f.name, type(e).__name__)
     check_live(index["posts"], site_url)
     save_usage(usage_rows, image_rows)
     keep = {p["file"] for p in index["posts"]}
-    (DATA / "images.json").write_text(json.dumps({k: v for k, v in cand_db.items() if k in keep}, ensure_ascii=False, indent=1))
-    (DATA / "posts_index.json").write_text(json.dumps(index, ensure_ascii=False, indent=1))
+    save_json("images.json", {k: v for k, v in cand_db.items() if k in keep})
+    save_json("posts_index.json", index)
     prior = load("pipeline.json", {})
     run = dict(at=NOW.isoformat(), seconds=round(time.time() - t0), written=len(written), failed=len(errors), accounts=len(tokens),
                picked=len(clusters), batch=[dict(title=x['title'], file=x['file'], status=x['status']) for x in written])
@@ -520,7 +555,7 @@ def main():
                   site_url=os.environ.get("SITE_URL", ""), model=model, written_last_run=len(written), errors=errors[:6],
                   posts_total=len(index["posts"]),
                   posts=[{k: v for k, v in p.items() if k != "source_urls"} for p in index["posts"][:30]])
-    (DATA / "pipeline.json").write_text(json.dumps(status, ensure_ascii=False, indent=1))
+    save_json("pipeline.json", status)
     log(f"done: {len(written)} written, {len(errors)} failed")
     if errors and not written:
         log("::error::Write Blog produced no posts: " + (errors[0][:200]))

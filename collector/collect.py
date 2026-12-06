@@ -181,7 +181,10 @@ def load_json(name, default):
 
 
 def save_json(name, obj):
-    (DATA / name).write_text(json.dumps(obj, ensure_ascii=False, indent=1))
+    """Atomic write: a crash mid-write can never leave a half-written JSON file for the dashboard."""
+    tmp = DATA / (name + ".tmp")
+    tmp.write_text(json.dumps(obj, ensure_ascii=False, indent=1))
+    os.replace(tmp, DATA / name)
 
 
 def collect_feeds():
@@ -539,13 +542,21 @@ def main():
     steps = [("hf", collect_hf), ("github", collect_github), ("trends", collect_trends), ("community", collect_community), ("agentreach", collect_agentreach)]
     with cf.ThreadPoolExecutor(3) as ex:  # independent network steps in parallel
         futs = [ex.submit(fn) for name, fn in steps if name in only]
-        items = collect_feeds() if "feeds" in only else load_json("feed.json", {}).get("items", [])
+        try:
+            items = collect_feeds() if "feeds" in only else load_json("feed.json", {}).get("items", [])
+        except Exception as e:  # noqa - a feed-stage crash must not take the whole run (and the deploy) down
+            log("feeds stage failed, keeping previous feed:", type(e).__name__, e)
+            items = load_json("feed.json", {}).get("items", [])
         for f in futs:
             try:
                 f.result()
             except Exception as e:
                 log("step failed:", e)
-    meta = analytics(items)
+    try:
+        meta = analytics(items)
+    except Exception as e:  # noqa
+        log("analytics failed, keeping previous meta:", type(e).__name__, e)
+        meta = load_json("meta.json", {})
     # No paid APIs or LLM calls in collection (feeds / public APIs only). Record how long this run took for the Pipeline board.
     run = dict(at=dt.datetime.now(dt.timezone.utc).isoformat(), seconds=round(time.time() - t0), items=len(items),
                sources_ok=sum(1 for h in health.values() if h.get("ok")), sources_total=len(health))
