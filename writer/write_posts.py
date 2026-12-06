@@ -14,7 +14,7 @@ Env:
   CLAUDE_BIN=claude        CLI binary (override for tests)
   TARGET_CONFIGURED=0/1, TARGET_LABEL, SITE_URL   only shown on the dashboard
 """
-import datetime as dt, json, os, re, shutil, subprocess, sys, time
+import datetime as dt, json, os, re, shutil, subprocess, sys, tempfile, time
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -64,9 +64,12 @@ class Pool:
                 continue
             env = {k: v for k, v in os.environ.items() if k not in ("ANTHROPIC_API_KEY", "CLAUDE_TOKENS") and not k.startswith("CLAUDE_TOKEN_")}
             env["CLAUDE_CODE_OAUTH_TOKEN"] = self.tokens[idx]
+            # Source text is untrusted web content: no tools, no session files, empty cwd (so no repo instructions load),
+            # prompt via stdin (no argv size limit, not visible in `ps`).
+            cmd = [binary, "-p", "--model", model, "--output-format", "text", "--tools", "", "--no-session-persistence"]
             try:
-                r = subprocess.run([binary, "-p", prompt, "--model", model, "--output-format", "text"], capture_output=True, text=True,
-                                   timeout=420, env=env)
+                with tempfile.TemporaryDirectory() as cwd:
+                    r = subprocess.run(cmd, input=prompt, capture_output=True, text=True, timeout=420, env=env, cwd=cwd)
             except Exception as e:  # noqa
                 errors.append(f"{self.label(idx)}: {type(e).__name__}")
                 self.cool.add(idx)
@@ -196,13 +199,22 @@ def main():
     index = load("posts_index.json", {"posts": []})
     covered = {p_url for p in index["posts"] for p_url in p.get("source_urls", [])}
     tokens = get_tokens()
+    if not tokens:
+        log("::error::no Claude tokens found - add repo secrets CLAUDE_TOKEN_1..5 (from `claude setup-token`)")
     pool = Pool(tokens)
     errors, written = [], []
     log(f"accounts: {len(tokens)} · mode: {mode} · out: {out_dir}")
     for cluster in pick_stories(feed, meta, covered, max_posts):
         try:
-            txt, acct = pool.ask(build_prompt(cluster), model, binary)
-            title, desc, tags, body = parse_output(txt)
+            prompt = build_prompt(cluster)
+            for attempt in (1, 2):  # one retry if the model ignored the output format
+                txt, acct = pool.ask(prompt, model, binary)
+                try:
+                    title, desc, tags, body = parse_output(txt)
+                    break
+                except ValueError:
+                    if attempt == 2:
+                        raise
         except Exception as e:  # noqa
             msg = pool.scrub(str(e))[:300]
             errors.append(f"{cluster[0]['title'][:60]}… → {msg}")
@@ -238,6 +250,9 @@ def main():
                   posts=[{k: v for k, v in p.items() if k != "source_urls"} for p in index["posts"][:30]])
     (DATA / "pipeline.json").write_text(json.dumps(status, ensure_ascii=False, indent=1))
     log(f"done: {len(written)} written, {len(errors)} failed")
+    if errors and not written:
+        log("::error::Write Blog produced no posts: " + (errors[0][:200]))
+        return 1  # workflow still commits status, then fails the run so it is visible
     return 0
 
 
