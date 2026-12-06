@@ -1,0 +1,36 @@
+# Manual only: publishes every post in the website repo that is waiting for approval (status: review / draft: true with status review).
+name: Approve pending posts
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: approve-pending
+  cancel-in-progress: false
+jobs:
+  approve:
+    if: ${{ vars.TARGET_REPO != '' }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          repository: ${{ vars.TARGET_REPO }}
+          token: ${{ secrets.TARGET_REPO_TOKEN }}
+          ref: ${{ vars.TARGET_BRANCH || 'main' }}
+      - name: Publish posts that are waiting for approval
+        env:
+          DIR: ${{ vars.TARGET_DIR || 'content/posts' }}
+        run: |
+          n=0
+          for f in "$DIR"/*.md; do
+            if grep -q '^status: review$' "$f"; then
+              sed -i 's/^status: review$/status: live/; s/^draft: true$/draft: false/' "$f"
+              echo "published $f"; n=$((n+1))
+            fi
+          done
+          echo "$n post(s) published"
+      - name: Commit and push
+        run: |
+          git config user.name "ai-xplorekit-bot"; git config user.email "bot@users.noreply.github.com"
+          git add -A
+          git diff --cached --quiet || { git commit -m "Dashboard: approve and publish pending posts"; git pull --rebase origin "${{ vars.TARGET_BRANCH || 'main' }}" && git push origin "HEAD:${{ vars.TARGET_BRANCH || 'main' }}"; }
