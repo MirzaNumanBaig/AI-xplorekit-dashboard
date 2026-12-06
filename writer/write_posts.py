@@ -27,6 +27,13 @@ def log(*a):
     print(*a, file=sys.stderr, flush=True)
 
 
+def categories():
+    try:
+        return [c["title"] for c in json.loads((Path(__file__).parent / "categories.json").read_text())["categories"]]
+    except Exception:
+        return []
+
+
 def load(name, default):
     try:
         return json.loads((DATA / name).read_text())
@@ -168,6 +175,7 @@ Output format (exactly):
 TITLE: <headline, max 90 chars>
 DESCRIPTION: <one-sentence meta description, max 155 chars>
 TAGS: <3-5 lowercase tags, comma separated>
+CATEGORY: <exactly one name from this list: {categories}. Only if none fits at all, write NEW: <short proposed category name>>
 ---
 <markdown body>
 
@@ -185,19 +193,20 @@ def build_prompt(cluster):
         mats.append(f"[{k}] {it['source']} ({lang}, {it['published'][:10]})\nHeadline: {it['title']}\nSummary: {it['summary']}\n" + (f"Article excerpt: {body}\n" if body else ""))
     ls = sorted(set(langs))
     non = [l for l in ls if l != "English"]
-    return PROMPT.format(today=NOW.strftime("%Y-%m-%d"), langs=", ".join(ls), langs_nonen=", ".join(non) or "English", material="\n".join(mats))
+    return PROMPT.format(categories="; ".join(categories()), today=NOW.strftime("%Y-%m-%d"), langs=", ".join(ls), langs_nonen=", ".join(non) or "English", material="\n".join(mats))
 
 
 def parse_output(txt):
     head, _, body = txt.partition("\n---\n")
     g = lambda k: (re.search(rf"^{k}:\s*(.+)$", head, re.M | re.I) or [None, ""])[1].strip()
     title, desc, tags = g("TITLE"), g("DESCRIPTION"), g("TAGS")
+    cat = g("CATEGORY")
     if not title or len(body.strip()) < 300:
         raise ValueError("unparseable model output")
     leaks = meta_leaks(title + " " + desc + " " + body)
     if leaks:
         raise ValueError("meta wording in draft: " + ", ".join(leaks[:5]))
-    return title, desc, [t.strip().lower() for t in tags.split(",") if t.strip()][:5], body.strip()
+    return title, desc, [t.strip().lower() for t in tags.split(",") if t.strip()][:5], body.strip(), cat
 
 
 META = re.compile(
@@ -239,7 +248,7 @@ def main():
             for attempt in (1, 2):  # one retry if the model ignored the output format or leaked meta wording
                 txt, acct = pool.ask(prompt, model, binary)
                 try:
-                    title, desc, tags, body = parse_output(txt)
+                    title, desc, tags, body, cat = parse_output(txt)
                     break
                 except ValueError as ve:
                     if attempt == 2:
@@ -256,9 +265,12 @@ def main():
             continue
         date = NOW.strftime("%Y-%m-%d")
         slug = slugify(title)
+        known = {c.lower(): c for c in categories()}
+        cat_new = cat[4:].strip() if cat.upper().startswith("NEW:") else ""
+        category = known.get(cat.lower(), "")
         srcs = [dict(name=i["source"], url=i["url"], lang=i.get("lang", "en")) for i in cluster]
         fm = ["---", f"title: {yaml_str(title)}", f"date: {NOW.strftime('%Y-%m-%dT%H:%M:%SZ')}", f"description: {yaml_str(desc)}",
-              f"tags: {json.dumps(tags)}", f"draft: {'false' if mode == 'publish' else 'true'}",
+              f"tags: {json.dumps(tags)}", f"category: {yaml_str(category)}", f"category_proposed: {yaml_str(cat_new)}", f"author: {yaml_str('AI Xplorekit Team')}", f"draft: {'false' if mode == 'publish' else 'true'}",
               f"source_languages: {json.dumps(sorted({s['lang'] for s in srcs}))}", f"writer: {yaml_str(acct)}", "generated_by: Claude", "---", ""]
         refs = ["", "## Sources", ""] + [f"- [{s['name']}]({s['url']}) ({LANG_NAMES.get(s['lang'], s['lang'])})" for s in srcs]
         path = out_dir / f"{date}-{slug}.md"
@@ -268,7 +280,7 @@ def main():
             n += 1
         path.write_text("\n".join(fm) + body + "\n" + "\n".join(refs) + "\n")
         written.append(dict(title=title, slug=slug, date=NOW.isoformat(), draft=mode != "publish", langs=sorted({s["lang"] for s in srcs}),
-                            sources=[s["name"] for s in srcs], source_urls=[s["url"] for s in srcs], account=acct, file=path.name, tags=tags,
+                            sources=[s["name"] for s in srcs], source_urls=[s["url"] for s in srcs], account=acct, file=path.name, tags=tags, category=category or cat_new, writer_name="AI Xplorekit Team",
                             description=desc))
         log("  wrote", path.name, "via", acct)
         time.sleep(2)
