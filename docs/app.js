@@ -185,7 +185,7 @@ function posts(){const base=(((D.posts_index&&D.posts_index.posts)||(D.pipeline&
  const extra=SYNC?Object.entries(SYNC).filter(([f])=>!have.has(f)).map(([f,x])=>({file:f,title:x.title||f,date:x.date,category:x.category,status:x.status,draft:x.status!=='live',account:'',image:x.image?{src:x.image,credit:x.credit||''}:null})):[];
  return base.concat(extra).map(p=>({...p,status:OV[p.file]||(SYNC&&SYNC[p.file]&&SYNC[p.file].status)||p.status||(p.draft===false?'live':'draft')}))}
 /* Sync site: read the real front matter from the website repo so counts are never stale */
-async function syncSite(){const b=$('#sync');b.disabled=true;b.textContent='Syncing…';
+async function syncSite(quiet){quiet=quiet===true;const b=$('#sync');b.disabled=true;if(!quiet)b.textContent='Syncing…';
  try{const t=store.get('gh_token'),H={Accept:'application/vnd.github.raw'};if(t)H.Authorization='Bearer '+t;
   const api=p=>fetch('https://api.github.com/repos/'+WEBREPO()+p,{headers:{Accept:'application/vnd.github+json',...(t?{Authorization:'Bearer '+t}:{})}});
   const r=await api('/contents/content/posts');if(!r.ok)throw new Error('GitHub '+r.status+(r.status===403?' (rate limit - add a token in Setup)':''));
@@ -193,8 +193,8 @@ async function syncSite(){const b=$('#sync');b.disabled=true;b.textContent='Sync
   await Promise.all(files.map(async f=>{const x=await fetch(f.download_url||('https://raw.githubusercontent.com/'+WEBREPO()+'/main/content/posts/'+f.name));if(!x.ok)return;const txt=await x.text(),m=txt.match(/^---\n([\s\S]*?)\n---/);if(!m)return;
    const g=k=>{const l=m[1].match(new RegExp('^'+k+':\\s*(.*)$','m'));return l?l[1].trim().replace(/^"(.*)"$/,'$1'):''};
    const st=g('status')||(g('draft')==='false'?'live':'draft');out[f.name]={status:st,title:g('title'),date:g('date'),category:g('category'),image:g('image'),credit:g('image_credit')}}));
-  SYNC=out;const n=Object.values(out);say('Synced with the website: '+n.filter(x=>x.status==='live').length+' live, '+n.filter(x=>x.status!=='live').length+' not live.');strip();route()}
- catch(e){say('Could not sync: '+e.message)}b.disabled=false;b.textContent='Sync site'}
+  SYNC=out;for(const f of Object.keys(OV))if(out[f]&&out[f].status===OV[f])delete OV[f];const n=Object.values(out);if(!quiet)say('Synced with the website: '+n.filter(x=>x.status==='live').length+' live, '+n.filter(x=>x.status!=='live').length+' not live.');strip();route()}
+ catch(e){if(!quiet)say('Could not sync: '+e.message)}b.disabled=false;b.textContent='Sync site'}
 /* Pause / resume the schedule (disables the Collect workflow; Write Blog follows Collect, so it stops too) */
 let PAUSED=null;
 async function loadPause(){if(!store.get('gh_token'))return;try{const w=await gh('/actions/workflows/collect.yml');PAUSED=w.state!=='active';pauseBtn();strip()}catch{}}
@@ -268,11 +268,11 @@ V.articles=app=>{const P=posts(),n=s=>P.filter(x=>x.status===s).length,q=AF.q.to
    if(p.image&&p.image.src.startsWith('/')&&p.image.src!==path)await delRepoFile('public'+p.image.src);
    patchIdx(f,{src:path,credit:pe.credit,crop:'50% 50%',zoom:'1'});delete IMG[f];V.articles(app);say('Saved: the cropped copy is in the website repo and the original is not kept. Site rebuilds in 1–2 minutes.')}
   catch(e){b.disabled=false;say('Could not save: '+e.message)}});
- const approve=async fs=>{if(!need())return;for(const f of fs){OV[f]='live';try{await setPostStatus(f,'live')}catch(e){delete OV[f];say('Could not publish: '+e.message);break}}V.articles(app);strip();say('Published. The site rebuilds in 1–2 minutes.')};
+ const approve=async fs=>{if(!need())return;for(const f of fs){OV[f]='live';try{await setPostStatus(f,'live')}catch(e){delete OV[f];say('Could not publish: '+e.message);break}}V.articles(app);strip();say('Published. The site rebuilds in 1–2 minutes.');syncSite(true)};
  app.querySelectorAll('[data-appr1]').forEach(b=>b.onclick=()=>{b.disabled=true;approve([b.dataset.appr1])});const aa=$('#appall');if(aa)aa.onclick=()=>{if(confirm('Publish all '+pend.length+' waiting posts?')){aa.disabled=true;approve(pend.map(x=>x.file))}};
  app.querySelectorAll('select[data-f]').forEach(sel=>sel.onchange=async()=>{const f=sel.dataset.f,v=sel.value;
   if(!store.get('gh_token')){sel.value=posts().find(x=>x.file===f).status;openSetup();return}
-  try{OV[f]=v;V.articles(app);strip();await setPostStatus(f,v);say(`Saved: "${STL[v]}". The site rebuilds in 1–2 minutes.`)}catch(e){delete OV[f];V.articles(app);strip();say('Could not save: '+e.message)}})};
+  try{OV[f]=v;V.articles(app);strip();await setPostStatus(f,v);say(`Saved: "${STL[v]}". The site rebuilds in 1–2 minutes.`);syncSite(true)}catch(e){delete OV[f];V.articles(app);strip();say('Could not save: '+e.message)}})};
 
 /* ---- Usage (Claude tokens/cost per post, images) with a date range ---- */
 let UR={p:'7d',from:'',to:''};
@@ -318,4 +318,4 @@ V.latest=app=>{const now=Date.now(),H=LW*36e5,P=posts().filter(x=>x.date&&now-ne
  <div class="grid g2"><div>${card(`Articles written <span class="muted sm">· ${P.length} · ${P.filter(x=>x.status==='live').length} live</span>`,P.map(pr).join('')||'<p class="muted sm">No articles in this window.</p>')}</div>
  <div>${card(`New stories <span class="muted sm">· ${S.length} from ${Object.keys(bySrc).length} sources</span>`,S.slice(0,80).map(item).join('')||'<p class="muted sm">Nothing new in this window.</p>')}</div></div>`;
  app.querySelectorAll('[data-w]').forEach(b=>b.onclick=()=>{LW=+b.dataset.w;V.latest(app)})};
-$('#sync').onclick=syncSite;$('#pause').onclick=togglePause;loadPause();
+$('#sync').onclick=()=>syncSite();setTimeout(()=>syncSite(true),1500);$('#pause').onclick=togglePause;loadPause();
