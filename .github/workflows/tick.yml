@@ -1,0 +1,41 @@
+name: Keep-alive (starts Collect & Deploy itself)
+# GitHub's own cron skips runs for hours. This job does not depend on it: each run starts "Collect & Deploy" when the data
+# is >= 3h old, waits 3 hours, then starts the next copy of itself. The hourly cron only restarts the chain if it ever breaks.
+# Pause button on the dashboard disables Collect & Deploy, so the dispatch below fails soft and the chain just keeps waiting.
+# To stop the chain completely: disable this "Keep-alive" workflow in GitHub Actions.
+on:
+  schedule: [{cron: "25 * * * *"}]
+  workflow_dispatch:
+permissions:
+  actions: write
+  contents: read
+concurrency: {group: tick, cancel-in-progress: false}   # one waiting copy at a time; the hourly cron queues at most one extra
+jobs:
+  tick:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v5
+      - name: Start collection if due
+        run: |
+          age=$(python3 -c '
+          import json, datetime as d
+          try:
+              g = json.load(open("docs/data/meta.json"))["generated"]
+              print(int((d.datetime.now(d.timezone.utc) - d.datetime.fromisoformat(g)).total_seconds() // 60))
+          except Exception:
+              print(99999)
+          ')
+          echo "data age: ${age} min"
+          if [ "$age" -ge 165 ]; then
+            gh workflow run collect.yml --ref main || echo "collect workflow could not start (paused?)"
+          else
+            echo "data is fresh, nothing to start"
+          fi
+      - name: Wait 3 hours
+        run: sleep 10800
+      - name: Start the next copy
+        if: always()
+        run: gh workflow run tick.yml --ref main
