@@ -3,7 +3,9 @@ name: Collect & Deploy
 
 on:
   schedule:
-    - cron: "17 */3 * * *"      # every 3 hours
+    # GitHub drops/delays scheduled runs under load (the 3-hourly cron went missing for 13h), so we ask
+    # every hour and the "Freshness gate" step below cancels the run unless the data is >=2.5h old.
+    - cron: "17 * * * *"
   workflow_dispatch:             # "Run workflow" button
     inputs:
       only:
@@ -14,6 +16,7 @@ on:
     paths: ["docs/**", "collector/**", ".github/workflows/collect.yml"]
 
 permissions:
+  actions: write                 # lets the freshness gate cancel its own run
   contents: write
   pages: write
   id-token: write
@@ -30,6 +33,25 @@ jobs:
     timeout-minutes: 25
     steps:
       - uses: actions/checkout@v5
+      - name: Freshness gate (scheduled runs only)
+        if: github.event_name == 'schedule'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          age=$(python3 -c '
+          import json, datetime as d
+          try:
+              g = json.load(open("docs/data/meta.json"))["generated"]
+              print(int((d.datetime.now(d.timezone.utc) - d.datetime.fromisoformat(g)).total_seconds() // 60))
+          except Exception:
+              print(99999)
+          ')
+          echo "data age: ${age} min"
+          if [ "$age" -lt 150 ]; then
+            echo "Data is fresh; cancelling this run (Write Blog only follows successful runs)."
+            gh run cancel "$GITHUB_RUN_ID" --repo "$GITHUB_REPOSITORY"
+            sleep 60
+          fi
       - uses: actions/setup-python@v6
         with: { python-version: "3.12" }
       - name: Install pytrends
