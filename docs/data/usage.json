@@ -839,6 +839,81 @@
    "output_tokens": 2819,
    "cache_read_tokens": 1298,
    "cache_creation_tokens": 9216
+  },
+  {
+   "at": "2026-12-07T21:16:55.364264+00:00",
+   "title": "Governed generative AI inference on Amazon Bedrock, explained",
+   "file": "2026-12-07-governed-generative-ai-inference-amazon-bedrock-explained.md",
+   "ok": true,
+   "attempts": 2,
+   "account": "account-1",
+   "turns": 2,
+   "seconds": 24.3,
+   "cost_usd": 0.0646,
+   "input_tokens": 4,
+   "output_tokens": 3164,
+   "cache_read_tokens": 1298,
+   "cache_creation_tokens": 8216
+  },
+  {
+   "at": "2026-12-07T21:16:55.364264+00:00",
+   "title": "AgentCore guardrails move content safety to the gateway",
+   "file": "2026-12-07-agentcore-guardrails-move-content-safety-gateway.md",
+   "ok": true,
+   "attempts": 1,
+   "account": "account-1",
+   "turns": 1,
+   "seconds": 15.4,
+   "cost_usd": 0.0382,
+   "input_tokens": 2,
+   "output_tokens": 2171,
+   "cache_read_tokens": 649,
+   "cache_creation_tokens": 4094
+  },
+  {
+   "at": "2026-12-07T21:16:55.364264+00:00",
+   "title": "Governed AI access to file data: Nasuni and AWS AgentCore",
+   "file": "2026-12-07-governed-ai-access-file-data-nasuni-aws-agentcore.md",
+   "ok": true,
+   "attempts": 2,
+   "account": "account-1",
+   "turns": 2,
+   "seconds": 25.3,
+   "cost_usd": 0.065,
+   "input_tokens": 4,
+   "output_tokens": 3251,
+   "cache_read_tokens": 1298,
+   "cache_creation_tokens": 8076
+  },
+  {
+   "at": "2026-12-07T21:16:55.364264+00:00",
+   "title": "Scale an Agent CLI with AWS Batch and Amazon Bedrock",
+   "file": "2026-12-07-agent-cli-scale-aws-batch-amazon-bedrock.md",
+   "ok": true,
+   "attempts": 2,
+   "account": "account-1",
+   "turns": 2,
+   "seconds": 24.5,
+   "cost_usd": 0.0634,
+   "input_tokens": 4,
+   "output_tokens": 3128,
+   "cache_read_tokens": 1298,
+   "cache_creation_tokens": 7994
+  },
+  {
+   "at": "2026-12-07T21:16:55.364264+00:00",
+   "title": "Team-Owned AI Agents: How Telia Runs Them on Bedrock AgentCore",
+   "file": "2026-12-07-team-owned-ai-agents-telia-runs-them-bedrock-agentcore.md",
+   "ok": true,
+   "attempts": 1,
+   "account": "account-1",
+   "turns": 1,
+   "seconds": 18.0,
+   "cost_usd": 0.0413,
+   "input_tokens": 2,
+   "output_tokens": 2528,
+   "cache_read_tokens": 649,
+   "cache_creation_tokens": 3994
   }
  ],
  "images": [
@@ -1138,6 +1213,51 @@
    "license": "Public domain",
    "credit": "Image: “Disruptive Technology Office (emblem)”, Public domain, via Wikimedia Commons",
    "page": "https://commons.wikimedia.org/wiki/File:Disruptive_Technology_Office_(emblem).jpg"
+  },
+  {
+   "at": "2026-12-07T21:16:55.364264+00:00",
+   "post": "Governed generative AI inference on Amazon Bedrock, explained",
+   "file": "2026-12-07-governed-generative-ai-inference-amazon-bedrock-explained.md",
+   "source": "Wikimedia Commons",
+   "license": "CC0",
+   "credit": "Image: “The rector office entrance, West Pomeranian University of Technology”, Robert von Oliva (naruciakk), CC0, via Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:The_rector_office_entrance,_West_Pomeranian_University_of_Technology.jpg"
+  },
+  {
+   "at": "2026-12-07T21:16:55.364264+00:00",
+   "post": "AgentCore guardrails move content safety to the gateway",
+   "file": "2026-12-07-agentcore-guardrails-move-content-safety-gateway.md",
+   "source": "Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "credit": "Image: “Cybersecurity vs information security”, Pcoronaf, CC BY-SA 4.0, via Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Cybersecurity_vs_information_security.png"
+  },
+  {
+   "at": "2026-12-07T21:16:55.364264+00:00",
+   "post": "Governed AI access to file data: Nasuni and AWS AgentCore",
+   "file": "2026-12-07-governed-ai-access-file-data-nasuni-aws-agentcore.md",
+   "source": "Openverse · flickr",
+   "license": "CC0",
+   "credit": "Image: “The future comes in small packages”, ₡ґǘșϯγ Ɗᶏ Ⱪᶅṏⱳդ, CC0, via Openverse",
+   "page": "https://www.flickr.com/photos/148598741@N02/53436091904"
+  },
+  {
+   "at": "2026-12-07T21:16:55.364264+00:00",
+   "post": "Scale an Agent CLI with AWS Batch and Amazon Bedrock",
+   "file": "2026-12-07-agent-cli-scale-aws-batch-amazon-bedrock.md",
+   "source": "Wikimedia Commons",
+   "license": "CC BY-SA 3.0",
+   "credit": "Image: “EI-CLI BAe.146 Ex -- Aer Lingus (7425425160)”, Aeroprints.com, CC BY-SA 3.0, via Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:EI-CLI_BAe.146_Ex_--_Aer_Lingus_(7425425160).jpg"
+  },
+  {
+   "at": "2026-12-07T21:16:55.364264+00:00",
+   "post": "Team-Owned AI Agents: How Telia Runs Them on Bedrock AgentCore",
+   "file": "2026-12-07-team-owned-ai-agents-telia-runs-them-bedrock-agentcore.md",
+   "source": "Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "credit": "Image: “Poll on AI effect on jobs - 2024 AI index”, Stanford Institute for Human-Centered Artificial Intelligence (permission obtained by email from the AI index research manager), CC BY-SA 4.0, via Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Poll_on_AI_effect_on_jobs_-_2024_AI_index.jpg"
   }
  ]
 }

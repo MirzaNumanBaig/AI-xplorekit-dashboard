@@ -1,6 +1,841 @@
 {
  "posts": [
   {
+   "title": "Governed generative AI inference on Amazon Bedrock, explained",
+   "slug": "governed-generative-ai-inference-amazon-bedrock-explained",
+   "date": "2026-12-07T21:16:55.364264+00:00",
+   "draft": false,
+   "status": "live",
+   "flags": [],
+   "langs": [
+    "en"
+   ],
+   "sources": [
+    "AWS Machine Learning"
+   ],
+   "source_urls": [
+    "https://aws.amazon.com/blogs/machine-learning/build-a-governed-generative-ai-inference-solution-on-amazon-bedrock/"
+   ],
+   "account": "account-1",
+   "file": "2026-12-07-governed-generative-ai-inference-amazon-bedrock-explained.md",
+   "tags": [
+    "amazon bedrock",
+    "aws",
+    "iam",
+    "enterprise ai",
+    "governance"
+   ],
+   "category": "Enterprise",
+   "writer_name": "AI Xplorekit Team",
+   "description": "AWS published a sample for governed generative AI inference on Bedrock: one sign-in, one IAM policy and optional quotas across clients.",
+   "address": "governed-generative-ai-inference-amazon",
+   "category_slug": "enterprise",
+   "words": 739,
+   "seo": {
+    "score": 100,
+    "checks": [
+     {
+      "k": "title",
+      "label": "Title (≤ 65 characters)",
+      "ok": true,
+      "note": "61 characters"
+     },
+     {
+      "k": "seo_title",
+      "label": "Meta title (≤ 60 characters)",
+      "ok": true,
+      "note": "50 characters"
+     },
+     {
+      "k": "desc",
+      "label": "Meta description (70–160 characters)",
+      "ok": true,
+      "note": "135 characters"
+     },
+     {
+      "k": "kw",
+      "label": "Focus keyword set",
+      "ok": true,
+      "note": "governed generative ai inference"
+     },
+     {
+      "k": "kw_title",
+      "label": "Keyword in title",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_desc",
+      "label": "Keyword in meta description",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_first",
+      "label": "Keyword in first paragraph",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_head",
+      "label": "Keyword in a heading",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_slug",
+      "label": "Keyword in permalink",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "slug",
+      "label": "Permalink short and clean (≤ 60 characters)",
+      "ok": true,
+      "note": "/enterprise/governed-generative-ai-inference-amazon"
+     },
+     {
+      "k": "words",
+      "label": "Length (≥ 450 words)",
+      "ok": true,
+      "note": "739 words"
+     },
+     {
+      "k": "cat",
+      "label": "Category assigned",
+      "ok": true,
+      "note": "Enterprise"
+     },
+     {
+      "k": "aeo_take",
+      "label": "Key takeaways block (AEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "aeo_faq",
+      "label": "FAQ block (AEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "geo_attr",
+      "label": "Sources attributed in text (GEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "int_links",
+      "label": "Internal links to earlier posts",
+      "ok": true,
+      "note": "links to related posts"
+     },
+     {
+      "k": "ext_nofollow",
+      "label": "Source links are nofollow",
+      "ok": true,
+      "note": "outlet links carry rel=nofollow"
+     },
+     {
+      "k": "schema",
+      "label": "Schema markup (JSON-LD)",
+      "ok": true,
+      "note": "NewsArticle + Breadcrumb + FAQ"
+     },
+     {
+      "k": "img",
+      "label": "Image with credit and alt text",
+      "ok": true,
+      "note": "open-licence image"
+     },
+     {
+      "k": "src",
+      "label": "Sources listed",
+      "ok": true,
+      "note": "1 source(s)"
+     }
+    ]
+   },
+   "image": {
+    "src": "/img/posts/2026-12-07-governed-generative-ai-inference-amazon-bedrock-explained.jpg",
+    "credit": "Image: “The rector office entrance, West Pomeranian University of Technology”, Robert von Oliva (naruciakk), CC0, via Wikimedia Commons",
+    "crop": "50% 50%",
+    "zoom": "1"
+   },
+   "url": "https://ai.xplorekit.online/enterprise/governed-generative-ai-inference-amazon",
+   "live": false,
+   "checked": "2026-12-07T21:16:55.364264+00:00"
+  },
+  {
+   "title": "AgentCore guardrails move content safety to the gateway",
+   "slug": "agentcore-guardrails-move-content-safety-gateway",
+   "date": "2026-12-07T21:16:55.364264+00:00",
+   "draft": false,
+   "status": "live",
+   "flags": [],
+   "langs": [
+    "en"
+   ],
+   "sources": [
+    "AWS Machine Learning"
+   ],
+   "source_urls": [
+    "https://aws.amazon.com/blogs/machine-learning/enforce-content-safety-with-guardrails-with-policy-in-amazon-bedrock-agentcore/"
+   ],
+   "account": "account-1",
+   "file": "2026-12-07-agentcore-guardrails-move-content-safety-gateway.md",
+   "tags": [
+    "aws",
+    "amazon bedrock",
+    "ai agents",
+    "guardrails",
+    "agentcore"
+   ],
+   "category": "Safety & Security",
+   "writer_name": "AI Xplorekit Team",
+   "description": "AWS says AgentCore guardrails let Policy in Amazon Bedrock AgentCore block harmful content at the gateway, without changing agent code.",
+   "address": "agentcore-guardrails-content-safety-gateway",
+   "category_slug": "safety-and-security",
+   "words": 834,
+   "seo": {
+    "score": 100,
+    "checks": [
+     {
+      "k": "title",
+      "label": "Title (≤ 65 characters)",
+      "ok": true,
+      "note": "55 characters"
+     },
+     {
+      "k": "seo_title",
+      "label": "Meta title (≤ 60 characters)",
+      "ok": true,
+      "note": "51 characters"
+     },
+     {
+      "k": "desc",
+      "label": "Meta description (70–160 characters)",
+      "ok": true,
+      "note": "135 characters"
+     },
+     {
+      "k": "kw",
+      "label": "Focus keyword set",
+      "ok": true,
+      "note": "agentcore guardrails"
+     },
+     {
+      "k": "kw_title",
+      "label": "Keyword in title",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_desc",
+      "label": "Keyword in meta description",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_first",
+      "label": "Keyword in first paragraph",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_head",
+      "label": "Keyword in a heading",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_slug",
+      "label": "Keyword in permalink",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "slug",
+      "label": "Permalink short and clean (≤ 60 characters)",
+      "ok": true,
+      "note": "/safety-and-security/agentcore-guardrails-content-safety-gateway"
+     },
+     {
+      "k": "words",
+      "label": "Length (≥ 450 words)",
+      "ok": true,
+      "note": "834 words"
+     },
+     {
+      "k": "cat",
+      "label": "Category assigned",
+      "ok": true,
+      "note": "Safety & Security"
+     },
+     {
+      "k": "aeo_take",
+      "label": "Key takeaways block (AEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "aeo_faq",
+      "label": "FAQ block (AEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "geo_attr",
+      "label": "Sources attributed in text (GEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "int_links",
+      "label": "Internal links to earlier posts",
+      "ok": true,
+      "note": "links to related posts"
+     },
+     {
+      "k": "ext_nofollow",
+      "label": "Source links are nofollow",
+      "ok": true,
+      "note": "outlet links carry rel=nofollow"
+     },
+     {
+      "k": "schema",
+      "label": "Schema markup (JSON-LD)",
+      "ok": true,
+      "note": "NewsArticle + Breadcrumb + FAQ"
+     },
+     {
+      "k": "img",
+      "label": "Image with credit and alt text",
+      "ok": true,
+      "note": "open-licence image"
+     },
+     {
+      "k": "src",
+      "label": "Sources listed",
+      "ok": true,
+      "note": "1 source(s)"
+     }
+    ]
+   },
+   "image": {
+    "src": "/img/posts/2026-12-07-agentcore-guardrails-move-content-safety-gateway.jpg",
+    "credit": "Image: “Cybersecurity vs information security”, Pcoronaf, CC BY-SA 4.0, via Wikimedia Commons",
+    "crop": "50% 50%",
+    "zoom": "1"
+   },
+   "url": "https://ai.xplorekit.online/safety-and-security/agentcore-guardrails-content-safety-gateway",
+   "live": false,
+   "checked": "2026-12-07T21:16:55.364264+00:00"
+  },
+  {
+   "title": "Governed AI access to file data: Nasuni and AWS AgentCore",
+   "slug": "governed-ai-access-file-data-nasuni-aws-agentcore",
+   "date": "2026-12-07T21:16:55.364264+00:00",
+   "draft": true,
+   "status": "review",
+   "flags": [
+    "SEO: Keyword in meta description",
+    "SEO: Keyword in a heading"
+   ],
+   "langs": [
+    "en"
+   ],
+   "sources": [
+    "AWS Machine Learning"
+   ],
+   "source_urls": [
+    "https://aws.amazon.com/blogs/machine-learning/governed-ai-access-to-file-data-with-nasuni-and-amazon-bedrock-agentcore/"
+   ],
+   "account": "account-1",
+   "file": "2026-12-07-governed-ai-access-file-data-nasuni-aws-agentcore.md",
+   "tags": [
+    "aws",
+    "nasuni",
+    "bedrock agentcore",
+    "mcp",
+    "enterprise ai"
+   ],
+   "category": "Enterprise",
+   "writer_name": "AI Xplorekit Team",
+   "description": "Nasuni's AI Activate uses Amazon Bedrock AgentCore to give AI agents permission-aware access to enterprise files without copying data.",
+   "address": "governed-ai-access-file-data",
+   "category_slug": "enterprise",
+   "words": 795,
+   "seo": {
+    "score": 90,
+    "checks": [
+     {
+      "k": "title",
+      "label": "Title (≤ 65 characters)",
+      "ok": true,
+      "note": "57 characters"
+     },
+     {
+      "k": "seo_title",
+      "label": "Meta title (≤ 60 characters)",
+      "ok": true,
+      "note": "51 characters"
+     },
+     {
+      "k": "desc",
+      "label": "Meta description (70–160 characters)",
+      "ok": true,
+      "note": "134 characters"
+     },
+     {
+      "k": "kw",
+      "label": "Focus keyword set",
+      "ok": true,
+      "note": "governed ai access"
+     },
+     {
+      "k": "kw_title",
+      "label": "Keyword in title",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_desc",
+      "label": "Keyword in meta description",
+      "ok": false,
+      "note": ""
+     },
+     {
+      "k": "kw_first",
+      "label": "Keyword in first paragraph",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_head",
+      "label": "Keyword in a heading",
+      "ok": false,
+      "note": ""
+     },
+     {
+      "k": "kw_slug",
+      "label": "Keyword in permalink",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "slug",
+      "label": "Permalink short and clean (≤ 60 characters)",
+      "ok": true,
+      "note": "/enterprise/governed-ai-access-file-data"
+     },
+     {
+      "k": "words",
+      "label": "Length (≥ 450 words)",
+      "ok": true,
+      "note": "795 words"
+     },
+     {
+      "k": "cat",
+      "label": "Category assigned",
+      "ok": true,
+      "note": "Enterprise"
+     },
+     {
+      "k": "aeo_take",
+      "label": "Key takeaways block (AEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "aeo_faq",
+      "label": "FAQ block (AEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "geo_attr",
+      "label": "Sources attributed in text (GEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "int_links",
+      "label": "Internal links to earlier posts",
+      "ok": true,
+      "note": "links to related posts"
+     },
+     {
+      "k": "ext_nofollow",
+      "label": "Source links are nofollow",
+      "ok": true,
+      "note": "outlet links carry rel=nofollow"
+     },
+     {
+      "k": "schema",
+      "label": "Schema markup (JSON-LD)",
+      "ok": true,
+      "note": "NewsArticle + Breadcrumb + FAQ"
+     },
+     {
+      "k": "img",
+      "label": "Image with credit and alt text",
+      "ok": true,
+      "note": "open-licence image"
+     },
+     {
+      "k": "src",
+      "label": "Sources listed",
+      "ok": true,
+      "note": "1 source(s)"
+     }
+    ]
+   },
+   "image": {
+    "src": "/img/posts/2026-12-07-governed-ai-access-file-data-nasuni-aws-agentcore.jpg",
+    "credit": "Image: “The future comes in small packages”, ₡ґǘșϯγ Ɗᶏ Ⱪᶅṏⱳդ, CC0, via Openverse",
+    "crop": "50% 50%",
+    "zoom": "1"
+   },
+   "url": "https://ai.xplorekit.online/enterprise/governed-ai-access-file-data",
+   "live": false,
+   "checked": "2026-12-07T21:16:55.364264+00:00"
+  },
+  {
+   "title": "Scale an Agent CLI with AWS Batch and Amazon Bedrock",
+   "slug": "agent-cli-scale-aws-batch-amazon-bedrock",
+   "date": "2026-12-07T21:16:55.364264+00:00",
+   "draft": true,
+   "status": "review",
+   "flags": [
+    "SEO: Keyword in a heading"
+   ],
+   "langs": [
+    "en"
+   ],
+   "sources": [
+    "AWS Machine Learning"
+   ],
+   "source_urls": [
+    "https://aws.amazon.com/blogs/machine-learning/scale-your-existing-agent-cli-with-aws-batch-and-amazon-bedrock/"
+   ],
+   "account": "account-1",
+   "file": "2026-12-07-agent-cli-scale-aws-batch-amazon-bedrock.md",
+   "tags": [
+    "aws",
+    "amazon bedrock",
+    "ai agents",
+    "aws batch",
+    "enterprise"
+   ],
+   "category": "Enterprise",
+   "writer_name": "AI Xplorekit Team",
+   "description": "AWS says an existing agent CLI can run across thousands of items by containerizing it on AWS Batch with Fargate and Bedrock, with no rewrite.",
+   "address": "agent-cli-scale-aws-batch",
+   "category_slug": "enterprise",
+   "words": 762,
+   "seo": {
+    "score": 95,
+    "checks": [
+     {
+      "k": "title",
+      "label": "Title (≤ 65 characters)",
+      "ok": true,
+      "note": "52 characters"
+     },
+     {
+      "k": "seo_title",
+      "label": "Meta title (≤ 60 characters)",
+      "ok": true,
+      "note": "45 characters"
+     },
+     {
+      "k": "desc",
+      "label": "Meta description (70–160 characters)",
+      "ok": true,
+      "note": "141 characters"
+     },
+     {
+      "k": "kw",
+      "label": "Focus keyword set",
+      "ok": true,
+      "note": "agent cli"
+     },
+     {
+      "k": "kw_title",
+      "label": "Keyword in title",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_desc",
+      "label": "Keyword in meta description",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_first",
+      "label": "Keyword in first paragraph",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_head",
+      "label": "Keyword in a heading",
+      "ok": false,
+      "note": ""
+     },
+     {
+      "k": "kw_slug",
+      "label": "Keyword in permalink",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "slug",
+      "label": "Permalink short and clean (≤ 60 characters)",
+      "ok": true,
+      "note": "/enterprise/agent-cli-scale-aws-batch"
+     },
+     {
+      "k": "words",
+      "label": "Length (≥ 450 words)",
+      "ok": true,
+      "note": "762 words"
+     },
+     {
+      "k": "cat",
+      "label": "Category assigned",
+      "ok": true,
+      "note": "Enterprise"
+     },
+     {
+      "k": "aeo_take",
+      "label": "Key takeaways block (AEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "aeo_faq",
+      "label": "FAQ block (AEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "geo_attr",
+      "label": "Sources attributed in text (GEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "int_links",
+      "label": "Internal links to earlier posts",
+      "ok": true,
+      "note": "links to related posts"
+     },
+     {
+      "k": "ext_nofollow",
+      "label": "Source links are nofollow",
+      "ok": true,
+      "note": "outlet links carry rel=nofollow"
+     },
+     {
+      "k": "schema",
+      "label": "Schema markup (JSON-LD)",
+      "ok": true,
+      "note": "NewsArticle + Breadcrumb + FAQ"
+     },
+     {
+      "k": "img",
+      "label": "Image with credit and alt text",
+      "ok": true,
+      "note": "open-licence image"
+     },
+     {
+      "k": "src",
+      "label": "Sources listed",
+      "ok": true,
+      "note": "1 source(s)"
+     }
+    ]
+   },
+   "image": {
+    "src": "/img/posts/2026-12-07-agent-cli-scale-aws-batch-amazon-bedrock.jpg",
+    "credit": "Image: “EI-CLI BAe.146 Ex -- Aer Lingus (7425425160)”, Aeroprints.com, CC BY-SA 3.0, via Wikimedia Commons",
+    "crop": "50% 50%",
+    "zoom": "1"
+   },
+   "url": "https://ai.xplorekit.online/enterprise/agent-cli-scale-aws-batch",
+   "live": false,
+   "checked": "2026-12-07T21:16:55.364264+00:00"
+  },
+  {
+   "title": "Team-Owned AI Agents: How Telia Runs Them on Bedrock AgentCore",
+   "slug": "team-owned-ai-agents-telia-runs-them-bedrock-agentcore",
+   "date": "2026-12-07T21:16:55.364264+00:00",
+   "draft": false,
+   "status": "live",
+   "flags": [],
+   "langs": [
+    "en"
+   ],
+   "sources": [
+    "AWS Machine Learning"
+   ],
+   "source_urls": [
+    "https://aws.amazon.com/blogs/machine-learning/how-telia-scales-team-owned-ai-agents-on-amazon-bedrock-agentcore/"
+   ],
+   "account": "account-1",
+   "file": "2026-12-07-team-owned-ai-agents-telia-runs-them-bedrock-agentcore.md",
+   "tags": [
+    "ai agents",
+    "amazon bedrock",
+    "agentcore",
+    "telia",
+    "enterprise ai"
+   ],
+   "category": "Enterprise",
+   "writer_name": "AI Xplorekit Team",
+   "description": "Telia Play runs team-owned AI agents on Amazon Bedrock AgentCore; the first cut support effort by close to 90%, AWS reports.",
+   "address": "team-owned-ai-agents-telia",
+   "category_slug": "enterprise",
+   "words": 835,
+   "seo": {
+    "score": 100,
+    "checks": [
+     {
+      "k": "title",
+      "label": "Title (≤ 65 characters)",
+      "ok": true,
+      "note": "62 characters"
+     },
+     {
+      "k": "seo_title",
+      "label": "Meta title (≤ 60 characters)",
+      "ok": true,
+      "note": "56 characters"
+     },
+     {
+      "k": "desc",
+      "label": "Meta description (70–160 characters)",
+      "ok": true,
+      "note": "124 characters"
+     },
+     {
+      "k": "kw",
+      "label": "Focus keyword set",
+      "ok": true,
+      "note": "team-owned ai agents"
+     },
+     {
+      "k": "kw_title",
+      "label": "Keyword in title",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_desc",
+      "label": "Keyword in meta description",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_first",
+      "label": "Keyword in first paragraph",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_head",
+      "label": "Keyword in a heading",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_slug",
+      "label": "Keyword in permalink",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "slug",
+      "label": "Permalink short and clean (≤ 60 characters)",
+      "ok": true,
+      "note": "/enterprise/team-owned-ai-agents-telia"
+     },
+     {
+      "k": "words",
+      "label": "Length (≥ 450 words)",
+      "ok": true,
+      "note": "835 words"
+     },
+     {
+      "k": "cat",
+      "label": "Category assigned",
+      "ok": true,
+      "note": "Enterprise"
+     },
+     {
+      "k": "aeo_take",
+      "label": "Key takeaways block (AEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "aeo_faq",
+      "label": "FAQ block (AEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "geo_attr",
+      "label": "Sources attributed in text (GEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "int_links",
+      "label": "Internal links to earlier posts",
+      "ok": true,
+      "note": "links to related posts"
+     },
+     {
+      "k": "ext_nofollow",
+      "label": "Source links are nofollow",
+      "ok": true,
+      "note": "outlet links carry rel=nofollow"
+     },
+     {
+      "k": "schema",
+      "label": "Schema markup (JSON-LD)",
+      "ok": true,
+      "note": "NewsArticle + Breadcrumb + FAQ"
+     },
+     {
+      "k": "img",
+      "label": "Image with credit and alt text",
+      "ok": true,
+      "note": "open-licence image"
+     },
+     {
+      "k": "src",
+      "label": "Sources listed",
+      "ok": true,
+      "note": "1 source(s)"
+     }
+    ]
+   },
+   "image": {
+    "src": "/img/posts/2026-12-07-team-owned-ai-agents-telia-runs-them-bedrock-agentcore.jpg",
+    "credit": "Image: “Poll on AI effect on jobs - 2024 AI index”, Stanford Institute for Human-Centered Artificial Intelligence (permission obtained by email from the AI index research manager), CC BY-SA 4.0, via Wikimedia Commons",
+    "crop": "50% 50%",
+    "zoom": "1"
+   },
+   "url": "https://ai.xplorekit.online/enterprise/team-owned-ai-agents-telia",
+   "live": false,
+   "checked": "2026-12-07T21:16:55.364264+00:00"
+  },
+  {
    "title": "ElevenLabs Adds Audio Effects to ElevenCreative",
    "slug": "audio-effects-elevenlabs-adds-elevencreative",
    "date": "2026-12-07T08:16:46.540007+00:00",
@@ -163,8 +998,8 @@
     "zoom": "1"
    },
    "url": "https://ai.xplorekit.online/media-and-creators/audio-effects-elevenlabs-elevencreative-explained",
-   "live": false,
-   "checked": "2026-12-07T08:16:46.540007+00:00"
+   "live": true,
+   "checked": "2026-12-07T21:16:55.364264+00:00"
   },
   {
    "title": "GitHub Copilot Fusion tops coding agent ranking at $4.13 a task",
@@ -258,7 +1093,7 @@
       "k": "slug",
       "label": "Permalink short and clean (≤ 60 characters)",
       "ok": true,
-      "note": "/research-and-benchmarks/copilot-fusion-tops-coding-agent"
+      "note": "/research/copilot-fusion-tops-coding-agent"
      },
      {
       "k": "words",
@@ -328,9 +1163,9 @@
     "crop": "50% 50%",
     "zoom": "1"
    },
-   "url": "https://ai.xplorekit.online/research-and-benchmarks/copilot-fusion-tops-coding-agent",
-   "live": false,
-   "checked": "2026-12-07T08:16:46.540007+00:00"
+   "url": "https://ai.xplorekit.online/research/copilot-fusion-tops-coding-agent",
+   "live": true,
+   "checked": "2026-12-07T21:16:55.364264+00:00"
   },
   {
    "title": "SK hynix and TSMC Cut Nvidia Dependence as Customers Diversify",
@@ -495,8 +1330,8 @@
     "zoom": "1"
    },
    "url": "https://ai.xplorekit.online/semiconductors/nvidia-dependence-sk-hynix-tsmc",
-   "live": false,
-   "checked": "2026-12-07T08:16:46.540007+00:00"
+   "live": true,
+   "checked": "2026-12-07T21:16:55.364264+00:00"
   },
   {
    "title": "LG Uplus Shows ixi-simflow AI deployment system at AWS re:Invent",
@@ -661,8 +1496,8 @@
     "zoom": "1"
    },
    "url": "https://ai.xplorekit.online/enterprise/ixi-simflow-lg-uplus-ai",
-   "live": false,
-   "checked": "2026-12-07T08:16:46.540007+00:00"
+   "live": true,
+   "checked": "2026-12-07T21:16:55.364264+00:00"
   },
   {
    "title": "Multi-Agent Systems Book Moves Developers Past Single Agents",
@@ -828,7 +1663,7 @@
    },
    "url": "https://ai.xplorekit.online/enterprise/multi-agent-systems-book-beyond",
    "live": true,
-   "checked": "2026-12-07T08:16:46.540007+00:00"
+   "checked": "2026-12-07T21:16:55.364264+00:00"
   },
   {
    "title": "China Telecom's Xing4.1-Preview: A 285B MoE Trained on Ascend",
@@ -994,7 +1829,7 @@
    },
    "url": "https://ai.xplorekit.online/frontier-models/xing4-1-preview-china-telecom",
    "live": true,
-   "checked": "2026-12-07T08:16:46.540007+00:00"
+   "checked": "2026-12-07T21:16:55.364264+00:00"
   },
   {
    "title": "Nvidia Crimes Evidence: AG Blanche Says There Is None",
@@ -1163,7 +1998,7 @@
    },
    "url": "https://ai.xplorekit.online/geopolitics/nvidia-crimes-evidence-ag-blanche",
    "live": true,
-   "checked": "2026-12-07T08:16:46.540007+00:00"
+   "checked": "2026-12-07T21:16:55.364264+00:00"
   },
   {
    "title": "Local LLM Inference Engines Compared on a Ryzen AI Max+ PC",
@@ -1329,7 +2164,7 @@
    },
    "url": "https://ai.xplorekit.online/research/local-llm-inference-engines-tested",
    "live": true,
-   "checked": "2026-12-07T08:16:46.540007+00:00"
+   "checked": "2026-12-07T21:16:55.364264+00:00"
   },
   {
    "title": "Apple Weighs an AI Agent App Store, Bloomberg Reports",
@@ -1497,7 +2332,7 @@
    },
    "url": "https://ai.xplorekit.online/frontier-models/ai-agent-app-store-apple",
    "live": true,
-   "checked": "2026-12-07T08:16:46.540007+00:00"
+   "checked": "2026-12-07T21:16:55.364264+00:00"
   },
   {
    "title": "Mistral Clipstral Multimodal Embedding Model Unveiled",
@@ -1661,7 +2496,7 @@
    },
    "url": "https://ai.xplorekit.online/frontier-models/mistral-clipstral-multimodal-embedding",
    "live": true,
-   "checked": "2026-12-07T08:16:46.540007+00:00",
+   "checked": "2026-12-07T21:16:55.364264+00:00",
    "address": "mistral-clipstral-multimodal-embedding",
    "category_slug": "frontier-models"
   },
@@ -1830,7 +2665,7 @@
    },
    "url": "https://ai.xplorekit.online/health-and-science/ai-math-wins-medical-cures",
    "live": true,
-   "checked": "2026-12-07T08:16:46.540007+00:00",
+   "checked": "2026-12-07T21:16:55.364264+00:00",
    "address": "ai-math-wins-medical-cures",
    "category_slug": "health-and-science"
   },
@@ -1999,7 +2834,7 @@
    },
    "url": "https://ai.xplorekit.online/safety-and-security/ai-cryptography-weakened-algorithms",
    "live": true,
-   "checked": "2026-12-07T08:16:46.540007+00:00",
+   "checked": "2026-12-07T21:16:55.364264+00:00",
    "address": "ai-cryptography-weakened-algorithms",
    "category_slug": "safety-and-security"
   },
@@ -2167,7 +3002,7 @@
    },
    "url": "https://ai.xplorekit.online/safety-and-security/chrome-edge-distrust-https-certificates",
    "live": true,
-   "checked": "2026-12-07T08:16:46.540007+00:00",
+   "checked": "2026-12-07T21:16:55.364264+00:00",
    "address": "chrome-edge-distrust-https-certificates",
    "category_slug": "safety-and-security"
   },
@@ -2335,7 +3170,7 @@
    },
    "url": "https://ai.xplorekit.online/safety-and-security/proprietary-code-ai-coding-agents",
    "live": true,
-   "checked": "2026-12-07T08:16:46.540007+00:00",
+   "checked": "2026-12-07T21:16:55.364264+00:00",
    "address": "proprietary-code-ai-coding-agents",
    "category_slug": "safety-and-security"
   },
@@ -2503,7 +3338,7 @@
    },
    "url": "https://ai.xplorekit.online/frontier-models/apple-app-store-ai-agents",
    "live": true,
-   "checked": "2026-12-07T08:16:46.540007+00:00",
+   "checked": "2026-12-07T21:16:55.364264+00:00",
    "address": "apple-app-store-ai-agents",
    "category_slug": "frontier-models"
   },
@@ -2671,7 +3506,7 @@
    },
    "url": "https://ai.xplorekit.online/research/claude-voting-guidance-election-day",
    "live": true,
-   "checked": "2026-12-07T08:16:46.540007+00:00",
+   "checked": "2026-12-07T21:16:55.364264+00:00",
    "address": "claude-voting-guidance-election-day",
    "category_slug": "research-and-benchmarks"
   },
@@ -2839,7 +3674,7 @@
    },
    "url": "https://ai.xplorekit.online/safety-and-security/mi6-chief-ai-risks-warning",
    "live": true,
-   "checked": "2026-12-07T08:16:46.540007+00:00",
+   "checked": "2026-12-07T21:16:55.364264+00:00",
    "address": "mi6-chief-ai-risks-warning",
    "category_slug": "safety-and-security"
   },
@@ -3007,7 +3842,7 @@
    },
    "url": "https://ai.xplorekit.online/education/south-korea-free-generative-ai-students",
    "live": true,
-   "checked": "2026-12-07T08:16:46.540007+00:00",
+   "checked": "2026-12-07T21:16:55.364264+00:00",
    "address": "south-korea-free-generative-ai-students",
    "category_slug": "education"
   },
@@ -3175,7 +4010,7 @@
    },
    "url": "https://ai.xplorekit.online/research/blocked-pr-counts-coding-agents",
    "live": true,
-   "checked": "2026-12-07T08:16:46.540007+00:00",
+   "checked": "2026-12-07T21:16:55.364264+00:00",
    "address": "blocked-pr-counts-coding-agents",
    "category_slug": "research-and-benchmarks"
   },
@@ -3343,7 +4178,7 @@
    },
    "url": "https://ai.xplorekit.online/research/llm-hallucinations-avianca-case",
    "live": true,
-   "checked": "2026-12-07T08:16:46.540007+00:00",
+   "checked": "2026-12-07T21:16:55.364264+00:00",
    "address": "llm-hallucinations-avianca-case",
    "category_slug": "research-and-benchmarks"
   },
@@ -3511,7 +4346,7 @@
    },
    "url": "https://ai.xplorekit.online/health-and-science/hinton-radiologist-prediction",
    "live": true,
-   "checked": "2026-12-07T08:16:46.540007+00:00",
+   "checked": "2026-12-07T21:16:55.364264+00:00",
    "address": "hinton-radiologist-prediction",
    "category_slug": "health-and-science"
   },
@@ -3679,7 +4514,7 @@
    },
    "url": "https://ai.xplorekit.online/research/llm-prompting-tip-skip-meta-information",
    "live": true,
-   "checked": "2026-12-07T08:16:46.540007+00:00",
+   "checked": "2026-12-07T21:16:55.364264+00:00",
    "address": "llm-prompting-tip-skip-meta-information",
    "category_slug": "research-and-benchmarks"
   },
@@ -3847,7 +4682,7 @@
    },
    "url": "https://ai.xplorekit.online/enterprise/apple-ai-assistant-app-store",
    "live": true,
-   "checked": "2026-12-07T08:16:46.540007+00:00",
+   "checked": "2026-12-07T21:16:55.364264+00:00",
    "address": "apple-ai-assistant-app-store",
    "category_slug": "enterprise"
   },
@@ -4015,7 +4850,7 @@
    },
    "url": "https://ai.xplorekit.online/geopolitics/nvidia-jensen-huang-no-evidence",
    "live": true,
-   "checked": "2026-12-07T08:16:46.540007+00:00",
+   "checked": "2026-12-07T21:16:55.364264+00:00",
    "address": "nvidia-jensen-huang-no-evidence",
    "category_slug": "geopolitics"
   },
@@ -4180,7 +5015,7 @@
    },
    "url": "https://ai.xplorekit.online/open-source/qwen-4-inkling-2-coding-benchmark",
    "live": true,
-   "checked": "2026-12-07T08:16:46.540007+00:00",
+   "checked": "2026-12-07T21:16:55.364264+00:00",
    "address": "qwen-4-inkling-2-coding-benchmark",
    "category_slug": "open-source"
   },
@@ -4345,7 +5180,7 @@
    },
    "url": "https://ai.xplorekit.online/enterprise/mcp-inspector-see-llm-responses",
    "live": true,
-   "checked": "2026-12-07T08:16:46.540007+00:00",
+   "checked": "2026-12-07T21:16:55.364264+00:00",
    "address": "mcp-inspector-see-llm-responses",
    "category_slug": "enterprise"
   },
@@ -4510,7 +5345,7 @@
    },
    "url": "https://ai.xplorekit.online/jobs/ai-coach-managers-hard-conversations",
    "live": true,
-   "checked": "2026-12-07T08:16:46.540007+00:00",
+   "checked": "2026-12-07T21:16:55.364264+00:00",
    "address": "ai-coach-managers-hard-conversations",
    "category_slug": "jobs-and-labor"
   },
@@ -4677,7 +5512,7 @@
    },
    "url": "https://ai.xplorekit.online/media-and-creators/youtube-ai-music-demonetization",
    "live": true,
-   "checked": "2026-12-07T08:16:46.540007+00:00",
+   "checked": "2026-12-07T21:16:55.364264+00:00",
    "address": "youtube-ai-music-demonetization",
    "category_slug": "media-and-creators"
   },
@@ -4842,7 +5677,7 @@
    },
    "url": "https://ai.xplorekit.online/research/napoleon-secret-code-gpt-6-astra",
    "live": true,
-   "checked": "2026-12-07T08:16:46.540007+00:00",
+   "checked": "2026-12-07T21:16:55.364264+00:00",
    "address": "napoleon-secret-code-gpt-6-astra",
    "category_slug": "research-and-benchmarks"
   },
@@ -5007,7 +5842,7 @@
    },
    "url": "https://ai.xplorekit.online/research/llm-cross-checking-kimi-glm-qwen",
    "live": true,
-   "checked": "2026-12-07T08:16:46.540007+00:00",
+   "checked": "2026-12-07T21:16:55.364264+00:00",
    "address": "llm-cross-checking-kimi-glm-qwen",
    "category_slug": "research-and-benchmarks"
   },
@@ -5172,7 +6007,7 @@
    },
    "url": "https://ai.xplorekit.online/research/pangram-ai-detector-weak-spots",
    "live": true,
-   "checked": "2026-12-07T08:16:46.540007+00:00",
+   "checked": "2026-12-07T21:16:55.364264+00:00",
    "address": "pangram-ai-detector-weak-spots",
    "category_slug": "research-and-benchmarks"
   },
@@ -5345,7 +6180,7 @@
    },
    "url": "https://ai.xplorekit.online/safety-and-security/openai-anthropic-ai-cryptography-weaknesses",
    "live": true,
-   "checked": "2026-12-07T08:16:46.540007+00:00",
+   "checked": "2026-12-07T21:16:55.364264+00:00",
    "address": "openai-anthropic-ai-cryptography-weaknesses",
    "category_slug": "safety-and-security"
   },
@@ -5510,7 +6345,7 @@
    },
    "url": "https://ai.xplorekit.online/research/stanford-shared-factual-world-llms",
    "live": true,
-   "checked": "2026-12-07T08:16:46.540007+00:00",
+   "checked": "2026-12-07T21:16:55.364264+00:00",
    "address": "stanford-shared-factual-world-llms",
    "category_slug": "research-and-benchmarks"
   },
@@ -5542,7 +6377,7 @@
    "description": "The Clay Mathematics Institute calls an Anthropic researcher's formally verified Riemann hypothesis proof historic, but says human understanding must come before any prize.",
    "url": "https://ai.xplorekit.online/research/clay-institute-riemann-proof",
    "live": true,
-   "checked": "2026-12-07T08:16:46.540007+00:00",
+   "checked": "2026-12-07T21:16:55.364264+00:00",
    "status": "live",
    "words": 620,
    "seo": {
@@ -5672,7 +6507,7 @@
    "description": "A four-part Habr series reaches its latest installment: a personal dashboard, article editor, multi-platform publishing, style guides and a test framework.",
    "url": "https://ai.xplorekit.online/enterprise/habr-claude-code-publishing-editor",
    "live": true,
-   "checked": "2026-12-07T08:16:46.540007+00:00",
+   "checked": "2026-12-07T21:16:55.364264+00:00",
    "status": "live",
    "words": 609,
    "seo": {
