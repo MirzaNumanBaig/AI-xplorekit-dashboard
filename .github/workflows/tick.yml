@@ -34,8 +34,33 @@ jobs:
           else
             echo "data is fresh, nothing to start"
           fi
+      - name: Safety net - start the blog writer if it has fallen behind the data
+        # Collect & Deploy normally starts Write Blog itself. If that ever fails, the next tick catches up here.
+        run: |
+          need=$(python3 -c '
+          import json, datetime as d
+          now = d.datetime.now(d.timezone.utc)
+          def ts(f, k):
+              return d.datetime.fromisoformat(json.load(open(f))[k])
+          try:
+              data = ts("docs/data/meta.json", "generated")
+              try:
+                  blog = ts("docs/data/pipeline.json", "last_run")
+              except Exception:
+                  blog = d.datetime.min.replace(tzinfo=d.timezone.utc)
+              behind = (data - blog).total_seconds() > 3600          # data is newer than the last blog run
+              print("yes" if behind and (now - data).total_seconds() < 6*3600 else "no")
+          except Exception:
+              print("no")
+          ')
+          echo "writer behind data: $need"
+          if [ "$need" = "yes" ]; then
+            gh workflow run write-blog.yml --ref main || echo "write-blog could not start"
+          fi
       - name: Wait 3 hours
         run: sleep 10800
       - name: Start the next copy
         if: always()
-        run: gh workflow run tick.yml --ref main
+        run: |
+          for i in 1 2 3 4 5; do gh workflow run tick.yml --ref main && exit 0; sleep $((i*15)); done
+          exit 1

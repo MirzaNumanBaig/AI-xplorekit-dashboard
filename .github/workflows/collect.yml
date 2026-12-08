@@ -96,11 +96,17 @@ jobs:
   start-writer:
     # GitHub never fires `workflow_run` for runs that were started with the built-in token (the Keep-alive chain does that),
     # so the blog writer was silently skipped after every 3-hourly collect. Start it explicitly instead.
-    needs: deploy
-    if: ${{ always() && needs.deploy.result == 'success' && github.event_name != 'push' }}
+    needs: [collect, deploy]
+    # depends on the collected data only: a Pages deploy hiccup must not stop the writer
+    if: ${{ always() && needs.collect.result == 'success' && github.event_name != 'push' }}
     runs-on: ubuntu-latest
     timeout-minutes: 5
     env:
       GH_TOKEN: ${{ github.token }}
     steps:
-      - run: gh workflow run write-blog.yml --repo "$GITHUB_REPOSITORY" --ref main
+      - run: |
+          for i in 1 2 3 4 5; do
+            gh workflow run write-blog.yml --repo "$GITHUB_REPOSITORY" --ref main && exit 0
+            echo "dispatch failed (attempt $i), retrying"; sleep $((i*10))
+          done
+          echo "::error::could not start Write Blog"; exit 1
