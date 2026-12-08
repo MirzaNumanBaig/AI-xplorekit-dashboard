@@ -3,9 +3,8 @@
 name: Write Blog
 
 on:
-  workflow_run:                  # runs right after every Collect & Deploy (every 3 hours) finishes
-    workflows: ["Collect & Deploy"]
-    types: [completed]
+  # started by the "start-writer" job at the end of Collect & Deploy (every 3 hours). Not `workflow_run`: GitHub does not
+  # fire that for runs started with the built-in token, which is how the Keep-alive chain starts collection.
   # schedule:                    # later, once the trial is done, switch to a fixed schedule instead:
   #   - cron: "41 5,17 * * *"    # twice a day
   workflow_dispatch:
@@ -28,8 +27,6 @@ concurrency:
 
 jobs:
   write:
-    # only after a scheduled/manual collect: a code push to docs/ must not spend Claude tokens on a new batch of posts
-    if: ${{ github.event_name != 'workflow_run' || (github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.event != 'push') }}
     runs-on: ubuntu-latest
     timeout-minutes: 40
     steps:
