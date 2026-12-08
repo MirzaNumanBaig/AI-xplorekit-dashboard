@@ -1,37 +1,62 @@
 {
- "last_run": "2026-12-07T21:16:55.364264+00:00",
+ "last_run": "2026-12-08T09:34:35.447676+00:00",
  "run": {
-  "at": "2026-12-07T21:16:55.364264+00:00",
-  "seconds": 305,
-  "written": 5,
+  "at": "2026-12-08T09:34:35.447676+00:00",
+  "seconds": 643,
+  "written": 10,
   "failed": 0,
   "accounts": 1,
-  "picked": 5,
+  "picked": 10,
   "batch": [
    {
-    "title": "Governed generative AI inference on Amazon Bedrock, explained",
-    "file": "2026-12-07-governed-generative-ai-inference-amazon-bedrock-explained.md",
+    "title": "Suno Launches Human Creation Badge for AI Music",
+    "file": "2026-12-08-human-creation-badge-suno-launches-ai-music.md",
     "status": "live"
    },
    {
-    "title": "AgentCore guardrails move content safety to the gateway",
-    "file": "2026-12-07-agentcore-guardrails-move-content-safety-gateway.md",
+    "title": "KT and Nvidia Team Up on AI-Based 6G for Physical AI",
+    "file": "2026-12-08-ai-based-6g-kt-nvidia-team-up-physical.md",
     "status": "live"
    },
    {
-    "title": "Governed AI access to file data: Nasuni and AWS AgentCore",
-    "file": "2026-12-07-governed-ai-access-file-data-nasuni-aws-agentcore.md",
+    "title": "Suleyman: Microsoft AI model lag behind OpenAI is deliberate",
+    "file": "2026-12-08-microsoft-ai-model-suleyman-lag-behind-openai-deliberate.md",
     "status": "review"
    },
    {
-    "title": "Scale an Agent CLI with AWS Batch and Amazon Bedrock",
-    "file": "2026-12-07-agent-cli-scale-aws-batch-amazon-bedrock.md",
-    "status": "review"
+    "title": "Claude Code feedback drafts spend user tokens, critics say",
+    "file": "2026-12-08-claude-code-feedback-drafts-spend-user-tokens-critics-say.md",
+    "status": "live"
    },
    {
-    "title": "Team-Owned AI Agents: How Telia Runs Them on Bedrock AgentCore",
-    "file": "2026-12-07-team-owned-ai-agents-telia-runs-them-bedrock-agentcore.md",
+    "title": "Post-Quantum Cryptography Push Speeds Up After AI Findings",
+    "file": "2026-12-08-post-quantum-cryptography-push-speeds-up-ai-findings.md",
     "status": "live"
+   },
+   {
+    "title": "Hetzner Inference API Goes Live With Open-Weight Models",
+    "file": "2026-12-08-hetzner-inference-api-goes-live-open-weight-models.md",
+    "status": "live"
+   },
+   {
+    "title": "SK Telecom Deploys 40 Rebellions NPU Servers for AI Service",
+    "file": "2026-12-08-rebellions-npu-servers-sk-telecom-deploys-40-ai-service.md",
+    "status": "live"
+   },
+   {
+    "title": "ASINT Scans AI Agent Code Against OWASP's Agentic Top 10",
+    "file": "2026-12-08-ai-agent-code-asint-scans-against-owasp-s-agentic-top-10.md",
+    "status": "live"
+   },
+   {
+    "title": "HappyWan AI Video Model: Alibaba Pushes Clips to 45 Seconds",
+    "file": "2026-12-08-happywan-ai-video-model-alibaba-pushes-clips-45-seconds.md",
+    "status": "live"
+   },
+   {
+    "title": "Who Pays for AI Subscription Tokens? A Look at the Economics",
+    "file": "2026-12-08-ai-subscription-economics-pays-tokens-look.md",
+    "status": "review"
    }
   ]
  },
@@ -333,22 +358,1724 @@
      "status": "live"
     }
    ]
+  },
+  {
+   "at": "2026-12-08T09:34:35.447676+00:00",
+   "seconds": 643,
+   "written": 10,
+   "failed": 0,
+   "accounts": 1,
+   "picked": 10,
+   "batch": [
+    {
+     "title": "Suno Launches Human Creation Badge for AI Music",
+     "file": "2026-12-08-human-creation-badge-suno-launches-ai-music.md",
+     "status": "live"
+    },
+    {
+     "title": "KT and Nvidia Team Up on AI-Based 6G for Physical AI",
+     "file": "2026-12-08-ai-based-6g-kt-nvidia-team-up-physical.md",
+     "status": "live"
+    },
+    {
+     "title": "Suleyman: Microsoft AI model lag behind OpenAI is deliberate",
+     "file": "2026-12-08-microsoft-ai-model-suleyman-lag-behind-openai-deliberate.md",
+     "status": "review"
+    },
+    {
+     "title": "Claude Code feedback drafts spend user tokens, critics say",
+     "file": "2026-12-08-claude-code-feedback-drafts-spend-user-tokens-critics-say.md",
+     "status": "live"
+    },
+    {
+     "title": "Post-Quantum Cryptography Push Speeds Up After AI Findings",
+     "file": "2026-12-08-post-quantum-cryptography-push-speeds-up-ai-findings.md",
+     "status": "live"
+    },
+    {
+     "title": "Hetzner Inference API Goes Live With Open-Weight Models",
+     "file": "2026-12-08-hetzner-inference-api-goes-live-open-weight-models.md",
+     "status": "live"
+    },
+    {
+     "title": "SK Telecom Deploys 40 Rebellions NPU Servers for AI Service",
+     "file": "2026-12-08-rebellions-npu-servers-sk-telecom-deploys-40-ai-service.md",
+     "status": "live"
+    },
+    {
+     "title": "ASINT Scans AI Agent Code Against OWASP's Agentic Top 10",
+     "file": "2026-12-08-ai-agent-code-asint-scans-against-owasp-s-agentic-top-10.md",
+     "status": "live"
+    },
+    {
+     "title": "HappyWan AI Video Model: Alibaba Pushes Clips to 45 Seconds",
+     "file": "2026-12-08-happywan-ai-video-model-alibaba-pushes-clips-45-seconds.md",
+     "status": "live"
+    },
+    {
+     "title": "Who Pays for AI Subscription Tokens? A Look at the Economics",
+     "file": "2026-12-08-ai-subscription-economics-pays-tokens-look.md",
+     "status": "review"
+    }
+   ]
   }
  ],
  "mode": "draft",
  "accounts_configured": 1,
  "accounts_used": {
-  "account-1": 8
+  "account-1": 18
  },
  "target_configured": true,
  "target_label": "",
  "target_repo": "MirzaNumanBaig/AI-xplorekit",
  "site_url": "https://ai.xplorekit.online",
  "model": "sonnet",
- "written_last_run": 5,
+ "written_last_run": 10,
  "errors": [],
- "posts_total": 48,
+ "posts_total": 58,
  "posts": [
+  {
+   "title": "Suno Launches Human Creation Badge for AI Music",
+   "slug": "human-creation-badge-suno-launches-ai-music",
+   "date": "2026-12-08T09:34:35.447676+00:00",
+   "draft": false,
+   "status": "live",
+   "flags": [],
+   "langs": [
+    "ko"
+   ],
+   "sources": [
+    "AI Times Korea"
+   ],
+   "account": "account-1",
+   "file": "2026-12-08-human-creation-badge-suno-launches-ai-music.md",
+   "tags": [
+    "suno",
+    "ai music",
+    "youtube",
+    "monetization",
+    "human creation badge"
+   ],
+   "category": "Media & Creators",
+   "writer_name": "AI Xplorekit Team",
+   "description": "Suno is introducing a human creation badge for AI music and urges platforms to tie monetization to human effort, not tool use, after YouTube's limits.",
+   "address": "human-creation-badge-suno-ai",
+   "category_slug": "media-and-creators",
+   "words": 624,
+   "seo": {
+    "score": 100,
+    "checks": [
+     {
+      "k": "title",
+      "label": "Title (≤ 65 characters)",
+      "ok": true,
+      "note": "47 characters"
+     },
+     {
+      "k": "seo_title",
+      "label": "Meta title (≤ 60 characters)",
+      "ok": true,
+      "note": "50 characters"
+     },
+     {
+      "k": "desc",
+      "label": "Meta description (70–160 characters)",
+      "ok": true,
+      "note": "150 characters"
+     },
+     {
+      "k": "kw",
+      "label": "Focus keyword set",
+      "ok": true,
+      "note": "human creation badge"
+     },
+     {
+      "k": "kw_title",
+      "label": "Keyword in title",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_desc",
+      "label": "Keyword in meta description",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_first",
+      "label": "Keyword in first paragraph",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_head",
+      "label": "Keyword in a heading",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_slug",
+      "label": "Keyword in permalink",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "slug",
+      "label": "Permalink short and clean (≤ 60 characters)",
+      "ok": true,
+      "note": "/media-and-creators/human-creation-badge-suno-ai"
+     },
+     {
+      "k": "words",
+      "label": "Length (≥ 450 words)",
+      "ok": true,
+      "note": "624 words"
+     },
+     {
+      "k": "cat",
+      "label": "Category assigned",
+      "ok": true,
+      "note": "Media & Creators"
+     },
+     {
+      "k": "aeo_take",
+      "label": "Key takeaways block (AEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "aeo_faq",
+      "label": "FAQ block (AEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "geo_attr",
+      "label": "Sources attributed in text (GEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "int_links",
+      "label": "Internal links to earlier posts",
+      "ok": true,
+      "note": "links to related posts"
+     },
+     {
+      "k": "ext_nofollow",
+      "label": "Source links are nofollow",
+      "ok": true,
+      "note": "outlet links carry rel=nofollow"
+     },
+     {
+      "k": "schema",
+      "label": "Schema markup (JSON-LD)",
+      "ok": true,
+      "note": "NewsArticle + Breadcrumb + FAQ"
+     },
+     {
+      "k": "img",
+      "label": "Image with credit and alt text",
+      "ok": true,
+      "note": "open-licence image"
+     },
+     {
+      "k": "src",
+      "label": "Sources listed",
+      "ok": true,
+      "note": "1 source(s)"
+     }
+    ]
+   },
+   "image": {
+    "src": "/img/posts/2026-12-08-human-creation-badge-suno-launches-ai-music.jpg",
+    "credit": "Image: “Medieval lead badge or mount depicting male human face with hand.”, Derby Museums Trust, Rachel Atherton, 2005-02-10 15:54:43, CC BY-SA 4.0, via Wikimedia Commons",
+    "crop": "50% 50%",
+    "zoom": "1"
+   },
+   "url": "https://ai.xplorekit.online/media-and-creators/human-creation-badge-suno-ai",
+   "live": false,
+   "checked": "2026-12-08T09:34:35.447676+00:00"
+  },
+  {
+   "title": "KT and Nvidia Team Up on AI-Based 6G for Physical AI",
+   "slug": "ai-based-6g-kt-nvidia-team-up-physical",
+   "date": "2026-12-08T09:34:35.447676+00:00",
+   "draft": false,
+   "status": "live",
+   "flags": [],
+   "langs": [
+    "ko"
+   ],
+   "sources": [
+    "AI Times Korea"
+   ],
+   "account": "account-1",
+   "file": "2026-12-08-ai-based-6g-kt-nvidia-team-up-physical.md",
+   "tags": [
+    "kt",
+    "nvidia",
+    "6g",
+    "physical ai",
+    "telecom"
+   ],
+   "category": "Semiconductors",
+   "writer_name": "AI Xplorekit Team",
+   "description": "KT said on Dec. 8 it will research AI-based 6G with Nvidia across three areas, aiming to support robots and autonomous driving networks.",
+   "address": "ai-based-6g-kt-nvidia",
+   "category_slug": "semiconductors",
+   "words": 743,
+   "seo": {
+    "score": 100,
+    "checks": [
+     {
+      "k": "title",
+      "label": "Title (≤ 65 characters)",
+      "ok": true,
+      "note": "52 characters"
+     },
+     {
+      "k": "seo_title",
+      "label": "Meta title (≤ 60 characters)",
+      "ok": true,
+      "note": "41 characters"
+     },
+     {
+      "k": "desc",
+      "label": "Meta description (70–160 characters)",
+      "ok": true,
+      "note": "136 characters"
+     },
+     {
+      "k": "kw",
+      "label": "Focus keyword set",
+      "ok": true,
+      "note": "ai-based 6g"
+     },
+     {
+      "k": "kw_title",
+      "label": "Keyword in title",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_desc",
+      "label": "Keyword in meta description",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_first",
+      "label": "Keyword in first paragraph",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_head",
+      "label": "Keyword in a heading",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_slug",
+      "label": "Keyword in permalink",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "slug",
+      "label": "Permalink short and clean (≤ 60 characters)",
+      "ok": true,
+      "note": "/semiconductors/ai-based-6g-kt-nvidia"
+     },
+     {
+      "k": "words",
+      "label": "Length (≥ 450 words)",
+      "ok": true,
+      "note": "743 words"
+     },
+     {
+      "k": "cat",
+      "label": "Category assigned",
+      "ok": true,
+      "note": "Semiconductors"
+     },
+     {
+      "k": "aeo_take",
+      "label": "Key takeaways block (AEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "aeo_faq",
+      "label": "FAQ block (AEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "geo_attr",
+      "label": "Sources attributed in text (GEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "int_links",
+      "label": "Internal links to earlier posts",
+      "ok": true,
+      "note": "links to related posts"
+     },
+     {
+      "k": "ext_nofollow",
+      "label": "Source links are nofollow",
+      "ok": true,
+      "note": "outlet links carry rel=nofollow"
+     },
+     {
+      "k": "schema",
+      "label": "Schema markup (JSON-LD)",
+      "ok": true,
+      "note": "NewsArticle + Breadcrumb + FAQ"
+     },
+     {
+      "k": "img",
+      "label": "Image with credit and alt text",
+      "ok": true,
+      "note": "open-licence image"
+     },
+     {
+      "k": "src",
+      "label": "Sources listed",
+      "ok": true,
+      "note": "1 source(s)"
+     }
+    ]
+   },
+   "image": {
+    "src": "/img/posts/2026-12-08-ai-based-6g-kt-nvidia-team-up-physical.jpg",
+    "credit": "Image: “2014-03-20 Munich ADAC Building (D300-8186M) by Achim Lammerts”, Achim Lammerts (Syntaxys), CC BY-SA 4.0, via Wikimedia Commons",
+    "crop": "50% 50%",
+    "zoom": "1"
+   },
+   "url": "https://ai.xplorekit.online/semiconductors/ai-based-6g-kt-nvidia",
+   "live": false,
+   "checked": "2026-12-08T09:34:35.447676+00:00"
+  },
+  {
+   "title": "Suleyman: Microsoft AI model lag behind OpenAI is deliberate",
+   "slug": "microsoft-ai-model-suleyman-lag-behind-openai-deliberate",
+   "date": "2026-12-08T09:34:35.447676+00:00",
+   "draft": true,
+   "status": "review",
+   "flags": [
+    "SEO: Keyword in meta description",
+    "SEO: Keyword in a heading"
+   ],
+   "langs": [
+    "ko"
+   ],
+   "sources": [
+    "AI Times Korea"
+   ],
+   "account": "account-1",
+   "file": "2026-12-08-microsoft-ai-model-suleyman-lag-behind-openai-deliberate.md",
+   "tags": [
+    "microsoft",
+    "mustafa suleyman",
+    "openai",
+    "anthropic",
+    "frontier models"
+   ],
+   "category": "Frontier Models",
+   "writer_name": "AI Xplorekit Team",
+   "description": "Microsoft AI CEO Mustafa Suleyman says trailing OpenAI and Anthropic by 2-3 months is a cost-driven choice, AI Times Korea reports.",
+   "address": "microsoft-ai-model-lag-deliberate",
+   "category_slug": "frontier-models",
+   "words": 673,
+   "seo": {
+    "score": 90,
+    "checks": [
+     {
+      "k": "title",
+      "label": "Title (≤ 65 characters)",
+      "ok": true,
+      "note": "60 characters"
+     },
+     {
+      "k": "seo_title",
+      "label": "Meta title (≤ 60 characters)",
+      "ok": true,
+      "note": "51 characters"
+     },
+     {
+      "k": "desc",
+      "label": "Meta description (70–160 characters)",
+      "ok": true,
+      "note": "131 characters"
+     },
+     {
+      "k": "kw",
+      "label": "Focus keyword set",
+      "ok": true,
+      "note": "microsoft ai model"
+     },
+     {
+      "k": "kw_title",
+      "label": "Keyword in title",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_desc",
+      "label": "Keyword in meta description",
+      "ok": false,
+      "note": ""
+     },
+     {
+      "k": "kw_first",
+      "label": "Keyword in first paragraph",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_head",
+      "label": "Keyword in a heading",
+      "ok": false,
+      "note": ""
+     },
+     {
+      "k": "kw_slug",
+      "label": "Keyword in permalink",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "slug",
+      "label": "Permalink short and clean (≤ 60 characters)",
+      "ok": true,
+      "note": "/frontier-models/microsoft-ai-model-lag-deliberate"
+     },
+     {
+      "k": "words",
+      "label": "Length (≥ 450 words)",
+      "ok": true,
+      "note": "673 words"
+     },
+     {
+      "k": "cat",
+      "label": "Category assigned",
+      "ok": true,
+      "note": "Frontier Models"
+     },
+     {
+      "k": "aeo_take",
+      "label": "Key takeaways block (AEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "aeo_faq",
+      "label": "FAQ block (AEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "geo_attr",
+      "label": "Sources attributed in text (GEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "int_links",
+      "label": "Internal links to earlier posts",
+      "ok": true,
+      "note": "links to related posts"
+     },
+     {
+      "k": "ext_nofollow",
+      "label": "Source links are nofollow",
+      "ok": true,
+      "note": "outlet links carry rel=nofollow"
+     },
+     {
+      "k": "schema",
+      "label": "Schema markup (JSON-LD)",
+      "ok": true,
+      "note": "NewsArticle + Breadcrumb + FAQ"
+     },
+     {
+      "k": "img",
+      "label": "Image with credit and alt text",
+      "ok": true,
+      "note": "open-licence image"
+     },
+     {
+      "k": "src",
+      "label": "Sources listed",
+      "ok": true,
+      "note": "1 source(s)"
+     }
+    ]
+   },
+   "image": {
+    "src": "/img/posts/2026-12-08-microsoft-ai-model-suleyman-lag-behind-openai-deliberate.jpg",
+    "credit": "Image: “Battle of the Minds”, jurvetson, CC BY 2.0, via Openverse",
+    "crop": "50% 50%",
+    "zoom": "1"
+   },
+   "url": "https://ai.xplorekit.online/frontier-models/microsoft-ai-model-lag-deliberate",
+   "live": false,
+   "checked": "2026-12-08T09:34:35.447676+00:00"
+  },
+  {
+   "title": "Claude Code feedback drafts spend user tokens, critics say",
+   "slug": "claude-code-feedback-drafts-spend-user-tokens-critics-say",
+   "date": "2026-12-08T09:34:35.447676+00:00",
+   "draft": false,
+   "status": "live",
+   "flags": [],
+   "langs": [
+    "ja",
+    "ru"
+   ],
+   "sources": [
+    "GIGAZINE",
+    "ITmedia AI+",
+    "Habr AI",
+    "Habr AI"
+   ],
+   "account": "account-1",
+   "file": "2026-12-08-claude-code-feedback-drafts-spend-user-tokens-critics-say.md",
+   "tags": [
+    "claude code",
+    "anthropic",
+    "tokens",
+    "developer tools",
+    "privacy"
+   ],
+   "category": "Enterprise",
+   "writer_name": "AI Xplorekit Team",
+   "description": "Claude Code feedback drafts are created automatically and use the user's own tokens, GIGAZINE reports. Here is what happened and how to switch it off.",
+   "address": "claude-code-feedback-drafts-use",
+   "category_slug": "enterprise",
+   "words": 661,
+   "seo": {
+    "score": 100,
+    "checks": [
+     {
+      "k": "title",
+      "label": "Title (≤ 65 characters)",
+      "ok": true,
+      "note": "58 characters"
+     },
+     {
+      "k": "seo_title",
+      "label": "Meta title (≤ 60 characters)",
+      "ok": true,
+      "note": "43 characters"
+     },
+     {
+      "k": "desc",
+      "label": "Meta description (70–160 characters)",
+      "ok": true,
+      "note": "150 characters"
+     },
+     {
+      "k": "kw",
+      "label": "Focus keyword set",
+      "ok": true,
+      "note": "claude code feedback"
+     },
+     {
+      "k": "kw_title",
+      "label": "Keyword in title",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_desc",
+      "label": "Keyword in meta description",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_first",
+      "label": "Keyword in first paragraph",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_head",
+      "label": "Keyword in a heading",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_slug",
+      "label": "Keyword in permalink",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "slug",
+      "label": "Permalink short and clean (≤ 60 characters)",
+      "ok": true,
+      "note": "/enterprise/claude-code-feedback-drafts-use"
+     },
+     {
+      "k": "words",
+      "label": "Length (≥ 450 words)",
+      "ok": true,
+      "note": "661 words"
+     },
+     {
+      "k": "cat",
+      "label": "Category assigned",
+      "ok": true,
+      "note": "Enterprise"
+     },
+     {
+      "k": "aeo_take",
+      "label": "Key takeaways block (AEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "aeo_faq",
+      "label": "FAQ block (AEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "geo_attr",
+      "label": "Sources attributed in text (GEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "int_links",
+      "label": "Internal links to earlier posts",
+      "ok": true,
+      "note": "links to related posts"
+     },
+     {
+      "k": "ext_nofollow",
+      "label": "Source links are nofollow",
+      "ok": true,
+      "note": "outlet links carry rel=nofollow"
+     },
+     {
+      "k": "schema",
+      "label": "Schema markup (JSON-LD)",
+      "ok": true,
+      "note": "NewsArticle + Breadcrumb + FAQ"
+     },
+     {
+      "k": "img",
+      "label": "Image with credit and alt text",
+      "ok": true,
+      "note": "open-licence image"
+     },
+     {
+      "k": "src",
+      "label": "Sources listed",
+      "ok": true,
+      "note": "4 source(s)"
+     }
+    ]
+   },
+   "image": {
+    "src": "/img/posts/2026-12-08-claude-code-feedback-drafts-spend-user-tokens-critics-say.jpg",
+    "credit": "Image: “Claude Code loGO”, WOTW2026, CC0, via Wikimedia Commons",
+    "crop": "50% 50%",
+    "zoom": "1"
+   },
+   "url": "https://ai.xplorekit.online/enterprise/claude-code-feedback-drafts-use",
+   "live": false,
+   "checked": "2026-12-08T09:34:35.447676+00:00"
+  },
+  {
+   "title": "Post-Quantum Cryptography Push Speeds Up After AI Findings",
+   "slug": "post-quantum-cryptography-push-speeds-up-ai-findings",
+   "date": "2026-12-08T09:34:35.447676+00:00",
+   "draft": false,
+   "status": "live",
+   "flags": [],
+   "langs": [
+    "ru"
+   ],
+   "sources": [
+    "Habr AI"
+   ],
+   "account": "account-1",
+   "file": "2026-12-08-post-quantum-cryptography-push-speeds-up-ai-findings.md",
+   "tags": [
+    "cryptography",
+    "anthropic",
+    "openai",
+    "cloudflare",
+    "security"
+   ],
+   "category": "Safety & Security",
+   "writer_name": "AI Xplorekit Team",
+   "description": "Anthropic and OpenAI models found math weaknesses in RSA-era encryption, so firms are rushing post-quantum cryptography migrations. Here is why.",
+   "address": "post-quantum-cryptography-rush-ai",
+   "category_slug": "safety-and-security",
+   "words": 723,
+   "seo": {
+    "score": 100,
+    "checks": [
+     {
+      "k": "title",
+      "label": "Title (≤ 65 characters)",
+      "ok": true,
+      "note": "58 characters"
+     },
+     {
+      "k": "seo_title",
+      "label": "Meta title (≤ 60 characters)",
+      "ok": true,
+      "note": "52 characters"
+     },
+     {
+      "k": "desc",
+      "label": "Meta description (70–160 characters)",
+      "ok": true,
+      "note": "144 characters"
+     },
+     {
+      "k": "kw",
+      "label": "Focus keyword set",
+      "ok": true,
+      "note": "post-quantum cryptography"
+     },
+     {
+      "k": "kw_title",
+      "label": "Keyword in title",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_desc",
+      "label": "Keyword in meta description",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_first",
+      "label": "Keyword in first paragraph",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_head",
+      "label": "Keyword in a heading",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_slug",
+      "label": "Keyword in permalink",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "slug",
+      "label": "Permalink short and clean (≤ 60 characters)",
+      "ok": true,
+      "note": "/safety-and-security/post-quantum-cryptography-rush-ai"
+     },
+     {
+      "k": "words",
+      "label": "Length (≥ 450 words)",
+      "ok": true,
+      "note": "723 words"
+     },
+     {
+      "k": "cat",
+      "label": "Category assigned",
+      "ok": true,
+      "note": "Safety & Security"
+     },
+     {
+      "k": "aeo_take",
+      "label": "Key takeaways block (AEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "aeo_faq",
+      "label": "FAQ block (AEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "geo_attr",
+      "label": "Sources attributed in text (GEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "int_links",
+      "label": "Internal links to earlier posts",
+      "ok": true,
+      "note": "links to related posts"
+     },
+     {
+      "k": "ext_nofollow",
+      "label": "Source links are nofollow",
+      "ok": true,
+      "note": "outlet links carry rel=nofollow"
+     },
+     {
+      "k": "schema",
+      "label": "Schema markup (JSON-LD)",
+      "ok": true,
+      "note": "NewsArticle + Breadcrumb + FAQ"
+     },
+     {
+      "k": "img",
+      "label": "Image with credit and alt text",
+      "ok": true,
+      "note": "open-licence image"
+     },
+     {
+      "k": "src",
+      "label": "Sources listed",
+      "ok": true,
+      "note": "1 source(s)"
+     }
+    ]
+   },
+   "image": {
+    "src": "/img/posts/2026-12-08-post-quantum-cryptography-push-speeds-up-ai-findings.jpg",
+    "credit": "Image: “PQC building”, Broadmoor, CC BY-SA 4.0, via Wikimedia Commons",
+    "crop": "50% 50%",
+    "zoom": "1"
+   },
+   "url": "https://ai.xplorekit.online/safety-and-security/post-quantum-cryptography-rush-ai",
+   "live": false,
+   "checked": "2026-12-08T09:34:35.447676+00:00"
+  },
+  {
+   "title": "Hetzner Inference API Goes Live With Open-Weight Models",
+   "slug": "hetzner-inference-api-goes-live-open-weight-models",
+   "date": "2026-12-08T09:34:35.447676+00:00",
+   "draft": false,
+   "status": "live",
+   "flags": [],
+   "langs": [
+    "de"
+   ],
+   "sources": [
+    "Golem.de"
+   ],
+   "account": "account-1",
+   "file": "2026-12-08-hetzner-inference-api-goes-live-open-weight-models.md",
+   "tags": [
+    "hetzner",
+    "inference",
+    "open-weight models",
+    "europe",
+    "api"
+   ],
+   "category": "Enterprise",
+   "writer_name": "AI Xplorekit Team",
+   "description": "Hetzner turned its August AI test into the Hetzner Inference API, offering open-weight models from European data centers, Golem.de reports.",
+   "address": "hetzner-inference-api-open-weight",
+   "category_slug": "enterprise",
+   "words": 758,
+   "seo": {
+    "score": 100,
+    "checks": [
+     {
+      "k": "title",
+      "label": "Title (≤ 65 characters)",
+      "ok": true,
+      "note": "55 characters"
+     },
+     {
+      "k": "seo_title",
+      "label": "Meta title (≤ 60 characters)",
+      "ok": true,
+      "note": "49 characters"
+     },
+     {
+      "k": "desc",
+      "label": "Meta description (70–160 characters)",
+      "ok": true,
+      "note": "139 characters"
+     },
+     {
+      "k": "kw",
+      "label": "Focus keyword set",
+      "ok": true,
+      "note": "hetzner inference api"
+     },
+     {
+      "k": "kw_title",
+      "label": "Keyword in title",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_desc",
+      "label": "Keyword in meta description",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_first",
+      "label": "Keyword in first paragraph",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_head",
+      "label": "Keyword in a heading",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_slug",
+      "label": "Keyword in permalink",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "slug",
+      "label": "Permalink short and clean (≤ 60 characters)",
+      "ok": true,
+      "note": "/enterprise/hetzner-inference-api-open-weight"
+     },
+     {
+      "k": "words",
+      "label": "Length (≥ 450 words)",
+      "ok": true,
+      "note": "758 words"
+     },
+     {
+      "k": "cat",
+      "label": "Category assigned",
+      "ok": true,
+      "note": "Enterprise"
+     },
+     {
+      "k": "aeo_take",
+      "label": "Key takeaways block (AEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "aeo_faq",
+      "label": "FAQ block (AEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "geo_attr",
+      "label": "Sources attributed in text (GEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "int_links",
+      "label": "Internal links to earlier posts",
+      "ok": true,
+      "note": "links to related posts"
+     },
+     {
+      "k": "ext_nofollow",
+      "label": "Source links are nofollow",
+      "ok": true,
+      "note": "outlet links carry rel=nofollow"
+     },
+     {
+      "k": "schema",
+      "label": "Schema markup (JSON-LD)",
+      "ok": true,
+      "note": "NewsArticle + Breadcrumb + FAQ"
+     },
+     {
+      "k": "img",
+      "label": "Image with credit and alt text",
+      "ok": true,
+      "note": "open-licence image"
+     },
+     {
+      "k": "src",
+      "label": "Sources listed",
+      "ok": true,
+      "note": "1 source(s)"
+     }
+    ]
+   },
+   "image": {
+    "src": "/img/posts/2026-12-08-hetzner-inference-api-goes-live-open-weight-models.jpg",
+    "credit": "Image: “Tainan Office, Nuvoton Technology 20220618”, Solomon203, CC BY-SA 4.0, via Wikimedia Commons",
+    "crop": "50% 50%",
+    "zoom": "1"
+   },
+   "url": "https://ai.xplorekit.online/enterprise/hetzner-inference-api-open-weight",
+   "live": false,
+   "checked": "2026-12-08T09:34:35.447676+00:00"
+  },
+  {
+   "title": "SK Telecom Deploys 40 Rebellions NPU Servers for AI Service",
+   "slug": "rebellions-npu-servers-sk-telecom-deploys-40-ai-service",
+   "date": "2026-12-08T09:34:35.447676+00:00",
+   "draft": false,
+   "status": "live",
+   "flags": [],
+   "langs": [
+    "ko"
+   ],
+   "sources": [
+    "AI Times Korea"
+   ],
+   "account": "account-1",
+   "file": "2026-12-08-rebellions-npu-servers-sk-telecom-deploys-40-ai-service.md",
+   "tags": [
+    "sk telecom",
+    "rebellions",
+    "npu",
+    "ai chips",
+    "south korea"
+   ],
+   "category": "Semiconductors",
+   "writer_name": "AI Xplorekit Team",
+   "description": "SK Telecom is adding 40 Rebellions NPU servers to its AI data center, a live test for domestic Korean AI chips beyond benchmarks and pilots.",
+   "address": "rebellions-npu-servers-sk-telecom",
+   "category_slug": "semiconductors",
+   "words": 720,
+   "seo": {
+    "score": 100,
+    "checks": [
+     {
+      "k": "title",
+      "label": "Title (≤ 65 characters)",
+      "ok": true,
+      "note": "59 characters"
+     },
+     {
+      "k": "seo_title",
+      "label": "Meta title (≤ 60 characters)",
+      "ok": true,
+      "note": "41 characters"
+     },
+     {
+      "k": "desc",
+      "label": "Meta description (70–160 characters)",
+      "ok": true,
+      "note": "140 characters"
+     },
+     {
+      "k": "kw",
+      "label": "Focus keyword set",
+      "ok": true,
+      "note": "rebellions npu servers"
+     },
+     {
+      "k": "kw_title",
+      "label": "Keyword in title",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_desc",
+      "label": "Keyword in meta description",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_first",
+      "label": "Keyword in first paragraph",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_head",
+      "label": "Keyword in a heading",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_slug",
+      "label": "Keyword in permalink",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "slug",
+      "label": "Permalink short and clean (≤ 60 characters)",
+      "ok": true,
+      "note": "/semiconductors/rebellions-npu-servers-sk-telecom"
+     },
+     {
+      "k": "words",
+      "label": "Length (≥ 450 words)",
+      "ok": true,
+      "note": "720 words"
+     },
+     {
+      "k": "cat",
+      "label": "Category assigned",
+      "ok": true,
+      "note": "Semiconductors"
+     },
+     {
+      "k": "aeo_take",
+      "label": "Key takeaways block (AEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "aeo_faq",
+      "label": "FAQ block (AEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "geo_attr",
+      "label": "Sources attributed in text (GEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "int_links",
+      "label": "Internal links to earlier posts",
+      "ok": true,
+      "note": "links to related posts"
+     },
+     {
+      "k": "ext_nofollow",
+      "label": "Source links are nofollow",
+      "ok": true,
+      "note": "outlet links carry rel=nofollow"
+     },
+     {
+      "k": "schema",
+      "label": "Schema markup (JSON-LD)",
+      "ok": true,
+      "note": "NewsArticle + Breadcrumb + FAQ"
+     },
+     {
+      "k": "img",
+      "label": "Image with credit and alt text",
+      "ok": true,
+      "note": "open-licence image"
+     },
+     {
+      "k": "src",
+      "label": "Sources listed",
+      "ok": true,
+      "note": "1 source(s)"
+     }
+    ]
+   },
+   "image": {
+    "src": "/img/posts/2026-12-08-rebellions-npu-servers-sk-telecom-deploys-40-ai-service.jpg",
+    "credit": "Image: “HP 1820-0250”, Mister rf, CC BY-SA 4.0, via Wikimedia Commons",
+    "crop": "50% 50%",
+    "zoom": "1"
+   },
+   "url": "https://ai.xplorekit.online/semiconductors/rebellions-npu-servers-sk-telecom",
+   "live": false,
+   "checked": "2026-12-08T09:34:35.447676+00:00"
+  },
+  {
+   "title": "ASINT Scans AI Agent Code Against OWASP's Agentic Top 10",
+   "slug": "ai-agent-code-asint-scans-against-owasp-s-agentic-top-10",
+   "date": "2026-12-08T09:34:35.447676+00:00",
+   "draft": false,
+   "status": "live",
+   "flags": [],
+   "langs": [
+    "ru"
+   ],
+   "sources": [
+    "Habr AI"
+   ],
+   "account": "account-1",
+   "file": "2026-12-08-ai-agent-code-asint-scans-against-owasp-s-agentic-top-10.md",
+   "tags": [
+    "ai agents",
+    "owasp",
+    "application security",
+    "positive technologies",
+    "llm security"
+   ],
+   "category": "Safety & Security",
+   "writer_name": "AI Xplorekit Team",
+   "description": "Positive Technologies' beta ASINT scanner checks AI agent code against the OWASP Agentic Top 10 2026. Here is what it does and why it matters.",
+   "address": "ai-agent-code-asint-scanning",
+   "category_slug": "safety-and-security",
+   "words": 745,
+   "seo": {
+    "score": 100,
+    "checks": [
+     {
+      "k": "title",
+      "label": "Title (≤ 65 characters)",
+      "ok": true,
+      "note": "56 characters"
+     },
+     {
+      "k": "seo_title",
+      "label": "Meta title (≤ 60 characters)",
+      "ok": true,
+      "note": "45 characters"
+     },
+     {
+      "k": "desc",
+      "label": "Meta description (70–160 characters)",
+      "ok": true,
+      "note": "142 characters"
+     },
+     {
+      "k": "kw",
+      "label": "Focus keyword set",
+      "ok": true,
+      "note": "ai agent code"
+     },
+     {
+      "k": "kw_title",
+      "label": "Keyword in title",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_desc",
+      "label": "Keyword in meta description",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_first",
+      "label": "Keyword in first paragraph",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_head",
+      "label": "Keyword in a heading",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_slug",
+      "label": "Keyword in permalink",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "slug",
+      "label": "Permalink short and clean (≤ 60 characters)",
+      "ok": true,
+      "note": "/safety-and-security/ai-agent-code-asint-scanning"
+     },
+     {
+      "k": "words",
+      "label": "Length (≥ 450 words)",
+      "ok": true,
+      "note": "745 words"
+     },
+     {
+      "k": "cat",
+      "label": "Category assigned",
+      "ok": true,
+      "note": "Safety & Security"
+     },
+     {
+      "k": "aeo_take",
+      "label": "Key takeaways block (AEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "aeo_faq",
+      "label": "FAQ block (AEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "geo_attr",
+      "label": "Sources attributed in text (GEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "int_links",
+      "label": "Internal links to earlier posts",
+      "ok": true,
+      "note": "links to related posts"
+     },
+     {
+      "k": "ext_nofollow",
+      "label": "Source links are nofollow",
+      "ok": true,
+      "note": "outlet links carry rel=nofollow"
+     },
+     {
+      "k": "schema",
+      "label": "Schema markup (JSON-LD)",
+      "ok": true,
+      "note": "NewsArticle + Breadcrumb + FAQ"
+     },
+     {
+      "k": "img",
+      "label": "Image with credit and alt text",
+      "ok": true,
+      "note": "open-licence image"
+     },
+     {
+      "k": "src",
+      "label": "Sources listed",
+      "ok": true,
+      "note": "1 source(s)"
+     }
+    ]
+   },
+   "image": {
+    "src": "/img/posts/2026-12-08-ai-agent-code-asint-scans-against-owasp-s-agentic-top-10.jpg",
+    "credit": "Image: “Agent harness”, Wikideas1, CC0, via Wikimedia Commons",
+    "crop": "50% 50%",
+    "zoom": "1"
+   },
+   "url": "https://ai.xplorekit.online/safety-and-security/ai-agent-code-asint-scanning",
+   "live": false,
+   "checked": "2026-12-08T09:34:35.447676+00:00"
+  },
+  {
+   "title": "HappyWan AI Video Model: Alibaba Pushes Clips to 45 Seconds",
+   "slug": "happywan-ai-video-model-alibaba-pushes-clips-45-seconds",
+   "date": "2026-12-08T09:34:35.447676+00:00",
+   "draft": false,
+   "status": "live",
+   "flags": [],
+   "langs": [
+    "en",
+    "ja"
+   ],
+   "sources": [
+    "SCMP Tech",
+    "GIGAZINE"
+   ],
+   "account": "account-1",
+   "file": "2026-12-08-happywan-ai-video-model-alibaba-pushes-clips-45-seconds.md",
+   "tags": [
+    "alibaba",
+    "happywan",
+    "video generation",
+    "wan 3.0",
+    "china ai"
+   ],
+   "category": "Frontier Models",
+   "writer_name": "AI Xplorekit Team",
+   "description": "Alibaba's HappyWan AI video model generates 45-second clips in one run, 50% longer than Wan 3.0, in China's crowded video AI market.",
+   "address": "happywan-ai-video-model-45",
+   "category_slug": "frontier-models",
+   "words": 758,
+   "seo": {
+    "score": 100,
+    "checks": [
+     {
+      "k": "title",
+      "label": "Title (≤ 65 characters)",
+      "ok": true,
+      "note": "59 characters"
+     },
+     {
+      "k": "seo_title",
+      "label": "Meta title (≤ 60 characters)",
+      "ok": true,
+      "note": "53 characters"
+     },
+     {
+      "k": "desc",
+      "label": "Meta description (70–160 characters)",
+      "ok": true,
+      "note": "132 characters"
+     },
+     {
+      "k": "kw",
+      "label": "Focus keyword set",
+      "ok": true,
+      "note": "happywan ai video model"
+     },
+     {
+      "k": "kw_title",
+      "label": "Keyword in title",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_desc",
+      "label": "Keyword in meta description",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_first",
+      "label": "Keyword in first paragraph",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_head",
+      "label": "Keyword in a heading",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_slug",
+      "label": "Keyword in permalink",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "slug",
+      "label": "Permalink short and clean (≤ 60 characters)",
+      "ok": true,
+      "note": "/frontier-models/happywan-ai-video-model-45"
+     },
+     {
+      "k": "words",
+      "label": "Length (≥ 450 words)",
+      "ok": true,
+      "note": "758 words"
+     },
+     {
+      "k": "cat",
+      "label": "Category assigned",
+      "ok": true,
+      "note": "Frontier Models"
+     },
+     {
+      "k": "aeo_take",
+      "label": "Key takeaways block (AEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "aeo_faq",
+      "label": "FAQ block (AEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "geo_attr",
+      "label": "Sources attributed in text (GEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "int_links",
+      "label": "Internal links to earlier posts",
+      "ok": true,
+      "note": "links to related posts"
+     },
+     {
+      "k": "ext_nofollow",
+      "label": "Source links are nofollow",
+      "ok": true,
+      "note": "outlet links carry rel=nofollow"
+     },
+     {
+      "k": "schema",
+      "label": "Schema markup (JSON-LD)",
+      "ok": true,
+      "note": "NewsArticle + Breadcrumb + FAQ"
+     },
+     {
+      "k": "img",
+      "label": "Image with credit and alt text",
+      "ok": true,
+      "note": "open-licence image"
+     },
+     {
+      "k": "src",
+      "label": "Sources listed",
+      "ok": true,
+      "note": "2 source(s)"
+     }
+    ]
+   },
+   "image": {
+    "src": "/img/posts/2026-12-08-happywan-ai-video-model-alibaba-pushes-clips-45-seconds.jpg",
+    "credit": "Image: “Aurora Borealistitle QS:P1476,en:\"Aurora Borealis\"label QS:Len,\"Aurora Borealis\"”, Frederic Edwin Church, Public domain, via Wikimedia Commons",
+    "crop": "50% 50%",
+    "zoom": "1"
+   },
+   "url": "https://ai.xplorekit.online/frontier-models/happywan-ai-video-model-45",
+   "live": false,
+   "checked": "2026-12-08T09:34:35.447676+00:00"
+  },
+  {
+   "title": "Who Pays for AI Subscription Tokens? A Look at the Economics",
+   "slug": "ai-subscription-economics-pays-tokens-look",
+   "date": "2026-12-08T09:34:35.447676+00:00",
+   "draft": true,
+   "status": "review",
+   "flags": [
+    "SEO: Keyword in title",
+    "SEO: Keyword in a heading"
+   ],
+   "langs": [
+    "ru"
+   ],
+   "sources": [
+    "Habr AI"
+   ],
+   "account": "account-1",
+   "file": "2026-12-08-ai-subscription-economics-pays-tokens-look.md",
+   "tags": [
+    "ai pricing",
+    "subscriptions",
+    "claude code",
+    "anthropic",
+    "tokens"
+   ],
+   "category": "Enterprise",
+   "writer_name": "AI Xplorekit Team",
+   "description": "Habr AI examines AI subscription economics: a $200 plan can consume thousands of dollars in API-priced tokens, but true provider cost is unknown.",
+   "address": "ai-subscription-economics-pays-your",
+   "category_slug": "enterprise",
+   "words": 759,
+   "seo": {
+    "score": 90,
+    "checks": [
+     {
+      "k": "title",
+      "label": "Title (≤ 65 characters)",
+      "ok": true,
+      "note": "60 characters"
+     },
+     {
+      "k": "seo_title",
+      "label": "Meta title (≤ 60 characters)",
+      "ok": true,
+      "note": "52 characters"
+     },
+     {
+      "k": "desc",
+      "label": "Meta description (70–160 characters)",
+      "ok": true,
+      "note": "145 characters"
+     },
+     {
+      "k": "kw",
+      "label": "Focus keyword set",
+      "ok": true,
+      "note": "ai subscription economics"
+     },
+     {
+      "k": "kw_title",
+      "label": "Keyword in title",
+      "ok": false,
+      "note": ""
+     },
+     {
+      "k": "kw_desc",
+      "label": "Keyword in meta description",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_first",
+      "label": "Keyword in first paragraph",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_head",
+      "label": "Keyword in a heading",
+      "ok": false,
+      "note": ""
+     },
+     {
+      "k": "kw_slug",
+      "label": "Keyword in permalink",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "slug",
+      "label": "Permalink short and clean (≤ 60 characters)",
+      "ok": true,
+      "note": "/enterprise/ai-subscription-economics-pays-your"
+     },
+     {
+      "k": "words",
+      "label": "Length (≥ 450 words)",
+      "ok": true,
+      "note": "759 words"
+     },
+     {
+      "k": "cat",
+      "label": "Category assigned",
+      "ok": true,
+      "note": "Enterprise"
+     },
+     {
+      "k": "aeo_take",
+      "label": "Key takeaways block (AEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "aeo_faq",
+      "label": "FAQ block (AEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "geo_attr",
+      "label": "Sources attributed in text (GEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "int_links",
+      "label": "Internal links to earlier posts",
+      "ok": true,
+      "note": "links to related posts"
+     },
+     {
+      "k": "ext_nofollow",
+      "label": "Source links are nofollow",
+      "ok": true,
+      "note": "outlet links carry rel=nofollow"
+     },
+     {
+      "k": "schema",
+      "label": "Schema markup (JSON-LD)",
+      "ok": true,
+      "note": "NewsArticle + Breadcrumb + FAQ"
+     },
+     {
+      "k": "img",
+      "label": "Image with credit and alt text",
+      "ok": true,
+      "note": "open-licence image"
+     },
+     {
+      "k": "src",
+      "label": "Sources listed",
+      "ok": true,
+      "note": "1 source(s)"
+     }
+    ]
+   },
+   "image": {
+    "src": "/img/posts/2026-12-08-ai-subscription-economics-pays-tokens-look.jpg",
+    "credit": "Image: “Compositions par Andria Karaevi – Tiflis publisher’s catalogue wrapper for L’Abe”, Uncredited typographer. Andria Karashvili is the composer named on the wrapper., Public domain, via Wikimedia Commons",
+    "crop": "50% 50%",
+    "zoom": "1"
+   },
+   "url": "https://ai.xplorekit.online/enterprise/ai-subscription-economics-pays-your",
+   "live": false,
+   "checked": "2026-12-08T09:34:35.447676+00:00"
+  },
   {
    "title": "Governed generative AI inference on Amazon Bedrock, explained",
    "slug": "governed-generative-ai-inference-amazon-bedrock-explained",
@@ -509,8 +2236,8 @@
     "zoom": "1"
    },
    "url": "https://ai.xplorekit.online/enterprise/governed-generative-ai-inference-amazon",
-   "live": false,
-   "checked": "2026-12-07T21:16:55.364264+00:00"
+   "live": true,
+   "checked": "2026-12-08T09:34:35.447676+00:00"
   },
   {
    "title": "AgentCore guardrails move content safety to the gateway",
@@ -672,15 +2399,15 @@
     "zoom": "1"
    },
    "url": "https://ai.xplorekit.online/safety-and-security/agentcore-guardrails-content-safety-gateway",
-   "live": false,
-   "checked": "2026-12-07T21:16:55.364264+00:00"
+   "live": true,
+   "checked": "2026-12-08T09:34:35.447676+00:00"
   },
   {
    "title": "Governed AI access to file data: Nasuni and AWS AgentCore",
    "slug": "governed-ai-access-file-data-nasuni-aws-agentcore",
    "date": "2026-12-07T21:16:55.364264+00:00",
-   "draft": true,
-   "status": "review",
+   "draft": false,
+   "status": "live",
    "flags": [
     "SEO: Keyword in meta description",
     "SEO: Keyword in a heading"
@@ -838,15 +2565,15 @@
     "zoom": "1"
    },
    "url": "https://ai.xplorekit.online/enterprise/governed-ai-access-file-data",
-   "live": false,
-   "checked": "2026-12-07T21:16:55.364264+00:00"
+   "live": true,
+   "checked": "2026-12-08T09:34:35.447676+00:00"
   },
   {
    "title": "Scale an Agent CLI with AWS Batch and Amazon Bedrock",
    "slug": "agent-cli-scale-aws-batch-amazon-bedrock",
    "date": "2026-12-07T21:16:55.364264+00:00",
-   "draft": true,
-   "status": "review",
+   "draft": false,
+   "status": "live",
    "flags": [
     "SEO: Keyword in a heading"
    ],
@@ -1003,8 +2730,8 @@
     "zoom": "1"
    },
    "url": "https://ai.xplorekit.online/enterprise/agent-cli-scale-aws-batch",
-   "live": false,
-   "checked": "2026-12-07T21:16:55.364264+00:00"
+   "live": true,
+   "checked": "2026-12-08T09:34:35.447676+00:00"
   },
   {
    "title": "Team-Owned AI Agents: How Telia Runs Them on Bedrock AgentCore",
@@ -1166,8 +2893,8 @@
     "zoom": "1"
    },
    "url": "https://ai.xplorekit.online/enterprise/team-owned-ai-agents-telia",
-   "live": false,
-   "checked": "2026-12-07T21:16:55.364264+00:00"
+   "live": true,
+   "checked": "2026-12-08T09:34:35.447676+00:00"
   },
   {
    "title": "ElevenLabs Adds Audio Effects to ElevenCreative",
@@ -1330,7 +3057,7 @@
    },
    "url": "https://ai.xplorekit.online/media-and-creators/audio-effects-elevenlabs-elevencreative-explained",
    "live": true,
-   "checked": "2026-12-07T21:16:55.364264+00:00"
+   "checked": "2026-12-08T09:34:35.447676+00:00"
   },
   {
    "title": "GitHub Copilot Fusion tops coding agent ranking at $4.13 a task",
@@ -1493,7 +3220,7 @@
    },
    "url": "https://ai.xplorekit.online/research/copilot-fusion-tops-coding-agent",
    "live": true,
-   "checked": "2026-12-07T21:16:55.364264+00:00"
+   "checked": "2026-12-08T09:34:35.447676+00:00"
   },
   {
    "title": "SK hynix and TSMC Cut Nvidia Dependence as Customers Diversify",
@@ -1656,7 +3383,7 @@
    },
    "url": "https://ai.xplorekit.online/semiconductors/nvidia-dependence-sk-hynix-tsmc",
    "live": true,
-   "checked": "2026-12-07T21:16:55.364264+00:00"
+   "checked": "2026-12-08T09:34:35.447676+00:00"
   },
   {
    "title": "LG Uplus Shows ixi-simflow AI deployment system at AWS re:Invent",
@@ -1819,7 +3546,7 @@
    },
    "url": "https://ai.xplorekit.online/enterprise/ixi-simflow-lg-uplus-ai",
    "live": true,
-   "checked": "2026-12-07T21:16:55.364264+00:00"
+   "checked": "2026-12-08T09:34:35.447676+00:00"
   },
   {
    "title": "Multi-Agent Systems Book Moves Developers Past Single Agents",
@@ -1982,7 +3709,7 @@
    },
    "url": "https://ai.xplorekit.online/enterprise/multi-agent-systems-book-beyond",
    "live": true,
-   "checked": "2026-12-07T21:16:55.364264+00:00"
+   "checked": "2026-12-08T09:34:35.447676+00:00"
   },
   {
    "title": "China Telecom's Xing4.1-Preview: A 285B MoE Trained on Ascend",
@@ -2145,7 +3872,7 @@
    },
    "url": "https://ai.xplorekit.online/frontier-models/xing4-1-preview-china-telecom",
    "live": true,
-   "checked": "2026-12-07T21:16:55.364264+00:00"
+   "checked": "2026-12-08T09:34:35.447676+00:00"
   },
   {
    "title": "Nvidia Crimes Evidence: AG Blanche Says There Is None",
@@ -2311,7 +4038,7 @@
    },
    "url": "https://ai.xplorekit.online/geopolitics/nvidia-crimes-evidence-ag-blanche",
    "live": true,
-   "checked": "2026-12-07T21:16:55.364264+00:00"
+   "checked": "2026-12-08T09:34:35.447676+00:00"
   },
   {
    "title": "Local LLM Inference Engines Compared on a Ryzen AI Max+ PC",
@@ -2474,7 +4201,7 @@
    },
    "url": "https://ai.xplorekit.online/research/local-llm-inference-engines-tested",
    "live": true,
-   "checked": "2026-12-07T21:16:55.364264+00:00"
+   "checked": "2026-12-08T09:34:35.447676+00:00"
   },
   {
    "title": "Apple Weighs an AI Agent App Store, Bloomberg Reports",
@@ -2639,7 +4366,7 @@
    },
    "url": "https://ai.xplorekit.online/frontier-models/ai-agent-app-store-apple",
    "live": true,
-   "checked": "2026-12-07T21:16:55.364264+00:00"
+   "checked": "2026-12-08T09:34:35.447676+00:00"
   },
   {
    "title": "Mistral Clipstral Multimodal Embedding Model Unveiled",
@@ -2800,7 +4527,7 @@
    },
    "url": "https://ai.xplorekit.online/frontier-models/mistral-clipstral-multimodal-embedding",
    "live": true,
-   "checked": "2026-12-07T21:16:55.364264+00:00",
+   "checked": "2026-12-08T09:34:35.447676+00:00",
    "address": "mistral-clipstral-multimodal-embedding",
    "category_slug": "frontier-models"
   },
@@ -2966,7 +4693,7 @@
    },
    "url": "https://ai.xplorekit.online/health-and-science/ai-math-wins-medical-cures",
    "live": true,
-   "checked": "2026-12-07T21:16:55.364264+00:00",
+   "checked": "2026-12-08T09:34:35.447676+00:00",
    "address": "ai-math-wins-medical-cures",
    "category_slug": "health-and-science"
   },
@@ -3132,7 +4859,7 @@
    },
    "url": "https://ai.xplorekit.online/safety-and-security/ai-cryptography-weakened-algorithms",
    "live": true,
-   "checked": "2026-12-07T21:16:55.364264+00:00",
+   "checked": "2026-12-08T09:34:35.447676+00:00",
    "address": "ai-cryptography-weakened-algorithms",
    "category_slug": "safety-and-security"
   },
@@ -3297,7 +5024,7 @@
    },
    "url": "https://ai.xplorekit.online/safety-and-security/chrome-edge-distrust-https-certificates",
    "live": true,
-   "checked": "2026-12-07T21:16:55.364264+00:00",
+   "checked": "2026-12-08T09:34:35.447676+00:00",
    "address": "chrome-edge-distrust-https-certificates",
    "category_slug": "safety-and-security"
   },
@@ -3462,7 +5189,7 @@
    },
    "url": "https://ai.xplorekit.online/safety-and-security/proprietary-code-ai-coding-agents",
    "live": true,
-   "checked": "2026-12-07T21:16:55.364264+00:00",
+   "checked": "2026-12-08T09:34:35.447676+00:00",
    "address": "proprietary-code-ai-coding-agents",
    "category_slug": "safety-and-security"
   },
@@ -3627,1656 +5354,9 @@
    },
    "url": "https://ai.xplorekit.online/frontier-models/apple-app-store-ai-agents",
    "live": true,
-   "checked": "2026-12-07T21:16:55.364264+00:00",
+   "checked": "2026-12-08T09:34:35.447676+00:00",
    "address": "apple-app-store-ai-agents",
    "category_slug": "frontier-models"
-  },
-  {
-   "title": "Claude voting guidance: users asked more where news coverage was thin",
-   "slug": "claude-voting-guidance-users-asked-more-where-news-coverage-was-thin",
-   "date": "2026-12-06T19:25:50.475855+00:00",
-   "draft": false,
-   "status": "live",
-   "flags": [
-    "single source"
-   ],
-   "langs": [
-    "en"
-   ],
-   "sources": [
-    "The Decoder"
-   ],
-   "account": "account-1",
-   "file": "2026-12-06-claude-voting-guidance-users-asked-more-where-news-coverage-was-thin.md",
-   "tags": [
-    "anthropic",
-    "claude",
-    "elections",
-    "midterms",
-    "ai usage"
-   ],
-   "category": "Research & Benchmarks",
-   "writer_name": "AI Xplorekit Team",
-   "description": "Anthropic says Claude voting guidance requests rose on Election Day 2026, especially for races with less news coverage, The Decoder reports.",
-   "words": 780,
-   "seo": {
-    "score": 85,
-    "checks": [
-     {
-      "k": "title",
-      "label": "Title (≤ 65 characters)",
-      "ok": false,
-      "note": "69 characters"
-     },
-     {
-      "k": "seo_title",
-      "label": "Meta title (≤ 60 characters)",
-      "ok": true,
-      "note": "46 characters"
-     },
-     {
-      "k": "desc",
-      "label": "Meta description (70–160 characters)",
-      "ok": true,
-      "note": "140 characters"
-     },
-     {
-      "k": "kw",
-      "label": "Focus keyword set",
-      "ok": true,
-      "note": "claude voting guidance"
-     },
-     {
-      "k": "kw_title",
-      "label": "Keyword in title",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "kw_desc",
-      "label": "Keyword in meta description",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "kw_first",
-      "label": "Keyword in first paragraph",
-      "ok": false,
-      "note": ""
-     },
-     {
-      "k": "kw_head",
-      "label": "Keyword in a heading",
-      "ok": false,
-      "note": ""
-     },
-     {
-      "k": "kw_slug",
-      "label": "Keyword in permalink",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "slug",
-      "label": "Permalink short and clean (≤ 60 characters)",
-      "ok": true,
-      "note": "/research/claude-voting-guidance-election-day"
-     },
-     {
-      "k": "words",
-      "label": "Length (≥ 450 words)",
-      "ok": true,
-      "note": "780 words"
-     },
-     {
-      "k": "cat",
-      "label": "Category assigned",
-      "ok": true,
-      "note": "Research & Benchmarks"
-     },
-     {
-      "k": "aeo_take",
-      "label": "Key takeaways block (AEO)",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "aeo_faq",
-      "label": "FAQ block (AEO)",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "geo_attr",
-      "label": "Sources attributed in text (GEO)",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "int_links",
-      "label": "Internal links to earlier posts",
-      "ok": true,
-      "note": "links to related posts"
-     },
-     {
-      "k": "ext_nofollow",
-      "label": "Source links are nofollow",
-      "ok": true,
-      "note": "outlet links carry rel=nofollow"
-     },
-     {
-      "k": "schema",
-      "label": "Schema markup (JSON-LD)",
-      "ok": true,
-      "note": "NewsArticle + Breadcrumb + FAQ"
-     },
-     {
-      "k": "img",
-      "label": "Image with credit and alt text",
-      "ok": true,
-      "note": "open-licence image"
-     },
-     {
-      "k": "src",
-      "label": "Sources listed",
-      "ok": true,
-      "note": "1 source(s)"
-     }
-    ]
-   },
-   "image": {
-    "src": "/img/posts/2026-12-06-claude-voting-guidance-users-asked-more-where-news-coverage-was-thin.jpg",
-    "credit": "Image: “Beer Mythos Chania”, Jebulon, CC0, via Wikimedia Commons",
-    "crop": "50% 50%",
-    "zoom": "1"
-   },
-   "url": "https://ai.xplorekit.online/research/claude-voting-guidance-election-day",
-   "live": true,
-   "checked": "2026-12-07T21:16:55.364264+00:00",
-   "address": "claude-voting-guidance-election-day",
-   "category_slug": "research-and-benchmarks"
-  },
-  {
-   "title": "MI6 chief Blaise Metreweli warns of \"potentially catastrophic\" AI risks",
-   "slug": "mi6-chief-blaise-metreweli-warns-of-potentially-catastrophic-ai-risks",
-   "date": "2026-12-06T19:25:50.475855+00:00",
-   "draft": false,
-   "status": "live",
-   "flags": [
-    "single source"
-   ],
-   "langs": [
-    "de"
-   ],
-   "sources": [
-    "t3n"
-   ],
-   "account": "account-1",
-   "file": "2026-12-06-mi6-chief-blaise-metreweli-warns-of-potentially-catastrophic-ai-risks.md",
-   "tags": [
-    "mi6",
-    "ai security",
-    "cognitive warfare",
-    "russia",
-    "doha forum"
-   ],
-   "category": "Safety & Security",
-   "writer_name": "AI Xplorekit Team",
-   "description": "MI6 chief Blaise Metreweli warned in Doha of potentially catastrophic AI risks, including Russian cognitive warfare. Here is what was said.",
-   "words": 617,
-   "seo": {
-    "score": 65,
-    "checks": [
-     {
-      "k": "title",
-      "label": "Title (≤ 65 characters)",
-      "ok": false,
-      "note": "71 characters"
-     },
-     {
-      "k": "seo_title",
-      "label": "Meta title (≤ 60 characters)",
-      "ok": true,
-      "note": "40 characters"
-     },
-     {
-      "k": "desc",
-      "label": "Meta description (70–160 characters)",
-      "ok": true,
-      "note": "139 characters"
-     },
-     {
-      "k": "kw",
-      "label": "Focus keyword set",
-      "ok": true,
-      "note": "mi6 chief ai warning"
-     },
-     {
-      "k": "kw_title",
-      "label": "Keyword in title",
-      "ok": false,
-      "note": ""
-     },
-     {
-      "k": "kw_desc",
-      "label": "Keyword in meta description",
-      "ok": false,
-      "note": ""
-     },
-     {
-      "k": "kw_first",
-      "label": "Keyword in first paragraph",
-      "ok": false,
-      "note": ""
-     },
-     {
-      "k": "kw_head",
-      "label": "Keyword in a heading",
-      "ok": false,
-      "note": ""
-     },
-     {
-      "k": "kw_slug",
-      "label": "Keyword in permalink",
-      "ok": false,
-      "note": ""
-     },
-     {
-      "k": "slug",
-      "label": "Permalink short and clean (≤ 60 characters)",
-      "ok": true,
-      "note": "/safety-and-security/mi6-chief-ai-risks-warning"
-     },
-     {
-      "k": "words",
-      "label": "Length (≥ 450 words)",
-      "ok": true,
-      "note": "617 words"
-     },
-     {
-      "k": "cat",
-      "label": "Category assigned",
-      "ok": true,
-      "note": "Safety & Security"
-     },
-     {
-      "k": "aeo_take",
-      "label": "Key takeaways block (AEO)",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "aeo_faq",
-      "label": "FAQ block (AEO)",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "geo_attr",
-      "label": "Sources attributed in text (GEO)",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "int_links",
-      "label": "Internal links to earlier posts",
-      "ok": false,
-      "note": "links to related posts"
-     },
-     {
-      "k": "ext_nofollow",
-      "label": "Source links are nofollow",
-      "ok": true,
-      "note": "outlet links carry rel=nofollow"
-     },
-     {
-      "k": "schema",
-      "label": "Schema markup (JSON-LD)",
-      "ok": true,
-      "note": "NewsArticle + Breadcrumb + FAQ"
-     },
-     {
-      "k": "img",
-      "label": "Image with credit and alt text",
-      "ok": true,
-      "note": "open-licence image"
-     },
-     {
-      "k": "src",
-      "label": "Sources listed",
-      "ok": true,
-      "note": "1 source(s)"
-     }
-    ]
-   },
-   "image": {
-    "src": "/img/posts/2026-12-06-mi6-chief-blaise-metreweli-warns-of-potentially-catastrophic-ai-risks.jpg",
-    "credit": "Image: “EU2024BE 240118 Brussels Cybersecurity Summit Square JNZT 0007”, belgium24.eu, CC BY 2.0, via Wikimedia Commons",
-    "crop": "50% 50%",
-    "zoom": "1"
-   },
-   "url": "https://ai.xplorekit.online/safety-and-security/mi6-chief-ai-risks-warning",
-   "live": true,
-   "checked": "2026-12-07T21:16:55.364264+00:00",
-   "address": "mi6-chief-ai-risks-warning",
-   "category_slug": "safety-and-security"
-  },
-  {
-   "title": "South Korea to Fund Free Generative AI Subscriptions for University Students",
-   "slug": "south-korea-to-fund-free-generative-ai-subscriptions-for-university",
-   "date": "2026-12-06T19:25:50.475855+00:00",
-   "draft": false,
-   "status": "live",
-   "flags": [
-    "single source"
-   ],
-   "langs": [
-    "zh"
-   ],
-   "sources": [
-    "IT之家"
-   ],
-   "account": "account-1",
-   "file": "2026-12-06-south-korea-to-fund-free-generative-ai-subscriptions-for-university.md",
-   "tags": [
-    "south korea",
-    "education policy",
-    "generative ai",
-    "universities",
-    "subscriptions"
-   ],
-   "category": "Education",
-   "writer_name": "AI Xplorekit Team",
-   "description": "South Korea's education ministry will fund shared AI subscriptions for university students from March 2027, with about 20 billion won budgeted.",
-   "words": 605,
-   "seo": {
-    "score": 75,
-    "checks": [
-     {
-      "k": "title",
-      "label": "Title (≤ 65 characters)",
-      "ok": false,
-      "note": "76 characters"
-     },
-     {
-      "k": "seo_title",
-      "label": "Meta title (≤ 60 characters)",
-      "ok": true,
-      "note": "51 characters"
-     },
-     {
-      "k": "desc",
-      "label": "Meta description (70–160 characters)",
-      "ok": true,
-      "note": "143 characters"
-     },
-     {
-      "k": "kw",
-      "label": "Focus keyword set",
-      "ok": true,
-      "note": "generative ai for university students"
-     },
-     {
-      "k": "kw_title",
-      "label": "Keyword in title",
-      "ok": false,
-      "note": ""
-     },
-     {
-      "k": "kw_desc",
-      "label": "Keyword in meta description",
-      "ok": false,
-      "note": ""
-     },
-     {
-      "k": "kw_first",
-      "label": "Keyword in first paragraph",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "kw_head",
-      "label": "Keyword in a heading",
-      "ok": false,
-      "note": ""
-     },
-     {
-      "k": "kw_slug",
-      "label": "Keyword in permalink",
-      "ok": false,
-      "note": ""
-     },
-     {
-      "k": "slug",
-      "label": "Permalink short and clean (≤ 60 characters)",
-      "ok": true,
-      "note": "/education/south-korea-free-generative-ai-students"
-     },
-     {
-      "k": "words",
-      "label": "Length (≥ 450 words)",
-      "ok": true,
-      "note": "605 words"
-     },
-     {
-      "k": "cat",
-      "label": "Category assigned",
-      "ok": true,
-      "note": "Education"
-     },
-     {
-      "k": "aeo_take",
-      "label": "Key takeaways block (AEO)",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "aeo_faq",
-      "label": "FAQ block (AEO)",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "geo_attr",
-      "label": "Sources attributed in text (GEO)",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "int_links",
-      "label": "Internal links to earlier posts",
-      "ok": true,
-      "note": "links to related posts"
-     },
-     {
-      "k": "ext_nofollow",
-      "label": "Source links are nofollow",
-      "ok": true,
-      "note": "outlet links carry rel=nofollow"
-     },
-     {
-      "k": "schema",
-      "label": "Schema markup (JSON-LD)",
-      "ok": true,
-      "note": "NewsArticle + Breadcrumb + FAQ"
-     },
-     {
-      "k": "img",
-      "label": "Image with credit and alt text",
-      "ok": true,
-      "note": "open-licence image"
-     },
-     {
-      "k": "src",
-      "label": "Sources listed",
-      "ok": true,
-      "note": "1 source(s)"
-     }
-    ]
-   },
-   "image": {
-    "src": "/img/posts/2026-12-06-south-korea-to-fund-free-generative-ai-subscriptions-for-university.jpg",
-    "credit": "Image: “Münster, Gievenbeck, Alte Sternwarte -- 2020 -- 0729”, Dietmar Rabich, CC BY-SA 4.0, via Wikimedia Commons",
-    "crop": "50% 50%",
-    "zoom": "1"
-   },
-   "url": "https://ai.xplorekit.online/education/south-korea-free-generative-ai-students",
-   "live": true,
-   "checked": "2026-12-07T21:16:55.364264+00:00",
-   "address": "south-korea-free-generative-ai-students",
-   "category_slug": "education"
-  },
-  {
-   "title": "Why blocked-PR counts mislead when judging coding agents",
-   "slug": "why-blocked-pr-counts-mislead-when-judging-coding-agents",
-   "date": "2026-12-06T19:25:50.475855+00:00",
-   "draft": false,
-   "status": "live",
-   "flags": [
-    "single source"
-   ],
-   "langs": [
-    "ru"
-   ],
-   "sources": [
-    "Habr AI"
-   ],
-   "account": "account-1",
-   "file": "2026-12-06-why-blocked-pr-counts-mislead-when-judging-coding-agents.md",
-   "tags": [
-    "coding agents",
-    "evaluation",
-    "code review",
-    "ci",
-    "habr"
-   ],
-   "category": "Research & Benchmarks",
-   "writer_name": "AI Xplorekit Team",
-   "description": "A Habr essay argues that counting blocked pull requests is a poor way to judge coding agents, and urges separate human review of each check.",
-   "words": 802,
-   "seo": {
-    "score": 95,
-    "checks": [
-     {
-      "k": "title",
-      "label": "Title (≤ 65 characters)",
-      "ok": true,
-      "note": "56 characters"
-     },
-     {
-      "k": "seo_title",
-      "label": "Meta title (≤ 60 characters)",
-      "ok": true,
-      "note": "45 characters"
-     },
-     {
-      "k": "desc",
-      "label": "Meta description (70–160 characters)",
-      "ok": true,
-      "note": "140 characters"
-     },
-     {
-      "k": "kw",
-      "label": "Focus keyword set",
-      "ok": true,
-      "note": "coding agents"
-     },
-     {
-      "k": "kw_title",
-      "label": "Keyword in title",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "kw_desc",
-      "label": "Keyword in meta description",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "kw_first",
-      "label": "Keyword in first paragraph",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "kw_head",
-      "label": "Keyword in a heading",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "kw_slug",
-      "label": "Keyword in permalink",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "slug",
-      "label": "Permalink short and clean (≤ 60 characters)",
-      "ok": true,
-      "note": "/research/blocked-pr-counts-coding-agents"
-     },
-     {
-      "k": "words",
-      "label": "Length (≥ 450 words)",
-      "ok": true,
-      "note": "802 words"
-     },
-     {
-      "k": "cat",
-      "label": "Category assigned",
-      "ok": true,
-      "note": "Research & Benchmarks"
-     },
-     {
-      "k": "aeo_take",
-      "label": "Key takeaways block (AEO)",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "aeo_faq",
-      "label": "FAQ block (AEO)",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "geo_attr",
-      "label": "Sources attributed in text (GEO)",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "int_links",
-      "label": "Internal links to earlier posts",
-      "ok": false,
-      "note": "links to related posts"
-     },
-     {
-      "k": "ext_nofollow",
-      "label": "Source links are nofollow",
-      "ok": true,
-      "note": "outlet links carry rel=nofollow"
-     },
-     {
-      "k": "schema",
-      "label": "Schema markup (JSON-LD)",
-      "ok": true,
-      "note": "NewsArticle + Breadcrumb + FAQ"
-     },
-     {
-      "k": "img",
-      "label": "Image with credit and alt text",
-      "ok": true,
-      "note": "open-licence image"
-     },
-     {
-      "k": "src",
-      "label": "Sources listed",
-      "ok": true,
-      "note": "1 source(s)"
-     }
-    ]
-   },
-   "image": {
-    "src": "/img/posts/2026-12-06-why-blocked-pr-counts-mislead-when-judging-coding-agents.jpg",
-    "credit": "Image: “Cursor AI Coding Agent”, LrgFranzones, CC BY-SA 4.0, via Wikimedia Commons",
-    "crop": "50% 50%",
-    "zoom": "1"
-   },
-   "url": "https://ai.xplorekit.online/research/blocked-pr-counts-coding-agents",
-   "live": true,
-   "checked": "2026-12-07T21:16:55.364264+00:00",
-   "address": "blocked-pr-counts-coding-agents",
-   "category_slug": "research-and-benchmarks"
-  },
-  {
-   "title": "Why LLM hallucinations persist: Habr revisits the Avianca case",
-   "slug": "why-llm-hallucinations-persist-habr-revisits-the-avianca-case",
-   "date": "2026-12-06T19:15:47.270411+00:00",
-   "draft": false,
-   "status": "live",
-   "flags": [
-    "single source"
-   ],
-   "langs": [
-    "ru"
-   ],
-   "sources": [
-    "Habr AI"
-   ],
-   "account": "account-1",
-   "file": "2026-12-06-why-llm-hallucinations-persist-habr-revisits-the-avianca-case.md",
-   "tags": [
-    "hallucinations",
-    "llm",
-    "chatgpt",
-    "legal ai",
-    "habr"
-   ],
-   "category": "Research & Benchmarks",
-   "writer_name": "AI Xplorekit Team",
-   "description": "Habr AI revisits the 2023 Avianca case to ask why LLM hallucinations persist and why models state invented facts so confidently.",
-   "words": 774,
-   "seo": {
-    "score": 95,
-    "checks": [
-     {
-      "k": "title",
-      "label": "Title (≤ 65 characters)",
-      "ok": true,
-      "note": "62 characters"
-     },
-     {
-      "k": "seo_title",
-      "label": "Meta title (≤ 60 characters)",
-      "ok": true,
-      "note": "52 characters"
-     },
-     {
-      "k": "desc",
-      "label": "Meta description (70–160 characters)",
-      "ok": true,
-      "note": "128 characters"
-     },
-     {
-      "k": "kw",
-      "label": "Focus keyword set",
-      "ok": true,
-      "note": "llm hallucinations"
-     },
-     {
-      "k": "kw_title",
-      "label": "Keyword in title",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "kw_desc",
-      "label": "Keyword in meta description",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "kw_first",
-      "label": "Keyword in first paragraph",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "kw_head",
-      "label": "Keyword in a heading",
-      "ok": false,
-      "note": ""
-     },
-     {
-      "k": "kw_slug",
-      "label": "Keyword in permalink",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "slug",
-      "label": "Permalink short and clean (≤ 60 characters)",
-      "ok": true,
-      "note": "/research/llm-hallucinations-avianca-case"
-     },
-     {
-      "k": "words",
-      "label": "Length (≥ 450 words)",
-      "ok": true,
-      "note": "774 words"
-     },
-     {
-      "k": "cat",
-      "label": "Category assigned",
-      "ok": true,
-      "note": "Research & Benchmarks"
-     },
-     {
-      "k": "aeo_take",
-      "label": "Key takeaways block (AEO)",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "aeo_faq",
-      "label": "FAQ block (AEO)",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "geo_attr",
-      "label": "Sources attributed in text (GEO)",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "int_links",
-      "label": "Internal links to earlier posts",
-      "ok": true,
-      "note": "links to related posts"
-     },
-     {
-      "k": "ext_nofollow",
-      "label": "Source links are nofollow",
-      "ok": true,
-      "note": "outlet links carry rel=nofollow"
-     },
-     {
-      "k": "schema",
-      "label": "Schema markup (JSON-LD)",
-      "ok": true,
-      "note": "NewsArticle + Breadcrumb + FAQ"
-     },
-     {
-      "k": "img",
-      "label": "Image with credit and alt text",
-      "ok": true,
-      "note": "open-licence image"
-     },
-     {
-      "k": "src",
-      "label": "Sources listed",
-      "ok": true,
-      "note": "1 source(s)"
-     }
-    ]
-   },
-   "image": {
-    "src": "/img/posts/2026-12-06-why-llm-hallucinations-persist-habr-revisits-the-avianca-case.jpg",
-    "credit": "Image: “Advancing Factual Claim Verification and Hallucination Detection with LLM and Wi”, Luisalvaz, CC BY-SA 4.0, via Wikimedia Commons",
-    "crop": "50% 50%",
-    "zoom": "1"
-   },
-   "url": "https://ai.xplorekit.online/research/llm-hallucinations-avianca-case",
-   "live": true,
-   "checked": "2026-12-07T21:16:55.364264+00:00",
-   "address": "llm-hallucinations-avianca-case",
-   "category_slug": "research-and-benchmarks"
-  },
-  {
-   "title": "Hinton's radiologist prediction: how a 2016 AI forecast went wrong",
-   "slug": "hinton-s-radiologist-prediction-how-a-2016-ai-forecast-went-wrong",
-   "date": "2026-12-06T19:15:47.270411+00:00",
-   "draft": false,
-   "status": "live",
-   "flags": [
-    "single source"
-   ],
-   "langs": [
-    "en"
-   ],
-   "sources": [
-    "The Decoder"
-   ],
-   "account": "account-1",
-   "file": "2026-12-06-hinton-s-radiologist-prediction-how-a-2016-ai-forecast-went-wrong.md",
-   "tags": [
-    "geoffrey hinton",
-    "radiology",
-    "ai predictions",
-    "healthcare ai",
-    "silicon valley"
-   ],
-   "category": "Health & Science",
-   "writer_name": "AI Xplorekit Team",
-   "description": "Geoffrey Hinton says his 2016 prediction that AI would replace radiologists rested on one former student, per The Decoder. Why it matters for AI forecasts.",
-   "words": 694,
-   "seo": {
-    "score": 75,
-    "checks": [
-     {
-      "k": "title",
-      "label": "Title (≤ 65 characters)",
-      "ok": false,
-      "note": "66 characters"
-     },
-     {
-      "k": "seo_title",
-      "label": "Meta title (≤ 60 characters)",
-      "ok": true,
-      "note": "48 characters"
-     },
-     {
-      "k": "desc",
-      "label": "Meta description (70–160 characters)",
-      "ok": true,
-      "note": "155 characters"
-     },
-     {
-      "k": "kw",
-      "label": "Focus keyword set",
-      "ok": true,
-      "note": "hinton radiologist prediction"
-     },
-     {
-      "k": "kw_title",
-      "label": "Keyword in title",
-      "ok": false,
-      "note": ""
-     },
-     {
-      "k": "kw_desc",
-      "label": "Keyword in meta description",
-      "ok": false,
-      "note": ""
-     },
-     {
-      "k": "kw_first",
-      "label": "Keyword in first paragraph",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "kw_head",
-      "label": "Keyword in a heading",
-      "ok": false,
-      "note": ""
-     },
-     {
-      "k": "kw_slug",
-      "label": "Keyword in permalink",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "slug",
-      "label": "Permalink short and clean (≤ 60 characters)",
-      "ok": true,
-      "note": "/health-and-science/hinton-radiologist-prediction"
-     },
-     {
-      "k": "words",
-      "label": "Length (≥ 450 words)",
-      "ok": true,
-      "note": "694 words"
-     },
-     {
-      "k": "cat",
-      "label": "Category assigned",
-      "ok": true,
-      "note": "Health & Science"
-     },
-     {
-      "k": "aeo_take",
-      "label": "Key takeaways block (AEO)",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "aeo_faq",
-      "label": "FAQ block (AEO)",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "geo_attr",
-      "label": "Sources attributed in text (GEO)",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "int_links",
-      "label": "Internal links to earlier posts",
-      "ok": false,
-      "note": "links to related posts"
-     },
-     {
-      "k": "ext_nofollow",
-      "label": "Source links are nofollow",
-      "ok": true,
-      "note": "outlet links carry rel=nofollow"
-     },
-     {
-      "k": "schema",
-      "label": "Schema markup (JSON-LD)",
-      "ok": true,
-      "note": "NewsArticle + Breadcrumb + FAQ"
-     },
-     {
-      "k": "img",
-      "label": "Image with credit and alt text",
-      "ok": true,
-      "note": "open-licence image"
-     },
-     {
-      "k": "src",
-      "label": "Sources listed",
-      "ok": true,
-      "note": "1 source(s)"
-     }
-    ]
-   },
-   "image": {
-    "src": "/img/posts/2026-12-06-hinton-s-radiologist-prediction-how-a-2016-ai-forecast-went-wrong.jpg",
-    "credit": "Image: “Timeline of artificial intelligence training computation for the last 8 decades”, Our World in Data, CC BY 4.0, via Wikimedia Commons",
-    "crop": "50% 50%",
-    "zoom": "1"
-   },
-   "url": "https://ai.xplorekit.online/health-and-science/hinton-radiologist-prediction",
-   "live": true,
-   "checked": "2026-12-07T21:16:55.364264+00:00",
-   "address": "hinton-radiologist-prediction",
-   "category_slug": "health-and-science"
-  },
-  {
-   "title": "One LLM prompting tip: tell chatbots to skip the meta-information",
-   "slug": "one-llm-prompting-tip-tell-chatbots-to-skip-the-meta-information",
-   "date": "2026-12-06T19:15:47.270411+00:00",
-   "draft": false,
-   "status": "live",
-   "flags": [
-    "single source"
-   ],
-   "langs": [
-    "ru"
-   ],
-   "sources": [
-    "Habr AI"
-   ],
-   "account": "account-1",
-   "file": "2026-12-06-one-llm-prompting-tip-tell-chatbots-to-skip-the-meta-information.md",
-   "tags": [
-    "prompting",
-    "llm",
-    "habr",
-    "claude",
-    "gemini"
-   ],
-   "category": "Research & Benchmarks",
-   "writer_name": "AI Xplorekit Team",
-   "description": "A Habr author says one LLM prompting tip, asking models to skip \"meta-information\", cuts bloated answers. It is anecdotal and untested.",
-   "words": 723,
-   "seo": {
-    "score": 100,
-    "checks": [
-     {
-      "k": "title",
-      "label": "Title (≤ 65 characters)",
-      "ok": true,
-      "note": "65 characters"
-     },
-     {
-      "k": "seo_title",
-      "label": "Meta title (≤ 60 characters)",
-      "ok": true,
-      "note": "51 characters"
-     },
-     {
-      "k": "desc",
-      "label": "Meta description (70–160 characters)",
-      "ok": true,
-      "note": "135 characters"
-     },
-     {
-      "k": "kw",
-      "label": "Focus keyword set",
-      "ok": true,
-      "note": "llm prompting tip"
-     },
-     {
-      "k": "kw_title",
-      "label": "Keyword in title",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "kw_desc",
-      "label": "Keyword in meta description",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "kw_first",
-      "label": "Keyword in first paragraph",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "kw_head",
-      "label": "Keyword in a heading",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "kw_slug",
-      "label": "Keyword in permalink",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "slug",
-      "label": "Permalink short and clean (≤ 60 characters)",
-      "ok": true,
-      "note": "/research/llm-prompting-tip-skip-meta-information"
-     },
-     {
-      "k": "words",
-      "label": "Length (≥ 450 words)",
-      "ok": true,
-      "note": "723 words"
-     },
-     {
-      "k": "cat",
-      "label": "Category assigned",
-      "ok": true,
-      "note": "Research & Benchmarks"
-     },
-     {
-      "k": "aeo_take",
-      "label": "Key takeaways block (AEO)",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "aeo_faq",
-      "label": "FAQ block (AEO)",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "geo_attr",
-      "label": "Sources attributed in text (GEO)",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "int_links",
-      "label": "Internal links to earlier posts",
-      "ok": true,
-      "note": "links to related posts"
-     },
-     {
-      "k": "ext_nofollow",
-      "label": "Source links are nofollow",
-      "ok": true,
-      "note": "outlet links carry rel=nofollow"
-     },
-     {
-      "k": "schema",
-      "label": "Schema markup (JSON-LD)",
-      "ok": true,
-      "note": "NewsArticle + Breadcrumb + FAQ"
-     },
-     {
-      "k": "img",
-      "label": "Image with credit and alt text",
-      "ok": true,
-      "note": "open-licence image"
-     },
-     {
-      "k": "src",
-      "label": "Sources listed",
-      "ok": true,
-      "note": "1 source(s)"
-     }
-    ]
-   },
-   "image": {
-    "src": "/img/posts/2026-12-06-one-llm-prompting-tip-tell-chatbots-to-skip-the-meta-information.jpg",
-    "credit": "Image: “Prompting LLMs to respond with quotes directly from pre-training data (Figure 1 ”, Orion Weller, Marc Marone, Nathaniel Weir, Dawn Lawrie, Daniel Khashabi, Benjamin Van Durme, CC BY 4.0, via Wikimedia Commons",
-    "crop": "50% 50%",
-    "zoom": "1"
-   },
-   "url": "https://ai.xplorekit.online/research/llm-prompting-tip-skip-meta-information",
-   "live": true,
-   "checked": "2026-12-07T21:16:55.364264+00:00",
-   "address": "llm-prompting-tip-skip-meta-information",
-   "category_slug": "research-and-benchmarks"
-  },
-  {
-   "title": "Apple reportedly weighs an AI assistant app store, says Bloomberg's Gurman",
-   "slug": "apple-reportedly-weighs-an-ai-assistant-app-store-says-bloomberg-s",
-   "date": "2026-12-06T19:15:47.270411+00:00",
-   "draft": false,
-   "status": "live",
-   "flags": [
-    "single source"
-   ],
-   "langs": [
-    "zh"
-   ],
-   "sources": [
-    "IT之家"
-   ],
-   "account": "account-1",
-   "file": "2026-12-06-apple-reportedly-weighs-an-ai-assistant-app-store-says-bloomberg-s.md",
-   "tags": [
-    "apple",
-    "siri",
-    "ios",
-    "ai assistants",
-    "bloomberg"
-   ],
-   "category": "Enterprise",
-   "writer_name": "AI Xplorekit Team",
-   "description": "Bloomberg's Mark Gurman reports Apple is discussing an AI assistant app store; here is what is known and why it matters for iPhone apps.",
-   "words": 659,
-   "seo": {
-    "score": 90,
-    "checks": [
-     {
-      "k": "title",
-      "label": "Title (≤ 65 characters)",
-      "ok": false,
-      "note": "74 characters"
-     },
-     {
-      "k": "seo_title",
-      "label": "Meta title (≤ 60 characters)",
-      "ok": true,
-      "note": "49 characters"
-     },
-     {
-      "k": "desc",
-      "label": "Meta description (70–160 characters)",
-      "ok": true,
-      "note": "136 characters"
-     },
-     {
-      "k": "kw",
-      "label": "Focus keyword set",
-      "ok": true,
-      "note": "ai assistant app store"
-     },
-     {
-      "k": "kw_title",
-      "label": "Keyword in title",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "kw_desc",
-      "label": "Keyword in meta description",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "kw_first",
-      "label": "Keyword in first paragraph",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "kw_head",
-      "label": "Keyword in a heading",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "kw_slug",
-      "label": "Keyword in permalink",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "slug",
-      "label": "Permalink short and clean (≤ 60 characters)",
-      "ok": true,
-      "note": "/enterprise/apple-ai-assistant-app-store"
-     },
-     {
-      "k": "words",
-      "label": "Length (≥ 450 words)",
-      "ok": true,
-      "note": "659 words"
-     },
-     {
-      "k": "cat",
-      "label": "Category assigned",
-      "ok": true,
-      "note": "Enterprise"
-     },
-     {
-      "k": "aeo_take",
-      "label": "Key takeaways block (AEO)",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "aeo_faq",
-      "label": "FAQ block (AEO)",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "geo_attr",
-      "label": "Sources attributed in text (GEO)",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "int_links",
-      "label": "Internal links to earlier posts",
-      "ok": false,
-      "note": "links to related posts"
-     },
-     {
-      "k": "ext_nofollow",
-      "label": "Source links are nofollow",
-      "ok": true,
-      "note": "outlet links carry rel=nofollow"
-     },
-     {
-      "k": "schema",
-      "label": "Schema markup (JSON-LD)",
-      "ok": true,
-      "note": "NewsArticle + Breadcrumb + FAQ"
-     },
-     {
-      "k": "img",
-      "label": "Image with credit and alt text",
-      "ok": true,
-      "note": "open-licence image"
-     },
-     {
-      "k": "src",
-      "label": "Sources listed",
-      "ok": true,
-      "note": "1 source(s)"
-     }
-    ]
-   },
-   "image": {
-    "src": "/img/posts/2026-12-06-apple-reportedly-weighs-an-ai-assistant-app-store-says-bloomberg-s.jpg",
-    "credit": "Image: “Apple TV 4K (3rd Generation, 2022) with Siri Remote (cropped)”, Dillan Payne, CC BY-SA 4.0, via Wikimedia Commons",
-    "crop": "50% 50%",
-    "zoom": "1"
-   },
-   "url": "https://ai.xplorekit.online/enterprise/apple-ai-assistant-app-store",
-   "live": true,
-   "checked": "2026-12-07T21:16:55.364264+00:00",
-   "address": "apple-ai-assistant-app-store",
-   "category_slug": "enterprise"
-  },
-  {
-   "title": "US Attorney General Says No Evidence of Crimes by Nvidia's Jensen Huang",
-   "slug": "us-attorney-general-says-no-evidence-of-crimes-by-nvidia-s-jensen",
-   "date": "2026-12-06T19:15:47.270411+00:00",
-   "draft": false,
-   "status": "live",
-   "flags": [
-    "single source"
-   ],
-   "langs": [
-    "zh"
-   ],
-   "sources": [
-    "IT之家"
-   ],
-   "account": "account-1",
-   "file": "2026-12-06-us-attorney-general-says-no-evidence-of-crimes-by-nvidia-s-jensen.md",
-   "tags": [
-    "nvidia",
-    "jensen huang",
-    "export controls",
-    "doj",
-    "leadership"
-   ],
-   "category": "Geopolitics",
-   "writer_name": "AI Xplorekit Team",
-   "description": "US Attorney General Todd Blanche says the Justice Department has no evidence Nvidia or Jensen Huang committed crimes, amid export-law probes.",
-   "words": 654,
-   "seo": {
-    "score": 80,
-    "checks": [
-     {
-      "k": "title",
-      "label": "Title (≤ 65 characters)",
-      "ok": false,
-      "note": "71 characters"
-     },
-     {
-      "k": "seo_title",
-      "label": "Meta title (≤ 60 characters)",
-      "ok": true,
-      "note": "50 characters"
-     },
-     {
-      "k": "desc",
-      "label": "Meta description (70–160 characters)",
-      "ok": true,
-      "note": "141 characters"
-     },
-     {
-      "k": "kw",
-      "label": "Focus keyword set",
-      "ok": true,
-      "note": "nvidia jensen huang"
-     },
-     {
-      "k": "kw_title",
-      "label": "Keyword in title",
-      "ok": false,
-      "note": ""
-     },
-     {
-      "k": "kw_desc",
-      "label": "Keyword in meta description",
-      "ok": false,
-      "note": ""
-     },
-     {
-      "k": "kw_first",
-      "label": "Keyword in first paragraph",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "kw_head",
-      "label": "Keyword in a heading",
-      "ok": false,
-      "note": ""
-     },
-     {
-      "k": "kw_slug",
-      "label": "Keyword in permalink",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "slug",
-      "label": "Permalink short and clean (≤ 60 characters)",
-      "ok": true,
-      "note": "/geopolitics/nvidia-jensen-huang-no-evidence"
-     },
-     {
-      "k": "words",
-      "label": "Length (≥ 450 words)",
-      "ok": true,
-      "note": "654 words"
-     },
-     {
-      "k": "cat",
-      "label": "Category assigned",
-      "ok": true,
-      "note": "Geopolitics"
-     },
-     {
-      "k": "aeo_take",
-      "label": "Key takeaways block (AEO)",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "aeo_faq",
-      "label": "FAQ block (AEO)",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "geo_attr",
-      "label": "Sources attributed in text (GEO)",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "int_links",
-      "label": "Internal links to earlier posts",
-      "ok": true,
-      "note": "links to related posts"
-     },
-     {
-      "k": "ext_nofollow",
-      "label": "Source links are nofollow",
-      "ok": true,
-      "note": "outlet links carry rel=nofollow"
-     },
-     {
-      "k": "schema",
-      "label": "Schema markup (JSON-LD)",
-      "ok": true,
-      "note": "NewsArticle + Breadcrumb + FAQ"
-     },
-     {
-      "k": "img",
-      "label": "Image with credit and alt text",
-      "ok": true,
-      "note": "open-licence image"
-     },
-     {
-      "k": "src",
-      "label": "Sources listed",
-      "ok": true,
-      "note": "1 source(s)"
-     }
-    ]
-   },
-   "image": {
-    "src": "/img/posts/2026-12-06-us-attorney-general-says-no-evidence-of-crimes-by-nvidia-s-jensen.jpg",
-    "credit": "Image: “Nvidia CEO Jensen Huang gestikuliert”, Maurizio Pesce, CC BY 2.0, via Wikimedia Commons",
-    "crop": "50% 50%",
-    "zoom": "1"
-   },
-   "url": "https://ai.xplorekit.online/geopolitics/nvidia-jensen-huang-no-evidence",
-   "live": true,
-   "checked": "2026-12-07T21:16:55.364264+00:00",
-   "address": "nvidia-jensen-huang-no-evidence",
-   "category_slug": "geopolitics"
-  },
-  {
-   "title": "Coding benchmark on an RTX 3080 laptop pits Qwen 4 against Inkling 2 Mini",
-   "slug": "coding-benchmark-on-an-rtx-3080-laptop-pits-qwen-4-against-inkling-2",
-   "date": "2026-12-06T19:01:16.668889+00:00",
-   "draft": false,
-   "status": "live",
-   "langs": [
-    "ru"
-   ],
-   "sources": [
-    "Habr AI"
-   ],
-   "account": "account-1",
-   "file": "2026-12-06-coding-benchmark-on-an-rtx-3080-laptop-pits-qwen-4-against-inkling-2.md",
-   "tags": [
-    "open-weight",
-    "qwen",
-    "local llm",
-    "benchmark",
-    "moe"
-   ],
-   "category": "Open Source",
-   "writer_name": "AI Xplorekit Team",
-   "description": "A Habr author runs a coding benchmark on a 16 GB RTX 3080 laptop with Qwen 4 35B A3B and Inkling 2 Mini; results were not yet published.",
-   "words": 889,
-   "seo": {
-    "score": 95,
-    "checks": [
-     {
-      "k": "title",
-      "label": "Title (≤ 65 characters)",
-      "ok": false,
-      "note": "73 characters"
-     },
-     {
-      "k": "seo_title",
-      "label": "Meta title (≤ 60 characters)",
-      "ok": true,
-      "note": "54 characters"
-     },
-     {
-      "k": "desc",
-      "label": "Meta description (70–160 characters)",
-      "ok": true,
-      "note": "136 characters"
-     },
-     {
-      "k": "kw",
-      "label": "Focus keyword set",
-      "ok": true,
-      "note": "coding benchmark"
-     },
-     {
-      "k": "kw_title",
-      "label": "Keyword in title",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "kw_desc",
-      "label": "Keyword in meta description",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "kw_first",
-      "label": "Keyword in first paragraph",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "kw_head",
-      "label": "Keyword in a heading",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "kw_slug",
-      "label": "Keyword in permalink",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "slug",
-      "label": "Permalink short and clean (≤ 60 characters)",
-      "ok": true,
-      "note": "/open-source/qwen-4-inkling-2-coding-benchmark"
-     },
-     {
-      "k": "words",
-      "label": "Length (≥ 450 words)",
-      "ok": true,
-      "note": "889 words"
-     },
-     {
-      "k": "cat",
-      "label": "Category assigned",
-      "ok": true,
-      "note": "Open Source"
-     },
-     {
-      "k": "aeo_take",
-      "label": "Key takeaways block (AEO)",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "aeo_faq",
-      "label": "FAQ block (AEO)",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "geo_attr",
-      "label": "Sources attributed in text (GEO)",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "int_links",
-      "label": "Internal links to earlier posts",
-      "ok": true,
-      "note": "links to related posts"
-     },
-     {
-      "k": "ext_nofollow",
-      "label": "Source links are nofollow",
-      "ok": true,
-      "note": "outlet links carry rel=nofollow"
-     },
-     {
-      "k": "schema",
-      "label": "Schema markup (JSON-LD)",
-      "ok": true,
-      "note": "NewsArticle + Breadcrumb + FAQ"
-     },
-     {
-      "k": "img",
-      "label": "Image with credit and alt text",
-      "ok": true,
-      "note": "open-licence image"
-     },
-     {
-      "k": "src",
-      "label": "Sources listed",
-      "ok": true,
-      "note": "1 source(s)"
-     }
-    ]
-   },
-   "image": {
-    "src": "/img/posts/2026-12-06-coding-benchmark-on-an-rtx-3080-laptop-pits-qwen-4-against-inkling-2.jpg",
-    "credit": "Image: “The benchmark Suffolk Cat”, David Harding-Brown, CC BY-SA 4.0, via Wikimedia Commons",
-    "crop": "50% 50%",
-    "zoom": "1"
-   },
-   "url": "https://ai.xplorekit.online/open-source/qwen-4-inkling-2-coding-benchmark",
-   "live": true,
-   "checked": "2026-12-07T21:16:55.364264+00:00",
-   "address": "qwen-4-inkling-2-coding-benchmark",
-   "category_slug": "open-source"
   }
  ]
 }
