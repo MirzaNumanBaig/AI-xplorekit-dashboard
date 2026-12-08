@@ -1,6 +1,338 @@
 {
  "posts": [
   {
+   "title": "Amazon Transcribe Synchronous API Returns Transcripts in Seconds",
+   "slug": "amazon-transcribe-synchronous-api-returns-transcripts",
+   "date": "2026-12-08T21:26:26.232037+00:00",
+   "draft": false,
+   "status": "live",
+   "flags": [],
+   "langs": [
+    "en"
+   ],
+   "sources": [
+    "AWS Machine Learning"
+   ],
+   "source_urls": [
+    "https://aws.amazon.com/blogs/machine-learning/get-transcripts-in-seconds-with-the-new-amazon-transcribe-synchronous-api/"
+   ],
+   "account": "account-1",
+   "file": "2026-12-08-amazon-transcribe-synchronous-api-returns-transcripts.md",
+   "tags": [
+    "amazon transcribe",
+    "aws",
+    "speech recognition",
+    "apis",
+    "enterprise"
+   ],
+   "category": "Enterprise",
+   "writer_name": "AI Xplorekit Team",
+   "description": "The Amazon Transcribe synchronous API, launched Nov. 20, 2026, returns a full transcript in one request, so interactive apps skip job polling.",
+   "address": "amazon-transcribe-synchronous-api-changes",
+   "category_slug": "enterprise",
+   "words": 719,
+   "seo": {
+    "score": 100,
+    "checks": [
+     {
+      "k": "title",
+      "label": "Title (≤ 65 characters)",
+      "ok": true,
+      "note": "64 characters"
+     },
+     {
+      "k": "seo_title",
+      "label": "Meta title (≤ 60 characters)",
+      "ok": true,
+      "note": "47 characters"
+     },
+     {
+      "k": "desc",
+      "label": "Meta description (70–160 characters)",
+      "ok": true,
+      "note": "142 characters"
+     },
+     {
+      "k": "kw",
+      "label": "Focus keyword set",
+      "ok": true,
+      "note": "amazon transcribe synchronous api"
+     },
+     {
+      "k": "kw_title",
+      "label": "Keyword in title",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_desc",
+      "label": "Keyword in meta description",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_first",
+      "label": "Keyword in first paragraph",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_head",
+      "label": "Keyword in a heading",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_slug",
+      "label": "Keyword in permalink",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "slug",
+      "label": "Permalink short and clean (≤ 60 characters)",
+      "ok": true,
+      "note": "/enterprise/amazon-transcribe-synchronous-api-changes"
+     },
+     {
+      "k": "words",
+      "label": "Length (≥ 450 words)",
+      "ok": true,
+      "note": "719 words"
+     },
+     {
+      "k": "cat",
+      "label": "Category assigned",
+      "ok": true,
+      "note": "Enterprise"
+     },
+     {
+      "k": "aeo_take",
+      "label": "Key takeaways block (AEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "aeo_faq",
+      "label": "FAQ block (AEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "geo_attr",
+      "label": "Sources attributed in text (GEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "int_links",
+      "label": "Internal links to earlier posts",
+      "ok": true,
+      "note": "links to related posts"
+     },
+     {
+      "k": "ext_nofollow",
+      "label": "Source links are nofollow",
+      "ok": true,
+      "note": "outlet links carry rel=nofollow"
+     },
+     {
+      "k": "schema",
+      "label": "Schema markup (JSON-LD)",
+      "ok": true,
+      "note": "NewsArticle + Breadcrumb + FAQ"
+     },
+     {
+      "k": "img",
+      "label": "Image with credit and alt text",
+      "ok": true,
+      "note": "open-licence image"
+     },
+     {
+      "k": "src",
+      "label": "Sources listed",
+      "ok": true,
+      "note": "1 source(s)"
+     }
+    ]
+   },
+   "image": {
+    "src": "/img/posts/2026-12-08-amazon-transcribe-synchronous-api-returns-transcripts.jpg",
+    "credit": "Image: “Tainan Office, Nuvoton Technology 20190309”, Solomon203, CC BY-SA 4.0, via Wikimedia Commons",
+    "crop": "50% 50%",
+    "zoom": "1"
+   },
+   "url": "https://ai.xplorekit.online/enterprise/amazon-transcribe-synchronous-api-changes",
+   "live": false,
+   "checked": "2026-12-08T21:26:26.232037+00:00"
+  },
+  {
+   "title": "Strands Box on Amazon Bedrock AgentCore: Sandboxed AI Agents",
+   "slug": "strands-box-amazon-bedrock-agentcore-sandboxed-ai-agents",
+   "date": "2026-12-08T21:26:26.232037+00:00",
+   "draft": false,
+   "status": "live",
+   "flags": [],
+   "langs": [
+    "en"
+   ],
+   "sources": [
+    "AWS Machine Learning"
+   ],
+   "source_urls": [
+    "https://aws.amazon.com/blogs/machine-learning/deploy-ai-agents-with-layered-policy-governed-isolation-using-strands-box-on-amazon-bedrock-agentcore-runtime/"
+   ],
+   "account": "account-1",
+   "file": "2026-12-08-strands-box-amazon-bedrock-agentcore-sandboxed-ai-agents.md",
+   "tags": [
+    "aws",
+    "ai agents",
+    "sandboxing",
+    "bedrock agentcore",
+    "agent security"
+   ],
+   "category": "Safety & Security",
+   "writer_name": "AI Xplorekit Team",
+   "description": "AWS now lets developers deploy Strands Box sandboxes on Bedrock AgentCore runtime via its CLI, so agents run under the same policies locally and in production.",
+   "address": "strands-box-agentcore-sandboxed-agent",
+   "category_slug": "safety-and-security",
+   "words": 784,
+   "seo": {
+    "score": 100,
+    "checks": [
+     {
+      "k": "title",
+      "label": "Title (≤ 65 characters)",
+      "ok": true,
+      "note": "60 characters"
+     },
+     {
+      "k": "seo_title",
+      "label": "Meta title (≤ 60 characters)",
+      "ok": true,
+      "note": "52 characters"
+     },
+     {
+      "k": "desc",
+      "label": "Meta description (70–160 characters)",
+      "ok": true,
+      "note": "159 characters"
+     },
+     {
+      "k": "kw",
+      "label": "Focus keyword set",
+      "ok": true,
+      "note": "strands box"
+     },
+     {
+      "k": "kw_title",
+      "label": "Keyword in title",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_desc",
+      "label": "Keyword in meta description",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_first",
+      "label": "Keyword in first paragraph",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_head",
+      "label": "Keyword in a heading",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_slug",
+      "label": "Keyword in permalink",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "slug",
+      "label": "Permalink short and clean (≤ 60 characters)",
+      "ok": true,
+      "note": "/safety-and-security/strands-box-agentcore-sandboxed-agent"
+     },
+     {
+      "k": "words",
+      "label": "Length (≥ 450 words)",
+      "ok": true,
+      "note": "784 words"
+     },
+     {
+      "k": "cat",
+      "label": "Category assigned",
+      "ok": true,
+      "note": "Safety & Security"
+     },
+     {
+      "k": "aeo_take",
+      "label": "Key takeaways block (AEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "aeo_faq",
+      "label": "FAQ block (AEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "geo_attr",
+      "label": "Sources attributed in text (GEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "int_links",
+      "label": "Internal links to earlier posts",
+      "ok": true,
+      "note": "links to related posts"
+     },
+     {
+      "k": "ext_nofollow",
+      "label": "Source links are nofollow",
+      "ok": true,
+      "note": "outlet links carry rel=nofollow"
+     },
+     {
+      "k": "schema",
+      "label": "Schema markup (JSON-LD)",
+      "ok": true,
+      "note": "NewsArticle + Breadcrumb + FAQ"
+     },
+     {
+      "k": "img",
+      "label": "Image with credit and alt text",
+      "ok": true,
+      "note": "open-licence image"
+     },
+     {
+      "k": "src",
+      "label": "Sources listed",
+      "ok": true,
+      "note": "1 source(s)"
+     }
+    ]
+   },
+   "image": {
+    "src": "/img/posts/2026-12-08-strands-box-amazon-bedrock-agentcore-sandboxed-ai-agents.jpg",
+    "credit": "Image: “US Mail Box, Battleship USS Missouri Memorial, Pearl Harbor, Honolulu, HI”, w_lemay, CC BY-SA 2.0, via Openverse",
+    "crop": "50% 50%",
+    "zoom": "1"
+   },
+   "url": "https://ai.xplorekit.online/safety-and-security/strands-box-agentcore-sandboxed-agent",
+   "live": false,
+   "checked": "2026-12-08T21:26:26.232037+00:00"
+  },
+  {
    "title": "Nano Banana 3: Google's Image Model Adds Layers and Styles",
    "slug": "nano-banana-3-google-s-image-model-adds-layers-styles",
    "date": "2026-12-08T18:26:36.603680+00:00",
@@ -170,8 +502,8 @@
     "zoom": "1"
    },
    "url": "https://ai.xplorekit.online/frontier-models/nano-banana-3-google-new",
-   "live": false,
-   "checked": "2026-12-08T18:26:36.603680+00:00"
+   "live": true,
+   "checked": "2026-12-08T21:26:26.232037+00:00"
   },
   {
    "title": "Ask Advisor in Google Analytics Reviews 2026 With Gemini",
@@ -336,8 +668,8 @@
     "zoom": "1"
    },
    "url": "https://ai.xplorekit.online/enterprise/ask-advisor-google-analytics-gemini",
-   "live": false,
-   "checked": "2026-12-08T18:26:36.603680+00:00"
+   "live": true,
+   "checked": "2026-12-08T21:26:26.232037+00:00"
   },
   {
    "title": "Perplexity Computer Brings AI Agents to Local NVIDIA Hardware",
@@ -502,8 +834,8 @@
     "zoom": "1"
    },
    "url": "https://ai.xplorekit.online/enterprise/perplexity-computer-runs-agents-nvidia",
-   "live": false,
-   "checked": "2026-12-08T18:26:36.603680+00:00"
+   "live": true,
+   "checked": "2026-12-08T21:26:26.232037+00:00"
   },
   {
    "title": "Open-Source AI and US Dominance: A Chinese Analyst's Warning",
@@ -669,7 +1001,7 @@
    },
    "url": "https://ai.xplorekit.online/geopolitics/open-source-ai-us-dominance",
    "live": true,
-   "checked": "2026-12-08T18:26:36.603680+00:00"
+   "checked": "2026-12-08T21:26:26.232037+00:00"
   },
   {
    "title": "Pixel Watch 5 LTE Hits Record-Low Price at Amazon",
@@ -835,7 +1167,7 @@
    },
    "url": "https://ai.xplorekit.online/devices/pixel-watch-5-lte-price",
    "live": true,
-   "checked": "2026-12-08T18:26:36.603680+00:00"
+   "checked": "2026-12-08T21:26:26.232037+00:00"
   },
   {
    "title": "Suno Launches Human Creation Badge for AI Music",
@@ -1001,7 +1333,7 @@
    },
    "url": "https://ai.xplorekit.online/media-and-creators/human-creation-badge-suno-ai",
    "live": true,
-   "checked": "2026-12-08T18:26:36.603680+00:00"
+   "checked": "2026-12-08T21:26:26.232037+00:00"
   },
   {
    "title": "KT and Nvidia Team Up on AI-Based 6G for Physical AI",
@@ -1167,7 +1499,7 @@
    },
    "url": "https://ai.xplorekit.online/semiconductors/ai-based-6g-kt-nvidia",
    "live": true,
-   "checked": "2026-12-08T18:26:36.603680+00:00"
+   "checked": "2026-12-08T21:26:26.232037+00:00"
   },
   {
    "title": "Suleyman: Microsoft AI model lag behind OpenAI is deliberate",
@@ -1336,7 +1668,7 @@
    },
    "url": "https://ai.xplorekit.online/frontier-models/microsoft-ai-model-lag-deliberate",
    "live": true,
-   "checked": "2026-12-08T18:26:36.603680+00:00"
+   "checked": "2026-12-08T21:26:26.232037+00:00"
   },
   {
    "title": "Claude Code feedback drafts spend user tokens, critics say",
@@ -1509,7 +1841,7 @@
    },
    "url": "https://ai.xplorekit.online/enterprise/claude-code-feedback-drafts-use",
    "live": true,
-   "checked": "2026-12-08T18:26:36.603680+00:00"
+   "checked": "2026-12-08T21:26:26.232037+00:00"
   },
   {
    "title": "Post-Quantum Cryptography Push Speeds Up After AI Findings",
@@ -1675,7 +2007,7 @@
    },
    "url": "https://ai.xplorekit.online/safety-and-security/post-quantum-cryptography-rush-ai",
    "live": true,
-   "checked": "2026-12-08T18:26:36.603680+00:00"
+   "checked": "2026-12-08T21:26:26.232037+00:00"
   },
   {
    "title": "Hetzner Inference API Goes Live With Open-Weight Models",
@@ -1841,7 +2173,7 @@
    },
    "url": "https://ai.xplorekit.online/enterprise/hetzner-inference-api-open-weight",
    "live": true,
-   "checked": "2026-12-08T18:26:36.603680+00:00"
+   "checked": "2026-12-08T21:26:26.232037+00:00"
   },
   {
    "title": "SK Telecom Deploys 40 Rebellions NPU Servers for AI Service",
@@ -2007,7 +2339,7 @@
    },
    "url": "https://ai.xplorekit.online/semiconductors/rebellions-npu-servers-sk-telecom",
    "live": true,
-   "checked": "2026-12-08T18:26:36.603680+00:00"
+   "checked": "2026-12-08T21:26:26.232037+00:00"
   },
   {
    "title": "ASINT Scans AI Agent Code Against OWASP's Agentic Top 10",
@@ -2173,7 +2505,7 @@
    },
    "url": "https://ai.xplorekit.online/safety-and-security/ai-agent-code-asint-scanning",
    "live": true,
-   "checked": "2026-12-08T18:26:36.603680+00:00"
+   "checked": "2026-12-08T21:26:26.232037+00:00"
   },
   {
    "title": "HappyWan AI Video Model: Alibaba Pushes Clips to 45 Seconds",
@@ -2342,7 +2674,7 @@
    },
    "url": "https://ai.xplorekit.online/frontier-models/happywan-ai-video-model-45",
    "live": true,
-   "checked": "2026-12-08T18:26:36.603680+00:00"
+   "checked": "2026-12-08T21:26:26.232037+00:00"
   },
   {
    "title": "Who Pays for AI Subscription Tokens? A Look at the Economics",
@@ -2511,7 +2843,7 @@
    },
    "url": "https://ai.xplorekit.online/enterprise/ai-subscription-economics-pays-your",
    "live": true,
-   "checked": "2026-12-08T18:26:36.603680+00:00"
+   "checked": "2026-12-08T21:26:26.232037+00:00"
   },
   {
    "title": "Governed generative AI inference on Amazon Bedrock, explained",
@@ -2677,7 +3009,7 @@
    },
    "url": "https://ai.xplorekit.online/enterprise/governed-generative-ai-inference-amazon",
    "live": true,
-   "checked": "2026-12-08T18:26:36.603680+00:00"
+   "checked": "2026-12-08T21:26:26.232037+00:00"
   },
   {
    "title": "AgentCore guardrails move content safety to the gateway",
@@ -2843,7 +3175,7 @@
    },
    "url": "https://ai.xplorekit.online/safety-and-security/agentcore-guardrails-content-safety-gateway",
    "live": true,
-   "checked": "2026-12-08T18:26:36.603680+00:00"
+   "checked": "2026-12-08T21:26:26.232037+00:00"
   },
   {
    "title": "Governed AI access to file data: Nasuni and AWS AgentCore",
@@ -3012,7 +3344,7 @@
    },
    "url": "https://ai.xplorekit.online/enterprise/governed-ai-access-file-data",
    "live": true,
-   "checked": "2026-12-08T18:26:36.603680+00:00"
+   "checked": "2026-12-08T21:26:26.232037+00:00"
   },
   {
    "title": "Scale an Agent CLI with AWS Batch and Amazon Bedrock",
@@ -3180,7 +3512,7 @@
    },
    "url": "https://ai.xplorekit.online/enterprise/agent-cli-scale-aws-batch",
    "live": true,
-   "checked": "2026-12-08T18:26:36.603680+00:00"
+   "checked": "2026-12-08T21:26:26.232037+00:00"
   },
   {
    "title": "Team-Owned AI Agents: How Telia Runs Them on Bedrock AgentCore",
@@ -3346,7 +3678,7 @@
    },
    "url": "https://ai.xplorekit.online/enterprise/team-owned-ai-agents-telia",
    "live": true,
-   "checked": "2026-12-08T18:26:36.603680+00:00"
+   "checked": "2026-12-08T21:26:26.232037+00:00"
   },
   {
    "title": "ElevenLabs Adds Audio Effects to ElevenCreative",
@@ -3512,7 +3844,7 @@
    },
    "url": "https://ai.xplorekit.online/media-and-creators/audio-effects-elevenlabs-elevencreative-explained",
    "live": true,
-   "checked": "2026-12-08T18:26:36.603680+00:00"
+   "checked": "2026-12-08T21:26:26.232037+00:00"
   },
   {
    "title": "GitHub Copilot Fusion tops coding agent ranking at $4.13 a task",
@@ -3678,7 +4010,7 @@
    },
    "url": "https://ai.xplorekit.online/research/copilot-fusion-tops-coding-agent",
    "live": true,
-   "checked": "2026-12-08T18:26:36.603680+00:00"
+   "checked": "2026-12-08T21:26:26.232037+00:00"
   },
   {
    "title": "SK hynix and TSMC Cut Nvidia Dependence as Customers Diversify",
@@ -3844,7 +4176,7 @@
    },
    "url": "https://ai.xplorekit.online/semiconductors/nvidia-dependence-sk-hynix-tsmc",
    "live": true,
-   "checked": "2026-12-08T18:26:36.603680+00:00"
+   "checked": "2026-12-08T21:26:26.232037+00:00"
   },
   {
    "title": "LG Uplus Shows ixi-simflow AI deployment system at AWS re:Invent",
@@ -4010,7 +4342,7 @@
    },
    "url": "https://ai.xplorekit.online/enterprise/ixi-simflow-lg-uplus-ai",
    "live": true,
-   "checked": "2026-12-08T18:26:36.603680+00:00"
+   "checked": "2026-12-08T21:26:26.232037+00:00"
   },
   {
    "title": "Multi-Agent Systems Book Moves Developers Past Single Agents",
@@ -4176,7 +4508,7 @@
    },
    "url": "https://ai.xplorekit.online/enterprise/multi-agent-systems-book-beyond",
    "live": true,
-   "checked": "2026-12-08T18:26:36.603680+00:00"
+   "checked": "2026-12-08T21:26:26.232037+00:00"
   },
   {
    "title": "China Telecom's Xing4.1-Preview: A 285B MoE Trained on Ascend",
@@ -4342,7 +4674,7 @@
    },
    "url": "https://ai.xplorekit.online/frontier-models/xing4-1-preview-china-telecom",
    "live": true,
-   "checked": "2026-12-08T18:26:36.603680+00:00"
+   "checked": "2026-12-08T21:26:26.232037+00:00"
   },
   {
    "title": "Nvidia Crimes Evidence: AG Blanche Says There Is None",
@@ -4511,7 +4843,7 @@
    },
    "url": "https://ai.xplorekit.online/geopolitics/nvidia-crimes-evidence-ag-blanche",
    "live": true,
-   "checked": "2026-12-08T18:26:36.603680+00:00"
+   "checked": "2026-12-08T21:26:26.232037+00:00"
   },
   {
    "title": "Local LLM Inference Engines Compared on a Ryzen AI Max+ PC",
@@ -4677,7 +5009,7 @@
    },
    "url": "https://ai.xplorekit.online/research/local-llm-inference-engines-tested",
    "live": true,
-   "checked": "2026-12-08T18:26:36.603680+00:00"
+   "checked": "2026-12-08T21:26:26.232037+00:00"
   },
   {
    "title": "Apple Weighs an AI Agent App Store, Bloomberg Reports",
@@ -4845,7 +5177,7 @@
    },
    "url": "https://ai.xplorekit.online/frontier-models/ai-agent-app-store-apple",
    "live": true,
-   "checked": "2026-12-08T18:26:36.603680+00:00"
+   "checked": "2026-12-08T21:26:26.232037+00:00"
   },
   {
    "title": "Mistral Clipstral Multimodal Embedding Model Unveiled",
@@ -5009,7 +5341,7 @@
    },
    "url": "https://ai.xplorekit.online/frontier-models/mistral-clipstral-multimodal-embedding",
    "live": true,
-   "checked": "2026-12-08T18:26:36.603680+00:00",
+   "checked": "2026-12-08T21:26:26.232037+00:00",
    "address": "mistral-clipstral-multimodal-embedding",
    "category_slug": "frontier-models"
   },
@@ -5178,7 +5510,7 @@
    },
    "url": "https://ai.xplorekit.online/health-and-science/ai-math-wins-medical-cures",
    "live": true,
-   "checked": "2026-12-08T18:26:36.603680+00:00",
+   "checked": "2026-12-08T21:26:26.232037+00:00",
    "address": "ai-math-wins-medical-cures",
    "category_slug": "health-and-science"
   },
@@ -5347,7 +5679,7 @@
    },
    "url": "https://ai.xplorekit.online/safety-and-security/ai-cryptography-weakened-algorithms",
    "live": true,
-   "checked": "2026-12-08T18:26:36.603680+00:00",
+   "checked": "2026-12-08T21:26:26.232037+00:00",
    "address": "ai-cryptography-weakened-algorithms",
    "category_slug": "safety-and-security"
   },
@@ -5515,7 +5847,7 @@
    },
    "url": "https://ai.xplorekit.online/safety-and-security/chrome-edge-distrust-https-certificates",
    "live": true,
-   "checked": "2026-12-08T18:26:36.603680+00:00",
+   "checked": "2026-12-08T21:26:26.232037+00:00",
    "address": "chrome-edge-distrust-https-certificates",
    "category_slug": "safety-and-security"
   },
@@ -5683,7 +6015,7 @@
    },
    "url": "https://ai.xplorekit.online/safety-and-security/proprietary-code-ai-coding-agents",
    "live": true,
-   "checked": "2026-12-08T18:26:36.603680+00:00",
+   "checked": "2026-12-08T21:26:26.232037+00:00",
    "address": "proprietary-code-ai-coding-agents",
    "category_slug": "safety-and-security"
   },
@@ -5851,7 +6183,7 @@
    },
    "url": "https://ai.xplorekit.online/frontier-models/apple-app-store-ai-agents",
    "live": true,
-   "checked": "2026-12-08T18:26:36.603680+00:00",
+   "checked": "2026-12-08T21:26:26.232037+00:00",
    "address": "apple-app-store-ai-agents",
    "category_slug": "frontier-models"
   },
@@ -6019,7 +6351,7 @@
    },
    "url": "https://ai.xplorekit.online/research/claude-voting-guidance-election-day",
    "live": true,
-   "checked": "2026-12-08T18:26:36.603680+00:00",
+   "checked": "2026-12-08T21:26:26.232037+00:00",
    "address": "claude-voting-guidance-election-day",
    "category_slug": "research-and-benchmarks"
   },
@@ -6187,7 +6519,7 @@
    },
    "url": "https://ai.xplorekit.online/safety-and-security/mi6-chief-ai-risks-warning",
    "live": true,
-   "checked": "2026-12-08T18:26:36.603680+00:00",
+   "checked": "2026-12-08T21:26:26.232037+00:00",
    "address": "mi6-chief-ai-risks-warning",
    "category_slug": "safety-and-security"
   },
@@ -6355,7 +6687,7 @@
    },
    "url": "https://ai.xplorekit.online/education/south-korea-free-generative-ai-students",
    "live": true,
-   "checked": "2026-12-08T18:26:36.603680+00:00",
+   "checked": "2026-12-08T21:26:26.232037+00:00",
    "address": "south-korea-free-generative-ai-students",
    "category_slug": "education"
   },
