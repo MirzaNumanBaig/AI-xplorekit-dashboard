@@ -1,7 +1,15 @@
 {
- "generated": "2026-12-09T12:21:39.399598+00:00",
+ "generated": "2026-12-09T15:21:49.554294+00:00",
  "models": {
   "text-to-video": [
+   {
+    "id": "Efficient-Large-Model/SANA-Video_2.5",
+    "url": "https://huggingface.co/Efficient-Large-Model/SANA-Video_2.5",
+    "downloads": 0,
+    "likes": 37,
+    "trending": 34,
+    "created": "2026-11-30T10:53:11.000Z"
+   },
    {
     "id": "Relic-Studios/DWD-UltraFrame",
     "url": "https://huggingface.co/Relic-Studios/DWD-UltraFrame",
@@ -9,14 +17,6 @@
     "likes": 35,
     "trending": 34,
     "created": "2026-12-06T21:17:58.000Z"
-   },
-   {
-    "id": "Efficient-Large-Model/SANA-Video_2.5",
-    "url": "https://huggingface.co/Efficient-Large-Model/SANA-Video_2.5",
-    "downloads": 0,
-    "likes": 33,
-    "trending": 31,
-    "created": "2026-11-30T10:53:11.000Z"
    },
    {
     "id": "Wan-AI/Wan2.2-TI2V-5B",
@@ -39,8 +39,16 @@
     "url": "https://huggingface.co/SulphurAI/Sulphur-2-base",
     "downloads": 67159,
     "likes": 2229,
-    "trending": 10,
+    "trending": 9,
     "created": "2026-05-03T00:33:24.000Z"
+   },
+   {
+    "id": "QuantStack/Wan2.2-TI2V-5B-GGUF",
+    "url": "https://huggingface.co/QuantStack/Wan2.2-TI2V-5B-GGUF",
+    "downloads": 658446,
+    "likes": 275,
+    "trending": 8,
+    "created": "2025-07-28T13:24:36.000Z"
    },
    {
     "id": "smhfacct/Minimax-H3-fl2va-ref2va-hybrid-models",
@@ -59,12 +67,12 @@
     "created": "2026-10-02T00:48:03.000Z"
    },
    {
-    "id": "QuantStack/Wan2.2-TI2V-5B-GGUF",
-    "url": "https://huggingface.co/QuantStack/Wan2.2-TI2V-5B-GGUF",
-    "downloads": 658446,
-    "likes": 274,
-    "trending": 7,
-    "created": "2025-07-28T13:24:36.000Z"
+    "id": "WolverBEan/SANA-Video-2.5-INT4-ComfyUI",
+    "url": "https://huggingface.co/WolverBEan/SANA-Video-2.5-INT4-ComfyUI",
+    "downloads": 0,
+    "likes": 8,
+    "trending": 8,
+    "created": "2026-12-08T17:01:17.000Z"
    },
    {
     "id": "Lightricks/LTX-2.5-Diffusers",
@@ -83,20 +91,12 @@
     "created": "2026-08-05T21:58:56.000Z"
    },
    {
-    "id": "alibaba-pai/MiniMax-H3-Fun-Controlnet-Union-2.0",
-    "url": "https://huggingface.co/alibaba-pai/MiniMax-H3-Fun-Controlnet-Union-2.0",
-    "downloads": 23781,
-    "likes": 96,
-    "trending": 6,
-    "created": "2026-09-22T03:26:09.000Z"
-   },
-   {
-    "id": "apple/FastFrames-L",
-    "url": "https://huggingface.co/apple/FastFrames-L",
-    "downloads": 0,
-    "likes": 444,
-    "trending": 6,
-    "created": "2026-11-16T17:21:04.000Z"
+    "id": "Abiray/Sulphur-3-GGUF",
+    "url": "https://huggingface.co/Abiray/Sulphur-3-GGUF",
+    "downloads": 148373,
+    "likes": 31,
+    "trending": 7,
+    "created": "2026-11-22T19:05:47.000Z"
    }
   ],
   "image-to-video": [
@@ -104,16 +104,16 @@
     "id": "GensPI/Vidu-S3",
     "url": "https://huggingface.co/GensPI/Vidu-S3",
     "downloads": 0,
-    "likes": 385,
-    "trending": 264,
+    "likes": 395,
+    "trending": 270,
     "created": "2026-12-02T06:08:10.000Z"
    },
    {
     "id": "Lightricks/LTX-2.5",
     "url": "https://huggingface.co/Lightricks/LTX-2.5",
     "downloads": 3158044,
-    "likes": 14849,
-    "trending": 172,
+    "likes": 14868,
+    "trending": 169,
     "created": "2026-07-23T07:55:24.000Z"
    },
    {
@@ -121,24 +121,24 @@
     "url": "https://huggingface.co/Ashmotv/H3-Style-Transfer-LoRA",
     "downloads": 11601,
     "likes": 403,
-    "trending": 56.5,
+    "trending": 53.5,
     "created": "2026-11-25T15:44:12.000Z"
-   },
-   {
-    "id": "WarmBloodAban/Minimax-h3_Singularity",
-    "url": "https://huggingface.co/WarmBloodAban/Minimax-h3_Singularity",
-    "downloads": 1143787,
-    "likes": 984,
-    "trending": 26,
-    "created": "2026-09-05T18:51:01.000Z"
    },
    {
     "id": "OliviaRossi/Minimax-H3-Sulphur3-10Erosmax-SingularityV2-TriPrism-TurboFusion",
     "url": "https://huggingface.co/OliviaRossi/Minimax-H3-Sulphur3-10Erosmax-SingularityV2-TriPrism-TurboFusion",
     "downloads": 0,
     "likes": 243,
-    "trending": 26,
+    "trending": 25.5,
     "created": "2026-11-24T18:03:27.000Z"
+   },
+   {
+    "id": "WarmBloodAban/Minimax-h3_Singularity",
+    "url": "https://huggingface.co/WarmBloodAban/Minimax-h3_Singularity",
+    "downloads": 1143787,
+    "likes": 984,
+    "trending": 25,
+    "created": "2026-09-05T18:51:01.000Z"
    },
    {
     "id": "sfumato-ai/MiniMax-H3-INT4",
@@ -169,8 +169,16 @@
     "url": "https://huggingface.co/Wuli-art/Gemma4-for-MiniMax-H3-Prompt-Extend",
     "downloads": 32137,
     "likes": 61,
-    "trending": 16,
+    "trending": 15,
     "created": "2026-11-16T02:49:24.000Z"
+   },
+   {
+    "id": "Pika-Labs/Pika-H3-Flex-Turbo-LoRA",
+    "url": "https://huggingface.co/Pika-Labs/Pika-H3-Flex-Turbo-LoRA",
+    "downloads": 208388,
+    "likes": 209,
+    "trending": 10,
+    "created": "2026-10-29T18:45:00.000Z"
    },
    {
     "id": "Lightricks/LTX-Video",
@@ -179,14 +187,6 @@
     "likes": 2439,
     "trending": 9,
     "created": "2024-10-31T12:36:00.000Z"
-   },
-   {
-    "id": "Pika-Labs/Pika-H3-Flex-Turbo-LoRA",
-    "url": "https://huggingface.co/Pika-Labs/Pika-H3-Flex-Turbo-LoRA",
-    "downloads": 208388,
-    "likes": 208,
-    "trending": 9,
-    "created": "2026-10-29T18:45:00.000Z"
    },
    {
     "id": "kandinskylab/Kandinsky-WM-1.5-AV",
@@ -202,55 +202,55 @@
     "id": "chatrlabs/Qwen-Image-2.1-Uncensored-Omni-Quantized",
     "url": "https://huggingface.co/chatrlabs/Qwen-Image-2.1-Uncensored-Omni-Quantized",
     "downloads": 1071739,
-    "likes": 1314,
-    "trending": 80.5,
+    "likes": 1329,
+    "trending": 84.5,
     "created": "2026-11-03T16:13:25.000Z"
    },
    {
     "id": "GrayShine/WeGen2",
     "url": "https://huggingface.co/GrayShine/WeGen2",
     "downloads": 406,
-    "likes": 38,
-    "trending": 37,
+    "likes": 39,
+    "trending": 38,
     "created": "2026-11-17T13:51:38.000Z"
    },
    {
     "id": "black-forest-labs/FLUX.1-dev",
     "url": "https://huggingface.co/black-forest-labs/FLUX.1-dev",
     "downloads": 295255,
-    "likes": 16178,
-    "trending": 36,
+    "likes": 16182,
+    "trending": 37,
     "created": "2024-07-31T21:13:44.000Z"
-   },
-   {
-    "id": "inclusionAI/Ming-Image-0.2-Design",
-    "url": "https://huggingface.co/inclusionAI/Ming-Image-0.2-Design",
-    "downloads": 3873,
-    "likes": 493,
-    "trending": 34,
-    "created": "2026-11-25T04:02:44.000Z"
    },
    {
     "id": "black-forest-labs/FLUX.1-schnell",
     "url": "https://huggingface.co/black-forest-labs/FLUX.1-schnell",
     "downloads": 290721,
-    "likes": 7023,
-    "trending": 33,
+    "likes": 7026,
+    "trending": 35,
     "created": "2024-07-31T19:58:05.000Z"
    },
    {
     "id": "krea/Krea-2-Raw",
     "url": "https://huggingface.co/krea/Krea-2-Raw",
     "downloads": 86494,
-    "likes": 1571,
-    "trending": 33,
+    "likes": 1575,
+    "trending": 34,
     "created": "2026-06-18T05:24:15.000Z"
+   },
+   {
+    "id": "inclusionAI/Ming-Image-0.2-Design",
+    "url": "https://huggingface.co/inclusionAI/Ming-Image-0.2-Design",
+    "downloads": 3873,
+    "likes": 494,
+    "trending": 32.5,
+    "created": "2026-11-25T04:02:44.000Z"
    },
    {
     "id": "nvidia/Nemotron-Labs-Image-30B-A3B",
     "url": "https://huggingface.co/nvidia/Nemotron-Labs-Image-30B-A3B",
     "downloads": 4866,
-    "likes": 628,
+    "likes": 629,
     "trending": 30.5,
     "created": "2026-09-24T21:13:25.000Z"
    },
@@ -258,7 +258,7 @@
     "id": "abenzerps/Qwen-Image-2.1-Turbo-Quantized",
     "url": "https://huggingface.co/abenzerps/Qwen-Image-2.1-Turbo-Quantized",
     "downloads": 346868,
-    "likes": 5658,
+    "likes": 5659,
     "trending": 21,
     "created": "2026-09-20T15:51:13.000Z"
    },
@@ -271,14 +271,6 @@
     "created": "2026-11-08T20:37:23.000Z"
    },
    {
-    "id": "0ppxnhximxr/SnapRef-Moss-PRE1",
-    "url": "https://huggingface.co/0ppxnhximxr/SnapRef-Moss-PRE1",
-    "downloads": 5276,
-    "likes": 105,
-    "trending": 21,
-    "created": "2026-12-01T14:41:36.000Z"
-   },
-   {
     "id": "Tongyi-MAI/Z-Image-Turbo",
     "url": "https://huggingface.co/Tongyi-MAI/Z-Image-Turbo",
     "downloads": 867741,
@@ -287,12 +279,20 @@
     "created": "2025-11-25T15:09:48.000Z"
    },
    {
-    "id": "0ppxnhximxr/snapref-v2s",
-    "url": "https://huggingface.co/0ppxnhximxr/snapref-v2s",
-    "downloads": 15137,
-    "likes": 74,
-    "trending": 20,
-    "created": "2026-11-23T16:11:17.000Z"
+    "id": "krea/Krea-2-Turbo",
+    "url": "https://huggingface.co/krea/Krea-2-Turbo",
+    "downloads": 87172,
+    "likes": 2221,
+    "trending": 19.5,
+    "created": "2026-06-18T04:50:10.000Z"
+   },
+   {
+    "id": "0ppxnhximxr/SnapRef-Moss-PRE1",
+    "url": "https://huggingface.co/0ppxnhximxr/SnapRef-Moss-PRE1",
+    "downloads": 5276,
+    "likes": 106,
+    "trending": 19.5,
+    "created": "2026-12-01T14:41:36.000Z"
    }
   ],
   "text-to-speech": [
@@ -300,7 +300,7 @@
     "id": "Ekam/Libra-TTS",
     "url": "https://huggingface.co/Ekam/Libra-TTS",
     "downloads": 6896,
-    "likes": 376,
+    "likes": 378,
     "trending": 46.5,
     "created": "2026-11-19T08:32:49.000Z"
    },
@@ -308,7 +308,7 @@
     "id": "hexgrad/Kokoro-82M",
     "url": "https://huggingface.co/hexgrad/Kokoro-82M",
     "downloads": 13760582,
-    "likes": 7449,
+    "likes": 7450,
     "trending": 44,
     "created": "2024-12-26T00:20:08.000Z"
    },
@@ -316,9 +316,17 @@
     "id": "Aratako/Irodori-TTS-v5-Small",
     "url": "https://huggingface.co/Aratako/Irodori-TTS-v5-Small",
     "downloads": 0,
-    "likes": 130,
-    "trending": 40,
+    "likes": 133,
+    "trending": 41.5,
     "created": "2026-12-07T14:17:43.000Z"
+   },
+   {
+    "id": "cloud0day3/spero-1",
+    "url": "https://huggingface.co/cloud0day3/spero-1",
+    "downloads": 457,
+    "likes": 41,
+    "trending": 41,
+    "created": "2026-12-03T23:11:51.000Z"
    },
    {
     "id": "lion-ai/wilga",
@@ -329,28 +337,12 @@
     "created": "2026-11-24T18:12:47.000Z"
    },
    {
-    "id": "cloud0day3/spero-1",
-    "url": "https://huggingface.co/cloud0day3/spero-1",
-    "downloads": 457,
-    "likes": 39,
-    "trending": 39,
-    "created": "2026-12-03T23:11:51.000Z"
-   },
-   {
     "id": "herimor/voxtream3",
     "url": "https://huggingface.co/herimor/voxtream3",
     "downloads": 2979,
-    "likes": 33,
-    "trending": 33,
+    "likes": 35,
+    "trending": 35,
     "created": "2026-12-06T21:35:58.000Z"
-   },
-   {
-    "id": "bosonai/higgs-tts-3-4b",
-    "url": "https://huggingface.co/bosonai/higgs-tts-3-4b",
-    "downloads": 45163,
-    "likes": 893,
-    "trending": 27,
-    "created": "2026-06-04T05:37:32.000Z"
    },
    {
     "id": "TontaubeAI/TontaubeV1.1-int4",
@@ -361,35 +353,43 @@
     "created": "2026-11-10T13:01:14.000Z"
    },
    {
+    "id": "bosonai/higgs-tts-3-4b",
+    "url": "https://huggingface.co/bosonai/higgs-tts-3-4b",
+    "downloads": 45163,
+    "likes": 893,
+    "trending": 26,
+    "created": "2026-06-04T05:37:32.000Z"
+   },
+   {
     "id": "k2-fsa/OmniVoice",
     "url": "https://huggingface.co/k2-fsa/OmniVoice",
     "downloads": 4191584,
     "likes": 1787,
-    "trending": 25,
+    "trending": 24,
     "created": "2026-03-30T13:43:33.000Z"
+   },
+   {
+    "id": "fishaudio/drama-3",
+    "url": "https://huggingface.co/fishaudio/drama-3",
+    "downloads": 112515,
+    "likes": 1356,
+    "trending": 19,
+    "created": "2026-10-01T04:34:57.000Z"
    },
    {
     "id": "YatharthS/VelvetVoice",
     "url": "https://huggingface.co/YatharthS/VelvetVoice",
     "downloads": 4570,
     "likes": 35,
-    "trending": 20,
+    "trending": 19,
     "created": "2026-11-28T21:48:50.000Z"
-   },
-   {
-    "id": "fishaudio/drama-3",
-    "url": "https://huggingface.co/fishaudio/drama-3",
-    "downloads": 112515,
-    "likes": 1355,
-    "trending": 19.5,
-    "created": "2026-10-01T04:34:57.000Z"
    },
    {
     "id": "Zyphra/ZONOS3-Mini",
     "url": "https://huggingface.co/Zyphra/ZONOS3-Mini",
     "downloads": 360624,
     "likes": 490,
-    "trending": 19,
+    "trending": 18,
     "created": "2026-11-09T05:03:57.000Z"
    }
   ],
@@ -398,33 +398,41 @@
     "id": "CohereLabs/cohere-transcribe-2.0",
     "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
     "downloads": 10709,
-    "likes": 573,
-    "trending": 452,
+    "likes": 588,
+    "trending": 464,
     "created": "2026-12-04T16:26:20.000Z"
    },
    {
     "id": "CohereLabs/cohere-transcribe-2.0-nano",
     "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano",
     "downloads": 8873,
-    "likes": 292,
-    "trending": 179,
+    "likes": 295,
+    "trending": 181,
     "created": "2026-12-04T16:26:26.000Z"
    },
    {
     "id": "pyannote/speaker-diarization-community-1",
     "url": "https://huggingface.co/pyannote/speaker-diarization-community-1",
     "downloads": 4817693,
-    "likes": 5467,
-    "trending": 62.5,
+    "likes": 5475,
+    "trending": 61,
     "created": "2025-04-15T21:31:35.000Z"
    },
    {
     "id": "pyannote/speaker-diarization-3.1",
     "url": "https://huggingface.co/pyannote/speaker-diarization-3.1",
     "downloads": 5699050,
-    "likes": 5825,
+    "likes": 5830,
     "trending": 36,
     "created": "2023-11-16T08:19:01.000Z"
+   },
+   {
+    "id": "openai/whisper-large-v3-turbo",
+    "url": "https://huggingface.co/openai/whisper-large-v3-turbo",
+    "downloads": 4380123,
+    "likes": 3517,
+    "trending": 18,
+    "created": "2024-10-01T07:39:28.000Z"
    },
    {
     "id": "AI71ai/Sirocco-ASR-v1",
@@ -443,14 +451,6 @@
     "created": "2026-12-04T16:26:29.000Z"
    },
    {
-    "id": "openai/whisper-large-v3-turbo",
-    "url": "https://huggingface.co/openai/whisper-large-v3-turbo",
-    "downloads": 4380123,
-    "likes": 3516,
-    "trending": 17,
-    "created": "2024-10-01T07:39:28.000Z"
-   },
-   {
     "id": "Cactus-Compute/whistle",
     "url": "https://huggingface.co/Cactus-Compute/whistle",
     "downloads": 59539,
@@ -467,6 +467,14 @@
     "created": "2026-12-05T07:08:31.000Z"
    },
    {
+    "id": "openai/whisper-large-v3",
+    "url": "https://huggingface.co/openai/whisper-large-v3",
+    "downloads": 2954405,
+    "likes": 6534,
+    "trending": 14,
+    "created": "2023-11-07T18:41:14.000Z"
+   },
+   {
     "id": "FluidVoice-Labs/fluid-speech-pro",
     "url": "https://huggingface.co/FluidVoice-Labs/fluid-speech-pro",
     "downloads": 7096,
@@ -478,17 +486,9 @@
     "id": "paxalabs/paxa-poopeyasr-50m",
     "url": "https://huggingface.co/paxalabs/paxa-poopeyasr-50m",
     "downloads": 36,
-    "likes": 17,
+    "likes": 18,
     "trending": 14,
     "created": "2026-11-30T16:20:47.000Z"
-   },
-   {
-    "id": "openai/whisper-large-v3",
-    "url": "https://huggingface.co/openai/whisper-large-v3",
-    "downloads": 2954405,
-    "likes": 6533,
-    "trending": 13,
-    "created": "2023-11-07T18:41:14.000Z"
    }
   ],
   "text-to-audio": [
@@ -496,8 +496,8 @@
     "id": "goldhub/YuE2-RS-FTW-4.6B",
     "url": "https://huggingface.co/goldhub/YuE2-RS-FTW-4.6B",
     "downloads": 13116,
-    "likes": 88,
-    "trending": 26,
+    "likes": 92,
+    "trending": 28,
     "created": "2026-11-26T21:56:27.000Z"
    },
    {
@@ -520,7 +520,7 @@
     "id": "stabilityai/stable-audio-open-1.0",
     "url": "https://huggingface.co/stabilityai/stable-audio-open-1.0",
     "downloads": 27489,
-    "likes": 2137,
+    "likes": 2138,
     "trending": 17,
     "created": "2024-05-24T05:11:20.000Z"
    },
@@ -529,7 +529,7 @@
     "url": "https://huggingface.co/stabilityai/stable-audio-3-medium",
     "downloads": 123883,
     "likes": 734,
-    "trending": 15,
+    "trending": 14,
     "created": "2026-05-17T01:50:14.000Z"
    },
    {
@@ -537,7 +537,7 @@
     "url": "https://huggingface.co/m-a-p/YuE2-3B",
     "downloads": 18269,
     "likes": 1230,
-    "trending": 15,
+    "trending": 14,
     "created": "2026-09-09T18:30:33.000Z"
    },
    {
@@ -594,47 +594,47 @@
     "id": "Qwen/Qwen4-35B-A3B",
     "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
     "downloads": 185717,
-    "likes": 7262,
-    "trending": 6063,
+    "likes": 7322,
+    "trending": 6109,
     "created": "2026-12-03T02:45:46.000Z"
    },
    {
     "id": "unsloth/Qwen4-35B-A3B-GGUF",
     "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
     "downloads": 19657794,
-    "likes": 2838,
-    "trending": 2375,
+    "likes": 2869,
+    "trending": 2401,
     "created": "2026-12-03T04:11:31.000Z"
    },
    {
     "id": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
     "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
     "downloads": 5282855,
-    "likes": 1893,
-    "trending": 886.9,
+    "likes": 1938,
+    "trending": 912.8,
     "created": "2026-12-04T06:23:33.000Z"
    },
    {
     "id": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
     "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
     "downloads": 1597387,
-    "likes": 1152,
-    "trending": 851,
+    "likes": 1184,
+    "trending": 876,
     "created": "2026-12-05T18:27:15.000Z"
    },
    {
     "id": "baidu/Unlimited-SVG",
     "url": "https://huggingface.co/baidu/Unlimited-SVG",
     "downloads": 33180,
-    "likes": 2897,
-    "trending": 506,
+    "likes": 2907,
+    "trending": 487.5,
     "created": "2026-11-25T03:40:42.000Z"
    },
    {
     "id": "thinkingmachines/Inkling-2-Mini",
     "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
     "downloads": 399778,
-    "likes": 4178,
+    "likes": 4185,
     "trending": 376,
     "created": "2026-11-17T00:26:57.000Z"
    },
@@ -642,48 +642,48 @@
     "id": "Qwen/Qwen4-35B-A3B-FP8",
     "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8",
     "downloads": 141511,
-    "likes": 769,
-    "trending": 227,
+    "likes": 776,
+    "trending": 229,
     "created": "2026-12-03T02:46:44.000Z"
    },
    {
     "id": "SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
     "url": "https://huggingface.co/SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
     "downloads": 2935089,
-    "likes": 542,
-    "trending": 214.2,
+    "likes": 554,
+    "trending": 219.79999999999998,
     "created": "2026-12-04T14:01:48.000Z"
    },
    {
     "id": "google/medgemma-2-26B-A4B-it",
     "url": "https://huggingface.co/google/medgemma-2-26B-A4B-it",
     "downloads": 9070,
-    "likes": 655,
-    "trending": 182.5,
+    "likes": 661,
+    "trending": 183.5,
     "created": "2026-12-01T10:30:53.000Z"
-   },
-   {
-    "id": "LumineResearch/Lumine2",
-    "url": "https://huggingface.co/LumineResearch/Lumine2",
-    "downloads": 7469,
-    "likes": 682,
-    "trending": 172,
-    "created": "2026-12-02T00:04:35.000Z"
    },
    {
     "id": "OpenUncensored/Qwen4-35B-A3B-Uncensored",
     "url": "https://huggingface.co/OpenUncensored/Qwen4-35B-A3B-Uncensored",
     "downloads": 9613,
-    "likes": 568,
-    "trending": 159,
+    "likes": 576,
+    "trending": 159.5,
     "created": "2026-12-04T03:04:45.000Z"
+   },
+   {
+    "id": "LumineResearch/Lumine2",
+    "url": "https://huggingface.co/LumineResearch/Lumine2",
+    "downloads": 7469,
+    "likes": 688,
+    "trending": 159,
+    "created": "2026-12-02T00:04:35.000Z"
    },
    {
     "id": "OBLITERATUS/Qwen4-35B-A3B-OBLITERATED",
     "url": "https://huggingface.co/OBLITERATUS/Qwen4-35B-A3B-OBLITERATED",
     "downloads": 214930,
-    "likes": 562,
-    "trending": 146.5,
+    "likes": 570,
+    "trending": 148.5,
     "created": "2026-12-04T06:33:16.000Z"
    }
   ],
@@ -692,97 +692,97 @@
     "id": "Amazon-FMR/Ergo",
     "url": "https://huggingface.co/Amazon-FMR/Ergo",
     "downloads": 35188,
-    "likes": 2802,
-    "trending": 1075,
+    "likes": 2817,
+    "trending": 968,
     "created": "2026-11-23T19:59:25.000Z"
    },
    {
     "id": "openbmb/MiniCPM5-15B-A2.5B",
     "url": "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B",
     "downloads": 28078,
-    "likes": 1100,
-    "trending": 275.5,
+    "likes": 1106,
+    "trending": 276.5,
     "created": "2026-11-18T12:49:58.000Z"
    },
    {
     "id": "black-forest-labs/flung-8b",
     "url": "https://huggingface.co/black-forest-labs/flung-8b",
     "downloads": 3656,
-    "likes": 427,
-    "trending": 271,
+    "likes": 434,
+    "trending": 275,
     "created": "2026-12-04T09:17:50.000Z"
    },
    {
     "id": "orcarouter/Qwen4-35B-A3B-abliterated-GGUF",
     "url": "https://huggingface.co/orcarouter/Qwen4-35B-A3B-abliterated-GGUF",
     "downloads": 298712,
-    "likes": 1069,
-    "trending": 234.5,
+    "likes": 1090,
+    "trending": 238.5,
     "created": "2026-12-04T05:56:38.000Z"
    },
    {
     "id": "strata-engine/Qwen4-35B-A3B-Strata",
     "url": "https://huggingface.co/strata-engine/Qwen4-35B-A3B-Strata",
     "downloads": 1178393,
-    "likes": 666,
-    "trending": 172.5,
+    "likes": 672,
+    "trending": 175,
     "created": "2026-12-04T05:44:10.000Z"
    },
    {
     "id": "google/cellgemma-e4b",
     "url": "https://huggingface.co/google/cellgemma-e4b",
     "downloads": 20024,
-    "likes": 773,
-    "trending": 141.5,
+    "likes": 775,
+    "trending": 128,
     "created": "2026-09-27T03:08:55.000Z"
    },
    {
     "id": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
     "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
     "downloads": 1273367,
-    "likes": 1480,
-    "trending": 94.5,
+    "likes": 1482,
+    "trending": 89.5,
     "created": "2026-11-24T16:32:20.000Z"
    },
    {
     "id": "abhisheke203/cadence-9b",
     "url": "https://huggingface.co/abhisheke203/cadence-9b",
     "downloads": 1096,
-    "likes": 146,
-    "trending": 80,
+    "likes": 151,
+    "trending": 83,
     "created": "2026-12-06T09:46:38.000Z"
    },
    {
     "id": "RecursiveSI/flint-v1.1",
     "url": "https://huggingface.co/RecursiveSI/flint-v1.1",
     "downloads": 4380,
-    "likes": 373,
-    "trending": 78.5,
+    "likes": 374,
+    "trending": 79,
     "created": "2026-12-02T04:30:48.000Z"
+   },
+   {
+    "id": "Nanbeige/Nanbeige4.3-3B",
+    "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
+    "downloads": 8,
+    "likes": 253,
+    "trending": 77,
+    "created": "2026-12-08T01:40:01.000Z"
    },
    {
     "id": "OpenUncensored/Ergo-Uncensored",
     "url": "https://huggingface.co/OpenUncensored/Ergo-Uncensored",
     "downloads": 4614,
-    "likes": 494,
-    "trending": 77,
+    "likes": 495,
+    "trending": 72,
     "created": "2026-12-01T20:31:03.000Z"
    },
    {
     "id": "openbmb/MiniCPM5-15B-A2.5B-GGUF",
     "url": "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B-GGUF",
     "downloads": 152700,
-    "likes": 302,
-    "trending": 59.5,
+    "likes": 306,
+    "trending": 60,
     "created": "2026-11-18T13:00:12.000Z"
-   },
-   {
-    "id": "alesha-pro/Qwen4-35B-A3B-GSQ-RCO-Uncensored-GGUF",
-    "url": "https://huggingface.co/alesha-pro/Qwen4-35B-A3B-GSQ-RCO-Uncensored-GGUF",
-    "downloads": 107249,
-    "likes": 191,
-    "trending": 57,
-    "created": "2026-12-06T10:24:09.000Z"
    }
   ],
   "audio-to-audio": [
@@ -790,23 +790,23 @@
     "id": "google/magenta-realtime-3",
     "url": "https://huggingface.co/google/magenta-realtime-3",
     "downloads": 1660,
-    "likes": 77,
-    "trending": 75,
+    "likes": 89,
+    "trending": 86,
     "created": "2026-12-07T16:20:48.000Z"
    },
    {
     "id": "higurashi-ai/Haru-122B-A10B-Preview",
     "url": "https://huggingface.co/higurashi-ai/Haru-122B-A10B-Preview",
     "downloads": 668,
-    "likes": 317,
-    "trending": 72,
+    "likes": 322,
+    "trending": 73,
     "created": "2026-11-25T13:44:34.000Z"
    },
    {
     "id": "higurashi-ai/Haru-4B",
     "url": "https://huggingface.co/higurashi-ai/Haru-4B",
     "downloads": 19791,
-    "likes": 1406,
+    "likes": 1407,
     "trending": 54,
     "created": "2026-11-12T11:05:59.000Z"
    },
@@ -814,8 +814,8 @@
     "id": "adventists-ai/Sophon-Realtime-v2-29B",
     "url": "https://huggingface.co/adventists-ai/Sophon-Realtime-v2-29B",
     "downloads": 201,
-    "likes": 69,
-    "trending": 51,
+    "likes": 71,
+    "trending": 53,
     "created": "2026-12-05T03:12:22.000Z"
    },
    {
@@ -831,7 +831,7 @@
     "url": "https://huggingface.co/RightNowAI/duplex-v0",
     "downloads": 1477,
     "likes": 419,
-    "trending": 16,
+    "trending": 15.5,
     "created": "2026-11-30T06:57:39.000Z"
    },
    {
@@ -846,7 +846,7 @@
     "id": "inworld/voice-isolator",
     "url": "https://huggingface.co/inworld/voice-isolator",
     "downloads": 62343,
-    "likes": 917,
+    "likes": 918,
     "trending": 12.5,
     "created": "2026-11-14T02:14:35.000Z"
    },
@@ -855,16 +855,8 @@
     "url": "https://huggingface.co/nvidia/personaplex-7b-v1",
     "downloads": 332845,
     "likes": 3053,
-    "trending": 12,
+    "trending": 11,
     "created": "2025-12-31T17:01:00.000Z"
-   },
-   {
-    "id": "adventists-ai/Sophon-Realtime-4B-Flash",
-    "url": "https://huggingface.co/adventists-ai/Sophon-Realtime-4B-Flash",
-    "downloads": 2047,
-    "likes": 100,
-    "trending": 8.5,
-    "created": "2026-11-16T01:59:59.000Z"
    },
    {
     "id": "neuphonic/neucodec",
@@ -873,6 +865,14 @@
     "likes": 233,
     "trending": 8,
     "created": "2025-06-19T08:30:15.000Z"
+   },
+   {
+    "id": "adventists-ai/Sophon-Realtime-4B-Flash",
+    "url": "https://huggingface.co/adventists-ai/Sophon-Realtime-4B-Flash",
+    "downloads": 2047,
+    "likes": 100,
+    "trending": 7,
+    "created": "2026-11-16T01:59:59.000Z"
    },
    {
     "id": "sakasegawa/Haru-4B-GGUF",
@@ -1082,35 +1082,35 @@
   {
    "id": "baidu/Unlimited-SVG",
    "url": "https://huggingface.co/spaces/baidu/Unlimited-SVG",
-   "likes": 232,
+   "likes": 238,
    "sdk": "gradio",
    "title": null
   },
   {
    "id": "kandinskylab/Kandinsky-ImageSR-2.0-Demo",
    "url": "https://huggingface.co/spaces/kandinskylab/Kandinsky-ImageSR-2.0-Demo",
-   "likes": 378,
+   "likes": 382,
    "sdk": "gradio",
    "title": null
   },
   {
    "id": "harness-hub/harness-leaderboard",
    "url": "https://huggingface.co/spaces/harness-hub/harness-leaderboard",
-   "likes": 711,
+   "likes": 715,
    "sdk": "docker",
-   "title": null
-  },
-  {
-   "id": "google/cellgemma",
-   "url": "https://huggingface.co/spaces/google/cellgemma",
-   "likes": 184,
-   "sdk": "gradio",
    "title": null
   },
   {
    "id": "rdata92/qwen-image-21-uncensored",
    "url": "https://huggingface.co/spaces/rdata92/qwen-image-21-uncensored",
-   "likes": 342,
+   "likes": 348,
+   "sdk": "gradio",
+   "title": null
+  },
+  {
+   "id": "google/cellgemma",
+   "url": "https://huggingface.co/spaces/google/cellgemma",
+   "likes": 189,
    "sdk": "gradio",
    "title": null
   },
@@ -1124,56 +1124,63 @@
   {
    "id": "rdata92/LTX-2.3-10Eros",
    "url": "https://huggingface.co/spaces/rdata92/LTX-2.3-10Eros",
-   "likes": 443,
+   "likes": 445,
    "sdk": "gradio",
    "title": null
   },
   {
    "id": "CohereLabs/cohere-transcribe-2.0",
    "url": "https://huggingface.co/spaces/CohereLabs/cohere-transcribe-2.0",
-   "likes": 90,
+   "likes": 94,
    "sdk": "gradio",
    "title": null
   },
   {
    "id": "hf-Asdqqq/wan2-2-i2v-v3",
    "url": "https://huggingface.co/spaces/hf-Asdqqq/wan2-2-i2v-v3",
-   "likes": 98,
+   "likes": 102,
    "sdk": "gradio",
    "title": null
   },
   {
    "id": "amisima/Qwen-2.1-Turbo-Qwen-Face-Swap-MOSS-Image-Edit-Outpaint-Qwen-Detail-Enhancer",
    "url": "https://huggingface.co/spaces/amisima/Qwen-2.1-Turbo-Qwen-Face-Swap-MOSS-Image-Edit-Outpaint-Qwen-Detail-Enhancer",
-   "likes": 282,
+   "likes": 283,
+   "sdk": "gradio",
+   "title": null
+  },
+  {
+   "id": "Lakonik/pi-H3",
+   "url": "https://huggingface.co/spaces/Lakonik/pi-H3",
+   "likes": 307,
    "sdk": "gradio",
    "title": null
   },
   {
    "id": "dlouapre/looped-transformers",
    "url": "https://huggingface.co/spaces/dlouapre/looped-transformers",
-   "likes": 211,
+   "likes": 214,
    "sdk": "docker",
-   "title": null
-  },
-  {
-   "id": "Lakonik/pi-H3",
-   "url": "https://huggingface.co/spaces/Lakonik/pi-H3",
-   "likes": 306,
-   "sdk": "gradio",
    "title": null
   },
   {
    "id": "zerogpu-aoti/wan2-2-fp8da-aoti-faster",
    "url": "https://huggingface.co/spaces/zerogpu-aoti/wan2-2-fp8da-aoti-faster",
-   "likes": 3916,
+   "likes": 3918,
    "sdk": "gradio",
+   "title": null
+  },
+  {
+   "id": "alesha-pro/moe-blogpost-ru",
+   "url": "https://huggingface.co/spaces/alesha-pro/moe-blogpost-ru",
+   "likes": 61,
+   "sdk": "static",
    "title": null
   },
   {
    "id": "waitinghere/Krea2T-Revamped",
    "url": "https://huggingface.co/spaces/waitinghere/Krea2T-Revamped",
-   "likes": 315,
+   "likes": 318,
    "sdk": "gradio",
    "title": null
   },
@@ -1185,23 +1192,37 @@
    "title": null
   },
   {
-   "id": "alesha-pro/moe-blogpost-ru",
-   "url": "https://huggingface.co/spaces/alesha-pro/moe-blogpost-ru",
-   "likes": 56,
+   "id": "webml-community/Qwen4-WebGPU",
+   "url": "https://huggingface.co/spaces/webml-community/Qwen4-WebGPU",
+   "likes": 71,
    "sdk": "static",
    "title": null
   },
   {
-   "id": "webml-community/Qwen4-WebGPU",
-   "url": "https://huggingface.co/spaces/webml-community/Qwen4-WebGPU",
-   "likes": 69,
-   "sdk": "static",
+   "id": "X-HighVoltage-X/qwen-image-2.1-uncensored-aio-loras",
+   "url": "https://huggingface.co/spaces/X-HighVoltage-X/qwen-image-2.1-uncensored-aio-loras",
+   "likes": 165,
+   "sdk": "gradio",
    "title": null
   },
   {
    "id": "hugging-apps/bfs-best-face-swap",
    "url": "https://huggingface.co/spaces/hugging-apps/bfs-best-face-swap",
-   "likes": 1192,
+   "likes": 1196,
+   "sdk": "gradio",
+   "title": null
+  },
+  {
+   "id": "selfit-camera/Omni-Image-Editor",
+   "url": "https://huggingface.co/spaces/selfit-camera/Omni-Image-Editor",
+   "likes": 2988,
+   "sdk": "gradio",
+   "title": null
+  },
+  {
+   "id": "aet256/Qwen-Image-Edit-Rapid-AIO-Loras-Experimental",
+   "url": "https://huggingface.co/spaces/aet256/Qwen-Image-Edit-Rapid-AIO-Loras-Experimental",
+   "likes": 611,
    "sdk": "gradio",
    "title": null
   },
@@ -1213,42 +1234,35 @@
    "title": null
   },
   {
-   "id": "selfit-camera/Omni-Image-Editor",
-   "url": "https://huggingface.co/spaces/selfit-camera/Omni-Image-Editor",
-   "likes": 2986,
-   "sdk": "gradio",
-   "title": null
-  },
-  {
-   "id": "X-HighVoltage-X/qwen-image-2.1-uncensored-aio-loras",
-   "url": "https://huggingface.co/spaces/X-HighVoltage-X/qwen-image-2.1-uncensored-aio-loras",
-   "likes": 163,
-   "sdk": "gradio",
-   "title": null
-  },
-  {
-   "id": "aet256/Qwen-Image-Edit-Rapid-AIO-Loras-Experimental",
-   "url": "https://huggingface.co/spaces/aet256/Qwen-Image-Edit-Rapid-AIO-Loras-Experimental",
-   "likes": 610,
-   "sdk": "gradio",
-   "title": null
-  },
-  {
    "id": "FrameAI4687/Omni-Video-Factory",
    "url": "https://huggingface.co/spaces/FrameAI4687/Omni-Video-Factory",
-   "likes": 1704,
+   "likes": 1708,
    "sdk": "gradio",
    "title": null
   },
   {
    "id": "huggingface/moe-blogpost",
    "url": "https://huggingface.co/spaces/huggingface/moe-blogpost",
-   "likes": 956,
+   "likes": 957,
    "sdk": "docker",
    "title": null
   }
  ],
  "papers": [
+  {
+   "id": "2612.11879",
+   "title": "Task Vector Reuse Along Pre-Training Trajectories: Predicting and Accelerating Post-Training Evaluation",
+   "url": "https://huggingface.co/papers/2612.11879",
+   "upvotes": 7,
+   "summary": "Evaluating the post-training potential of checkpoints along a pre-training trajectory can require a separate supervised fine-tuning (SFT) run for every checkpoint, followed by downstream evaluation. We call this procedure SFT-then-Eval, and it can be costly wh…"
+  },
+  {
+   "id": "2612.11416",
+   "title": "VLX-Decide: A System One Model for Multimodal Agents across Digital and Physical Environments",
+   "url": "https://huggingface.co/papers/2612.11416",
+   "upvotes": 10,
+   "summary": "Multimodal agents operating in digital and physical environments must repeatedly choose among alternatives grounded in the current observation, from interface elements on a screen to feasible robot trajectories. We introduce VLX-Decide, a System 1 decision mod…"
+  },
   {
    "id": "2612.13358",
    "title": "Sparsity for Streaming: Towards Real-Time Video Editing on Minimax-H3",
@@ -1281,7 +1295,7 @@
    "id": "2612.13496",
    "title": "Sample&Fuse: Enhancing Feed-Forward 3D Gaussian Splatting Renders with Per-Ray Depth Distributions",
    "url": "https://huggingface.co/papers/2612.13496",
-   "upvotes": 0,
+   "upvotes": 3,
    "summary": "Feed-forward 3D Gaussian Splatting (3DGS) reconstructs a scene from a few input images in a single pass, but its novel-view renders often lack fine details that the nearby input views clearly capture. Many render enhancers rely on generative priors that are pr…"
   },
   {
@@ -1309,35 +1323,35 @@
    "id": "2612.06757",
    "title": "Learning at and Beyond the Competence Boundary for On-Policy Post-Training",
    "url": "https://huggingface.co/papers/2612.06757",
-   "upvotes": 2,
+   "upvotes": 8,
    "summary": "On-policy post-training adapts learning to a model's current behavior, while adaptive curriculum learning adjusts task selection to its evolving competence. Yet adapting responses and selecting from existing tasks still leaves a critical gap: persistent failur…"
   },
   {
    "id": "2612.11322",
    "title": "Not All Teachers Are Reachable: A Statistical Manifold View of On-Policy Distillation",
    "url": "https://huggingface.co/papers/2612.11322",
-   "upvotes": 13,
+   "upvotes": 15,
    "summary": "On-policy distillation (OPD) offers a compute-efficient method for transferring capabilities from reinforcement learning (RL) teachers. However, it remains unclear whether a student can represent its teacher's output distributions. From a statistical manifold …"
   },
   {
    "id": "2612.11698",
    "title": "Fantastic Tokens and Where to Edit Them: Fast, Faithful Editing with Sparse Edit Maps",
    "url": "https://huggingface.co/papers/2612.11698",
-   "upvotes": 14,
+   "upvotes": 16,
    "summary": "Image and video editors regenerate every token, even for a local edit, so unedited content drifts and every edit pays the cost of a whole new image. We find that a local edit lives in a few latent tokens: pasting only these tokens into the input latent preserv…"
   },
   {
    "id": "2612.08251",
    "title": "Off-Policy Hindsight Distillation",
    "url": "https://huggingface.co/papers/2612.08251",
-   "upvotes": 4,
+   "upvotes": 5,
    "summary": "Reinforcement learning with outcome rewards, as in GRPO, assigns the same scalar reward to every token in a trajectory, which gives a sparse and increasingly weak learning signal on long, multi-turn agentic tasks. On-policy distillation (OPD) supplies a dense,…"
   },
   {
    "id": "2612.09310",
    "title": "ECOS: Exploration-Calibrated On-Policy Self-Distillation",
    "url": "https://huggingface.co/papers/2612.09310",
-   "upvotes": 57,
+   "upvotes": 76,
    "summary": "On-policy self-distillation (OPSD) provides dense token-level supervision on a student's own trajectories. Reward extrapolation strengthens this supervision by amplifying teacher--student log-probability gaps, producing more discriminative targets that can imp…"
   },
   {
@@ -1365,7 +1379,7 @@
    "id": "2612.12225",
    "title": "DreamLite2: Efficient On-Device Image Generation and Editing with Hybrid Diffusion Transformer",
    "url": "https://huggingface.co/papers/2612.12225",
-   "upvotes": 17,
+   "upvotes": 18,
    "summary": "Despite recent progress in on-device image generation, supporting diverse generation and editing tasks while maintaining high visual quality remains challenging. We introduce DreamLite2, a compact Diffusion Transformer (DiT) that unifies text-to-image generati…"
   },
   {
@@ -1374,20 +1388,6 @@
    "url": "https://huggingface.co/papers/2612.11651",
    "upvotes": 0,
    "summary": "SindhiLLM adapts TinyLlama-1.1B to Sindhi through continued pretraining, or CPT, on text from 3.91 million rows and supervised fine-tuning, or SFT, on 155,136 instructions. Both used low-rank adaptation and a rebuilt 42,681-entry vocabulary. From pretrained Ti…"
-  },
-  {
-   "id": "2612.13303",
-   "title": "Compressing Lean Proofs into Faithful and Concise Human Mathematical Language: A Case Study on the Riemann Hypothesis",
-   "url": "https://huggingface.co/papers/2612.13303",
-   "upvotes": 1,
-   "summary": "Levent Alpoge's Lean proof of the Riemann Hypothesis, written with Claude, is a breakthrough that a computer has checked, yet no person can read it: about 71k lines of code and 30k declarations. We want mathematicians to grasp how it proves the Riemann Hypothe…"
-  },
-  {
-   "id": "2612.11792",
-   "title": "Seeing Is Not Using: Revisiting Visually Grounded Reasoning in Multimodal Reasoning Models",
-   "url": "https://huggingface.co/papers/2612.11792",
-   "upvotes": 1,
-   "summary": "Visually grounded reasoning writes the coordinates of the image regions it refers to into the reasoning chain, with the expectation that reasoning tied to explicit regions is more accurate. Existing evidence for this expectation is confounded: most methods fin…"
   }
  ]
 }
