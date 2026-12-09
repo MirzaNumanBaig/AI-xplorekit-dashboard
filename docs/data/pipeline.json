@@ -1,21 +1,26 @@
 {
- "last_run": "2026-12-09T00:26:32.862441+00:00",
+ "last_run": "2026-12-09T03:26:41.456279+00:00",
  "run": {
-  "at": "2026-12-09T00:26:32.862441+00:00",
-  "seconds": 150,
-  "written": 2,
-  "failed": 1,
+  "at": "2026-12-09T03:26:41.456279+00:00",
+  "seconds": 118,
+  "written": 3,
+  "failed": 0,
   "accounts": 1,
   "picked": 3,
   "batch": [
    {
-    "title": "Agent Swarm Scaling: Altman's New Axis for AI Progress",
-    "file": "2026-12-09-agent-swarm-scaling-altman-s-new-axis-ai-progress.md",
+    "title": "Chonnam National University Plans a GPU Cluster for Regional Schools",
+    "file": "2026-12-09-gpu-cluster-chonnam-national-university-plans-regional.md",
+    "status": "review"
+   },
+   {
+    "title": "Seoul National University Shows AI Content Leadership Projects",
+    "file": "2026-12-09-ai-content-leadership-seoul-national-university-shows.md",
     "status": "live"
    },
    {
-    "title": "Meta Muse Ember 1.1 Matches GPT-6.2 Sol at Half the Cost",
-    "file": "2026-12-09-muse-ember-1-1-meta-matches-gpt-6-2-sol-half-cost.md",
+    "title": "Neuromorphic AI Chip Runs YOLO on 0.5 W, AA-Battery Power",
+    "file": "2026-12-09-neuromorphic-ai-chip-runs-yolo-0-5-w-aa-battery-power.md",
     "status": "review"
    }
   ]
@@ -463,24 +468,540 @@
      "status": "review"
     }
    ]
+  },
+  {
+   "at": "2026-12-09T03:26:41.456279+00:00",
+   "seconds": 118,
+   "written": 3,
+   "failed": 0,
+   "accounts": 1,
+   "picked": 3,
+   "batch": [
+    {
+     "title": "Chonnam National University Plans a GPU Cluster for Regional Schools",
+     "file": "2026-12-09-gpu-cluster-chonnam-national-university-plans-regional.md",
+     "status": "review"
+    },
+    {
+     "title": "Seoul National University Shows AI Content Leadership Projects",
+     "file": "2026-12-09-ai-content-leadership-seoul-national-university-shows.md",
+     "status": "live"
+    },
+    {
+     "title": "Neuromorphic AI Chip Runs YOLO on 0.5 W, AA-Battery Power",
+     "file": "2026-12-09-neuromorphic-ai-chip-runs-yolo-0-5-w-aa-battery-power.md",
+     "status": "review"
+    }
+   ]
   }
  ],
  "mode": "draft",
  "accounts_configured": 1,
  "accounts_used": {
-  "account-1": 5
+  "account-1": 4
  },
  "target_configured": true,
  "target_label": "",
  "target_repo": "MirzaNumanBaig/AI-xplorekit",
  "site_url": "https://ai.xplorekit.online",
  "model": "sonnet",
- "written_last_run": 2,
- "errors": [
-  "How CentralSquare builds and tests software with AI-driven d… → meta wording in draft: truncated"
- ],
- "posts_total": 67,
+ "written_last_run": 3,
+ "errors": [],
+ "posts_total": 70,
  "posts": [
+  {
+   "title": "Chonnam National University Plans a GPU Cluster for Regional Schools",
+   "slug": "gpu-cluster-chonnam-national-university-plans-regional",
+   "date": "2026-12-09T03:26:41.456279+00:00",
+   "draft": true,
+   "status": "review",
+   "flags": [
+    "SEO: Title (≤ 65 characters)"
+   ],
+   "langs": [
+    "ko"
+   ],
+   "sources": [
+    "AI Times Korea"
+   ],
+   "account": "account-1",
+   "file": "2026-12-09-gpu-cluster-chonnam-national-university-plans-regional.md",
+   "tags": [
+    "south korea",
+    "universities",
+    "gpu",
+    "ai education",
+    "compute"
+   ],
+   "category": "Education",
+   "writer_name": "AI Xplorekit Team",
+   "description": "Chonnam National University plans a 2.32 billion won GPU cluster to share computing with southwest Korean universities for AI teaching and research.",
+   "address": "gpu-cluster-chonnam-national-university",
+   "category_slug": "education",
+   "words": 748,
+   "seo": {
+    "score": 95,
+    "checks": [
+     {
+      "k": "title",
+      "label": "Title (≤ 65 characters)",
+      "ok": false,
+      "note": "68 characters"
+     },
+     {
+      "k": "seo_title",
+      "label": "Meta title (≤ 60 characters)",
+      "ok": true,
+      "note": "54 characters"
+     },
+     {
+      "k": "desc",
+      "label": "Meta description (70–160 characters)",
+      "ok": true,
+      "note": "148 characters"
+     },
+     {
+      "k": "kw",
+      "label": "Focus keyword set",
+      "ok": true,
+      "note": "gpu cluster"
+     },
+     {
+      "k": "kw_title",
+      "label": "Keyword in title",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_desc",
+      "label": "Keyword in meta description",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_first",
+      "label": "Keyword in first paragraph",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_head",
+      "label": "Keyword in a heading",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_slug",
+      "label": "Keyword in permalink",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "slug",
+      "label": "Permalink short and clean (≤ 60 characters)",
+      "ok": true,
+      "note": "/education/gpu-cluster-chonnam-national-university"
+     },
+     {
+      "k": "words",
+      "label": "Length (≥ 450 words)",
+      "ok": true,
+      "note": "748 words"
+     },
+     {
+      "k": "cat",
+      "label": "Category assigned",
+      "ok": true,
+      "note": "Education"
+     },
+     {
+      "k": "aeo_take",
+      "label": "Key takeaways block (AEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "aeo_faq",
+      "label": "FAQ block (AEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "geo_attr",
+      "label": "Sources attributed in text (GEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "int_links",
+      "label": "Internal links to earlier posts",
+      "ok": true,
+      "note": "links to related posts"
+     },
+     {
+      "k": "ext_nofollow",
+      "label": "Source links are nofollow",
+      "ok": true,
+      "note": "outlet links carry rel=nofollow"
+     },
+     {
+      "k": "schema",
+      "label": "Schema markup (JSON-LD)",
+      "ok": true,
+      "note": "NewsArticle + Breadcrumb + FAQ"
+     },
+     {
+      "k": "img",
+      "label": "Image with credit and alt text",
+      "ok": true,
+      "note": "open-licence image"
+     },
+     {
+      "k": "src",
+      "label": "Sources listed",
+      "ok": true,
+      "note": "1 source(s)"
+     }
+    ]
+   },
+   "image": {
+    "src": "/img/posts/2026-12-09-gpu-cluster-chonnam-national-university-plans-regional.jpg",
+    "credit": "Image: “Tesla-NVIDIA GPU cluster (3706444821)”, ChrisDag, CC BY 2.0, via Wikimedia Commons",
+    "crop": "50% 50%",
+    "zoom": "1"
+   },
+   "url": "https://ai.xplorekit.online/education/gpu-cluster-chonnam-national-university",
+   "live": false,
+   "checked": "2026-12-09T03:26:41.456279+00:00"
+  },
+  {
+   "title": "Seoul National University Shows AI Content Leadership Projects",
+   "slug": "ai-content-leadership-seoul-national-university-shows",
+   "date": "2026-12-09T03:26:41.456279+00:00",
+   "draft": false,
+   "status": "live",
+   "flags": [],
+   "langs": [
+    "ko"
+   ],
+   "sources": [
+    "AI Times Korea"
+   ],
+   "account": "account-1",
+   "file": "2026-12-09-ai-content-leadership-seoul-national-university-shows.md",
+   "tags": [
+    "seoul national university",
+    "ai education",
+    "content industry",
+    "south korea",
+    "workflow"
+   ],
+   "category": "Education",
+   "writer_name": "AI Xplorekit Team",
+   "description": "Seoul National University will exhibit 12 team projects from its AI content leadership course on Dec. 16, showing how media professionals adopt AI.",
+   "address": "ai-content-leadership-course-snu",
+   "category_slug": "education",
+   "words": 717,
+   "seo": {
+    "score": 100,
+    "checks": [
+     {
+      "k": "title",
+      "label": "Title (≤ 65 characters)",
+      "ok": true,
+      "note": "62 characters"
+     },
+     {
+      "k": "seo_title",
+      "label": "Meta title (≤ 60 characters)",
+      "ok": true,
+      "note": "52 characters"
+     },
+     {
+      "k": "desc",
+      "label": "Meta description (70–160 characters)",
+      "ok": true,
+      "note": "147 characters"
+     },
+     {
+      "k": "kw",
+      "label": "Focus keyword set",
+      "ok": true,
+      "note": "ai content leadership"
+     },
+     {
+      "k": "kw_title",
+      "label": "Keyword in title",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_desc",
+      "label": "Keyword in meta description",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_first",
+      "label": "Keyword in first paragraph",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_head",
+      "label": "Keyword in a heading",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_slug",
+      "label": "Keyword in permalink",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "slug",
+      "label": "Permalink short and clean (≤ 60 characters)",
+      "ok": true,
+      "note": "/education/ai-content-leadership-course-snu"
+     },
+     {
+      "k": "words",
+      "label": "Length (≥ 450 words)",
+      "ok": true,
+      "note": "717 words"
+     },
+     {
+      "k": "cat",
+      "label": "Category assigned",
+      "ok": true,
+      "note": "Education"
+     },
+     {
+      "k": "aeo_take",
+      "label": "Key takeaways block (AEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "aeo_faq",
+      "label": "FAQ block (AEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "geo_attr",
+      "label": "Sources attributed in text (GEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "int_links",
+      "label": "Internal links to earlier posts",
+      "ok": true,
+      "note": "links to related posts"
+     },
+     {
+      "k": "ext_nofollow",
+      "label": "Source links are nofollow",
+      "ok": true,
+      "note": "outlet links carry rel=nofollow"
+     },
+     {
+      "k": "schema",
+      "label": "Schema markup (JSON-LD)",
+      "ok": true,
+      "note": "NewsArticle + Breadcrumb + FAQ"
+     },
+     {
+      "k": "img",
+      "label": "Image with credit and alt text",
+      "ok": true,
+      "note": "open-licence image"
+     },
+     {
+      "k": "src",
+      "label": "Sources listed",
+      "ok": true,
+      "note": "1 source(s)"
+     }
+    ]
+   },
+   "image": {
+    "src": "/img/posts/2026-12-09-ai-content-leadership-seoul-national-university-shows.jpg",
+    "credit": "Image: “Last Address - Saint Petersburg, Dekabristov Street, 62-64 (2025-03-25). 02”, Sergey Strukov\n\n\n This file is licensed under the Creative Commons Attribution-Share Alike 4.0 International license.Attribution: Sergey Strukov\nYou are free:\nto share – to copy, distribute and transmit the work\nto remix – to adapt the work\nUnder the following conditions:\nattribution – You must give appropriate credit, provide a link to the license, and indicate if changes were made. You may do so in any reasonable manner, but not in any way that suggests the licensor endorses you or your use.\nshare alike – If you remix, transform, or build upon the material, you must distribute your contributions under the same or compatible license as the original.https://creativecommons.org/licenses/by-sa/4.0CC BY-SA 4.0 Creative Commons Attribution-Share Alike 4.0 truetrue\n \n\n.mw-parser-output .messagebox{margin:4px 0;width:auto;border-collapse:collapse;border:2px solid var(--border-color-progressive,#6485d1);background-color:var(--background-color-neutral-subtle,#fbfcff);color:var(--color-base,#202122);box-sizing:border-box;border-inline-start-width:8px}.mw-parser-output .messagebox.mbox-small{font-size:88%;line-height:1.25em}.mw-parser-output .mbox-warning,.mw-parser-output .mbox-speedy{border:2px solid var(--border-color-error,#b22222);background:var(--background-color-error-subtle,#ffdbdb);border-inline-start-width:8px}.mw-parser-output .mbox-serious,.mw-parser-output .mbox-delete,.mw-parser-output .mbox-stop{border:2px solid var(--border-color-error,#b22222);border-inline-start-width:8px}.mw-parser-output .mbox-issue,.mw-parser-output .mbox-content{border:2px solid #f28500;background:var(--background-color-warning-subtle,#ffe);border-inline-start-width:8px}.mw-parser-output .mbox-query,.mw-parser-output .mbox-style{border:2px solid #f4c430;background:var(--background-color-warning-subtle,#ffe);border-inline-start-width:8px}.mw-parser-output .mbox-shit{border:2px solid #960;border-inline-start-width:8px}.mw-parser-output .mbox-license{border:2px solid #88a;border-inline-start-width:initial}.mw-parser-output .mbox-legal{border:2px solid var(--border-color-notice,#666);background:var(--background-color-base,#fff);border-inline-start-width:8px}.mw-parser-output .mbox-honor{border:2px solid #ca3;background:var(--background-color-warning-subtle,#fcf4db);border-inline-start-width:8px}.mw-parser-output .mbox-growth{border:2px solid #8d4;background:var(--background-color-success-subtle,#d5fdf4);border-inline-start-width:8px}.mw-parser-output .mbox-move{border:2px solid #93c;border-inline-start-width:8px}.mw-parser-output .mbox-protection,.mw-parser-output .mbox-message{border:2px solid var(--border-color-base,#aaa);border-inline-start-width:8px}.mw-parser-output .messagebox .mbox-text{border:none;padding:0.25em 0.9em;width:100%}.mw-parser-output .messagebox .mbox-image{border:none;padding-top:2px;padding-bottom:2px;padding-inline-start:0.9em;padding-inline-end:0;text-align:center}.mw-parser-output .messagebox .mbox-imageright{border:none;padding-top:2px;padding-bottom:2px;padding-inline-start:0;padding-inline-end:0.9em;text-align:center}.mw-parser-output .messagebox .mbox-empty-cell{border:none;padding:0;width:1px}.mw-parser-output .messagebox .mbox-invalid-type{text-align:center}@media(min-width:720px){.mw-parser-output .messagebox{margin:4px 10%}.mw-parser-output .messagebox.mbox-small{clear:right;float:right;margin:4px 0 4px 1em;width:238px}}body.skin--responsive .mw-parser-output table.messagebox img{max-width:none!important}This work is free and may be used by anyone for any purpose. If you wish to use this content, you do not need to request permission as long as you follow any licensing requirements mentioned on this page.\nThe Wikimedia Foundation has received an e-mail confirming that the copyright holder has approved publication under the terms mentioned on this page. This correspondence has been reviewed by a Volunteer Response Team (VRT) member and stored in our permission archive. The correspondence is available to trusted volunteers as ticket #2018020210010126.\nIf you have questions about the archived correspondence, please use the VRT noticeboard.\nTicket link: https://ticket.wikimedia.org/otrs/index.pl?Action=AgentTicketZoom&TicketNumber=2018020210010126\nFind other files from the same ticket:, CC BY-SA 4.0, via Wikimedia Commons",
+    "crop": "50% 50%",
+    "zoom": "1"
+   },
+   "url": "https://ai.xplorekit.online/education/ai-content-leadership-course-snu",
+   "live": false,
+   "checked": "2026-12-09T03:26:41.456279+00:00"
+  },
+  {
+   "title": "Neuromorphic AI Chip Runs YOLO on 0.5 W, AA-Battery Power",
+   "slug": "neuromorphic-ai-chip-runs-yolo-0-5-w-aa-battery-power",
+   "date": "2026-12-09T03:26:41.456279+00:00",
+   "draft": true,
+   "status": "review",
+   "flags": [
+    "secondhand or unconfirmed claims"
+   ],
+   "langs": [
+    "ko"
+   ],
+   "sources": [
+    "AI Times Korea"
+   ],
+   "account": "account-1",
+   "file": "2026-12-09-neuromorphic-ai-chip-runs-yolo-0-5-w-aa-battery-power.md",
+   "tags": [
+    "neuromorphic",
+    "edge ai",
+    "ai chips",
+    "yolo",
+    "south korea"
+   ],
+   "category": "Semiconductors",
+   "writer_name": "AI Xplorekit Team",
+   "description": "Korean startup iHW says its neuromorphic AI chip, Infertron, ran YOLO object detection on 0.5 W, low enough for AA batteries. Claims are unverified.",
+   "address": "neuromorphic-ai-chip-runs-yolo",
+   "category_slug": "semiconductors",
+   "words": 677,
+   "seo": {
+    "score": 100,
+    "checks": [
+     {
+      "k": "title",
+      "label": "Title (≤ 65 characters)",
+      "ok": true,
+      "note": "57 characters"
+     },
+     {
+      "k": "seo_title",
+      "label": "Meta title (≤ 60 characters)",
+      "ok": true,
+      "note": "50 characters"
+     },
+     {
+      "k": "desc",
+      "label": "Meta description (70–160 characters)",
+      "ok": true,
+      "note": "148 characters"
+     },
+     {
+      "k": "kw",
+      "label": "Focus keyword set",
+      "ok": true,
+      "note": "neuromorphic ai chip"
+     },
+     {
+      "k": "kw_title",
+      "label": "Keyword in title",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_desc",
+      "label": "Keyword in meta description",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_first",
+      "label": "Keyword in first paragraph",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_head",
+      "label": "Keyword in a heading",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_slug",
+      "label": "Keyword in permalink",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "slug",
+      "label": "Permalink short and clean (≤ 60 characters)",
+      "ok": true,
+      "note": "/semiconductors/neuromorphic-ai-chip-runs-yolo"
+     },
+     {
+      "k": "words",
+      "label": "Length (≥ 450 words)",
+      "ok": true,
+      "note": "677 words"
+     },
+     {
+      "k": "cat",
+      "label": "Category assigned",
+      "ok": true,
+      "note": "Semiconductors"
+     },
+     {
+      "k": "aeo_take",
+      "label": "Key takeaways block (AEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "aeo_faq",
+      "label": "FAQ block (AEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "geo_attr",
+      "label": "Sources attributed in text (GEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "int_links",
+      "label": "Internal links to earlier posts",
+      "ok": true,
+      "note": "links to related posts"
+     },
+     {
+      "k": "ext_nofollow",
+      "label": "Source links are nofollow",
+      "ok": true,
+      "note": "outlet links carry rel=nofollow"
+     },
+     {
+      "k": "schema",
+      "label": "Schema markup (JSON-LD)",
+      "ok": true,
+      "note": "NewsArticle + Breadcrumb + FAQ"
+     },
+     {
+      "k": "img",
+      "label": "Image with credit and alt text",
+      "ok": true,
+      "note": "open-licence image"
+     },
+     {
+      "k": "src",
+      "label": "Sources listed",
+      "ok": true,
+      "note": "1 source(s)"
+     }
+    ]
+   },
+   "image": {
+    "src": "/img/posts/2026-12-09-neuromorphic-ai-chip-runs-yolo-0-5-w-aa-battery-power.jpg",
+    "credit": "Image: “UCSD-JacobsSchool-20220815-Cauwenberghs-NeuRRam-00571-e-8MP”, Jacobs School of Engineering, CC BY 2.0, via Openverse",
+    "crop": "50% 50%",
+    "zoom": "1"
+   },
+   "url": "https://ai.xplorekit.online/semiconductors/neuromorphic-ai-chip-runs-yolo",
+   "live": false,
+   "checked": "2026-12-09T03:26:41.456279+00:00"
+  },
   {
    "title": "Agent Swarm Scaling: Altman's New Axis for AI Progress",
    "slug": "agent-swarm-scaling-altman-s-new-axis-ai-progress",
@@ -641,8 +1162,8 @@
     "zoom": "1"
    },
    "url": "https://ai.xplorekit.online/frontier-models/agent-swarm-scaling-altman-next",
-   "live": false,
-   "checked": "2026-12-09T00:26:32.862441+00:00"
+   "live": true,
+   "checked": "2026-12-09T03:26:41.456279+00:00"
   },
   {
    "title": "Meta Muse Ember 1.1 Matches GPT-6.2 Sol at Half the Cost",
@@ -807,7 +1328,7 @@
    },
    "url": "https://ai.xplorekit.online/frontier-models/muse-ember-1-meta-small",
    "live": false,
-   "checked": "2026-12-09T00:26:32.862441+00:00"
+   "checked": "2026-12-09T03:26:41.456279+00:00"
   },
   {
    "title": "Amazon Transcribe Synchronous API Returns Transcripts in Seconds",
@@ -970,7 +1491,7 @@
    },
    "url": "https://ai.xplorekit.online/enterprise/amazon-transcribe-synchronous-api-changes",
    "live": true,
-   "checked": "2026-12-09T00:26:32.862441+00:00"
+   "checked": "2026-12-09T03:26:41.456279+00:00"
   },
   {
    "title": "Strands Box on Amazon Bedrock AgentCore: Sandboxed AI Agents",
@@ -1133,7 +1654,7 @@
    },
    "url": "https://ai.xplorekit.online/safety-and-security/strands-box-agentcore-sandboxed-agent",
    "live": true,
-   "checked": "2026-12-09T00:26:32.862441+00:00"
+   "checked": "2026-12-09T03:26:41.456279+00:00"
   },
   {
    "title": "Nano Banana 3: Google's Image Model Adds Layers and Styles",
@@ -1300,7 +1821,7 @@
    },
    "url": "https://ai.xplorekit.online/frontier-models/nano-banana-3-google-new",
    "live": true,
-   "checked": "2026-12-09T00:26:32.862441+00:00"
+   "checked": "2026-12-09T03:26:41.456279+00:00"
   },
   {
    "title": "Ask Advisor in Google Analytics Reviews 2026 With Gemini",
@@ -1463,7 +1984,7 @@
    },
    "url": "https://ai.xplorekit.online/enterprise/ask-advisor-google-analytics-gemini",
    "live": true,
-   "checked": "2026-12-09T00:26:32.862441+00:00"
+   "checked": "2026-12-09T03:26:41.456279+00:00"
   },
   {
    "title": "Perplexity Computer Brings AI Agents to Local NVIDIA Hardware",
@@ -1626,7 +2147,7 @@
    },
    "url": "https://ai.xplorekit.online/enterprise/perplexity-computer-runs-agents-nvidia",
    "live": true,
-   "checked": "2026-12-09T00:26:32.862441+00:00"
+   "checked": "2026-12-09T03:26:41.456279+00:00"
   },
   {
    "title": "Open-Source AI and US Dominance: A Chinese Analyst's Warning",
@@ -1789,7 +2310,7 @@
    },
    "url": "https://ai.xplorekit.online/geopolitics/open-source-ai-us-dominance",
    "live": true,
-   "checked": "2026-12-09T00:26:32.862441+00:00"
+   "checked": "2026-12-09T03:26:41.456279+00:00"
   },
   {
    "title": "Pixel Watch 5 LTE Hits Record-Low Price at Amazon",
@@ -1952,7 +2473,7 @@
    },
    "url": "https://ai.xplorekit.online/devices/pixel-watch-5-lte-price",
    "live": true,
-   "checked": "2026-12-09T00:26:32.862441+00:00"
+   "checked": "2026-12-09T03:26:41.456279+00:00"
   },
   {
    "title": "Suno Launches Human Creation Badge for AI Music",
@@ -2115,7 +2636,7 @@
    },
    "url": "https://ai.xplorekit.online/media-and-creators/human-creation-badge-suno-ai",
    "live": true,
-   "checked": "2026-12-09T00:26:32.862441+00:00"
+   "checked": "2026-12-09T03:26:41.456279+00:00"
   },
   {
    "title": "KT and Nvidia Team Up on AI-Based 6G for Physical AI",
@@ -2278,7 +2799,7 @@
    },
    "url": "https://ai.xplorekit.online/semiconductors/ai-based-6g-kt-nvidia",
    "live": true,
-   "checked": "2026-12-09T00:26:32.862441+00:00"
+   "checked": "2026-12-09T03:26:41.456279+00:00"
   },
   {
    "title": "Suleyman: Microsoft AI model lag behind OpenAI is deliberate",
@@ -2444,7 +2965,7 @@
    },
    "url": "https://ai.xplorekit.online/frontier-models/microsoft-ai-model-lag-deliberate",
    "live": true,
-   "checked": "2026-12-09T00:26:32.862441+00:00"
+   "checked": "2026-12-09T03:26:41.456279+00:00"
   },
   {
    "title": "Claude Code feedback drafts spend user tokens, critics say",
@@ -2611,7 +3132,7 @@
    },
    "url": "https://ai.xplorekit.online/enterprise/claude-code-feedback-drafts-use",
    "live": true,
-   "checked": "2026-12-09T00:26:32.862441+00:00"
+   "checked": "2026-12-09T03:26:41.456279+00:00"
   },
   {
    "title": "Post-Quantum Cryptography Push Speeds Up After AI Findings",
@@ -2774,7 +3295,7 @@
    },
    "url": "https://ai.xplorekit.online/safety-and-security/post-quantum-cryptography-rush-ai",
    "live": true,
-   "checked": "2026-12-09T00:26:32.862441+00:00"
+   "checked": "2026-12-09T03:26:41.456279+00:00"
   },
   {
    "title": "Hetzner Inference API Goes Live With Open-Weight Models",
@@ -2937,7 +3458,7 @@
    },
    "url": "https://ai.xplorekit.online/enterprise/hetzner-inference-api-open-weight",
    "live": true,
-   "checked": "2026-12-09T00:26:32.862441+00:00"
+   "checked": "2026-12-09T03:26:41.456279+00:00"
   },
   {
    "title": "SK Telecom Deploys 40 Rebellions NPU Servers for AI Service",
@@ -3100,7 +3621,7 @@
    },
    "url": "https://ai.xplorekit.online/semiconductors/rebellions-npu-servers-sk-telecom",
    "live": true,
-   "checked": "2026-12-09T00:26:32.862441+00:00"
+   "checked": "2026-12-09T03:26:41.456279+00:00"
   },
   {
    "title": "ASINT Scans AI Agent Code Against OWASP's Agentic Top 10",
@@ -3263,7 +3784,7 @@
    },
    "url": "https://ai.xplorekit.online/safety-and-security/ai-agent-code-asint-scanning",
    "live": true,
-   "checked": "2026-12-09T00:26:32.862441+00:00"
+   "checked": "2026-12-09T03:26:41.456279+00:00"
   },
   {
    "title": "HappyWan AI Video Model: Alibaba Pushes Clips to 45 Seconds",
@@ -3428,7 +3949,7 @@
    },
    "url": "https://ai.xplorekit.online/frontier-models/happywan-ai-video-model-45",
    "live": true,
-   "checked": "2026-12-09T00:26:32.862441+00:00"
+   "checked": "2026-12-09T03:26:41.456279+00:00"
   },
   {
    "title": "Who Pays for AI Subscription Tokens? A Look at the Economics",
@@ -3594,7 +4115,7 @@
    },
    "url": "https://ai.xplorekit.online/enterprise/ai-subscription-economics-pays-your",
    "live": true,
-   "checked": "2026-12-09T00:26:32.862441+00:00"
+   "checked": "2026-12-09T03:26:41.456279+00:00"
   },
   {
    "title": "Governed generative AI inference on Amazon Bedrock, explained",
@@ -3757,7 +4278,7 @@
    },
    "url": "https://ai.xplorekit.online/enterprise/governed-generative-ai-inference-amazon",
    "live": true,
-   "checked": "2026-12-09T00:26:32.862441+00:00"
+   "checked": "2026-12-09T03:26:41.456279+00:00"
   },
   {
    "title": "AgentCore guardrails move content safety to the gateway",
@@ -3920,7 +4441,7 @@
    },
    "url": "https://ai.xplorekit.online/safety-and-security/agentcore-guardrails-content-safety-gateway",
    "live": true,
-   "checked": "2026-12-09T00:26:32.862441+00:00"
+   "checked": "2026-12-09T03:26:41.456279+00:00"
   },
   {
    "title": "Governed AI access to file data: Nasuni and AWS AgentCore",
@@ -4086,7 +4607,7 @@
    },
    "url": "https://ai.xplorekit.online/enterprise/governed-ai-access-file-data",
    "live": true,
-   "checked": "2026-12-09T00:26:32.862441+00:00"
+   "checked": "2026-12-09T03:26:41.456279+00:00"
   },
   {
    "title": "Scale an Agent CLI with AWS Batch and Amazon Bedrock",
@@ -4251,7 +4772,7 @@
    },
    "url": "https://ai.xplorekit.online/enterprise/agent-cli-scale-aws-batch",
    "live": true,
-   "checked": "2026-12-09T00:26:32.862441+00:00"
+   "checked": "2026-12-09T03:26:41.456279+00:00"
   },
   {
    "title": "Team-Owned AI Agents: How Telia Runs Them on Bedrock AgentCore",
@@ -4414,7 +4935,7 @@
    },
    "url": "https://ai.xplorekit.online/enterprise/team-owned-ai-agents-telia",
    "live": true,
-   "checked": "2026-12-09T00:26:32.862441+00:00"
+   "checked": "2026-12-09T03:26:41.456279+00:00"
   },
   {
    "title": "ElevenLabs Adds Audio Effects to ElevenCreative",
@@ -4577,7 +5098,7 @@
    },
    "url": "https://ai.xplorekit.online/media-and-creators/audio-effects-elevenlabs-elevencreative-explained",
    "live": true,
-   "checked": "2026-12-09T00:26:32.862441+00:00"
+   "checked": "2026-12-09T03:26:41.456279+00:00"
   },
   {
    "title": "GitHub Copilot Fusion tops coding agent ranking at $4.13 a task",
@@ -4740,7 +5261,7 @@
    },
    "url": "https://ai.xplorekit.online/research/copilot-fusion-tops-coding-agent",
    "live": true,
-   "checked": "2026-12-09T00:26:32.862441+00:00"
+   "checked": "2026-12-09T03:26:41.456279+00:00"
   },
   {
    "title": "SK hynix and TSMC Cut Nvidia Dependence as Customers Diversify",
@@ -4903,496 +5424,7 @@
    },
    "url": "https://ai.xplorekit.online/semiconductors/nvidia-dependence-sk-hynix-tsmc",
    "live": true,
-   "checked": "2026-12-09T00:26:32.862441+00:00"
-  },
-  {
-   "title": "LG Uplus Shows ixi-simflow AI deployment system at AWS re:Invent",
-   "slug": "ixi-simflow-lg-uplus-shows-ai-deployment-system-aws-re",
-   "date": "2026-12-07T08:16:46.540007+00:00",
-   "draft": false,
-   "status": "live",
-   "flags": [],
-   "langs": [
-    "ko"
-   ],
-   "sources": [
-    "AI Times Korea"
-   ],
-   "account": "account-1",
-   "file": "2026-12-07-ixi-simflow-lg-uplus-shows-ai-deployment-system-aws-re.md",
-   "tags": [
-    "lg uplus",
-    "aws",
-    "reinvent",
-    "ai operations",
-    "korea"
-   ],
-   "category": "Enterprise",
-   "writer_name": "AI Xplorekit Team",
-   "description": "LG Uplus presented ixi-simflow at AWS re:Invent 2026, a system it says cuts AI development-to-deployment time by over 60%.",
-   "address": "ixi-simflow-lg-uplus-ai",
-   "category_slug": "enterprise",
-   "words": 646,
-   "seo": {
-    "score": 100,
-    "checks": [
-     {
-      "k": "title",
-      "label": "Title (≤ 65 characters)",
-      "ok": true,
-      "note": "64 characters"
-     },
-     {
-      "k": "seo_title",
-      "label": "Meta title (≤ 60 characters)",
-      "ok": true,
-      "note": "48 characters"
-     },
-     {
-      "k": "desc",
-      "label": "Meta description (70–160 characters)",
-      "ok": true,
-      "note": "122 characters"
-     },
-     {
-      "k": "kw",
-      "label": "Focus keyword set",
-      "ok": true,
-      "note": "ixi-simflow"
-     },
-     {
-      "k": "kw_title",
-      "label": "Keyword in title",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "kw_desc",
-      "label": "Keyword in meta description",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "kw_first",
-      "label": "Keyword in first paragraph",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "kw_head",
-      "label": "Keyword in a heading",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "kw_slug",
-      "label": "Keyword in permalink",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "slug",
-      "label": "Permalink short and clean (≤ 60 characters)",
-      "ok": true,
-      "note": "/enterprise/ixi-simflow-lg-uplus-ai"
-     },
-     {
-      "k": "words",
-      "label": "Length (≥ 450 words)",
-      "ok": true,
-      "note": "646 words"
-     },
-     {
-      "k": "cat",
-      "label": "Category assigned",
-      "ok": true,
-      "note": "Enterprise"
-     },
-     {
-      "k": "aeo_take",
-      "label": "Key takeaways block (AEO)",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "aeo_faq",
-      "label": "FAQ block (AEO)",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "geo_attr",
-      "label": "Sources attributed in text (GEO)",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "int_links",
-      "label": "Internal links to earlier posts",
-      "ok": true,
-      "note": "links to related posts"
-     },
-     {
-      "k": "ext_nofollow",
-      "label": "Source links are nofollow",
-      "ok": true,
-      "note": "outlet links carry rel=nofollow"
-     },
-     {
-      "k": "schema",
-      "label": "Schema markup (JSON-LD)",
-      "ok": true,
-      "note": "NewsArticle + Breadcrumb + FAQ"
-     },
-     {
-      "k": "img",
-      "label": "Image with credit and alt text",
-      "ok": true,
-      "note": "open-licence image"
-     },
-     {
-      "k": "src",
-      "label": "Sources listed",
-      "ok": true,
-      "note": "1 source(s)"
-     }
-    ]
-   },
-   "image": {
-    "src": "/img/posts/2026-12-07-ixi-simflow-lg-uplus-shows-ai-deployment-system-aws-re.jpg",
-    "credit": "Image: “Disruptive Technology Office (emblem)”, Public domain, via Wikimedia Commons",
-    "crop": "50% 50%",
-    "zoom": "1"
-   },
-   "url": "https://ai.xplorekit.online/enterprise/ixi-simflow-lg-uplus-ai",
-   "live": true,
-   "checked": "2026-12-09T00:26:32.862441+00:00"
-  },
-  {
-   "title": "Multi-Agent Systems Book Moves Developers Past Single Agents",
-   "slug": "multi-agent-systems-book-moves-developers-past-single-agents",
-   "date": "2026-12-07T00:18:23.196547+00:00",
-   "draft": false,
-   "status": "live",
-   "flags": [],
-   "langs": [
-    "ko"
-   ],
-   "sources": [
-    "AI Times Korea"
-   ],
-   "account": "account-1",
-   "file": "2026-12-07-multi-agent-systems-book-moves-developers-past-single-agents.md",
-   "tags": [
-    "multi-agent",
-    "mcp",
-    "a2a",
-    "ai agents",
-    "developer books"
-   ],
-   "category": "Enterprise",
-   "writer_name": "AI Xplorekit Team",
-   "description": "A Korean book from Hanbit Media teaches multi-agent systems with MCP and A2A through nine projects, aimed at developers past the basics.",
-   "address": "multi-agent-systems-book-beyond",
-   "category_slug": "enterprise",
-   "words": 820,
-   "seo": {
-    "score": 100,
-    "checks": [
-     {
-      "k": "title",
-      "label": "Title (≤ 65 characters)",
-      "ok": true,
-      "note": "60 characters"
-     },
-     {
-      "k": "seo_title",
-      "label": "Meta title (≤ 60 characters)",
-      "ok": true,
-      "note": "46 characters"
-     },
-     {
-      "k": "desc",
-      "label": "Meta description (70–160 characters)",
-      "ok": true,
-      "note": "136 characters"
-     },
-     {
-      "k": "kw",
-      "label": "Focus keyword set",
-      "ok": true,
-      "note": "multi-agent systems"
-     },
-     {
-      "k": "kw_title",
-      "label": "Keyword in title",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "kw_desc",
-      "label": "Keyword in meta description",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "kw_first",
-      "label": "Keyword in first paragraph",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "kw_head",
-      "label": "Keyword in a heading",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "kw_slug",
-      "label": "Keyword in permalink",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "slug",
-      "label": "Permalink short and clean (≤ 60 characters)",
-      "ok": true,
-      "note": "/enterprise/multi-agent-systems-book-beyond"
-     },
-     {
-      "k": "words",
-      "label": "Length (≥ 450 words)",
-      "ok": true,
-      "note": "820 words"
-     },
-     {
-      "k": "cat",
-      "label": "Category assigned",
-      "ok": true,
-      "note": "Enterprise"
-     },
-     {
-      "k": "aeo_take",
-      "label": "Key takeaways block (AEO)",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "aeo_faq",
-      "label": "FAQ block (AEO)",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "geo_attr",
-      "label": "Sources attributed in text (GEO)",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "int_links",
-      "label": "Internal links to earlier posts",
-      "ok": true,
-      "note": "links to related posts"
-     },
-     {
-      "k": "ext_nofollow",
-      "label": "Source links are nofollow",
-      "ok": true,
-      "note": "outlet links carry rel=nofollow"
-     },
-     {
-      "k": "schema",
-      "label": "Schema markup (JSON-LD)",
-      "ok": true,
-      "note": "NewsArticle + Breadcrumb + FAQ"
-     },
-     {
-      "k": "img",
-      "label": "Image with credit and alt text",
-      "ok": true,
-      "note": "open-licence image"
-     },
-     {
-      "k": "src",
-      "label": "Sources listed",
-      "ok": true,
-      "note": "1 source(s)"
-     }
-    ]
-   },
-   "image": {
-    "src": "/img/posts/2026-12-07-multi-agent-systems-book-moves-developers-past-single-agents.jpg",
-    "credit": "Image: “Prachtig uitrollend jong blad van mannetjesvaren (Dryopteris filix-mas). Locatie”, Dominicus Johannes Bergsma, CC BY-SA 4.0, via Wikimedia Commons",
-    "crop": "50% 50%",
-    "zoom": "1"
-   },
-   "url": "https://ai.xplorekit.online/enterprise/multi-agent-systems-book-beyond",
-   "live": true,
-   "checked": "2026-12-09T00:26:32.862441+00:00"
-  },
-  {
-   "title": "China Telecom's Xing4.1-Preview: A 285B MoE Trained on Ascend",
-   "slug": "xing4-1-preview-china-telecom-s-285b-moe-trained-ascend",
-   "date": "2026-12-07T00:18:23.196547+00:00",
-   "draft": false,
-   "status": "live",
-   "flags": [],
-   "langs": [
-    "zh"
-   ],
-   "sources": [
-    "IT之家"
-   ],
-   "account": "account-1",
-   "file": "2026-12-07-xing4-1-preview-china-telecom-s-285b-moe-trained-ascend.md",
-   "tags": [
-    "china telecom",
-    "huawei ascend",
-    "mixture of experts",
-    "open source models",
-    "domestic chips"
-   ],
-   "category": "Frontier Models",
-   "writer_name": "AI Xplorekit Team",
-   "description": "China Telecom released Xing4.1-Preview, a 285B-parameter MoE model that Huawei says was trained on Ascend A3 supernodes; here is why it matters.",
-   "address": "xing4-1-preview-china-telecom",
-   "category_slug": "frontier-models",
-   "words": 729,
-   "seo": {
-    "score": 100,
-    "checks": [
-     {
-      "k": "title",
-      "label": "Title (≤ 65 characters)",
-      "ok": true,
-      "note": "61 characters"
-     },
-     {
-      "k": "seo_title",
-      "label": "Meta title (≤ 60 characters)",
-      "ok": true,
-      "note": "56 characters"
-     },
-     {
-      "k": "desc",
-      "label": "Meta description (70–160 characters)",
-      "ok": true,
-      "note": "144 characters"
-     },
-     {
-      "k": "kw",
-      "label": "Focus keyword set",
-      "ok": true,
-      "note": "xing4.1-preview"
-     },
-     {
-      "k": "kw_title",
-      "label": "Keyword in title",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "kw_desc",
-      "label": "Keyword in meta description",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "kw_first",
-      "label": "Keyword in first paragraph",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "kw_head",
-      "label": "Keyword in a heading",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "kw_slug",
-      "label": "Keyword in permalink",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "slug",
-      "label": "Permalink short and clean (≤ 60 characters)",
-      "ok": true,
-      "note": "/frontier-models/xing4-1-preview-china-telecom"
-     },
-     {
-      "k": "words",
-      "label": "Length (≥ 450 words)",
-      "ok": true,
-      "note": "729 words"
-     },
-     {
-      "k": "cat",
-      "label": "Category assigned",
-      "ok": true,
-      "note": "Frontier Models"
-     },
-     {
-      "k": "aeo_take",
-      "label": "Key takeaways block (AEO)",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "aeo_faq",
-      "label": "FAQ block (AEO)",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "geo_attr",
-      "label": "Sources attributed in text (GEO)",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "int_links",
-      "label": "Internal links to earlier posts",
-      "ok": true,
-      "note": "links to related posts"
-     },
-     {
-      "k": "ext_nofollow",
-      "label": "Source links are nofollow",
-      "ok": true,
-      "note": "outlet links carry rel=nofollow"
-     },
-     {
-      "k": "schema",
-      "label": "Schema markup (JSON-LD)",
-      "ok": true,
-      "note": "NewsArticle + Breadcrumb + FAQ"
-     },
-     {
-      "k": "img",
-      "label": "Image with credit and alt text",
-      "ok": true,
-      "note": "open-licence image"
-     },
-     {
-      "k": "src",
-      "label": "Sources listed",
-      "ok": true,
-      "note": "1 source(s)"
-     }
-    ]
-   },
-   "image": {
-    "src": "/img/posts/2026-12-07-xing4-1-preview-china-telecom-s-285b-moe-trained-ascend.jpg",
-    "credit": "Image: “Aurora and perseids”, Stephan Sprinz, CC BY 4.0, via Wikimedia Commons",
-    "crop": "50% 50%",
-    "zoom": "1"
-   },
-   "url": "https://ai.xplorekit.online/frontier-models/xing4-1-preview-china-telecom",
-   "live": true,
-   "checked": "2026-12-09T00:26:32.862441+00:00"
+   "checked": "2026-12-09T03:26:41.456279+00:00"
   }
  ]
 }
