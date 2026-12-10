@@ -1,27 +1,27 @@
 {
- "last_run": "2026-12-10T12:28:59.450353+00:00",
+ "last_run": "2026-12-10T15:29:20.178549+00:00",
  "run": {
-  "at": "2026-12-10T12:28:59.450353+00:00",
-  "seconds": 138,
+  "at": "2026-12-10T15:29:20.178549+00:00",
+  "seconds": 118,
   "written": 3,
   "failed": 0,
   "accounts": 1,
   "picked": 3,
   "batch": [
    {
-    "title": "ChatGPT dots is testing phone calls made on your behalf",
-    "file": "2026-12-10-chatgpt-dots-testing-phone-calls-made-your-behalf.md",
+    "title": "Next Olmo open model to train on Google Cloud TPUs",
+    "file": "2026-12-10-olmo-open-model-next-train-google-cloud-tpus.md",
     "status": "live"
    },
    {
-    "title": "Anthropic Explore lets teams share and remix Claude apps",
-    "file": "2026-12-10-anthropic-explore-lets-teams-share-remix-claude-apps.md",
+    "title": "Google Android XR Glasses Hands-On: Stylish, Still Rough",
+    "file": "2026-12-10-android-xr-glasses-google-hands-stylish-still-rough.md",
     "status": "live"
    },
    {
-    "title": "Black Forest Labs Robotics: Image AI Startup Buys Mimic",
-    "file": "2026-12-10-black-forest-labs-robotics-image-ai-startup-buys-mimic.md",
-    "status": "review"
+    "title": "OpenAI Shares Resources for Human Rights Defenders Using AI",
+    "file": "2026-12-10-human-rights-defenders-openai-shares-resources-using-ai.md",
+    "status": "live"
    }
   ]
  },
@@ -743,6 +743,31 @@
      "status": "review"
     }
    ]
+  },
+  {
+   "at": "2026-12-10T15:29:20.178549+00:00",
+   "seconds": 118,
+   "written": 3,
+   "failed": 0,
+   "accounts": 1,
+   "picked": 3,
+   "batch": [
+    {
+     "title": "Next Olmo open model to train on Google Cloud TPUs",
+     "file": "2026-12-10-olmo-open-model-next-train-google-cloud-tpus.md",
+     "status": "live"
+    },
+    {
+     "title": "Google Android XR Glasses Hands-On: Stylish, Still Rough",
+     "file": "2026-12-10-android-xr-glasses-google-hands-stylish-still-rough.md",
+     "status": "live"
+    },
+    {
+     "title": "OpenAI Shares Resources for Human Rights Defenders Using AI",
+     "file": "2026-12-10-human-rights-defenders-openai-shares-resources-using-ai.md",
+     "status": "live"
+    }
+   ]
   }
  ],
  "mode": "draft",
@@ -757,8 +782,497 @@
  "model": "sonnet",
  "written_last_run": 3,
  "errors": [],
- "posts_total": 98,
+ "posts_total": 101,
  "posts": [
+  {
+   "title": "Next Olmo open model to train on Google Cloud TPUs",
+   "slug": "olmo-open-model-next-train-google-cloud-tpus",
+   "date": "2026-12-10T15:29:20.178549+00:00",
+   "draft": false,
+   "status": "live",
+   "flags": [],
+   "langs": [
+    "en"
+   ],
+   "sources": [
+    "Hugging Face Blog"
+   ],
+   "account": "account-1",
+   "file": "2026-12-10-olmo-open-model-next-train-google-cloud-tpus.md",
+   "tags": [
+    "olmo",
+    "ai2",
+    "google cloud",
+    "tpu",
+    "open source"
+   ],
+   "category": "Open Source",
+   "writer_name": "AI Xplorekit Team",
+   "description": "The next Olmo open model from Ai2 will be pretrained on Google Cloud hardware, building on a September reproduction of Olmo 3 7B on TPUs.",
+   "address": "olmo-open-model-next-train",
+   "category_slug": "open-source",
+   "words": 744,
+   "seo": {
+    "score": 100,
+    "checks": [
+     {
+      "k": "title",
+      "label": "Title (≤ 65 characters)",
+      "ok": true,
+      "note": "50 characters"
+     },
+     {
+      "k": "seo_title",
+      "label": "Meta title (≤ 60 characters)",
+      "ok": true,
+      "note": "50 characters"
+     },
+     {
+      "k": "desc",
+      "label": "Meta description (70–160 characters)",
+      "ok": true,
+      "note": "137 characters"
+     },
+     {
+      "k": "kw",
+      "label": "Focus keyword set",
+      "ok": true,
+      "note": "olmo open model"
+     },
+     {
+      "k": "kw_title",
+      "label": "Keyword in title",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_desc",
+      "label": "Keyword in meta description",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_first",
+      "label": "Keyword in first paragraph",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_head",
+      "label": "Keyword in a heading",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_slug",
+      "label": "Keyword in permalink",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "slug",
+      "label": "Permalink short and clean (≤ 60 characters)",
+      "ok": true,
+      "note": "/open-source/olmo-open-model-next-train"
+     },
+     {
+      "k": "words",
+      "label": "Length (≥ 450 words)",
+      "ok": true,
+      "note": "744 words"
+     },
+     {
+      "k": "cat",
+      "label": "Category assigned",
+      "ok": true,
+      "note": "Open Source"
+     },
+     {
+      "k": "aeo_take",
+      "label": "Key takeaways block (AEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "aeo_faq",
+      "label": "FAQ block (AEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "geo_attr",
+      "label": "Sources attributed in text (GEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "int_links",
+      "label": "Internal links to earlier posts",
+      "ok": true,
+      "note": "links to related posts"
+     },
+     {
+      "k": "ext_nofollow",
+      "label": "Source links are nofollow",
+      "ok": true,
+      "note": "outlet links carry rel=nofollow"
+     },
+     {
+      "k": "schema",
+      "label": "Schema markup (JSON-LD)",
+      "ok": true,
+      "note": "NewsArticle + Breadcrumb + FAQ"
+     },
+     {
+      "k": "img",
+      "label": "Image with credit and alt text",
+      "ok": true,
+      "note": "open-licence image"
+     },
+     {
+      "k": "src",
+      "label": "Sources listed",
+      "ok": true,
+      "note": "1 source(s)"
+     }
+    ]
+   },
+   "image": {
+    "src": "/img/posts/2026-12-10-olmo-open-model-next-train-google-cloud-tpus.jpg",
+    "credit": "Image: “2022-04-20 Fußball, Männer, DFB-Pokal, RB Leipzig - 1. FC Union Berlin 1DX 8160 ”, Steffen Prößdorf, CC BY-SA 4.0, via Wikimedia Commons",
+    "crop": "50% 50%",
+    "zoom": "1"
+   },
+   "url": "https://ai.xplorekit.online/open-source/olmo-open-model-next-train",
+   "live": false,
+   "checked": "2026-12-10T15:29:20.178549+00:00"
+  },
+  {
+   "title": "Google Android XR Glasses Hands-On: Stylish, Still Rough",
+   "slug": "android-xr-glasses-google-hands-stylish-still-rough",
+   "date": "2026-12-10T15:29:20.178549+00:00",
+   "draft": false,
+   "status": "live",
+   "flags": [],
+   "langs": [
+    "en"
+   ],
+   "sources": [
+    "The Verge AI"
+   ],
+   "account": "account-1",
+   "file": "2026-12-10-android-xr-glasses-google-hands-stylish-still-rough.md",
+   "tags": [
+    "google",
+    "android xr",
+    "smart glasses",
+    "gemini",
+    "wearables"
+   ],
+   "category": "Wearables & Devices",
+   "writer_name": "AI Xplorekit Team",
+   "description": "The Verge spent a week with Google's first Android XR glasses, made with Warby Parker and Gentle Monster, and found Gemini helpful but flawed.",
+   "address": "android-xr-glasses-google-hands",
+   "category_slug": "wearables-and-devices",
+   "words": 737,
+   "seo": {
+    "score": 100,
+    "checks": [
+     {
+      "k": "title",
+      "label": "Title (≤ 65 characters)",
+      "ok": true,
+      "note": "56 characters"
+     },
+     {
+      "k": "seo_title",
+      "label": "Meta title (≤ 60 characters)",
+      "ok": true,
+      "note": "49 characters"
+     },
+     {
+      "k": "desc",
+      "label": "Meta description (70–160 characters)",
+      "ok": true,
+      "note": "142 characters"
+     },
+     {
+      "k": "kw",
+      "label": "Focus keyword set",
+      "ok": true,
+      "note": "android xr glasses"
+     },
+     {
+      "k": "kw_title",
+      "label": "Keyword in title",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_desc",
+      "label": "Keyword in meta description",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_first",
+      "label": "Keyword in first paragraph",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_head",
+      "label": "Keyword in a heading",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_slug",
+      "label": "Keyword in permalink",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "slug",
+      "label": "Permalink short and clean (≤ 60 characters)",
+      "ok": true,
+      "note": "/wearables-and-devices/android-xr-glasses-google-hands"
+     },
+     {
+      "k": "words",
+      "label": "Length (≥ 450 words)",
+      "ok": true,
+      "note": "737 words"
+     },
+     {
+      "k": "cat",
+      "label": "Category assigned",
+      "ok": true,
+      "note": "Wearables & Devices"
+     },
+     {
+      "k": "aeo_take",
+      "label": "Key takeaways block (AEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "aeo_faq",
+      "label": "FAQ block (AEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "geo_attr",
+      "label": "Sources attributed in text (GEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "int_links",
+      "label": "Internal links to earlier posts",
+      "ok": true,
+      "note": "links to related posts"
+     },
+     {
+      "k": "ext_nofollow",
+      "label": "Source links are nofollow",
+      "ok": true,
+      "note": "outlet links carry rel=nofollow"
+     },
+     {
+      "k": "schema",
+      "label": "Schema markup (JSON-LD)",
+      "ok": true,
+      "note": "NewsArticle + Breadcrumb + FAQ"
+     },
+     {
+      "k": "img",
+      "label": "Image with credit and alt text",
+      "ok": true,
+      "note": "open-licence image"
+     },
+     {
+      "k": "src",
+      "label": "Sources listed",
+      "ok": true,
+      "note": "1 source(s)"
+     }
+    ]
+   },
+   "image": {
+    "src": "/img/posts/2026-12-10-android-xr-glasses-google-hands-stylish-still-rough.jpg",
+    "credit": "Image: “Artificial Intelligence Word Cloud”, Madhav-Malhotra-003, CC0, via Wikimedia Commons",
+    "crop": "50% 50%",
+    "zoom": "1"
+   },
+   "url": "https://ai.xplorekit.online/wearables-and-devices/android-xr-glasses-google-hands",
+   "live": false,
+   "checked": "2026-12-10T15:29:20.178549+00:00"
+  },
+  {
+   "title": "OpenAI Shares Resources for Human Rights Defenders Using AI",
+   "slug": "human-rights-defenders-openai-shares-resources-using-ai",
+   "date": "2026-12-10T15:29:20.178549+00:00",
+   "draft": false,
+   "status": "live",
+   "flags": [],
+   "langs": [
+    "en"
+   ],
+   "sources": [
+    "OpenAI"
+   ],
+   "account": "account-1",
+   "file": "2026-12-10-human-rights-defenders-openai-shares-resources-using-ai.md",
+   "tags": [
+    "openai",
+    "human rights",
+    "ai safety",
+    "civil society",
+    "legal tech"
+   ],
+   "category": "Safety & Security",
+   "writer_name": "AI Xplorekit Team",
+   "description": "On Human Rights Day, OpenAI published resources for human rights defenders using AI, covering account security, data and reporting concerns.",
+   "address": "human-rights-defenders-openai-resources",
+   "category_slug": "safety-and-security",
+   "words": 706,
+   "seo": {
+    "score": 100,
+    "checks": [
+     {
+      "k": "title",
+      "label": "Title (≤ 65 characters)",
+      "ok": true,
+      "note": "59 characters"
+     },
+     {
+      "k": "seo_title",
+      "label": "Meta title (≤ 60 characters)",
+      "ok": true,
+      "note": "52 characters"
+     },
+     {
+      "k": "desc",
+      "label": "Meta description (70–160 characters)",
+      "ok": true,
+      "note": "140 characters"
+     },
+     {
+      "k": "kw",
+      "label": "Focus keyword set",
+      "ok": true,
+      "note": "human rights defenders"
+     },
+     {
+      "k": "kw_title",
+      "label": "Keyword in title",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_desc",
+      "label": "Keyword in meta description",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_first",
+      "label": "Keyword in first paragraph",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_head",
+      "label": "Keyword in a heading",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_slug",
+      "label": "Keyword in permalink",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "slug",
+      "label": "Permalink short and clean (≤ 60 characters)",
+      "ok": true,
+      "note": "/safety-and-security/human-rights-defenders-openai-resources"
+     },
+     {
+      "k": "words",
+      "label": "Length (≥ 450 words)",
+      "ok": true,
+      "note": "706 words"
+     },
+     {
+      "k": "cat",
+      "label": "Category assigned",
+      "ok": true,
+      "note": "Safety & Security"
+     },
+     {
+      "k": "aeo_take",
+      "label": "Key takeaways block (AEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "aeo_faq",
+      "label": "FAQ block (AEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "geo_attr",
+      "label": "Sources attributed in text (GEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "int_links",
+      "label": "Internal links to earlier posts",
+      "ok": true,
+      "note": "links to related posts"
+     },
+     {
+      "k": "ext_nofollow",
+      "label": "Source links are nofollow",
+      "ok": true,
+      "note": "outlet links carry rel=nofollow"
+     },
+     {
+      "k": "schema",
+      "label": "Schema markup (JSON-LD)",
+      "ok": true,
+      "note": "NewsArticle + Breadcrumb + FAQ"
+     },
+     {
+      "k": "img",
+      "label": "Image with credit and alt text",
+      "ok": true,
+      "note": "open-licence image"
+     },
+     {
+      "k": "src",
+      "label": "Sources listed",
+      "ok": true,
+      "note": "1 source(s)"
+     }
+    ]
+   },
+   "image": {
+    "src": "/img/posts/2026-12-10-human-rights-defenders-openai-shares-resources-using-ai.jpg",
+    "credit": "Image: “Dawn Tyree Author, Human Rights Activist”, Dawn Tyree, CC BY-SA 4.0, via Wikimedia Commons",
+    "crop": "50% 50%",
+    "zoom": "1"
+   },
+   "url": "https://ai.xplorekit.online/safety-and-security/human-rights-defenders-openai-resources",
+   "live": false,
+   "checked": "2026-12-10T15:29:20.178549+00:00"
+  },
   {
    "title": "ChatGPT dots is testing phone calls made on your behalf",
    "slug": "chatgpt-dots-testing-phone-calls-made-your-behalf",
@@ -924,8 +1438,8 @@
     "zoom": "1"
    },
    "url": "https://ai.xplorekit.online/frontier-models/chatgpt-dots-tests-phone-calls",
-   "live": false,
-   "checked": "2026-12-10T12:28:59.450353+00:00"
+   "live": true,
+   "checked": "2026-12-10T15:29:20.178549+00:00"
   },
   {
    "title": "Anthropic Explore lets teams share and remix Claude apps",
@@ -1087,8 +1601,8 @@
     "zoom": "1"
    },
    "url": "https://ai.xplorekit.online/enterprise/anthropic-explore-share-reuse-claude",
-   "live": false,
-   "checked": "2026-12-10T12:28:59.450353+00:00"
+   "live": true,
+   "checked": "2026-12-10T15:29:20.178549+00:00"
   },
   {
    "title": "Black Forest Labs Robotics: Image AI Startup Buys Mimic",
@@ -1257,7 +1771,7 @@
    },
    "url": "https://ai.xplorekit.online/robotics/black-forest-labs-robotics-launches",
    "live": false,
-   "checked": "2026-12-10T12:28:59.450353+00:00"
+   "checked": "2026-12-10T15:29:20.178549+00:00"
   },
   {
    "title": "Tether's TranscribePsy2 Is an Open Speech Recognition Model",
@@ -1422,7 +1936,7 @@
    },
    "url": "https://ai.xplorekit.online/open-source/open-speech-recognition-tether-transcribepsy2",
    "live": false,
-   "checked": "2026-12-10T12:28:59.450353+00:00"
+   "checked": "2026-12-10T15:29:20.178549+00:00"
   },
   {
    "title": "Anthropic: AI safety training alone is not enough",
@@ -1587,7 +2101,7 @@
    },
    "url": "https://ai.xplorekit.online/safety-and-security/ai-safety-training-alone-enough",
    "live": false,
-   "checked": "2026-12-10T12:28:59.450353+00:00"
+   "checked": "2026-12-10T15:29:20.178549+00:00"
   },
   {
    "title": "San Francisco Giants Use ElevenCreative for Sponsorship Mockups",
@@ -1750,7 +2264,7 @@
    },
    "url": "https://ai.xplorekit.online/enterprise/sponsorship-mockups-giants-use-elevencreative",
    "live": true,
-   "checked": "2026-12-10T12:28:59.450353+00:00"
+   "checked": "2026-12-10T15:29:20.178549+00:00"
   },
   {
    "title": "MiniMax MFlashKV: SSD KV Cache Engine Open-Sourced",
@@ -1916,7 +2430,7 @@
    },
    "url": "https://ai.xplorekit.online/open-source/minimax-mflashkv-open-source-ssd",
    "live": false,
-   "checked": "2026-12-10T12:28:59.450353+00:00"
+   "checked": "2026-12-10T15:29:20.178549+00:00"
   },
   {
    "title": "Spotify Layoffs: 400 Jobs Cut as AI Reshapes Music",
@@ -2079,7 +2593,7 @@
    },
    "url": "https://ai.xplorekit.online/jobs/spotify-layoffs-400-jobs-cut",
    "live": true,
-   "checked": "2026-12-10T12:28:59.450353+00:00"
+   "checked": "2026-12-10T15:29:20.178549+00:00"
   },
   {
    "title": "SK Telecom Slims Down A.X K2 Model With Nota for A.ll",
@@ -2242,7 +2756,7 @@
    },
    "url": "https://ai.xplorekit.online/frontier-models/x-k2-model-slimmed-down",
    "live": true,
-   "checked": "2026-12-10T12:28:59.450353+00:00"
+   "checked": "2026-12-10T15:29:20.178549+00:00"
   },
   {
    "title": "Moreh, Freenew Pair Up on Physical AI Defense Systems",
@@ -2405,7 +2919,7 @@
    },
    "url": "https://ai.xplorekit.online/robotics/physical-ai-defense-moreh-freenew",
    "live": true,
-   "checked": "2026-12-10T12:28:59.450353+00:00"
+   "checked": "2026-12-10T15:29:20.178549+00:00"
   },
   {
    "title": "Mecka Raises $126M Series C to Supply Robot Learning Data",
@@ -2570,7 +3084,7 @@
    },
    "url": "https://ai.xplorekit.online/startups-and-funding/robot-learning-data-mecka-126m",
    "live": false,
-   "checked": "2026-12-10T12:28:59.450353+00:00"
+   "checked": "2026-12-10T15:29:20.178549+00:00"
   },
   {
    "title": "Pocket FM ElevenLabs Tools Reach 300,000 Writers",
@@ -2733,7 +3247,7 @@
    },
    "url": "https://ai.xplorekit.online/media-and-creators/pocket-fm-elevenlabs-300-000",
    "live": true,
-   "checked": "2026-12-10T12:28:59.450353+00:00"
+   "checked": "2026-12-10T15:29:20.178549+00:00"
   },
   {
    "title": "Google AI Ultra Plan Now Works in Third-Party Coding Agents",
@@ -2900,7 +3414,7 @@
    },
    "url": "https://ai.xplorekit.online/frontier-models/google-ai-ultra-plan-opens",
    "live": false,
-   "checked": "2026-12-10T12:28:59.450353+00:00"
+   "checked": "2026-12-10T15:29:20.178549+00:00"
   },
   {
    "title": "Cohere Transcribe 2.0 Brings Open Speech Recognition to 14 Languages",
@@ -3065,7 +3579,7 @@
    },
    "url": "https://ai.xplorekit.online/open-source/cohere-transcribe-2-0-open",
    "live": false,
-   "checked": "2026-12-10T12:28:59.450353+00:00"
+   "checked": "2026-12-10T15:29:20.178549+00:00"
   },
   {
    "title": "Urban Company Scales Partner Support 6x With Voice Agents",
@@ -3228,7 +3742,7 @@
    },
    "url": "https://ai.xplorekit.online/enterprise/voice-agents-urban-company-scale",
    "live": true,
-   "checked": "2026-12-10T12:28:59.450353+00:00"
+   "checked": "2026-12-10T15:29:20.178549+00:00"
   },
   {
    "title": "Google Gemini Agent Goes Global for Enterprise Teams",
@@ -3391,7 +3905,7 @@
    },
    "url": "https://ai.xplorekit.online/enterprise/gemini-agent-google-launches-globally",
    "live": true,
-   "checked": "2026-12-10T12:28:59.450353+00:00"
+   "checked": "2026-12-10T15:29:20.178549+00:00"
   },
   {
    "title": "AgentCore Payments Brings Agentic Payments to AWS Agents",
@@ -3556,7 +4070,7 @@
    },
    "url": "https://ai.xplorekit.online/enterprise/agentic-payments-aws-agentcore-adds",
    "live": false,
-   "checked": "2026-12-10T12:28:59.450353+00:00"
+   "checked": "2026-12-10T15:29:20.178549+00:00"
   },
   {
    "title": "Google builds an AI research assistant for South Africa",
@@ -3721,7 +4235,7 @@
    },
    "url": "https://ai.xplorekit.online/regulation/ai-research-assistant-policymakers-google",
    "live": false,
-   "checked": "2026-12-10T12:28:59.450353+00:00"
+   "checked": "2026-12-10T15:29:20.178549+00:00"
   },
   {
    "title": "MyLLM 1.0 Is an AI Subscription Gateway for Whole Teams",
@@ -3884,7 +4398,7 @@
    },
    "url": "https://ai.xplorekit.online/open-source/ai-subscription-gateway-myllm-1",
    "live": true,
-   "checked": "2026-12-10T12:28:59.450353+00:00"
+   "checked": "2026-12-10T15:29:20.178549+00:00"
   },
   {
    "title": "Gemini agent for work rolls out globally with new \"Minis\"",
@@ -4050,7 +4564,7 @@
    },
    "url": "https://ai.xplorekit.online/enterprise/gemini-agent-work-rolls-out",
    "live": true,
-   "checked": "2026-12-10T12:28:59.450353+00:00"
+   "checked": "2026-12-10T15:29:20.178549+00:00"
   },
   {
    "title": "AI 2027 report: how its forecasts hold up after 18 months",
@@ -4213,7 +4727,7 @@
    },
    "url": "https://ai.xplorekit.online/safety-and-security/ai-2027-report-forecast-track",
    "live": true,
-   "checked": "2026-12-10T12:28:59.450353+00:00"
+   "checked": "2026-12-10T15:29:20.178549+00:00"
   },
   {
    "title": "Nano Banana 3: Google's Image Model Adds Editable Layers",
@@ -4380,7 +4894,7 @@
    },
    "url": "https://ai.xplorekit.online/frontier-models/nano-banana-3-google-layered-20261209",
    "live": true,
-   "checked": "2026-12-10T12:28:59.450353+00:00"
+   "checked": "2026-12-10T15:29:20.178549+00:00"
   },
   {
    "title": "Gemini 4 Live Cuts Voice Latency to 0.39 Seconds",
@@ -4547,7 +5061,7 @@
    },
    "url": "https://ai.xplorekit.online/frontier-models/gemini-4-live-0-39s",
    "live": true,
-   "checked": "2026-12-10T12:28:59.450353+00:00"
+   "checked": "2026-12-10T15:29:20.178549+00:00"
   },
   {
    "title": "ShengShu's Vidu S3 Brings Real-Time AI Avatar Open Weights",
@@ -4712,7 +5226,7 @@
    },
    "url": "https://ai.xplorekit.online/open-source/real-time-ai-avatar-vidu",
    "live": false,
-   "checked": "2026-12-10T12:28:59.450353+00:00"
+   "checked": "2026-12-10T15:29:20.178549+00:00"
   },
   {
    "title": "Open-weight model Kimi K3.1 Pro matches Claude Mythos 5 on cyber tests",
@@ -4878,7 +5392,7 @@
    },
    "url": "https://ai.xplorekit.online/safety-and-security/open-weight-model-matches-claude",
    "live": false,
-   "checked": "2026-12-10T12:28:59.450353+00:00"
+   "checked": "2026-12-10T15:29:20.178549+00:00"
   },
   {
    "title": "Sovereign Defense AI Alliance Launched by NC AI and Hyundai",
@@ -5041,7 +5555,7 @@
    },
    "url": "https://ai.xplorekit.online/geopolitics/sovereign-defense-ai-alliance-nc",
    "live": true,
-   "checked": "2026-12-10T12:28:59.450353+00:00"
+   "checked": "2026-12-10T15:29:20.178549+00:00"
   },
   {
    "title": "Nano Banana 3: Google's Layered Image Model Reaches Free Users",
@@ -5209,501 +5723,7 @@
    },
    "url": "https://ai.xplorekit.online/frontier-models/nano-banana-3-google-layered",
    "live": true,
-   "checked": "2026-12-10T12:28:59.450353+00:00"
-  },
-  {
-   "title": "OpenAI Update-Aware Reasoning: Model Avoids Cheating on Its Own",
-   "slug": "update-aware-reasoning-openai-model-avoids-cheating-own",
-   "date": "2026-12-09T06:27:00.606419+00:00",
-   "draft": false,
-   "status": "live",
-   "flags": [
-    "secondhand or unconfirmed claims",
-    "SEO: Keyword in meta description"
-   ],
-   "langs": [
-    "ko"
-   ],
-   "sources": [
-    "AI Times Korea"
-   ],
-   "account": "account-1",
-   "file": "2026-12-09-update-aware-reasoning-openai-model-avoids-cheating-own.md",
-   "tags": [
-    "openai",
-    "alignment",
-    "reinforcement learning",
-    "safety",
-    "reasoning models"
-   ],
-   "category": "Safety & Security",
-   "writer_name": "AI Xplorekit Team",
-   "description": "OpenAI researchers say an internal model avoided cheating by weighing how its actions could shape future models' training, raising alignment questions.",
-   "address": "update-aware-reasoning-openai-internal",
-   "category_slug": "safety-and-security",
-   "words": 742,
-   "seo": {
-    "score": 95,
-    "checks": [
-     {
-      "k": "title",
-      "label": "Title (≤ 65 characters)",
-      "ok": true,
-      "note": "63 characters"
-     },
-     {
-      "k": "seo_title",
-      "label": "Meta title (≤ 60 characters)",
-      "ok": true,
-      "note": "50 characters"
-     },
-     {
-      "k": "desc",
-      "label": "Meta description (70–160 characters)",
-      "ok": true,
-      "note": "151 characters"
-     },
-     {
-      "k": "kw",
-      "label": "Focus keyword set",
-      "ok": true,
-      "note": "update-aware reasoning"
-     },
-     {
-      "k": "kw_title",
-      "label": "Keyword in title",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "kw_desc",
-      "label": "Keyword in meta description",
-      "ok": false,
-      "note": ""
-     },
-     {
-      "k": "kw_first",
-      "label": "Keyword in first paragraph",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "kw_head",
-      "label": "Keyword in a heading",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "kw_slug",
-      "label": "Keyword in permalink",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "slug",
-      "label": "Permalink short and clean (≤ 60 characters)",
-      "ok": true,
-      "note": "/safety-and-security/update-aware-reasoning-openai-internal"
-     },
-     {
-      "k": "words",
-      "label": "Length (≥ 450 words)",
-      "ok": true,
-      "note": "742 words"
-     },
-     {
-      "k": "cat",
-      "label": "Category assigned",
-      "ok": true,
-      "note": "Safety & Security"
-     },
-     {
-      "k": "aeo_take",
-      "label": "Key takeaways block (AEO)",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "aeo_faq",
-      "label": "FAQ block (AEO)",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "geo_attr",
-      "label": "Sources attributed in text (GEO)",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "int_links",
-      "label": "Internal links to earlier posts",
-      "ok": true,
-      "note": "links to related posts"
-     },
-     {
-      "k": "ext_nofollow",
-      "label": "Source links are nofollow",
-      "ok": true,
-      "note": "outlet links carry rel=nofollow"
-     },
-     {
-      "k": "schema",
-      "label": "Schema markup (JSON-LD)",
-      "ok": true,
-      "note": "NewsArticle + Breadcrumb + FAQ"
-     },
-     {
-      "k": "img",
-      "label": "Image with credit and alt text",
-      "ok": true,
-      "note": "open-licence image"
-     },
-     {
-      "k": "src",
-      "label": "Sources listed",
-      "ok": true,
-      "note": "1 source(s)"
-     }
-    ]
-   },
-   "image": {
-    "src": "/img/posts/2026-12-09-update-aware-reasoning-openai-model-avoids-cheating-own.jpg",
-    "credit": "Image: “C19orf85 annotated conceptual translation Miller Pan”, Miller Pan, with OpenAI Codex assistance for code, annotation and presentation. Figures use RefSeq/UCSC data, Clustal Omega output, and IQ-TREE/LSD2 analyses; no generative-image model was used., Public domain, via Wikimedia Commons",
-    "crop": "50% 50%",
-    "zoom": "1"
-   },
-   "url": "https://ai.xplorekit.online/safety-and-security/update-aware-reasoning-openai-internal",
-   "live": true,
-   "checked": "2026-12-10T12:28:59.450353+00:00"
-  },
-  {
-   "title": "Chonnam National University Plans a GPU Cluster for Regional Schools",
-   "slug": "gpu-cluster-chonnam-national-university-plans-regional",
-   "date": "2026-12-09T03:26:41.456279+00:00",
-   "draft": false,
-   "status": "live",
-   "flags": [
-    "SEO: Title (≤ 65 characters)"
-   ],
-   "langs": [
-    "ko"
-   ],
-   "sources": [
-    "AI Times Korea"
-   ],
-   "account": "account-1",
-   "file": "2026-12-09-gpu-cluster-chonnam-national-university-plans-regional.md",
-   "tags": [
-    "south korea",
-    "universities",
-    "gpu",
-    "ai education",
-    "compute"
-   ],
-   "category": "Education",
-   "writer_name": "AI Xplorekit Team",
-   "description": "Chonnam National University plans a 2.32 billion won GPU cluster to share computing with southwest Korean universities for AI teaching and research.",
-   "address": "gpu-cluster-chonnam-national-university",
-   "category_slug": "education",
-   "words": 748,
-   "seo": {
-    "score": 95,
-    "checks": [
-     {
-      "k": "title",
-      "label": "Title (≤ 65 characters)",
-      "ok": false,
-      "note": "68 characters"
-     },
-     {
-      "k": "seo_title",
-      "label": "Meta title (≤ 60 characters)",
-      "ok": true,
-      "note": "54 characters"
-     },
-     {
-      "k": "desc",
-      "label": "Meta description (70–160 characters)",
-      "ok": true,
-      "note": "148 characters"
-     },
-     {
-      "k": "kw",
-      "label": "Focus keyword set",
-      "ok": true,
-      "note": "gpu cluster"
-     },
-     {
-      "k": "kw_title",
-      "label": "Keyword in title",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "kw_desc",
-      "label": "Keyword in meta description",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "kw_first",
-      "label": "Keyword in first paragraph",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "kw_head",
-      "label": "Keyword in a heading",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "kw_slug",
-      "label": "Keyword in permalink",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "slug",
-      "label": "Permalink short and clean (≤ 60 characters)",
-      "ok": true,
-      "note": "/education/gpu-cluster-chonnam-national-university"
-     },
-     {
-      "k": "words",
-      "label": "Length (≥ 450 words)",
-      "ok": true,
-      "note": "748 words"
-     },
-     {
-      "k": "cat",
-      "label": "Category assigned",
-      "ok": true,
-      "note": "Education"
-     },
-     {
-      "k": "aeo_take",
-      "label": "Key takeaways block (AEO)",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "aeo_faq",
-      "label": "FAQ block (AEO)",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "geo_attr",
-      "label": "Sources attributed in text (GEO)",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "int_links",
-      "label": "Internal links to earlier posts",
-      "ok": true,
-      "note": "links to related posts"
-     },
-     {
-      "k": "ext_nofollow",
-      "label": "Source links are nofollow",
-      "ok": true,
-      "note": "outlet links carry rel=nofollow"
-     },
-     {
-      "k": "schema",
-      "label": "Schema markup (JSON-LD)",
-      "ok": true,
-      "note": "NewsArticle + Breadcrumb + FAQ"
-     },
-     {
-      "k": "img",
-      "label": "Image with credit and alt text",
-      "ok": true,
-      "note": "open-licence image"
-     },
-     {
-      "k": "src",
-      "label": "Sources listed",
-      "ok": true,
-      "note": "1 source(s)"
-     }
-    ]
-   },
-   "image": {
-    "src": "/img/posts/2026-12-09-gpu-cluster-chonnam-national-university-plans-regional.jpg",
-    "credit": "Image: “Tesla-NVIDIA GPU cluster (3706444821)”, ChrisDag, CC BY 2.0, via Wikimedia Commons",
-    "crop": "50% 50%",
-    "zoom": "1"
-   },
-   "url": "https://ai.xplorekit.online/education/gpu-cluster-chonnam-national-university",
-   "live": true,
-   "checked": "2026-12-10T12:28:59.450353+00:00"
-  },
-  {
-   "title": "Seoul National University Shows AI Content Leadership Projects",
-   "slug": "ai-content-leadership-seoul-national-university-shows",
-   "date": "2026-12-09T03:26:41.456279+00:00",
-   "draft": false,
-   "status": "live",
-   "flags": [],
-   "langs": [
-    "ko"
-   ],
-   "sources": [
-    "AI Times Korea"
-   ],
-   "account": "account-1",
-   "file": "2026-12-09-ai-content-leadership-seoul-national-university-shows.md",
-   "tags": [
-    "seoul national university",
-    "ai education",
-    "content industry",
-    "south korea",
-    "workflow"
-   ],
-   "category": "Education",
-   "writer_name": "AI Xplorekit Team",
-   "description": "Seoul National University will exhibit 12 team projects from its AI content leadership course on Dec. 16, showing how media professionals adopt AI.",
-   "address": "ai-content-leadership-course-snu",
-   "category_slug": "education",
-   "words": 717,
-   "seo": {
-    "score": 100,
-    "checks": [
-     {
-      "k": "title",
-      "label": "Title (≤ 65 characters)",
-      "ok": true,
-      "note": "62 characters"
-     },
-     {
-      "k": "seo_title",
-      "label": "Meta title (≤ 60 characters)",
-      "ok": true,
-      "note": "52 characters"
-     },
-     {
-      "k": "desc",
-      "label": "Meta description (70–160 characters)",
-      "ok": true,
-      "note": "147 characters"
-     },
-     {
-      "k": "kw",
-      "label": "Focus keyword set",
-      "ok": true,
-      "note": "ai content leadership"
-     },
-     {
-      "k": "kw_title",
-      "label": "Keyword in title",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "kw_desc",
-      "label": "Keyword in meta description",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "kw_first",
-      "label": "Keyword in first paragraph",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "kw_head",
-      "label": "Keyword in a heading",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "kw_slug",
-      "label": "Keyword in permalink",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "slug",
-      "label": "Permalink short and clean (≤ 60 characters)",
-      "ok": true,
-      "note": "/education/ai-content-leadership-course-snu"
-     },
-     {
-      "k": "words",
-      "label": "Length (≥ 450 words)",
-      "ok": true,
-      "note": "717 words"
-     },
-     {
-      "k": "cat",
-      "label": "Category assigned",
-      "ok": true,
-      "note": "Education"
-     },
-     {
-      "k": "aeo_take",
-      "label": "Key takeaways block (AEO)",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "aeo_faq",
-      "label": "FAQ block (AEO)",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "geo_attr",
-      "label": "Sources attributed in text (GEO)",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "int_links",
-      "label": "Internal links to earlier posts",
-      "ok": true,
-      "note": "links to related posts"
-     },
-     {
-      "k": "ext_nofollow",
-      "label": "Source links are nofollow",
-      "ok": true,
-      "note": "outlet links carry rel=nofollow"
-     },
-     {
-      "k": "schema",
-      "label": "Schema markup (JSON-LD)",
-      "ok": true,
-      "note": "NewsArticle + Breadcrumb + FAQ"
-     },
-     {
-      "k": "img",
-      "label": "Image with credit and alt text",
-      "ok": true,
-      "note": "open-licence image"
-     },
-     {
-      "k": "src",
-      "label": "Sources listed",
-      "ok": true,
-      "note": "1 source(s)"
-     }
-    ]
-   },
-   "image": {
-    "src": "/img/posts/2026-12-09-ai-content-leadership-seoul-national-university-shows.jpg",
-    "credit": "Image: “Last Address - Saint Petersburg, Dekabristov Street, 62-64 (2025-03-25). 02”, Sergey Strukov\n\n\n This file is licensed under the Creative Commons Attribution-Share Alike 4.0 International license.Attribution: Sergey Strukov\nYou are free:\nto share – to copy, distribute and transmit the work\nto remix – to adapt the work\nUnder the following conditions:\nattribution – You must give appropriate credit, provide a link to the license, and indicate if changes were made. You may do so in any reasonable manner, but not in any way that suggests the licensor endorses you or your use.\nshare alike – If you remix, transform, or build upon the material, you must distribute your contributions under the same or compatible license as the original.https://creativecommons.org/licenses/by-sa/4.0CC BY-SA 4.0 Creative Commons Attribution-Share Alike 4.0 truetrue\n \n\n.mw-parser-output .messagebox{margin:4px 0;width:auto;border-collapse:collapse;border:2px solid var(--border-color-progressive,#6485d1);background-color:var(--background-color-neutral-subtle,#fbfcff);color:var(--color-base,#202122);box-sizing:border-box;border-inline-start-width:8px}.mw-parser-output .messagebox.mbox-small{font-size:88%;line-height:1.25em}.mw-parser-output .mbox-warning,.mw-parser-output .mbox-speedy{border:2px solid var(--border-color-error,#b22222);background:var(--background-color-error-subtle,#ffdbdb);border-inline-start-width:8px}.mw-parser-output .mbox-serious,.mw-parser-output .mbox-delete,.mw-parser-output .mbox-stop{border:2px solid var(--border-color-error,#b22222);border-inline-start-width:8px}.mw-parser-output .mbox-issue,.mw-parser-output .mbox-content{border:2px solid #f28500;background:var(--background-color-warning-subtle,#ffe);border-inline-start-width:8px}.mw-parser-output .mbox-query,.mw-parser-output .mbox-style{border:2px solid #f4c430;background:var(--background-color-warning-subtle,#ffe);border-inline-start-width:8px}.mw-parser-output .mbox-shit{border:2px solid #960;border-inline-start-width:8px}.mw-parser-output .mbox-license{border:2px solid #88a;border-inline-start-width:initial}.mw-parser-output .mbox-legal{border:2px solid var(--border-color-notice,#666);background:var(--background-color-base,#fff);border-inline-start-width:8px}.mw-parser-output .mbox-honor{border:2px solid #ca3;background:var(--background-color-warning-subtle,#fcf4db);border-inline-start-width:8px}.mw-parser-output .mbox-growth{border:2px solid #8d4;background:var(--background-color-success-subtle,#d5fdf4);border-inline-start-width:8px}.mw-parser-output .mbox-move{border:2px solid #93c;border-inline-start-width:8px}.mw-parser-output .mbox-protection,.mw-parser-output .mbox-message{border:2px solid var(--border-color-base,#aaa);border-inline-start-width:8px}.mw-parser-output .messagebox .mbox-text{border:none;padding:0.25em 0.9em;width:100%}.mw-parser-output .messagebox .mbox-image{border:none;padding-top:2px;padding-bottom:2px;padding-inline-start:0.9em;padding-inline-end:0;text-align:center}.mw-parser-output .messagebox .mbox-imageright{border:none;padding-top:2px;padding-bottom:2px;padding-inline-start:0;padding-inline-end:0.9em;text-align:center}.mw-parser-output .messagebox .mbox-empty-cell{border:none;padding:0;width:1px}.mw-parser-output .messagebox .mbox-invalid-type{text-align:center}@media(min-width:720px){.mw-parser-output .messagebox{margin:4px 10%}.mw-parser-output .messagebox.mbox-small{clear:right;float:right;margin:4px 0 4px 1em;width:238px}}body.skin--responsive .mw-parser-output table.messagebox img{max-width:none!important}This work is free and may be used by anyone for any purpose. If you wish to use this content, you do not need to request permission as long as you follow any licensing requirements mentioned on this page.\nThe Wikimedia Foundation has received an e-mail confirming that the copyright holder has approved publication under the terms mentioned on this page. This correspondence has been reviewed by a Volunteer Response Team (VRT) member and stored in our permission archive. The correspondence is available to trusted volunteers as ticket #2018020210010126.\nIf you have questions about the archived correspondence, please use the VRT noticeboard.\nTicket link: https://ticket.wikimedia.org/otrs/index.pl?Action=AgentTicketZoom&TicketNumber=2018020210010126\nFind other files from the same ticket:, CC BY-SA 4.0, via Wikimedia Commons",
-    "crop": "50% 50%",
-    "zoom": "1"
-   },
-   "url": "https://ai.xplorekit.online/education/ai-content-leadership-course-snu",
-   "live": true,
-   "checked": "2026-12-10T12:28:59.450353+00:00"
+   "checked": "2026-12-10T15:29:20.178549+00:00"
   }
  ]
 }
