@@ -1,22 +1,27 @@
 {
- "last_run": "2026-12-09T21:28:08.417103+00:00",
+ "last_run": "2026-12-10T00:28:09.670763+00:00",
  "run": {
-  "at": "2026-12-09T21:28:08.417103+00:00",
-  "seconds": 104,
-  "written": 2,
-  "failed": 1,
+  "at": "2026-12-10T00:28:09.670763+00:00",
+  "seconds": 134,
+  "written": 3,
+  "failed": 0,
   "accounts": 1,
   "picked": 3,
   "batch": [
    {
-    "title": "Urban Company Scales Partner Support 6x With Voice Agents",
-    "file": "2026-12-09-voice-agents-urban-company-scales-partner-support-6x.md",
+    "title": "Pocket FM ElevenLabs Tools Reach 300,000 Writers",
+    "file": "2026-12-10-pocket-fm-elevenlabs-tools-reach-300-000-writers.md",
     "status": "live"
    },
    {
-    "title": "Google Gemini Agent Goes Global for Enterprise Teams",
-    "file": "2026-12-09-gemini-agent-google-goes-global-enterprise-teams.md",
-    "status": "live"
+    "title": "Google AI Ultra Plan Now Works in Third-Party Coding Agents",
+    "file": "2026-12-10-google-ai-ultra-plan-now-works-third-party-coding-agents.md",
+    "status": "review"
+   },
+   {
+    "title": "Cohere Transcribe 2.0 Brings Open Speech Recognition to 14 Languages",
+    "file": "2026-12-10-cohere-transcribe-2-0-brings-open-speech-recognition-14.md",
+    "status": "review"
    }
   ]
  },
@@ -618,24 +623,542 @@
      "status": "live"
     }
    ]
+  },
+  {
+   "at": "2026-12-10T00:28:09.670763+00:00",
+   "seconds": 134,
+   "written": 3,
+   "failed": 0,
+   "accounts": 1,
+   "picked": 3,
+   "batch": [
+    {
+     "title": "Pocket FM ElevenLabs Tools Reach 300,000 Writers",
+     "file": "2026-12-10-pocket-fm-elevenlabs-tools-reach-300-000-writers.md",
+     "status": "live"
+    },
+    {
+     "title": "Google AI Ultra Plan Now Works in Third-Party Coding Agents",
+     "file": "2026-12-10-google-ai-ultra-plan-now-works-third-party-coding-agents.md",
+     "status": "review"
+    },
+    {
+     "title": "Cohere Transcribe 2.0 Brings Open Speech Recognition to 14 Languages",
+     "file": "2026-12-10-cohere-transcribe-2-0-brings-open-speech-recognition-14.md",
+     "status": "review"
+    }
+   ]
   }
  ],
  "mode": "draft",
  "accounts_configured": 1,
  "accounts_used": {
-  "account-1": 4
+  "account-1": 6
  },
  "target_configured": true,
  "target_label": "",
  "target_repo": "MirzaNumanBaig/AI-xplorekit",
  "site_url": "https://ai.xplorekit.online",
  "model": "sonnet",
- "written_last_run": 2,
- "errors": [
-  "OpenAI and Moonshot partner to introduce earlier interventio… → meta wording in draft: material available"
- ],
- "posts_total": 84,
+ "written_last_run": 3,
+ "errors": [],
+ "posts_total": 87,
  "posts": [
+  {
+   "title": "Pocket FM ElevenLabs Tools Reach 300,000 Writers",
+   "slug": "pocket-fm-elevenlabs-tools-reach-300-000-writers",
+   "date": "2026-12-10T00:28:09.670763+00:00",
+   "draft": false,
+   "status": "live",
+   "flags": [],
+   "langs": [
+    "en"
+   ],
+   "sources": [
+    "ElevenLabs"
+   ],
+   "account": "account-1",
+   "file": "2026-12-10-pocket-fm-elevenlabs-tools-reach-300-000-writers.md",
+   "tags": [
+    "elevenlabs",
+    "pocket fm",
+    "voice ai",
+    "audio series",
+    "india"
+   ],
+   "category": "Media & Creators",
+   "writer_name": "AI Xplorekit Team",
+   "description": "Pocket FM ElevenLabs tools let 300,000 writers produce audio series, with a claimed 10x speedup, according to ElevenLabs' own customer story.",
+   "address": "pocket-fm-elevenlabs-300-000",
+   "category_slug": "media-and-creators",
+   "words": 748,
+   "seo": {
+    "score": 100,
+    "checks": [
+     {
+      "k": "title",
+      "label": "Title (≤ 65 characters)",
+      "ok": true,
+      "note": "48 characters"
+     },
+     {
+      "k": "seo_title",
+      "label": "Meta title (≤ 60 characters)",
+      "ok": true,
+      "note": "53 characters"
+     },
+     {
+      "k": "desc",
+      "label": "Meta description (70–160 characters)",
+      "ok": true,
+      "note": "141 characters"
+     },
+     {
+      "k": "kw",
+      "label": "Focus keyword set",
+      "ok": true,
+      "note": "pocket fm elevenlabs"
+     },
+     {
+      "k": "kw_title",
+      "label": "Keyword in title",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_desc",
+      "label": "Keyword in meta description",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_first",
+      "label": "Keyword in first paragraph",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_head",
+      "label": "Keyword in a heading",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_slug",
+      "label": "Keyword in permalink",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "slug",
+      "label": "Permalink short and clean (≤ 60 characters)",
+      "ok": true,
+      "note": "/media-and-creators/pocket-fm-elevenlabs-300-000"
+     },
+     {
+      "k": "words",
+      "label": "Length (≥ 450 words)",
+      "ok": true,
+      "note": "748 words"
+     },
+     {
+      "k": "cat",
+      "label": "Category assigned",
+      "ok": true,
+      "note": "Media & Creators"
+     },
+     {
+      "k": "aeo_take",
+      "label": "Key takeaways block (AEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "aeo_faq",
+      "label": "FAQ block (AEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "geo_attr",
+      "label": "Sources attributed in text (GEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "int_links",
+      "label": "Internal links to earlier posts",
+      "ok": true,
+      "note": "links to related posts"
+     },
+     {
+      "k": "ext_nofollow",
+      "label": "Source links are nofollow",
+      "ok": true,
+      "note": "outlet links carry rel=nofollow"
+     },
+     {
+      "k": "schema",
+      "label": "Schema markup (JSON-LD)",
+      "ok": true,
+      "note": "NewsArticle + Breadcrumb + FAQ"
+     },
+     {
+      "k": "img",
+      "label": "Image with credit and alt text",
+      "ok": true,
+      "note": "open-licence image"
+     },
+     {
+      "k": "src",
+      "label": "Sources listed",
+      "ok": true,
+      "note": "1 source(s)"
+     }
+    ]
+   },
+   "image": {
+    "src": "/img/posts/2026-12-10-pocket-fm-elevenlabs-tools-reach-300-000-writers.jpg",
+    "credit": "Image: “Midjourney: 25 variations of an industrial warehouse”, kevin dooley, CC BY 2.0, via Openverse",
+    "crop": "50% 50%",
+    "zoom": "1"
+   },
+   "url": "https://ai.xplorekit.online/media-and-creators/pocket-fm-elevenlabs-300-000",
+   "live": false,
+   "checked": "2026-12-10T00:28:09.670763+00:00"
+  },
+  {
+   "title": "Google AI Ultra Plan Now Works in Third-Party Coding Agents",
+   "slug": "google-ai-ultra-plan-now-works-third-party-coding-agents",
+   "date": "2026-12-10T00:28:09.670763+00:00",
+   "draft": true,
+   "status": "review",
+   "flags": [
+    "SEO: Keyword in meta description"
+   ],
+   "langs": [
+    "en"
+   ],
+   "sources": [
+    "Google AI Blog",
+    "9to5Google",
+    "9to5Google"
+   ],
+   "account": "account-1",
+   "file": "2026-12-10-google-ai-ultra-plan-now-works-third-party-coding-agents.md",
+   "tags": [
+    "google",
+    "gemini 4",
+    "coding agents",
+    "ai ultra",
+    "developer tools"
+   ],
+   "category": "Frontier Models",
+   "writer_name": "AI Xplorekit Team",
+   "description": "Google is piloting a program letting AI Ultra subscribers use Gemini 4 inside seven third-party coding agents through January 9, 2027.",
+   "address": "google-ai-ultra-plan-opens",
+   "category_slug": "frontier-models",
+   "words": 756,
+   "seo": {
+    "score": 95,
+    "checks": [
+     {
+      "k": "title",
+      "label": "Title (≤ 65 characters)",
+      "ok": true,
+      "note": "59 characters"
+     },
+     {
+      "k": "seo_title",
+      "label": "Meta title (≤ 60 characters)",
+      "ok": true,
+      "note": "55 characters"
+     },
+     {
+      "k": "desc",
+      "label": "Meta description (70–160 characters)",
+      "ok": true,
+      "note": "134 characters"
+     },
+     {
+      "k": "kw",
+      "label": "Focus keyword set",
+      "ok": true,
+      "note": "google ai ultra"
+     },
+     {
+      "k": "kw_title",
+      "label": "Keyword in title",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_desc",
+      "label": "Keyword in meta description",
+      "ok": false,
+      "note": ""
+     },
+     {
+      "k": "kw_first",
+      "label": "Keyword in first paragraph",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_head",
+      "label": "Keyword in a heading",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_slug",
+      "label": "Keyword in permalink",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "slug",
+      "label": "Permalink short and clean (≤ 60 characters)",
+      "ok": true,
+      "note": "/frontier-models/google-ai-ultra-plan-opens"
+     },
+     {
+      "k": "words",
+      "label": "Length (≥ 450 words)",
+      "ok": true,
+      "note": "756 words"
+     },
+     {
+      "k": "cat",
+      "label": "Category assigned",
+      "ok": true,
+      "note": "Frontier Models"
+     },
+     {
+      "k": "aeo_take",
+      "label": "Key takeaways block (AEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "aeo_faq",
+      "label": "FAQ block (AEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "geo_attr",
+      "label": "Sources attributed in text (GEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "int_links",
+      "label": "Internal links to earlier posts",
+      "ok": true,
+      "note": "links to related posts"
+     },
+     {
+      "k": "ext_nofollow",
+      "label": "Source links are nofollow",
+      "ok": true,
+      "note": "outlet links carry rel=nofollow"
+     },
+     {
+      "k": "schema",
+      "label": "Schema markup (JSON-LD)",
+      "ok": true,
+      "note": "NewsArticle + Breadcrumb + FAQ"
+     },
+     {
+      "k": "img",
+      "label": "Image with credit and alt text",
+      "ok": true,
+      "note": "open-licence image"
+     },
+     {
+      "k": "src",
+      "label": "Sources listed",
+      "ok": true,
+      "note": "3 source(s)"
+     }
+    ]
+   },
+   "image": {
+    "src": "/img/posts/2026-12-10-google-ai-ultra-plan-now-works-third-party-coding-agents.jpg",
+    "credit": "Image: “Gemini 5 Elliot See water egress training”, NASA, Public domain, via Wikimedia Commons",
+    "crop": "50% 50%",
+    "zoom": "1"
+   },
+   "url": "https://ai.xplorekit.online/frontier-models/google-ai-ultra-plan-opens",
+   "live": false,
+   "checked": "2026-12-10T00:28:09.670763+00:00"
+  },
+  {
+   "title": "Cohere Transcribe 2.0 Brings Open Speech Recognition to 14 Languages",
+   "slug": "cohere-transcribe-2-0-brings-open-speech-recognition-14",
+   "date": "2026-12-10T00:28:09.670763+00:00",
+   "draft": true,
+   "status": "review",
+   "flags": [
+    "SEO: Title (≤ 65 characters)"
+   ],
+   "langs": [
+    "en"
+   ],
+   "sources": [
+    "MarkTechPost"
+   ],
+   "account": "account-1",
+   "file": "2026-12-10-cohere-transcribe-2-0-brings-open-speech-recognition-14.md",
+   "tags": [
+    "cohere",
+    "speech recognition",
+    "open weights",
+    "asr",
+    "apache 2.0"
+   ],
+   "category": "Open Source",
+   "writer_name": "AI Xplorekit Team",
+   "description": "Cohere Transcribe 2.0 is a 2B open-weight speech recognition model under Apache 2.0, with a 450M Nano variant for consumer devices.",
+   "address": "cohere-transcribe-2-0-open",
+   "category_slug": "open-source",
+   "words": 702,
+   "seo": {
+    "score": 95,
+    "checks": [
+     {
+      "k": "title",
+      "label": "Title (≤ 65 characters)",
+      "ok": false,
+      "note": "68 characters"
+     },
+     {
+      "k": "seo_title",
+      "label": "Meta title (≤ 60 characters)",
+      "ok": true,
+      "note": "52 characters"
+     },
+     {
+      "k": "desc",
+      "label": "Meta description (70–160 characters)",
+      "ok": true,
+      "note": "131 characters"
+     },
+     {
+      "k": "kw",
+      "label": "Focus keyword set",
+      "ok": true,
+      "note": "cohere transcribe 2.0"
+     },
+     {
+      "k": "kw_title",
+      "label": "Keyword in title",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_desc",
+      "label": "Keyword in meta description",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_first",
+      "label": "Keyword in first paragraph",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_head",
+      "label": "Keyword in a heading",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_slug",
+      "label": "Keyword in permalink",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "slug",
+      "label": "Permalink short and clean (≤ 60 characters)",
+      "ok": true,
+      "note": "/open-source/cohere-transcribe-2-0-open"
+     },
+     {
+      "k": "words",
+      "label": "Length (≥ 450 words)",
+      "ok": true,
+      "note": "702 words"
+     },
+     {
+      "k": "cat",
+      "label": "Category assigned",
+      "ok": true,
+      "note": "Open Source"
+     },
+     {
+      "k": "aeo_take",
+      "label": "Key takeaways block (AEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "aeo_faq",
+      "label": "FAQ block (AEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "geo_attr",
+      "label": "Sources attributed in text (GEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "int_links",
+      "label": "Internal links to earlier posts",
+      "ok": true,
+      "note": "links to related posts"
+     },
+     {
+      "k": "ext_nofollow",
+      "label": "Source links are nofollow",
+      "ok": true,
+      "note": "outlet links carry rel=nofollow"
+     },
+     {
+      "k": "schema",
+      "label": "Schema markup (JSON-LD)",
+      "ok": true,
+      "note": "NewsArticle + Breadcrumb + FAQ"
+     },
+     {
+      "k": "img",
+      "label": "Image with credit and alt text",
+      "ok": true,
+      "note": "open-licence image"
+     },
+     {
+      "k": "src",
+      "label": "Sources listed",
+      "ok": true,
+      "note": "1 source(s)"
+     }
+    ]
+   },
+   "image": {
+    "src": "/img/posts/2026-12-10-cohere-transcribe-2-0-brings-open-speech-recognition-14.jpg",
+    "credit": "Image: “Screenshot of the Open Source CMS Supabase”, TheTimmathy, CC BY-SA 4.0, via Wikimedia Commons",
+    "crop": "50% 50%",
+    "zoom": "1"
+   },
+   "url": "https://ai.xplorekit.online/open-source/cohere-transcribe-2-0-open",
+   "live": false,
+   "checked": "2026-12-10T00:28:09.670763+00:00"
+  },
   {
    "title": "Urban Company Scales Partner Support 6x With Voice Agents",
    "slug": "voice-agents-urban-company-scales-partner-support-6x",
@@ -796,8 +1319,8 @@
     "zoom": "1"
    },
    "url": "https://ai.xplorekit.online/enterprise/voice-agents-urban-company-scale",
-   "live": false,
-   "checked": "2026-12-09T21:28:08.417103+00:00"
+   "live": true,
+   "checked": "2026-12-10T00:28:09.670763+00:00"
   },
   {
    "title": "Google Gemini Agent Goes Global for Enterprise Teams",
@@ -959,8 +1482,8 @@
     "zoom": "1"
    },
    "url": "https://ai.xplorekit.online/enterprise/gemini-agent-google-launches-globally",
-   "live": false,
-   "checked": "2026-12-09T21:28:08.417103+00:00"
+   "live": true,
+   "checked": "2026-12-10T00:28:09.670763+00:00"
   },
   {
    "title": "AgentCore Payments Brings Agentic Payments to AWS Agents",
@@ -1125,7 +1648,7 @@
    },
    "url": "https://ai.xplorekit.online/enterprise/agentic-payments-aws-agentcore-adds",
    "live": false,
-   "checked": "2026-12-09T21:28:08.417103+00:00"
+   "checked": "2026-12-10T00:28:09.670763+00:00"
   },
   {
    "title": "Google builds an AI research assistant for South Africa",
@@ -1290,7 +1813,7 @@
    },
    "url": "https://ai.xplorekit.online/regulation/ai-research-assistant-policymakers-google",
    "live": false,
-   "checked": "2026-12-09T21:28:08.417103+00:00"
+   "checked": "2026-12-10T00:28:09.670763+00:00"
   },
   {
    "title": "MyLLM 1.0 Is an AI Subscription Gateway for Whole Teams",
@@ -1453,7 +1976,7 @@
    },
    "url": "https://ai.xplorekit.online/open-source/ai-subscription-gateway-myllm-1",
    "live": true,
-   "checked": "2026-12-09T21:28:08.417103+00:00"
+   "checked": "2026-12-10T00:28:09.670763+00:00"
   },
   {
    "title": "Gemini agent for work rolls out globally with new \"Minis\"",
@@ -1619,7 +2142,7 @@
    },
    "url": "https://ai.xplorekit.online/enterprise/gemini-agent-work-rolls-out",
    "live": true,
-   "checked": "2026-12-09T21:28:08.417103+00:00"
+   "checked": "2026-12-10T00:28:09.670763+00:00"
   },
   {
    "title": "AI 2027 report: how its forecasts hold up after 18 months",
@@ -1782,7 +2305,7 @@
    },
    "url": "https://ai.xplorekit.online/safety-and-security/ai-2027-report-forecast-track",
    "live": true,
-   "checked": "2026-12-09T21:28:08.417103+00:00"
+   "checked": "2026-12-10T00:28:09.670763+00:00"
   },
   {
    "title": "Nano Banana 3: Google's Image Model Adds Editable Layers",
@@ -1949,7 +2472,7 @@
    },
    "url": "https://ai.xplorekit.online/frontier-models/nano-banana-3-google-layered-20261209",
    "live": true,
-   "checked": "2026-12-09T21:28:08.417103+00:00"
+   "checked": "2026-12-10T00:28:09.670763+00:00"
   },
   {
    "title": "Gemini 4 Live Cuts Voice Latency to 0.39 Seconds",
@@ -2116,7 +2639,7 @@
    },
    "url": "https://ai.xplorekit.online/frontier-models/gemini-4-live-0-39s",
    "live": true,
-   "checked": "2026-12-09T21:28:08.417103+00:00"
+   "checked": "2026-12-10T00:28:09.670763+00:00"
   },
   {
    "title": "ShengShu's Vidu S3 Brings Real-Time AI Avatar Open Weights",
@@ -2281,7 +2804,7 @@
    },
    "url": "https://ai.xplorekit.online/open-source/real-time-ai-avatar-vidu",
    "live": false,
-   "checked": "2026-12-09T21:28:08.417103+00:00"
+   "checked": "2026-12-10T00:28:09.670763+00:00"
   },
   {
    "title": "Open-weight model Kimi K3.1 Pro matches Claude Mythos 5 on cyber tests",
@@ -2447,7 +2970,7 @@
    },
    "url": "https://ai.xplorekit.online/safety-and-security/open-weight-model-matches-claude",
    "live": false,
-   "checked": "2026-12-09T21:28:08.417103+00:00"
+   "checked": "2026-12-10T00:28:09.670763+00:00"
   },
   {
    "title": "Sovereign Defense AI Alliance Launched by NC AI and Hyundai",
@@ -2610,7 +3133,7 @@
    },
    "url": "https://ai.xplorekit.online/geopolitics/sovereign-defense-ai-alliance-nc",
    "live": true,
-   "checked": "2026-12-09T21:28:08.417103+00:00"
+   "checked": "2026-12-10T00:28:09.670763+00:00"
   },
   {
    "title": "Nano Banana 3: Google's Layered Image Model Reaches Free Users",
@@ -2778,7 +3301,7 @@
    },
    "url": "https://ai.xplorekit.online/frontier-models/nano-banana-3-google-layered",
    "live": true,
-   "checked": "2026-12-09T21:28:08.417103+00:00"
+   "checked": "2026-12-10T00:28:09.670763+00:00"
   },
   {
    "title": "OpenAI Update-Aware Reasoning: Model Avoids Cheating on Its Own",
@@ -2944,7 +3467,7 @@
    },
    "url": "https://ai.xplorekit.online/safety-and-security/update-aware-reasoning-openai-internal",
    "live": true,
-   "checked": "2026-12-09T21:28:08.417103+00:00"
+   "checked": "2026-12-10T00:28:09.670763+00:00"
   },
   {
    "title": "Chonnam National University Plans a GPU Cluster for Regional Schools",
@@ -3109,7 +3632,7 @@
    },
    "url": "https://ai.xplorekit.online/education/gpu-cluster-chonnam-national-university",
    "live": true,
-   "checked": "2026-12-09T21:28:08.417103+00:00"
+   "checked": "2026-12-10T00:28:09.670763+00:00"
   },
   {
    "title": "Seoul National University Shows AI Content Leadership Projects",
@@ -3272,7 +3795,7 @@
    },
    "url": "https://ai.xplorekit.online/education/ai-content-leadership-course-snu",
    "live": true,
-   "checked": "2026-12-09T21:28:08.417103+00:00"
+   "checked": "2026-12-10T00:28:09.670763+00:00"
   },
   {
    "title": "Neuromorphic AI Chip Runs YOLO on 0.5 W, AA-Battery Power",
@@ -3437,7 +3960,7 @@
    },
    "url": "https://ai.xplorekit.online/semiconductors/neuromorphic-ai-chip-runs-yolo",
    "live": true,
-   "checked": "2026-12-09T21:28:08.417103+00:00"
+   "checked": "2026-12-10T00:28:09.670763+00:00"
   },
   {
    "title": "Agent Swarm Scaling: Altman's New Axis for AI Progress",
@@ -3600,7 +4123,7 @@
    },
    "url": "https://ai.xplorekit.online/frontier-models/agent-swarm-scaling-altman-next",
    "live": true,
-   "checked": "2026-12-09T21:28:08.417103+00:00"
+   "checked": "2026-12-10T00:28:09.670763+00:00"
   },
   {
    "title": "Meta Muse Ember 1.1 Matches GPT-6.2 Sol at Half the Cost",
@@ -3765,7 +4288,7 @@
    },
    "url": "https://ai.xplorekit.online/frontier-models/muse-ember-1-meta-small",
    "live": true,
-   "checked": "2026-12-09T21:28:08.417103+00:00"
+   "checked": "2026-12-10T00:28:09.670763+00:00"
   },
   {
    "title": "Amazon Transcribe Synchronous API Returns Transcripts in Seconds",
@@ -3928,7 +4451,7 @@
    },
    "url": "https://ai.xplorekit.online/enterprise/amazon-transcribe-synchronous-api-changes",
    "live": true,
-   "checked": "2026-12-09T21:28:08.417103+00:00"
+   "checked": "2026-12-10T00:28:09.670763+00:00"
   },
   {
    "title": "Strands Box on Amazon Bedrock AgentCore: Sandboxed AI Agents",
@@ -4091,7 +4614,7 @@
    },
    "url": "https://ai.xplorekit.online/safety-and-security/strands-box-agentcore-sandboxed-agent",
    "live": true,
-   "checked": "2026-12-09T21:28:08.417103+00:00"
+   "checked": "2026-12-10T00:28:09.670763+00:00"
   },
   {
    "title": "Nano Banana 3: Google's Image Model Adds Layers and Styles",
@@ -4258,7 +4781,7 @@
    },
    "url": "https://ai.xplorekit.online/frontier-models/nano-banana-3-google-new",
    "live": true,
-   "checked": "2026-12-09T21:28:08.417103+00:00"
+   "checked": "2026-12-10T00:28:09.670763+00:00"
   },
   {
    "title": "Ask Advisor in Google Analytics Reviews 2026 With Gemini",
@@ -4421,7 +4944,7 @@
    },
    "url": "https://ai.xplorekit.online/enterprise/ask-advisor-google-analytics-gemini",
    "live": true,
-   "checked": "2026-12-09T21:28:08.417103+00:00"
+   "checked": "2026-12-10T00:28:09.670763+00:00"
   },
   {
    "title": "Perplexity Computer Brings AI Agents to Local NVIDIA Hardware",
@@ -4584,7 +5107,7 @@
    },
    "url": "https://ai.xplorekit.online/enterprise/perplexity-computer-runs-agents-nvidia",
    "live": true,
-   "checked": "2026-12-09T21:28:08.417103+00:00"
+   "checked": "2026-12-10T00:28:09.670763+00:00"
   },
   {
    "title": "Open-Source AI and US Dominance: A Chinese Analyst's Warning",
@@ -4747,7 +5270,7 @@
    },
    "url": "https://ai.xplorekit.online/geopolitics/open-source-ai-us-dominance",
    "live": true,
-   "checked": "2026-12-09T21:28:08.417103+00:00"
+   "checked": "2026-12-10T00:28:09.670763+00:00"
   },
   {
    "title": "Pixel Watch 5 LTE Hits Record-Low Price at Amazon",
@@ -4910,7 +5433,7 @@
    },
    "url": "https://ai.xplorekit.online/devices/pixel-watch-5-lte-price",
    "live": true,
-   "checked": "2026-12-09T21:28:08.417103+00:00"
+   "checked": "2026-12-10T00:28:09.670763+00:00"
   },
   {
    "title": "Suno Launches Human Creation Badge for AI Music",
@@ -5073,503 +5596,7 @@
    },
    "url": "https://ai.xplorekit.online/media-and-creators/human-creation-badge-suno-ai",
    "live": true,
-   "checked": "2026-12-09T21:28:08.417103+00:00"
-  },
-  {
-   "title": "KT and Nvidia Team Up on AI-Based 6G for Physical AI",
-   "slug": "ai-based-6g-kt-nvidia-team-up-physical",
-   "date": "2026-12-08T09:34:35.447676+00:00",
-   "draft": false,
-   "status": "live",
-   "flags": [],
-   "langs": [
-    "ko"
-   ],
-   "sources": [
-    "AI Times Korea"
-   ],
-   "account": "account-1",
-   "file": "2026-12-08-ai-based-6g-kt-nvidia-team-up-physical.md",
-   "tags": [
-    "kt",
-    "nvidia",
-    "6g",
-    "physical ai",
-    "telecom"
-   ],
-   "category": "Semiconductors",
-   "writer_name": "AI Xplorekit Team",
-   "description": "KT said on Dec. 8 it will research AI-based 6G with Nvidia across three areas, aiming to support robots and autonomous driving networks.",
-   "address": "ai-based-6g-kt-nvidia",
-   "category_slug": "semiconductors",
-   "words": 743,
-   "seo": {
-    "score": 100,
-    "checks": [
-     {
-      "k": "title",
-      "label": "Title (≤ 65 characters)",
-      "ok": true,
-      "note": "52 characters"
-     },
-     {
-      "k": "seo_title",
-      "label": "Meta title (≤ 60 characters)",
-      "ok": true,
-      "note": "41 characters"
-     },
-     {
-      "k": "desc",
-      "label": "Meta description (70–160 characters)",
-      "ok": true,
-      "note": "136 characters"
-     },
-     {
-      "k": "kw",
-      "label": "Focus keyword set",
-      "ok": true,
-      "note": "ai-based 6g"
-     },
-     {
-      "k": "kw_title",
-      "label": "Keyword in title",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "kw_desc",
-      "label": "Keyword in meta description",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "kw_first",
-      "label": "Keyword in first paragraph",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "kw_head",
-      "label": "Keyword in a heading",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "kw_slug",
-      "label": "Keyword in permalink",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "slug",
-      "label": "Permalink short and clean (≤ 60 characters)",
-      "ok": true,
-      "note": "/semiconductors/ai-based-6g-kt-nvidia"
-     },
-     {
-      "k": "words",
-      "label": "Length (≥ 450 words)",
-      "ok": true,
-      "note": "743 words"
-     },
-     {
-      "k": "cat",
-      "label": "Category assigned",
-      "ok": true,
-      "note": "Semiconductors"
-     },
-     {
-      "k": "aeo_take",
-      "label": "Key takeaways block (AEO)",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "aeo_faq",
-      "label": "FAQ block (AEO)",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "geo_attr",
-      "label": "Sources attributed in text (GEO)",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "int_links",
-      "label": "Internal links to earlier posts",
-      "ok": true,
-      "note": "links to related posts"
-     },
-     {
-      "k": "ext_nofollow",
-      "label": "Source links are nofollow",
-      "ok": true,
-      "note": "outlet links carry rel=nofollow"
-     },
-     {
-      "k": "schema",
-      "label": "Schema markup (JSON-LD)",
-      "ok": true,
-      "note": "NewsArticle + Breadcrumb + FAQ"
-     },
-     {
-      "k": "img",
-      "label": "Image with credit and alt text",
-      "ok": true,
-      "note": "open-licence image"
-     },
-     {
-      "k": "src",
-      "label": "Sources listed",
-      "ok": true,
-      "note": "1 source(s)"
-     }
-    ]
-   },
-   "image": {
-    "src": "/img/posts/2026-12-08-ai-based-6g-kt-nvidia-team-up-physical.jpg",
-    "credit": "Image: “2014-03-20 Munich ADAC Building (D300-8186M) by Achim Lammerts”, Achim Lammerts (Syntaxys), CC BY-SA 4.0, via Wikimedia Commons",
-    "crop": "50% 50%",
-    "zoom": "1"
-   },
-   "url": "https://ai.xplorekit.online/semiconductors/ai-based-6g-kt-nvidia",
-   "live": true,
-   "checked": "2026-12-09T21:28:08.417103+00:00"
-  },
-  {
-   "title": "Suleyman: Microsoft AI model lag behind OpenAI is deliberate",
-   "slug": "microsoft-ai-model-suleyman-lag-behind-openai-deliberate",
-   "date": "2026-12-08T09:34:35.447676+00:00",
-   "draft": false,
-   "status": "live",
-   "flags": [
-    "SEO: Keyword in meta description",
-    "SEO: Keyword in a heading"
-   ],
-   "langs": [
-    "ko"
-   ],
-   "sources": [
-    "AI Times Korea"
-   ],
-   "account": "account-1",
-   "file": "2026-12-08-microsoft-ai-model-suleyman-lag-behind-openai-deliberate.md",
-   "tags": [
-    "microsoft",
-    "mustafa suleyman",
-    "openai",
-    "anthropic",
-    "frontier models"
-   ],
-   "category": "Frontier Models",
-   "writer_name": "AI Xplorekit Team",
-   "description": "Microsoft AI CEO Mustafa Suleyman says trailing OpenAI and Anthropic by 2-3 months is a cost-driven choice, AI Times Korea reports.",
-   "address": "microsoft-ai-model-lag-deliberate",
-   "category_slug": "frontier-models",
-   "words": 673,
-   "seo": {
-    "score": 90,
-    "checks": [
-     {
-      "k": "title",
-      "label": "Title (≤ 65 characters)",
-      "ok": true,
-      "note": "60 characters"
-     },
-     {
-      "k": "seo_title",
-      "label": "Meta title (≤ 60 characters)",
-      "ok": true,
-      "note": "51 characters"
-     },
-     {
-      "k": "desc",
-      "label": "Meta description (70–160 characters)",
-      "ok": true,
-      "note": "131 characters"
-     },
-     {
-      "k": "kw",
-      "label": "Focus keyword set",
-      "ok": true,
-      "note": "microsoft ai model"
-     },
-     {
-      "k": "kw_title",
-      "label": "Keyword in title",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "kw_desc",
-      "label": "Keyword in meta description",
-      "ok": false,
-      "note": ""
-     },
-     {
-      "k": "kw_first",
-      "label": "Keyword in first paragraph",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "kw_head",
-      "label": "Keyword in a heading",
-      "ok": false,
-      "note": ""
-     },
-     {
-      "k": "kw_slug",
-      "label": "Keyword in permalink",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "slug",
-      "label": "Permalink short and clean (≤ 60 characters)",
-      "ok": true,
-      "note": "/frontier-models/microsoft-ai-model-lag-deliberate"
-     },
-     {
-      "k": "words",
-      "label": "Length (≥ 450 words)",
-      "ok": true,
-      "note": "673 words"
-     },
-     {
-      "k": "cat",
-      "label": "Category assigned",
-      "ok": true,
-      "note": "Frontier Models"
-     },
-     {
-      "k": "aeo_take",
-      "label": "Key takeaways block (AEO)",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "aeo_faq",
-      "label": "FAQ block (AEO)",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "geo_attr",
-      "label": "Sources attributed in text (GEO)",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "int_links",
-      "label": "Internal links to earlier posts",
-      "ok": true,
-      "note": "links to related posts"
-     },
-     {
-      "k": "ext_nofollow",
-      "label": "Source links are nofollow",
-      "ok": true,
-      "note": "outlet links carry rel=nofollow"
-     },
-     {
-      "k": "schema",
-      "label": "Schema markup (JSON-LD)",
-      "ok": true,
-      "note": "NewsArticle + Breadcrumb + FAQ"
-     },
-     {
-      "k": "img",
-      "label": "Image with credit and alt text",
-      "ok": true,
-      "note": "open-licence image"
-     },
-     {
-      "k": "src",
-      "label": "Sources listed",
-      "ok": true,
-      "note": "1 source(s)"
-     }
-    ]
-   },
-   "image": {
-    "src": "/img/posts/2026-12-08-microsoft-ai-model-suleyman-lag-behind-openai-deliberate.jpg",
-    "credit": "Image: “Battle of the Minds”, jurvetson, CC BY 2.0, via Openverse",
-    "crop": "50% 50%",
-    "zoom": "1"
-   },
-   "url": "https://ai.xplorekit.online/frontier-models/microsoft-ai-model-lag-deliberate",
-   "live": true,
-   "checked": "2026-12-09T21:28:08.417103+00:00"
-  },
-  {
-   "title": "Claude Code feedback drafts spend user tokens, critics say",
-   "slug": "claude-code-feedback-drafts-spend-user-tokens-critics-say",
-   "date": "2026-12-08T09:34:35.447676+00:00",
-   "draft": false,
-   "status": "live",
-   "flags": [],
-   "langs": [
-    "ja",
-    "ru"
-   ],
-   "sources": [
-    "GIGAZINE",
-    "ITmedia AI+",
-    "Habr AI",
-    "Habr AI"
-   ],
-   "account": "account-1",
-   "file": "2026-12-08-claude-code-feedback-drafts-spend-user-tokens-critics-say.md",
-   "tags": [
-    "claude code",
-    "anthropic",
-    "tokens",
-    "developer tools",
-    "privacy"
-   ],
-   "category": "Enterprise",
-   "writer_name": "AI Xplorekit Team",
-   "description": "Claude Code feedback drafts are created automatically and use the user's own tokens, GIGAZINE reports. Here is what happened and how to switch it off.",
-   "address": "claude-code-feedback-drafts-use",
-   "category_slug": "enterprise",
-   "words": 661,
-   "seo": {
-    "score": 100,
-    "checks": [
-     {
-      "k": "title",
-      "label": "Title (≤ 65 characters)",
-      "ok": true,
-      "note": "58 characters"
-     },
-     {
-      "k": "seo_title",
-      "label": "Meta title (≤ 60 characters)",
-      "ok": true,
-      "note": "43 characters"
-     },
-     {
-      "k": "desc",
-      "label": "Meta description (70–160 characters)",
-      "ok": true,
-      "note": "150 characters"
-     },
-     {
-      "k": "kw",
-      "label": "Focus keyword set",
-      "ok": true,
-      "note": "claude code feedback"
-     },
-     {
-      "k": "kw_title",
-      "label": "Keyword in title",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "kw_desc",
-      "label": "Keyword in meta description",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "kw_first",
-      "label": "Keyword in first paragraph",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "kw_head",
-      "label": "Keyword in a heading",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "kw_slug",
-      "label": "Keyword in permalink",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "slug",
-      "label": "Permalink short and clean (≤ 60 characters)",
-      "ok": true,
-      "note": "/enterprise/claude-code-feedback-drafts-use"
-     },
-     {
-      "k": "words",
-      "label": "Length (≥ 450 words)",
-      "ok": true,
-      "note": "661 words"
-     },
-     {
-      "k": "cat",
-      "label": "Category assigned",
-      "ok": true,
-      "note": "Enterprise"
-     },
-     {
-      "k": "aeo_take",
-      "label": "Key takeaways block (AEO)",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "aeo_faq",
-      "label": "FAQ block (AEO)",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "geo_attr",
-      "label": "Sources attributed in text (GEO)",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "int_links",
-      "label": "Internal links to earlier posts",
-      "ok": true,
-      "note": "links to related posts"
-     },
-     {
-      "k": "ext_nofollow",
-      "label": "Source links are nofollow",
-      "ok": true,
-      "note": "outlet links carry rel=nofollow"
-     },
-     {
-      "k": "schema",
-      "label": "Schema markup (JSON-LD)",
-      "ok": true,
-      "note": "NewsArticle + Breadcrumb + FAQ"
-     },
-     {
-      "k": "img",
-      "label": "Image with credit and alt text",
-      "ok": true,
-      "note": "open-licence image"
-     },
-     {
-      "k": "src",
-      "label": "Sources listed",
-      "ok": true,
-      "note": "4 source(s)"
-     }
-    ]
-   },
-   "image": {
-    "src": "/img/posts/2026-12-08-claude-code-feedback-drafts-spend-user-tokens-critics-say.jpg",
-    "credit": "Image: “Claude Code loGO”, WOTW2026, CC0, via Wikimedia Commons",
-    "crop": "50% 50%",
-    "zoom": "1"
-   },
-   "url": "https://ai.xplorekit.online/enterprise/claude-code-feedback-drafts-use",
-   "live": true,
-   "checked": "2026-12-09T21:28:08.417103+00:00"
+   "checked": "2026-12-10T00:28:09.670763+00:00"
   }
  ]
 }
