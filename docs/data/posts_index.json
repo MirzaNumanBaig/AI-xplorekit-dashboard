@@ -1,6 +1,506 @@
 {
  "posts": [
   {
+   "title": "MockOptix Lets Teams Unit Test NVIDIA OptiX Code Faster",
+   "slug": "mockoptix-lets-teams-unit-test-nvidia-optix-code-faster",
+   "date": "2026-12-10T18:29:14.861639+00:00",
+   "draft": false,
+   "status": "live",
+   "flags": [],
+   "langs": [
+    "en"
+   ],
+   "sources": [
+    "NVIDIA Developer"
+   ],
+   "source_urls": [
+    "https://developer.nvidia.com/blog/develop-nvidia-optix-applications-faster-with-mockoptix/"
+   ],
+   "account": "account-1",
+   "file": "2026-12-10-mockoptix-lets-teams-unit-test-nvidia-optix-code-faster.md",
+   "tags": [
+    "nvidia",
+    "optix",
+    "mockoptix",
+    "unit testing",
+    "ai coding agents"
+   ],
+   "category": "Enterprise",
+   "writer_name": "AI Xplorekit Team",
+   "description": "NVIDIA's OptiX Toolkit includes MockOptix, a mock-based testing library that helps catch OptiX API mistakes in AI-assisted code before GPU work begins.",
+   "address": "mockoptix-unit-testing-nvidia-optix",
+   "category_slug": "enterprise",
+   "words": 766,
+   "seo": {
+    "score": 100,
+    "checks": [
+     {
+      "k": "title",
+      "label": "Title (≤ 65 characters)",
+      "ok": true,
+      "note": "55 characters"
+     },
+     {
+      "k": "seo_title",
+      "label": "Meta title (≤ 60 characters)",
+      "ok": true,
+      "note": "49 characters"
+     },
+     {
+      "k": "desc",
+      "label": "Meta description (70–160 characters)",
+      "ok": true,
+      "note": "151 characters"
+     },
+     {
+      "k": "kw",
+      "label": "Focus keyword set",
+      "ok": true,
+      "note": "mockoptix"
+     },
+     {
+      "k": "kw_title",
+      "label": "Keyword in title",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_desc",
+      "label": "Keyword in meta description",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_first",
+      "label": "Keyword in first paragraph",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_head",
+      "label": "Keyword in a heading",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_slug",
+      "label": "Keyword in permalink",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "slug",
+      "label": "Permalink short and clean (≤ 60 characters)",
+      "ok": true,
+      "note": "/enterprise/mockoptix-unit-testing-nvidia-optix"
+     },
+     {
+      "k": "words",
+      "label": "Length (≥ 450 words)",
+      "ok": true,
+      "note": "766 words"
+     },
+     {
+      "k": "cat",
+      "label": "Category assigned",
+      "ok": true,
+      "note": "Enterprise"
+     },
+     {
+      "k": "aeo_take",
+      "label": "Key takeaways block (AEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "aeo_faq",
+      "label": "FAQ block (AEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "geo_attr",
+      "label": "Sources attributed in text (GEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "int_links",
+      "label": "Internal links to earlier posts",
+      "ok": true,
+      "note": "links to related posts"
+     },
+     {
+      "k": "ext_nofollow",
+      "label": "Source links are nofollow",
+      "ok": true,
+      "note": "outlet links carry rel=nofollow"
+     },
+     {
+      "k": "schema",
+      "label": "Schema markup (JSON-LD)",
+      "ok": true,
+      "note": "NewsArticle + Breadcrumb + FAQ"
+     },
+     {
+      "k": "img",
+      "label": "Image with credit and alt text",
+      "ok": true,
+      "note": "open-licence image"
+     },
+     {
+      "k": "src",
+      "label": "Sources listed",
+      "ok": true,
+      "note": "1 source(s)"
+     }
+    ]
+   },
+   "image": {
+    "src": "/img/posts/2026-12-10-mockoptix-lets-teams-unit-test-nvidia-optix-code-faster.jpg",
+    "credit": "Image: “MSI Optix MPG341CQR 20190601”, Solomon203, CC BY-SA 4.0, via Wikimedia Commons",
+    "crop": "50% 50%",
+    "zoom": "1"
+   },
+   "url": "https://ai.xplorekit.online/enterprise/mockoptix-unit-testing-nvidia-optix",
+   "live": false,
+   "checked": "2026-12-10T18:29:14.861639+00:00"
+  },
+  {
+   "title": "SageMaker AI Optimizer Aims to Speed Up Data Preparation",
+   "slug": "sagemaker-ai-optimizer-aims-speed-up-data-preparation",
+   "date": "2026-12-10T18:29:14.861639+00:00",
+   "draft": true,
+   "status": "review",
+   "flags": [
+    "SEO: Keyword in a heading"
+   ],
+   "langs": [
+    "en"
+   ],
+   "sources": [
+    "AWS Machine Learning"
+   ],
+   "source_urls": [
+    "https://aws.amazon.com/blogs/machine-learning/accelerate-data-preparation-with-the-amazon-sagemaker-ai-optimizer/"
+   ],
+   "account": "account-1",
+   "file": "2026-12-10-sagemaker-ai-optimizer-aims-speed-up-data-preparation.md",
+   "tags": [
+    "aws",
+    "sagemaker",
+    "fine-tuning",
+    "data preparation",
+    "synthetic data"
+   ],
+   "category": "Enterprise",
+   "writer_name": "AI Xplorekit Team",
+   "description": "AWS's new SageMaker AI optimizer uses an agent to turn a task description into training-ready data, aiming to cut weeks of dataset work.",
+   "address": "sagemaker-ai-optimizer-faster-data",
+   "category_slug": "enterprise",
+   "words": 774,
+   "seo": {
+    "score": 95,
+    "checks": [
+     {
+      "k": "title",
+      "label": "Title (≤ 65 characters)",
+      "ok": true,
+      "note": "56 characters"
+     },
+     {
+      "k": "seo_title",
+      "label": "Meta title (≤ 60 characters)",
+      "ok": true,
+      "note": "47 characters"
+     },
+     {
+      "k": "desc",
+      "label": "Meta description (70–160 characters)",
+      "ok": true,
+      "note": "136 characters"
+     },
+     {
+      "k": "kw",
+      "label": "Focus keyword set",
+      "ok": true,
+      "note": "sagemaker ai optimizer"
+     },
+     {
+      "k": "kw_title",
+      "label": "Keyword in title",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_desc",
+      "label": "Keyword in meta description",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_first",
+      "label": "Keyword in first paragraph",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_head",
+      "label": "Keyword in a heading",
+      "ok": false,
+      "note": ""
+     },
+     {
+      "k": "kw_slug",
+      "label": "Keyword in permalink",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "slug",
+      "label": "Permalink short and clean (≤ 60 characters)",
+      "ok": true,
+      "note": "/enterprise/sagemaker-ai-optimizer-faster-data"
+     },
+     {
+      "k": "words",
+      "label": "Length (≥ 450 words)",
+      "ok": true,
+      "note": "774 words"
+     },
+     {
+      "k": "cat",
+      "label": "Category assigned",
+      "ok": true,
+      "note": "Enterprise"
+     },
+     {
+      "k": "aeo_take",
+      "label": "Key takeaways block (AEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "aeo_faq",
+      "label": "FAQ block (AEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "geo_attr",
+      "label": "Sources attributed in text (GEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "int_links",
+      "label": "Internal links to earlier posts",
+      "ok": true,
+      "note": "links to related posts"
+     },
+     {
+      "k": "ext_nofollow",
+      "label": "Source links are nofollow",
+      "ok": true,
+      "note": "outlet links carry rel=nofollow"
+     },
+     {
+      "k": "schema",
+      "label": "Schema markup (JSON-LD)",
+      "ok": true,
+      "note": "NewsArticle + Breadcrumb + FAQ"
+     },
+     {
+      "k": "img",
+      "label": "Image with credit and alt text",
+      "ok": true,
+      "note": "open-licence image"
+     },
+     {
+      "k": "src",
+      "label": "Sources listed",
+      "ok": true,
+      "note": "1 source(s)"
+     }
+    ]
+   },
+   "image": {
+    "src": "/img/posts/2026-12-10-sagemaker-ai-optimizer-aims-speed-up-data-preparation.jpg",
+    "credit": "Image: “Andrea ferro verona”, User: irn3, CC BY-SA 4.0, via Wikimedia Commons",
+    "crop": "50% 50%",
+    "zoom": "1"
+   },
+   "url": "https://ai.xplorekit.online/enterprise/sagemaker-ai-optimizer-faster-data",
+   "live": false,
+   "checked": "2026-12-10T18:29:14.861639+00:00"
+  },
+  {
+   "title": "AI Agent Governance: Hyland and AWS Build Agent Passports",
+   "slug": "ai-agent-governance-hyland-aws-build-passports",
+   "date": "2026-12-10T18:29:14.861639+00:00",
+   "draft": false,
+   "status": "live",
+   "flags": [],
+   "langs": [
+    "en"
+   ],
+   "sources": [
+    "AWS Machine Learning"
+   ],
+   "source_urls": [
+    "https://aws.amazon.com/blogs/machine-learning/from-approval-to-enforcement-how-hyland-and-aws-built-ai-agent-governance-with-agentcore/"
+   ],
+   "account": "account-1",
+   "file": "2026-12-10-ai-agent-governance-hyland-aws-build-passports.md",
+   "tags": [
+    "ai agents",
+    "aws",
+    "hyland",
+    "agentcore",
+    "governance"
+   ],
+   "category": "Enterprise",
+   "writer_name": "AI Xplorekit Team",
+   "description": "Hyland and AWS prototyped AI agent governance on Amazon Bedrock AgentCore, giving each agent version a signed passport checked on every call.",
+   "address": "ai-agent-governance-hyland-aws",
+   "category_slug": "enterprise",
+   "words": 727,
+   "seo": {
+    "score": 100,
+    "checks": [
+     {
+      "k": "title",
+      "label": "Title (≤ 65 characters)",
+      "ok": true,
+      "note": "57 characters"
+     },
+     {
+      "k": "seo_title",
+      "label": "Meta title (≤ 60 characters)",
+      "ok": true,
+      "note": "50 characters"
+     },
+     {
+      "k": "desc",
+      "label": "Meta description (70–160 characters)",
+      "ok": true,
+      "note": "141 characters"
+     },
+     {
+      "k": "kw",
+      "label": "Focus keyword set",
+      "ok": true,
+      "note": "ai agent governance"
+     },
+     {
+      "k": "kw_title",
+      "label": "Keyword in title",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_desc",
+      "label": "Keyword in meta description",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_first",
+      "label": "Keyword in first paragraph",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_head",
+      "label": "Keyword in a heading",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_slug",
+      "label": "Keyword in permalink",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "slug",
+      "label": "Permalink short and clean (≤ 60 characters)",
+      "ok": true,
+      "note": "/enterprise/ai-agent-governance-hyland-aws"
+     },
+     {
+      "k": "words",
+      "label": "Length (≥ 450 words)",
+      "ok": true,
+      "note": "727 words"
+     },
+     {
+      "k": "cat",
+      "label": "Category assigned",
+      "ok": true,
+      "note": "Enterprise"
+     },
+     {
+      "k": "aeo_take",
+      "label": "Key takeaways block (AEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "aeo_faq",
+      "label": "FAQ block (AEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "geo_attr",
+      "label": "Sources attributed in text (GEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "int_links",
+      "label": "Internal links to earlier posts",
+      "ok": true,
+      "note": "links to related posts"
+     },
+     {
+      "k": "ext_nofollow",
+      "label": "Source links are nofollow",
+      "ok": true,
+      "note": "outlet links carry rel=nofollow"
+     },
+     {
+      "k": "schema",
+      "label": "Schema markup (JSON-LD)",
+      "ok": true,
+      "note": "NewsArticle + Breadcrumb + FAQ"
+     },
+     {
+      "k": "img",
+      "label": "Image with credit and alt text",
+      "ok": true,
+      "note": "open-licence image"
+     },
+     {
+      "k": "src",
+      "label": "Sources listed",
+      "ok": true,
+      "note": "1 source(s)"
+     }
+    ]
+   },
+   "image": {
+    "src": "/img/posts/2026-12-10-ai-agent-governance-hyland-aws-build-passports.jpg",
+    "credit": "Image: “Agreement with security statements - 2024 AI index”, Stanford Institute for Human-Centered Artificial Intelligence (permission obtained by email from the AI index research manager), CC BY-SA 4.0, via Wikimedia Commons",
+    "crop": "50% 50%",
+    "zoom": "1"
+   },
+   "url": "https://ai.xplorekit.online/enterprise/ai-agent-governance-hyland-aws",
+   "live": false,
+   "checked": "2026-12-10T18:29:14.861639+00:00"
+  },
+  {
    "title": "Next Olmo open model to train on Google Cloud TPUs",
    "slug": "olmo-open-model-next-train-google-cloud-tpus",
    "date": "2026-12-10T15:29:20.178549+00:00",
@@ -163,8 +663,8 @@
     "zoom": "1"
    },
    "url": "https://ai.xplorekit.online/open-source/olmo-open-model-next-train",
-   "live": false,
-   "checked": "2026-12-10T15:29:20.178549+00:00"
+   "live": true,
+   "checked": "2026-12-10T18:29:14.861639+00:00"
   },
   {
    "title": "Google Android XR Glasses Hands-On: Stylish, Still Rough",
@@ -258,7 +758,7 @@
       "k": "slug",
       "label": "Permalink short and clean (≤ 60 characters)",
       "ok": true,
-      "note": "/wearables-and-devices/android-xr-glasses-google-hands"
+      "note": "/devices/android-xr-glasses-google-hands"
      },
      {
       "k": "words",
@@ -328,9 +828,9 @@
     "crop": "50% 50%",
     "zoom": "1"
    },
-   "url": "https://ai.xplorekit.online/wearables-and-devices/android-xr-glasses-google-hands",
-   "live": false,
-   "checked": "2026-12-10T15:29:20.178549+00:00"
+   "url": "https://ai.xplorekit.online/devices/android-xr-glasses-google-hands",
+   "live": true,
+   "checked": "2026-12-10T18:29:14.861639+00:00"
   },
   {
    "title": "OpenAI Shares Resources for Human Rights Defenders Using AI",
@@ -495,8 +995,8 @@
     "zoom": "1"
    },
    "url": "https://ai.xplorekit.online/safety-and-security/human-rights-defenders-openai-resources",
-   "live": false,
-   "checked": "2026-12-10T15:29:20.178549+00:00"
+   "live": true,
+   "checked": "2026-12-10T18:29:14.861639+00:00"
   },
   {
    "title": "ChatGPT dots is testing phone calls made on your behalf",
@@ -670,7 +1170,7 @@
    },
    "url": "https://ai.xplorekit.online/frontier-models/chatgpt-dots-tests-phone-calls",
    "live": true,
-   "checked": "2026-12-10T15:29:20.178549+00:00"
+   "checked": "2026-12-10T18:29:14.861639+00:00"
   },
   {
    "title": "Anthropic Explore lets teams share and remix Claude apps",
@@ -836,7 +1336,7 @@
    },
    "url": "https://ai.xplorekit.online/enterprise/anthropic-explore-share-reuse-claude",
    "live": true,
-   "checked": "2026-12-10T15:29:20.178549+00:00"
+   "checked": "2026-12-10T18:29:14.861639+00:00"
   },
   {
    "title": "Black Forest Labs Robotics: Image AI Startup Buys Mimic",
@@ -1011,7 +1511,7 @@
    },
    "url": "https://ai.xplorekit.online/robotics/black-forest-labs-robotics-launches",
    "live": false,
-   "checked": "2026-12-10T15:29:20.178549+00:00"
+   "checked": "2026-12-10T18:29:14.861639+00:00"
   },
   {
    "title": "Tether's TranscribePsy2 Is an Open Speech Recognition Model",
@@ -1179,7 +1679,7 @@
    },
    "url": "https://ai.xplorekit.online/open-source/open-speech-recognition-tether-transcribepsy2",
    "live": false,
-   "checked": "2026-12-10T15:29:20.178549+00:00"
+   "checked": "2026-12-10T18:29:14.861639+00:00"
   },
   {
    "title": "Anthropic: AI safety training alone is not enough",
@@ -1347,7 +1847,7 @@
    },
    "url": "https://ai.xplorekit.online/safety-and-security/ai-safety-training-alone-enough",
    "live": false,
-   "checked": "2026-12-10T15:29:20.178549+00:00"
+   "checked": "2026-12-10T18:29:14.861639+00:00"
   },
   {
    "title": "San Francisco Giants Use ElevenCreative for Sponsorship Mockups",
@@ -1513,7 +2013,7 @@
    },
    "url": "https://ai.xplorekit.online/enterprise/sponsorship-mockups-giants-use-elevencreative",
    "live": true,
-   "checked": "2026-12-10T15:29:20.178549+00:00"
+   "checked": "2026-12-10T18:29:14.861639+00:00"
   },
   {
    "title": "MiniMax MFlashKV: SSD KV Cache Engine Open-Sourced",
@@ -1682,7 +2182,7 @@
    },
    "url": "https://ai.xplorekit.online/open-source/minimax-mflashkv-open-source-ssd",
    "live": false,
-   "checked": "2026-12-10T15:29:20.178549+00:00"
+   "checked": "2026-12-10T18:29:14.861639+00:00"
   },
   {
    "title": "Spotify Layoffs: 400 Jobs Cut as AI Reshapes Music",
@@ -1848,7 +2348,7 @@
    },
    "url": "https://ai.xplorekit.online/jobs/spotify-layoffs-400-jobs-cut",
    "live": true,
-   "checked": "2026-12-10T15:29:20.178549+00:00"
+   "checked": "2026-12-10T18:29:14.861639+00:00"
   },
   {
    "title": "SK Telecom Slims Down A.X K2 Model With Nota for A.ll",
@@ -2014,7 +2514,7 @@
    },
    "url": "https://ai.xplorekit.online/frontier-models/x-k2-model-slimmed-down",
    "live": true,
-   "checked": "2026-12-10T15:29:20.178549+00:00"
+   "checked": "2026-12-10T18:29:14.861639+00:00"
   },
   {
    "title": "Moreh, Freenew Pair Up on Physical AI Defense Systems",
@@ -2180,7 +2680,7 @@
    },
    "url": "https://ai.xplorekit.online/robotics/physical-ai-defense-moreh-freenew",
    "live": true,
-   "checked": "2026-12-10T15:29:20.178549+00:00"
+   "checked": "2026-12-10T18:29:14.861639+00:00"
   },
   {
    "title": "Mecka Raises $126M Series C to Supply Robot Learning Data",
@@ -2348,7 +2848,7 @@
    },
    "url": "https://ai.xplorekit.online/startups-and-funding/robot-learning-data-mecka-126m",
    "live": false,
-   "checked": "2026-12-10T15:29:20.178549+00:00"
+   "checked": "2026-12-10T18:29:14.861639+00:00"
   },
   {
    "title": "Pocket FM ElevenLabs Tools Reach 300,000 Writers",
@@ -2514,7 +3014,7 @@
    },
    "url": "https://ai.xplorekit.online/media-and-creators/pocket-fm-elevenlabs-300-000",
    "live": true,
-   "checked": "2026-12-10T15:29:20.178549+00:00"
+   "checked": "2026-12-10T18:29:14.861639+00:00"
   },
   {
    "title": "Google AI Ultra Plan Now Works in Third-Party Coding Agents",
@@ -2686,7 +3186,7 @@
    },
    "url": "https://ai.xplorekit.online/frontier-models/google-ai-ultra-plan-opens",
    "live": false,
-   "checked": "2026-12-10T15:29:20.178549+00:00"
+   "checked": "2026-12-10T18:29:14.861639+00:00"
   },
   {
    "title": "Cohere Transcribe 2.0 Brings Open Speech Recognition to 14 Languages",
@@ -2854,7 +3354,7 @@
    },
    "url": "https://ai.xplorekit.online/open-source/cohere-transcribe-2-0-open",
    "live": false,
-   "checked": "2026-12-10T15:29:20.178549+00:00"
+   "checked": "2026-12-10T18:29:14.861639+00:00"
   },
   {
    "title": "Urban Company Scales Partner Support 6x With Voice Agents",
@@ -3020,7 +3520,7 @@
    },
    "url": "https://ai.xplorekit.online/enterprise/voice-agents-urban-company-scale",
    "live": true,
-   "checked": "2026-12-10T15:29:20.178549+00:00"
+   "checked": "2026-12-10T18:29:14.861639+00:00"
   },
   {
    "title": "Google Gemini Agent Goes Global for Enterprise Teams",
@@ -3186,7 +3686,7 @@
    },
    "url": "https://ai.xplorekit.online/enterprise/gemini-agent-google-launches-globally",
    "live": true,
-   "checked": "2026-12-10T15:29:20.178549+00:00"
+   "checked": "2026-12-10T18:29:14.861639+00:00"
   },
   {
    "title": "AgentCore Payments Brings Agentic Payments to AWS Agents",
@@ -3354,7 +3854,7 @@
    },
    "url": "https://ai.xplorekit.online/enterprise/agentic-payments-aws-agentcore-adds",
    "live": false,
-   "checked": "2026-12-10T15:29:20.178549+00:00"
+   "checked": "2026-12-10T18:29:14.861639+00:00"
   },
   {
    "title": "Google builds an AI research assistant for South Africa",
@@ -3522,7 +4022,7 @@
    },
    "url": "https://ai.xplorekit.online/regulation/ai-research-assistant-policymakers-google",
    "live": false,
-   "checked": "2026-12-10T15:29:20.178549+00:00"
+   "checked": "2026-12-10T18:29:14.861639+00:00"
   },
   {
    "title": "MyLLM 1.0 Is an AI Subscription Gateway for Whole Teams",
@@ -3688,7 +4188,7 @@
    },
    "url": "https://ai.xplorekit.online/open-source/ai-subscription-gateway-myllm-1",
    "live": true,
-   "checked": "2026-12-10T15:29:20.178549+00:00"
+   "checked": "2026-12-10T18:29:14.861639+00:00"
   },
   {
    "title": "Gemini agent for work rolls out globally with new \"Minis\"",
@@ -3860,7 +4360,7 @@
    },
    "url": "https://ai.xplorekit.online/enterprise/gemini-agent-work-rolls-out",
    "live": true,
-   "checked": "2026-12-10T15:29:20.178549+00:00"
+   "checked": "2026-12-10T18:29:14.861639+00:00"
   },
   {
    "title": "AI 2027 report: how its forecasts hold up after 18 months",
@@ -4026,7 +4526,7 @@
    },
    "url": "https://ai.xplorekit.online/safety-and-security/ai-2027-report-forecast-track",
    "live": true,
-   "checked": "2026-12-10T15:29:20.178549+00:00"
+   "checked": "2026-12-10T18:29:14.861639+00:00"
   },
   {
    "title": "Nano Banana 3: Google's Image Model Adds Editable Layers",
@@ -4199,7 +4699,7 @@
    },
    "url": "https://ai.xplorekit.online/frontier-models/nano-banana-3-google-layered-20261209",
    "live": true,
-   "checked": "2026-12-10T15:29:20.178549+00:00"
+   "checked": "2026-12-10T18:29:14.861639+00:00"
   },
   {
    "title": "Gemini 4 Live Cuts Voice Latency to 0.39 Seconds",
@@ -4372,7 +4872,7 @@
    },
    "url": "https://ai.xplorekit.online/frontier-models/gemini-4-live-0-39s",
    "live": true,
-   "checked": "2026-12-10T15:29:20.178549+00:00"
+   "checked": "2026-12-10T18:29:14.861639+00:00"
   },
   {
    "title": "ShengShu's Vidu S3 Brings Real-Time AI Avatar Open Weights",
@@ -4540,7 +5040,7 @@
    },
    "url": "https://ai.xplorekit.online/open-source/real-time-ai-avatar-vidu",
    "live": false,
-   "checked": "2026-12-10T15:29:20.178549+00:00"
+   "checked": "2026-12-10T18:29:14.861639+00:00"
   },
   {
    "title": "Open-weight model Kimi K3.1 Pro matches Claude Mythos 5 on cyber tests",
@@ -4709,7 +5209,7 @@
    },
    "url": "https://ai.xplorekit.online/safety-and-security/open-weight-model-matches-claude",
    "live": false,
-   "checked": "2026-12-10T15:29:20.178549+00:00"
+   "checked": "2026-12-10T18:29:14.861639+00:00"
   },
   {
    "title": "Sovereign Defense AI Alliance Launched by NC AI and Hyundai",
@@ -4875,7 +5375,7 @@
    },
    "url": "https://ai.xplorekit.online/geopolitics/sovereign-defense-ai-alliance-nc",
    "live": true,
-   "checked": "2026-12-10T15:29:20.178549+00:00"
+   "checked": "2026-12-10T18:29:14.861639+00:00"
   },
   {
    "title": "Nano Banana 3: Google's Layered Image Model Reaches Free Users",
@@ -5049,7 +5549,7 @@
    },
    "url": "https://ai.xplorekit.online/frontier-models/nano-banana-3-google-layered",
    "live": true,
-   "checked": "2026-12-10T15:29:20.178549+00:00"
+   "checked": "2026-12-10T18:29:14.861639+00:00"
   },
   {
    "title": "OpenAI Update-Aware Reasoning: Model Avoids Cheating on Its Own",
@@ -5218,7 +5718,7 @@
    },
    "url": "https://ai.xplorekit.online/safety-and-security/update-aware-reasoning-openai-internal",
    "live": true,
-   "checked": "2026-12-10T15:29:20.178549+00:00"
+   "checked": "2026-12-10T18:29:14.861639+00:00"
   },
   {
    "title": "Chonnam National University Plans a GPU Cluster for Regional Schools",
@@ -5386,7 +5886,7 @@
    },
    "url": "https://ai.xplorekit.online/education/gpu-cluster-chonnam-national-university",
    "live": true,
-   "checked": "2026-12-10T15:29:20.178549+00:00"
+   "checked": "2026-12-10T18:29:14.861639+00:00"
   },
   {
    "title": "Seoul National University Shows AI Content Leadership Projects",
@@ -5552,7 +6052,7 @@
    },
    "url": "https://ai.xplorekit.online/education/ai-content-leadership-course-snu",
    "live": true,
-   "checked": "2026-12-10T15:29:20.178549+00:00"
+   "checked": "2026-12-10T18:29:14.861639+00:00"
   },
   {
    "title": "Neuromorphic AI Chip Runs YOLO on 0.5 W, AA-Battery Power",
@@ -5720,7 +6220,7 @@
    },
    "url": "https://ai.xplorekit.online/semiconductors/neuromorphic-ai-chip-runs-yolo",
    "live": true,
-   "checked": "2026-12-10T15:29:20.178549+00:00"
+   "checked": "2026-12-10T18:29:14.861639+00:00"
   },
   {
    "title": "Agent Swarm Scaling: Altman's New Axis for AI Progress",
@@ -5886,7 +6386,7 @@
    },
    "url": "https://ai.xplorekit.online/frontier-models/agent-swarm-scaling-altman-next",
    "live": true,
-   "checked": "2026-12-10T15:29:20.178549+00:00"
+   "checked": "2026-12-10T18:29:14.861639+00:00"
   },
   {
    "title": "Meta Muse Ember 1.1 Matches GPT-6.2 Sol at Half the Cost",
@@ -6054,7 +6554,7 @@
    },
    "url": "https://ai.xplorekit.online/frontier-models/muse-ember-1-meta-small",
    "live": true,
-   "checked": "2026-12-10T15:29:20.178549+00:00"
+   "checked": "2026-12-10T18:29:14.861639+00:00"
   },
   {
    "title": "Amazon Transcribe Synchronous API Returns Transcripts in Seconds",
@@ -6220,7 +6720,7 @@
    },
    "url": "https://ai.xplorekit.online/enterprise/amazon-transcribe-synchronous-api-changes",
    "live": true,
-   "checked": "2026-12-10T15:29:20.178549+00:00"
+   "checked": "2026-12-10T18:29:14.861639+00:00"
   },
   {
    "title": "Strands Box on Amazon Bedrock AgentCore: Sandboxed AI Agents",
