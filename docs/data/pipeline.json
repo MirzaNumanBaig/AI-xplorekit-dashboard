@@ -1,26 +1,26 @@
 {
- "last_run": "2026-12-10T00:28:09.670763+00:00",
+ "last_run": "2026-12-10T03:28:26.120261+00:00",
  "run": {
-  "at": "2026-12-10T00:28:09.670763+00:00",
-  "seconds": 134,
+  "at": "2026-12-10T03:28:26.120261+00:00",
+  "seconds": 121,
   "written": 3,
   "failed": 0,
   "accounts": 1,
   "picked": 3,
   "batch": [
    {
-    "title": "Pocket FM ElevenLabs Tools Reach 300,000 Writers",
-    "file": "2026-12-10-pocket-fm-elevenlabs-tools-reach-300-000-writers.md",
+    "title": "SK Telecom Slims Down A.X K2 Model With Nota for A.ll",
+    "file": "2026-12-10-a-x-k2-model-sk-telecom-slims-down-nota-ll.md",
     "status": "live"
    },
    {
-    "title": "Google AI Ultra Plan Now Works in Third-Party Coding Agents",
-    "file": "2026-12-10-google-ai-ultra-plan-now-works-third-party-coding-agents.md",
-    "status": "review"
+    "title": "Moreh, Freenew Pair Up on Physical AI Defense Systems",
+    "file": "2026-12-10-physical-ai-defense-moreh-freenew-pair-up-systems.md",
+    "status": "live"
    },
    {
-    "title": "Cohere Transcribe 2.0 Brings Open Speech Recognition to 14 Languages",
-    "file": "2026-12-10-cohere-transcribe-2-0-brings-open-speech-recognition-14.md",
+    "title": "Mecka Raises $126M Series C to Supply Robot Learning Data",
+    "file": "2026-12-10-robot-learning-data-mecka-raises-126m-series-c-supply.md",
     "status": "review"
    }
   ]
@@ -648,12 +648,37 @@
      "status": "review"
     }
    ]
+  },
+  {
+   "at": "2026-12-10T03:28:26.120261+00:00",
+   "seconds": 121,
+   "written": 3,
+   "failed": 0,
+   "accounts": 1,
+   "picked": 3,
+   "batch": [
+    {
+     "title": "SK Telecom Slims Down A.X K2 Model With Nota for A.ll",
+     "file": "2026-12-10-a-x-k2-model-sk-telecom-slims-down-nota-ll.md",
+     "status": "live"
+    },
+    {
+     "title": "Moreh, Freenew Pair Up on Physical AI Defense Systems",
+     "file": "2026-12-10-physical-ai-defense-moreh-freenew-pair-up-systems.md",
+     "status": "live"
+    },
+    {
+     "title": "Mecka Raises $126M Series C to Supply Robot Learning Data",
+     "file": "2026-12-10-robot-learning-data-mecka-raises-126m-series-c-supply.md",
+     "status": "review"
+    }
+   ]
   }
  ],
  "mode": "draft",
  "accounts_configured": 1,
  "accounts_used": {
-  "account-1": 6
+  "account-1": 5
  },
  "target_configured": true,
  "target_label": "",
@@ -662,8 +687,499 @@
  "model": "sonnet",
  "written_last_run": 3,
  "errors": [],
- "posts_total": 87,
+ "posts_total": 90,
  "posts": [
+  {
+   "title": "SK Telecom Slims Down A.X K2 Model With Nota for A.ll",
+   "slug": "a-x-k2-model-sk-telecom-slims-down-nota-ll",
+   "date": "2026-12-10T03:28:26.120261+00:00",
+   "draft": false,
+   "status": "live",
+   "flags": [],
+   "langs": [
+    "ko"
+   ],
+   "sources": [
+    "AI Times Korea"
+   ],
+   "account": "account-1",
+   "file": "2026-12-10-a-x-k2-model-sk-telecom-slims-down-nota-ll.md",
+   "tags": [
+    "sk telecom",
+    "nota",
+    "model compression",
+    "hugging face",
+    "korea"
+   ],
+   "category": "Frontier Models",
+   "writer_name": "AI Xplorekit Team",
+   "description": "SK Telecom and Nota shrank the A.X K2 model for faster responses on the A.ll service, and released it on Hugging Face, AI Times Korea reports.",
+   "address": "x-k2-model-slimmed-down",
+   "category_slug": "frontier-models",
+   "words": 723,
+   "seo": {
+    "score": 100,
+    "checks": [
+     {
+      "k": "title",
+      "label": "Title (≤ 65 characters)",
+      "ok": true,
+      "note": "53 characters"
+     },
+     {
+      "k": "seo_title",
+      "label": "Meta title (≤ 60 characters)",
+      "ok": true,
+      "note": "48 characters"
+     },
+     {
+      "k": "desc",
+      "label": "Meta description (70–160 characters)",
+      "ok": true,
+      "note": "142 characters"
+     },
+     {
+      "k": "kw",
+      "label": "Focus keyword set",
+      "ok": true,
+      "note": "a.x k2 model"
+     },
+     {
+      "k": "kw_title",
+      "label": "Keyword in title",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_desc",
+      "label": "Keyword in meta description",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_first",
+      "label": "Keyword in first paragraph",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_head",
+      "label": "Keyword in a heading",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_slug",
+      "label": "Keyword in permalink",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "slug",
+      "label": "Permalink short and clean (≤ 60 characters)",
+      "ok": true,
+      "note": "/frontier-models/x-k2-model-slimmed-down"
+     },
+     {
+      "k": "words",
+      "label": "Length (≥ 450 words)",
+      "ok": true,
+      "note": "723 words"
+     },
+     {
+      "k": "cat",
+      "label": "Category assigned",
+      "ok": true,
+      "note": "Frontier Models"
+     },
+     {
+      "k": "aeo_take",
+      "label": "Key takeaways block (AEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "aeo_faq",
+      "label": "FAQ block (AEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "geo_attr",
+      "label": "Sources attributed in text (GEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "int_links",
+      "label": "Internal links to earlier posts",
+      "ok": true,
+      "note": "links to related posts"
+     },
+     {
+      "k": "ext_nofollow",
+      "label": "Source links are nofollow",
+      "ok": true,
+      "note": "outlet links carry rel=nofollow"
+     },
+     {
+      "k": "schema",
+      "label": "Schema markup (JSON-LD)",
+      "ok": true,
+      "note": "NewsArticle + Breadcrumb + FAQ"
+     },
+     {
+      "k": "img",
+      "label": "Image with credit and alt text",
+      "ok": true,
+      "note": "open-licence image"
+     },
+     {
+      "k": "src",
+      "label": "Sources listed",
+      "ok": true,
+      "note": "1 source(s)"
+     }
+    ]
+   },
+   "image": {
+    "src": "/img/posts/2026-12-10-a-x-k2-model-sk-telecom-slims-down-nota-ll.jpg",
+    "credit": "Image: “University Park MMB «K2”, mattbuck (category), CC BY-SA 3.0, via Wikimedia Commons",
+    "crop": "50% 50%",
+    "zoom": "1"
+   },
+   "url": "https://ai.xplorekit.online/frontier-models/x-k2-model-slimmed-down",
+   "live": false,
+   "checked": "2026-12-10T03:28:26.120261+00:00"
+  },
+  {
+   "title": "Moreh, Freenew Pair Up on Physical AI Defense Systems",
+   "slug": "physical-ai-defense-moreh-freenew-pair-up-systems",
+   "date": "2026-12-10T03:28:26.120261+00:00",
+   "draft": false,
+   "status": "live",
+   "flags": [],
+   "langs": [
+    "ko"
+   ],
+   "sources": [
+    "AI Times Korea"
+   ],
+   "account": "account-1",
+   "file": "2026-12-10-physical-ai-defense-moreh-freenew-pair-up-systems.md",
+   "tags": [
+    "physical ai",
+    "drones",
+    "defense",
+    "south korea",
+    "moreh"
+   ],
+   "category": "Robotics",
+   "writer_name": "AI Xplorekit Team",
+   "description": "Korean firms Moreh and Freenew signed an MOU to build physical AI defense and public-safety drone solutions; key details remain unannounced.",
+   "address": "physical-ai-defense-moreh-freenew",
+   "category_slug": "robotics",
+   "words": 750,
+   "seo": {
+    "score": 100,
+    "checks": [
+     {
+      "k": "title",
+      "label": "Title (≤ 65 characters)",
+      "ok": true,
+      "note": "53 characters"
+     },
+     {
+      "k": "seo_title",
+      "label": "Meta title (≤ 60 characters)",
+      "ok": true,
+      "note": "41 characters"
+     },
+     {
+      "k": "desc",
+      "label": "Meta description (70–160 characters)",
+      "ok": true,
+      "note": "140 characters"
+     },
+     {
+      "k": "kw",
+      "label": "Focus keyword set",
+      "ok": true,
+      "note": "physical ai defense"
+     },
+     {
+      "k": "kw_title",
+      "label": "Keyword in title",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_desc",
+      "label": "Keyword in meta description",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_first",
+      "label": "Keyword in first paragraph",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_head",
+      "label": "Keyword in a heading",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_slug",
+      "label": "Keyword in permalink",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "slug",
+      "label": "Permalink short and clean (≤ 60 characters)",
+      "ok": true,
+      "note": "/robotics/physical-ai-defense-moreh-freenew"
+     },
+     {
+      "k": "words",
+      "label": "Length (≥ 450 words)",
+      "ok": true,
+      "note": "750 words"
+     },
+     {
+      "k": "cat",
+      "label": "Category assigned",
+      "ok": true,
+      "note": "Robotics"
+     },
+     {
+      "k": "aeo_take",
+      "label": "Key takeaways block (AEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "aeo_faq",
+      "label": "FAQ block (AEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "geo_attr",
+      "label": "Sources attributed in text (GEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "int_links",
+      "label": "Internal links to earlier posts",
+      "ok": true,
+      "note": "links to related posts"
+     },
+     {
+      "k": "ext_nofollow",
+      "label": "Source links are nofollow",
+      "ok": true,
+      "note": "outlet links carry rel=nofollow"
+     },
+     {
+      "k": "schema",
+      "label": "Schema markup (JSON-LD)",
+      "ok": true,
+      "note": "NewsArticle + Breadcrumb + FAQ"
+     },
+     {
+      "k": "img",
+      "label": "Image with credit and alt text",
+      "ok": true,
+      "note": "open-licence image"
+     },
+     {
+      "k": "src",
+      "label": "Sources listed",
+      "ok": true,
+      "note": "1 source(s)"
+     }
+    ]
+   },
+   "image": {
+    "src": "/img/posts/2026-12-10-physical-ai-defense-moreh-freenew-pair-up-systems.jpg",
+    "credit": "Image: “Pristis pristis - Georgia Aquarium Jan 2006”, Diliff, CC BY 2.5, via Wikimedia Commons",
+    "crop": "50% 50%",
+    "zoom": "1"
+   },
+   "url": "https://ai.xplorekit.online/robotics/physical-ai-defense-moreh-freenew",
+   "live": false,
+   "checked": "2026-12-10T03:28:26.120261+00:00"
+  },
+  {
+   "title": "Mecka Raises $126M Series C to Supply Robot Learning Data",
+   "slug": "robot-learning-data-mecka-raises-126m-series-c-supply",
+   "date": "2026-12-10T03:28:26.120261+00:00",
+   "draft": true,
+   "status": "review",
+   "flags": [
+    "SEO: Keyword in a heading"
+   ],
+   "langs": [
+    "ko"
+   ],
+   "sources": [
+    "AI Times Korea"
+   ],
+   "account": "account-1",
+   "file": "2026-12-10-robot-learning-data-mecka-raises-126m-series-c-supply.md",
+   "tags": [
+    "mecka",
+    "robotics",
+    "funding",
+    "series c",
+    "sbva"
+   ],
+   "category": "Startups & Funding",
+   "writer_name": "AI Xplorekit Team",
+   "description": "Mecka, a New York startup selling robot learning data, raised a $126M Series C at a $1.4B valuation, with SBVA joining the round.",
+   "address": "robot-learning-data-mecka-126m",
+   "category_slug": "startups-and-funding",
+   "words": 683,
+   "seo": {
+    "score": 90,
+    "checks": [
+     {
+      "k": "title",
+      "label": "Title (≤ 65 characters)",
+      "ok": true,
+      "note": "57 characters"
+     },
+     {
+      "k": "seo_title",
+      "label": "Meta title (≤ 60 characters)",
+      "ok": true,
+      "note": "53 characters"
+     },
+     {
+      "k": "desc",
+      "label": "Meta description (70–160 characters)",
+      "ok": true,
+      "note": "129 characters"
+     },
+     {
+      "k": "kw",
+      "label": "Focus keyword set",
+      "ok": true,
+      "note": "robot learning data"
+     },
+     {
+      "k": "kw_title",
+      "label": "Keyword in title",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_desc",
+      "label": "Keyword in meta description",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_first",
+      "label": "Keyword in first paragraph",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_head",
+      "label": "Keyword in a heading",
+      "ok": false,
+      "note": ""
+     },
+     {
+      "k": "kw_slug",
+      "label": "Keyword in permalink",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "slug",
+      "label": "Permalink short and clean (≤ 60 characters)",
+      "ok": true,
+      "note": "/startups-and-funding/robot-learning-data-mecka-126m"
+     },
+     {
+      "k": "words",
+      "label": "Length (≥ 450 words)",
+      "ok": true,
+      "note": "683 words"
+     },
+     {
+      "k": "cat",
+      "label": "Category assigned",
+      "ok": true,
+      "note": "Startups & Funding"
+     },
+     {
+      "k": "aeo_take",
+      "label": "Key takeaways block (AEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "aeo_faq",
+      "label": "FAQ block (AEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "geo_attr",
+      "label": "Sources attributed in text (GEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "int_links",
+      "label": "Internal links to earlier posts",
+      "ok": false,
+      "note": "links to related posts"
+     },
+     {
+      "k": "ext_nofollow",
+      "label": "Source links are nofollow",
+      "ok": true,
+      "note": "outlet links carry rel=nofollow"
+     },
+     {
+      "k": "schema",
+      "label": "Schema markup (JSON-LD)",
+      "ok": true,
+      "note": "NewsArticle + Breadcrumb + FAQ"
+     },
+     {
+      "k": "img",
+      "label": "Image with credit and alt text",
+      "ok": true,
+      "note": "open-licence image"
+     },
+     {
+      "k": "src",
+      "label": "Sources listed",
+      "ok": true,
+      "note": "1 source(s)"
+     }
+    ]
+   },
+   "image": {
+    "src": "/img/posts/2026-12-10-robot-learning-data-mecka-raises-126m-series-c-supply.jpg",
+    "credit": "Image: “Five extraterrestrial-origin beings in the Utah Data Center”, Prototyperspective, CC0, via Wikimedia Commons",
+    "crop": "50% 50%",
+    "zoom": "1"
+   },
+   "url": "https://ai.xplorekit.online/startups-and-funding/robot-learning-data-mecka-126m",
+   "live": false,
+   "checked": "2026-12-10T03:28:26.120261+00:00"
+  },
   {
    "title": "Pocket FM ElevenLabs Tools Reach 300,000 Writers",
    "slug": "pocket-fm-elevenlabs-tools-reach-300-000-writers",
@@ -824,8 +1340,8 @@
     "zoom": "1"
    },
    "url": "https://ai.xplorekit.online/media-and-creators/pocket-fm-elevenlabs-300-000",
-   "live": false,
-   "checked": "2026-12-10T00:28:09.670763+00:00"
+   "live": true,
+   "checked": "2026-12-10T03:28:26.120261+00:00"
   },
   {
    "title": "Google AI Ultra Plan Now Works in Third-Party Coding Agents",
@@ -992,7 +1508,7 @@
    },
    "url": "https://ai.xplorekit.online/frontier-models/google-ai-ultra-plan-opens",
    "live": false,
-   "checked": "2026-12-10T00:28:09.670763+00:00"
+   "checked": "2026-12-10T03:28:26.120261+00:00"
   },
   {
    "title": "Cohere Transcribe 2.0 Brings Open Speech Recognition to 14 Languages",
@@ -1157,7 +1673,7 @@
    },
    "url": "https://ai.xplorekit.online/open-source/cohere-transcribe-2-0-open",
    "live": false,
-   "checked": "2026-12-10T00:28:09.670763+00:00"
+   "checked": "2026-12-10T03:28:26.120261+00:00"
   },
   {
    "title": "Urban Company Scales Partner Support 6x With Voice Agents",
@@ -1320,7 +1836,7 @@
    },
    "url": "https://ai.xplorekit.online/enterprise/voice-agents-urban-company-scale",
    "live": true,
-   "checked": "2026-12-10T00:28:09.670763+00:00"
+   "checked": "2026-12-10T03:28:26.120261+00:00"
   },
   {
    "title": "Google Gemini Agent Goes Global for Enterprise Teams",
@@ -1483,7 +1999,7 @@
    },
    "url": "https://ai.xplorekit.online/enterprise/gemini-agent-google-launches-globally",
    "live": true,
-   "checked": "2026-12-10T00:28:09.670763+00:00"
+   "checked": "2026-12-10T03:28:26.120261+00:00"
   },
   {
    "title": "AgentCore Payments Brings Agentic Payments to AWS Agents",
@@ -1648,7 +2164,7 @@
    },
    "url": "https://ai.xplorekit.online/enterprise/agentic-payments-aws-agentcore-adds",
    "live": false,
-   "checked": "2026-12-10T00:28:09.670763+00:00"
+   "checked": "2026-12-10T03:28:26.120261+00:00"
   },
   {
    "title": "Google builds an AI research assistant for South Africa",
@@ -1813,7 +2329,7 @@
    },
    "url": "https://ai.xplorekit.online/regulation/ai-research-assistant-policymakers-google",
    "live": false,
-   "checked": "2026-12-10T00:28:09.670763+00:00"
+   "checked": "2026-12-10T03:28:26.120261+00:00"
   },
   {
    "title": "MyLLM 1.0 Is an AI Subscription Gateway for Whole Teams",
@@ -1976,7 +2492,7 @@
    },
    "url": "https://ai.xplorekit.online/open-source/ai-subscription-gateway-myllm-1",
    "live": true,
-   "checked": "2026-12-10T00:28:09.670763+00:00"
+   "checked": "2026-12-10T03:28:26.120261+00:00"
   },
   {
    "title": "Gemini agent for work rolls out globally with new \"Minis\"",
@@ -2142,7 +2658,7 @@
    },
    "url": "https://ai.xplorekit.online/enterprise/gemini-agent-work-rolls-out",
    "live": true,
-   "checked": "2026-12-10T00:28:09.670763+00:00"
+   "checked": "2026-12-10T03:28:26.120261+00:00"
   },
   {
    "title": "AI 2027 report: how its forecasts hold up after 18 months",
@@ -2305,7 +2821,7 @@
    },
    "url": "https://ai.xplorekit.online/safety-and-security/ai-2027-report-forecast-track",
    "live": true,
-   "checked": "2026-12-10T00:28:09.670763+00:00"
+   "checked": "2026-12-10T03:28:26.120261+00:00"
   },
   {
    "title": "Nano Banana 3: Google's Image Model Adds Editable Layers",
@@ -2472,7 +2988,7 @@
    },
    "url": "https://ai.xplorekit.online/frontier-models/nano-banana-3-google-layered-20261209",
    "live": true,
-   "checked": "2026-12-10T00:28:09.670763+00:00"
+   "checked": "2026-12-10T03:28:26.120261+00:00"
   },
   {
    "title": "Gemini 4 Live Cuts Voice Latency to 0.39 Seconds",
@@ -2639,7 +3155,7 @@
    },
    "url": "https://ai.xplorekit.online/frontier-models/gemini-4-live-0-39s",
    "live": true,
-   "checked": "2026-12-10T00:28:09.670763+00:00"
+   "checked": "2026-12-10T03:28:26.120261+00:00"
   },
   {
    "title": "ShengShu's Vidu S3 Brings Real-Time AI Avatar Open Weights",
@@ -2804,7 +3320,7 @@
    },
    "url": "https://ai.xplorekit.online/open-source/real-time-ai-avatar-vidu",
    "live": false,
-   "checked": "2026-12-10T00:28:09.670763+00:00"
+   "checked": "2026-12-10T03:28:26.120261+00:00"
   },
   {
    "title": "Open-weight model Kimi K3.1 Pro matches Claude Mythos 5 on cyber tests",
@@ -2970,7 +3486,7 @@
    },
    "url": "https://ai.xplorekit.online/safety-and-security/open-weight-model-matches-claude",
    "live": false,
-   "checked": "2026-12-10T00:28:09.670763+00:00"
+   "checked": "2026-12-10T03:28:26.120261+00:00"
   },
   {
    "title": "Sovereign Defense AI Alliance Launched by NC AI and Hyundai",
@@ -3133,7 +3649,7 @@
    },
    "url": "https://ai.xplorekit.online/geopolitics/sovereign-defense-ai-alliance-nc",
    "live": true,
-   "checked": "2026-12-10T00:28:09.670763+00:00"
+   "checked": "2026-12-10T03:28:26.120261+00:00"
   },
   {
    "title": "Nano Banana 3: Google's Layered Image Model Reaches Free Users",
@@ -3301,7 +3817,7 @@
    },
    "url": "https://ai.xplorekit.online/frontier-models/nano-banana-3-google-layered",
    "live": true,
-   "checked": "2026-12-10T00:28:09.670763+00:00"
+   "checked": "2026-12-10T03:28:26.120261+00:00"
   },
   {
    "title": "OpenAI Update-Aware Reasoning: Model Avoids Cheating on Its Own",
@@ -3467,7 +3983,7 @@
    },
    "url": "https://ai.xplorekit.online/safety-and-security/update-aware-reasoning-openai-internal",
    "live": true,
-   "checked": "2026-12-10T00:28:09.670763+00:00"
+   "checked": "2026-12-10T03:28:26.120261+00:00"
   },
   {
    "title": "Chonnam National University Plans a GPU Cluster for Regional Schools",
@@ -3632,7 +4148,7 @@
    },
    "url": "https://ai.xplorekit.online/education/gpu-cluster-chonnam-national-university",
    "live": true,
-   "checked": "2026-12-10T00:28:09.670763+00:00"
+   "checked": "2026-12-10T03:28:26.120261+00:00"
   },
   {
    "title": "Seoul National University Shows AI Content Leadership Projects",
@@ -3795,7 +4311,7 @@
    },
    "url": "https://ai.xplorekit.online/education/ai-content-leadership-course-snu",
    "live": true,
-   "checked": "2026-12-10T00:28:09.670763+00:00"
+   "checked": "2026-12-10T03:28:26.120261+00:00"
   },
   {
    "title": "Neuromorphic AI Chip Runs YOLO on 0.5 W, AA-Battery Power",
@@ -3960,7 +4476,7 @@
    },
    "url": "https://ai.xplorekit.online/semiconductors/neuromorphic-ai-chip-runs-yolo",
    "live": true,
-   "checked": "2026-12-10T00:28:09.670763+00:00"
+   "checked": "2026-12-10T03:28:26.120261+00:00"
   },
   {
    "title": "Agent Swarm Scaling: Altman's New Axis for AI Progress",
@@ -4123,7 +4639,7 @@
    },
    "url": "https://ai.xplorekit.online/frontier-models/agent-swarm-scaling-altman-next",
    "live": true,
-   "checked": "2026-12-10T00:28:09.670763+00:00"
+   "checked": "2026-12-10T03:28:26.120261+00:00"
   },
   {
    "title": "Meta Muse Ember 1.1 Matches GPT-6.2 Sol at Half the Cost",
@@ -4288,7 +4804,7 @@
    },
    "url": "https://ai.xplorekit.online/frontier-models/muse-ember-1-meta-small",
    "live": true,
-   "checked": "2026-12-10T00:28:09.670763+00:00"
+   "checked": "2026-12-10T03:28:26.120261+00:00"
   },
   {
    "title": "Amazon Transcribe Synchronous API Returns Transcripts in Seconds",
@@ -4451,7 +4967,7 @@
    },
    "url": "https://ai.xplorekit.online/enterprise/amazon-transcribe-synchronous-api-changes",
    "live": true,
-   "checked": "2026-12-10T00:28:09.670763+00:00"
+   "checked": "2026-12-10T03:28:26.120261+00:00"
   },
   {
    "title": "Strands Box on Amazon Bedrock AgentCore: Sandboxed AI Agents",
@@ -4614,7 +5130,7 @@
    },
    "url": "https://ai.xplorekit.online/safety-and-security/strands-box-agentcore-sandboxed-agent",
    "live": true,
-   "checked": "2026-12-10T00:28:09.670763+00:00"
+   "checked": "2026-12-10T03:28:26.120261+00:00"
   },
   {
    "title": "Nano Banana 3: Google's Image Model Adds Layers and Styles",
@@ -4781,7 +5297,7 @@
    },
    "url": "https://ai.xplorekit.online/frontier-models/nano-banana-3-google-new",
    "live": true,
-   "checked": "2026-12-10T00:28:09.670763+00:00"
+   "checked": "2026-12-10T03:28:26.120261+00:00"
   },
   {
    "title": "Ask Advisor in Google Analytics Reviews 2026 With Gemini",
@@ -4944,7 +5460,7 @@
    },
    "url": "https://ai.xplorekit.online/enterprise/ask-advisor-google-analytics-gemini",
    "live": true,
-   "checked": "2026-12-10T00:28:09.670763+00:00"
+   "checked": "2026-12-10T03:28:26.120261+00:00"
   },
   {
    "title": "Perplexity Computer Brings AI Agents to Local NVIDIA Hardware",
@@ -5107,496 +5623,7 @@
    },
    "url": "https://ai.xplorekit.online/enterprise/perplexity-computer-runs-agents-nvidia",
    "live": true,
-   "checked": "2026-12-10T00:28:09.670763+00:00"
-  },
-  {
-   "title": "Open-Source AI and US Dominance: A Chinese Analyst's Warning",
-   "slug": "open-source-ai-us-dominance-chinese-analyst-s-warning",
-   "date": "2026-12-08T12:54:31.677927+00:00",
-   "draft": false,
-   "status": "live",
-   "flags": [],
-   "langs": [
-    "en"
-   ],
-   "sources": [
-    "The Decoder"
-   ],
-   "account": "account-1",
-   "file": "2026-12-08-open-source-ai-us-dominance-chinese-analyst-s-warning.md",
-   "tags": [
-    "open-source ai",
-    "geopolitics",
-    "europe",
-    "sovereignty",
-    "victor gao"
-   ],
-   "category": "Geopolitics",
-   "writer_name": "AI Xplorekit Team",
-   "description": "Chinese analyst Victor Gao says open-source AI is Europe's best defense against US dominance, per The Decoder. Here is what he argued and what is unclear.",
-   "address": "open-source-ai-us-dominance",
-   "category_slug": "geopolitics",
-   "words": 709,
-   "seo": {
-    "score": 100,
-    "checks": [
-     {
-      "k": "title",
-      "label": "Title (≤ 65 characters)",
-      "ok": true,
-      "note": "60 characters"
-     },
-     {
-      "k": "seo_title",
-      "label": "Meta title (≤ 60 characters)",
-      "ok": true,
-      "note": "56 characters"
-     },
-     {
-      "k": "desc",
-      "label": "Meta description (70–160 characters)",
-      "ok": true,
-      "note": "154 characters"
-     },
-     {
-      "k": "kw",
-      "label": "Focus keyword set",
-      "ok": true,
-      "note": "open-source ai"
-     },
-     {
-      "k": "kw_title",
-      "label": "Keyword in title",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "kw_desc",
-      "label": "Keyword in meta description",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "kw_first",
-      "label": "Keyword in first paragraph",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "kw_head",
-      "label": "Keyword in a heading",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "kw_slug",
-      "label": "Keyword in permalink",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "slug",
-      "label": "Permalink short and clean (≤ 60 characters)",
-      "ok": true,
-      "note": "/geopolitics/open-source-ai-us-dominance"
-     },
-     {
-      "k": "words",
-      "label": "Length (≥ 450 words)",
-      "ok": true,
-      "note": "709 words"
-     },
-     {
-      "k": "cat",
-      "label": "Category assigned",
-      "ok": true,
-      "note": "Geopolitics"
-     },
-     {
-      "k": "aeo_take",
-      "label": "Key takeaways block (AEO)",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "aeo_faq",
-      "label": "FAQ block (AEO)",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "geo_attr",
-      "label": "Sources attributed in text (GEO)",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "int_links",
-      "label": "Internal links to earlier posts",
-      "ok": true,
-      "note": "links to related posts"
-     },
-     {
-      "k": "ext_nofollow",
-      "label": "Source links are nofollow",
-      "ok": true,
-      "note": "outlet links carry rel=nofollow"
-     },
-     {
-      "k": "schema",
-      "label": "Schema markup (JSON-LD)",
-      "ok": true,
-      "note": "NewsArticle + Breadcrumb + FAQ"
-     },
-     {
-      "k": "img",
-      "label": "Image with credit and alt text",
-      "ok": true,
-      "note": "open-licence image"
-     },
-     {
-      "k": "src",
-      "label": "Sources listed",
-      "ok": true,
-      "note": "1 source(s)"
-     }
-    ]
-   },
-   "image": {
-    "src": "/img/posts/2026-12-08-open-source-ai-us-dominance-chinese-analyst-s-warning.jpg",
-    "credit": "Image: “Crimea, Ai-Petri, low clouds”, Dmytro Balkhovitin, CC BY-SA 4.0, via Wikimedia Commons",
-    "crop": "50% 50%",
-    "zoom": "1"
-   },
-   "url": "https://ai.xplorekit.online/geopolitics/open-source-ai-us-dominance",
-   "live": true,
-   "checked": "2026-12-10T00:28:09.670763+00:00"
-  },
-  {
-   "title": "Pixel Watch 5 LTE Hits Record-Low Price at Amazon",
-   "slug": "pixel-watch-5-lte-hits-record-low-price-amazon",
-   "date": "2026-12-08T12:54:31.677927+00:00",
-   "draft": false,
-   "status": "live",
-   "flags": [],
-   "langs": [
-    "de"
-   ],
-   "sources": [
-    "Golem.de"
-   ],
-   "account": "account-1",
-   "file": "2026-12-08-pixel-watch-5-lte-hits-record-low-price-amazon.md",
-   "tags": [
-    "google pixel watch",
-    "smartwatch",
-    "gemini",
-    "amazon deal",
-    "wearables"
-   ],
-   "category": "Wearables & Devices",
-   "writer_name": "AI Xplorekit Team",
-   "description": "Golem.de reports the Pixel Watch 5 LTE is at its lowest Amazon price yet; the listing is a paid ad and gives no figure, so check before buying.",
-   "address": "pixel-watch-5-lte-price",
-   "category_slug": "wearables-and-devices",
-   "words": 699,
-   "seo": {
-    "score": 100,
-    "checks": [
-     {
-      "k": "title",
-      "label": "Title (≤ 65 characters)",
-      "ok": true,
-      "note": "49 characters"
-     },
-     {
-      "k": "seo_title",
-      "label": "Meta title (≤ 60 characters)",
-      "ok": true,
-      "note": "52 characters"
-     },
-     {
-      "k": "desc",
-      "label": "Meta description (70–160 characters)",
-      "ok": true,
-      "note": "143 characters"
-     },
-     {
-      "k": "kw",
-      "label": "Focus keyword set",
-      "ok": true,
-      "note": "pixel watch 5 lte"
-     },
-     {
-      "k": "kw_title",
-      "label": "Keyword in title",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "kw_desc",
-      "label": "Keyword in meta description",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "kw_first",
-      "label": "Keyword in first paragraph",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "kw_head",
-      "label": "Keyword in a heading",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "kw_slug",
-      "label": "Keyword in permalink",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "slug",
-      "label": "Permalink short and clean (≤ 60 characters)",
-      "ok": true,
-      "note": "/devices/pixel-watch-5-lte-price"
-     },
-     {
-      "k": "words",
-      "label": "Length (≥ 450 words)",
-      "ok": true,
-      "note": "699 words"
-     },
-     {
-      "k": "cat",
-      "label": "Category assigned",
-      "ok": true,
-      "note": "Wearables & Devices"
-     },
-     {
-      "k": "aeo_take",
-      "label": "Key takeaways block (AEO)",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "aeo_faq",
-      "label": "FAQ block (AEO)",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "geo_attr",
-      "label": "Sources attributed in text (GEO)",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "int_links",
-      "label": "Internal links to earlier posts",
-      "ok": true,
-      "note": "links to related posts"
-     },
-     {
-      "k": "ext_nofollow",
-      "label": "Source links are nofollow",
-      "ok": true,
-      "note": "outlet links carry rel=nofollow"
-     },
-     {
-      "k": "schema",
-      "label": "Schema markup (JSON-LD)",
-      "ok": true,
-      "note": "NewsArticle + Breadcrumb + FAQ"
-     },
-     {
-      "k": "img",
-      "label": "Image with credit and alt text",
-      "ok": true,
-      "note": "open-licence image"
-     },
-     {
-      "k": "src",
-      "label": "Sources listed",
-      "ok": true,
-      "note": "1 source(s)"
-     }
-    ]
-   },
-   "image": {
-    "src": "/img/posts/2026-12-08-pixel-watch-5-lte-hits-record-low-price-amazon.jpg",
-    "credit": "Image: “Samsung Galaxy A34 5G 20231122 HOF02013-HDR RAW-Export cens”, PantheraLeo1359531, CC BY 4.0, via Wikimedia Commons",
-    "crop": "50% 50%",
-    "zoom": "1"
-   },
-   "url": "https://ai.xplorekit.online/devices/pixel-watch-5-lte-price",
-   "live": true,
-   "checked": "2026-12-10T00:28:09.670763+00:00"
-  },
-  {
-   "title": "Suno Launches Human Creation Badge for AI Music",
-   "slug": "human-creation-badge-suno-launches-ai-music",
-   "date": "2026-12-08T09:34:35.447676+00:00",
-   "draft": false,
-   "status": "live",
-   "flags": [],
-   "langs": [
-    "ko"
-   ],
-   "sources": [
-    "AI Times Korea"
-   ],
-   "account": "account-1",
-   "file": "2026-12-08-human-creation-badge-suno-launches-ai-music.md",
-   "tags": [
-    "suno",
-    "ai music",
-    "youtube",
-    "monetization",
-    "human creation badge"
-   ],
-   "category": "Media & Creators",
-   "writer_name": "AI Xplorekit Team",
-   "description": "Suno is introducing a human creation badge for AI music and urges platforms to tie monetization to human effort, not tool use, after YouTube's limits.",
-   "address": "human-creation-badge-suno-ai",
-   "category_slug": "media-and-creators",
-   "words": 624,
-   "seo": {
-    "score": 100,
-    "checks": [
-     {
-      "k": "title",
-      "label": "Title (≤ 65 characters)",
-      "ok": true,
-      "note": "47 characters"
-     },
-     {
-      "k": "seo_title",
-      "label": "Meta title (≤ 60 characters)",
-      "ok": true,
-      "note": "50 characters"
-     },
-     {
-      "k": "desc",
-      "label": "Meta description (70–160 characters)",
-      "ok": true,
-      "note": "150 characters"
-     },
-     {
-      "k": "kw",
-      "label": "Focus keyword set",
-      "ok": true,
-      "note": "human creation badge"
-     },
-     {
-      "k": "kw_title",
-      "label": "Keyword in title",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "kw_desc",
-      "label": "Keyword in meta description",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "kw_first",
-      "label": "Keyword in first paragraph",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "kw_head",
-      "label": "Keyword in a heading",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "kw_slug",
-      "label": "Keyword in permalink",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "slug",
-      "label": "Permalink short and clean (≤ 60 characters)",
-      "ok": true,
-      "note": "/media-and-creators/human-creation-badge-suno-ai"
-     },
-     {
-      "k": "words",
-      "label": "Length (≥ 450 words)",
-      "ok": true,
-      "note": "624 words"
-     },
-     {
-      "k": "cat",
-      "label": "Category assigned",
-      "ok": true,
-      "note": "Media & Creators"
-     },
-     {
-      "k": "aeo_take",
-      "label": "Key takeaways block (AEO)",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "aeo_faq",
-      "label": "FAQ block (AEO)",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "geo_attr",
-      "label": "Sources attributed in text (GEO)",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "int_links",
-      "label": "Internal links to earlier posts",
-      "ok": true,
-      "note": "links to related posts"
-     },
-     {
-      "k": "ext_nofollow",
-      "label": "Source links are nofollow",
-      "ok": true,
-      "note": "outlet links carry rel=nofollow"
-     },
-     {
-      "k": "schema",
-      "label": "Schema markup (JSON-LD)",
-      "ok": true,
-      "note": "NewsArticle + Breadcrumb + FAQ"
-     },
-     {
-      "k": "img",
-      "label": "Image with credit and alt text",
-      "ok": true,
-      "note": "open-licence image"
-     },
-     {
-      "k": "src",
-      "label": "Sources listed",
-      "ok": true,
-      "note": "1 source(s)"
-     }
-    ]
-   },
-   "image": {
-    "src": "/img/posts/2026-12-08-human-creation-badge-suno-launches-ai-music.jpg",
-    "credit": "Image: “Medieval lead badge or mount depicting male human face with hand.”, Derby Museums Trust, Rachel Atherton, 2005-02-10 15:54:43, CC BY-SA 4.0, via Wikimedia Commons",
-    "crop": "50% 50%",
-    "zoom": "1"
-   },
-   "url": "https://ai.xplorekit.online/media-and-creators/human-creation-badge-suno-ai",
-   "live": true,
-   "checked": "2026-12-10T00:28:09.670763+00:00"
+   "checked": "2026-12-10T03:28:26.120261+00:00"
   }
  ]
 }
