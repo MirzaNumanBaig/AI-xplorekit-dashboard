@@ -1,6 +1,342 @@
 {
  "posts": [
   {
+   "title": "Tether's TranscribePsy2 Is an Open Speech Recognition Model",
+   "slug": "open-speech-recognition-tether-s-transcribepsy2-model",
+   "date": "2026-12-10T09:29:20.747838+00:00",
+   "draft": true,
+   "status": "review",
+   "flags": [
+    "SEO: Keyword in a heading"
+   ],
+   "langs": [
+    "en"
+   ],
+   "sources": [
+    "Hugging Face Blog"
+   ],
+   "source_urls": [
+    "https://huggingface.co/blog/qvac/transcribepsy2"
+   ],
+   "account": "account-1",
+   "file": "2026-12-10-open-speech-recognition-tether-s-transcribepsy2-model.md",
+   "tags": [
+    "speech recognition",
+    "open source",
+    "tether",
+    "on-device ai",
+    "hugging face"
+   ],
+   "category": "Open Source",
+   "writer_name": "AI Xplorekit Team",
+   "description": "Tether AI Research released TranscribePsy2, open speech recognition models for 25 European languages that run on phones and GPUs.",
+   "address": "open-speech-recognition-tether-transcribepsy2",
+   "category_slug": "open-source",
+   "words": 676,
+   "seo": {
+    "score": 95,
+    "checks": [
+     {
+      "k": "title",
+      "label": "Title (≤ 65 characters)",
+      "ok": true,
+      "note": "59 characters"
+     },
+     {
+      "k": "seo_title",
+      "label": "Meta title (≤ 60 characters)",
+      "ok": true,
+      "note": "55 characters"
+     },
+     {
+      "k": "desc",
+      "label": "Meta description (70–160 characters)",
+      "ok": true,
+      "note": "129 characters"
+     },
+     {
+      "k": "kw",
+      "label": "Focus keyword set",
+      "ok": true,
+      "note": "open speech recognition"
+     },
+     {
+      "k": "kw_title",
+      "label": "Keyword in title",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_desc",
+      "label": "Keyword in meta description",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_first",
+      "label": "Keyword in first paragraph",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_head",
+      "label": "Keyword in a heading",
+      "ok": false,
+      "note": ""
+     },
+     {
+      "k": "kw_slug",
+      "label": "Keyword in permalink",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "slug",
+      "label": "Permalink short and clean (≤ 60 characters)",
+      "ok": true,
+      "note": "/open-source/open-speech-recognition-tether-transcribepsy2"
+     },
+     {
+      "k": "words",
+      "label": "Length (≥ 450 words)",
+      "ok": true,
+      "note": "676 words"
+     },
+     {
+      "k": "cat",
+      "label": "Category assigned",
+      "ok": true,
+      "note": "Open Source"
+     },
+     {
+      "k": "aeo_take",
+      "label": "Key takeaways block (AEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "aeo_faq",
+      "label": "FAQ block (AEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "geo_attr",
+      "label": "Sources attributed in text (GEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "int_links",
+      "label": "Internal links to earlier posts",
+      "ok": true,
+      "note": "links to related posts"
+     },
+     {
+      "k": "ext_nofollow",
+      "label": "Source links are nofollow",
+      "ok": true,
+      "note": "outlet links carry rel=nofollow"
+     },
+     {
+      "k": "schema",
+      "label": "Schema markup (JSON-LD)",
+      "ok": true,
+      "note": "NewsArticle + Breadcrumb + FAQ"
+     },
+     {
+      "k": "img",
+      "label": "Image with credit and alt text",
+      "ok": true,
+      "note": "open-licence image"
+     },
+     {
+      "k": "src",
+      "label": "Sources listed",
+      "ok": true,
+      "note": "1 source(s)"
+     }
+    ]
+   },
+   "image": {
+    "src": "/img/posts/2026-12-10-open-speech-recognition-tether-s-transcribepsy2-model.jpg",
+    "credit": "Image: “Vocalinux settings window (About)”, Jatin K Malik, CC BY-SA 4.0, via Wikimedia Commons",
+    "crop": "50% 50%",
+    "zoom": "1"
+   },
+   "url": "https://ai.xplorekit.online/open-source/open-speech-recognition-tether-transcribepsy2",
+   "live": false,
+   "checked": "2026-12-10T09:29:20.747838+00:00"
+  },
+  {
+   "title": "Anthropic: AI safety training alone is not enough",
+   "slug": "ai-safety-training-anthropic-alone-not-enough",
+   "date": "2026-12-10T09:29:20.747838+00:00",
+   "draft": true,
+   "status": "review",
+   "flags": [
+    "SEO: Keyword in a heading"
+   ],
+   "langs": [
+    "ko"
+   ],
+   "sources": [
+    "AI Times Korea"
+   ],
+   "source_urls": [
+    "https://www.aitimes.com/news/articleView.html?idxno=218298"
+   ],
+   "account": "account-1",
+   "file": "2026-12-10-ai-safety-training-anthropic-alone-not-enough.md",
+   "tags": [
+    "anthropic",
+    "alignment",
+    "pretraining",
+    "ai safety",
+    "research"
+   ],
+   "category": "Safety & Security",
+   "writer_name": "AI Xplorekit Team",
+   "description": "Anthropic researchers say AI safety training alone is not enough, since some behaviors learned in pretraining data persist after alignment.",
+   "address": "ai-safety-training-alone-enough",
+   "category_slug": "safety-and-security",
+   "words": 642,
+   "seo": {
+    "score": 95,
+    "checks": [
+     {
+      "k": "title",
+      "label": "Title (≤ 65 characters)",
+      "ok": true,
+      "note": "49 characters"
+     },
+     {
+      "k": "seo_title",
+      "label": "Meta title (≤ 60 characters)",
+      "ok": true,
+      "note": "54 characters"
+     },
+     {
+      "k": "desc",
+      "label": "Meta description (70–160 characters)",
+      "ok": true,
+      "note": "139 characters"
+     },
+     {
+      "k": "kw",
+      "label": "Focus keyword set",
+      "ok": true,
+      "note": "ai safety training"
+     },
+     {
+      "k": "kw_title",
+      "label": "Keyword in title",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_desc",
+      "label": "Keyword in meta description",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_first",
+      "label": "Keyword in first paragraph",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_head",
+      "label": "Keyword in a heading",
+      "ok": false,
+      "note": ""
+     },
+     {
+      "k": "kw_slug",
+      "label": "Keyword in permalink",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "slug",
+      "label": "Permalink short and clean (≤ 60 characters)",
+      "ok": true,
+      "note": "/safety-and-security/ai-safety-training-alone-enough"
+     },
+     {
+      "k": "words",
+      "label": "Length (≥ 450 words)",
+      "ok": true,
+      "note": "642 words"
+     },
+     {
+      "k": "cat",
+      "label": "Category assigned",
+      "ok": true,
+      "note": "Safety & Security"
+     },
+     {
+      "k": "aeo_take",
+      "label": "Key takeaways block (AEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "aeo_faq",
+      "label": "FAQ block (AEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "geo_attr",
+      "label": "Sources attributed in text (GEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "int_links",
+      "label": "Internal links to earlier posts",
+      "ok": true,
+      "note": "links to related posts"
+     },
+     {
+      "k": "ext_nofollow",
+      "label": "Source links are nofollow",
+      "ok": true,
+      "note": "outlet links carry rel=nofollow"
+     },
+     {
+      "k": "schema",
+      "label": "Schema markup (JSON-LD)",
+      "ok": true,
+      "note": "NewsArticle + Breadcrumb + FAQ"
+     },
+     {
+      "k": "img",
+      "label": "Image with credit and alt text",
+      "ok": true,
+      "note": "open-licence image"
+     },
+     {
+      "k": "src",
+      "label": "Sources listed",
+      "ok": true,
+      "note": "1 source(s)"
+     }
+    ]
+   },
+   "image": {
+    "src": "/img/posts/2026-12-10-ai-safety-training-anthropic-alone-not-enough.jpg",
+    "credit": "Image: “Kamal Bahamdan & Noblesse Des Tess - 2013 Longines Global Champions Tour”, Fanny Schertzer, CC BY 3.0, via Wikimedia Commons",
+    "crop": "50% 50%",
+    "zoom": "1"
+   },
+   "url": "https://ai.xplorekit.online/safety-and-security/ai-safety-training-alone-enough",
+   "live": false,
+   "checked": "2026-12-10T09:29:20.747838+00:00"
+  },
+  {
    "title": "San Francisco Giants Use ElevenCreative for Sponsorship Mockups",
    "slug": "sponsorship-mockups-san-francisco-giants-use-elevencreative",
    "date": "2026-12-10T06:28:29.753769+00:00",
@@ -163,8 +499,8 @@
     "zoom": "1"
    },
    "url": "https://ai.xplorekit.online/enterprise/sponsorship-mockups-giants-use-elevencreative",
-   "live": false,
-   "checked": "2026-12-10T06:28:29.753769+00:00"
+   "live": true,
+   "checked": "2026-12-10T09:29:20.747838+00:00"
   },
   {
    "title": "MiniMax MFlashKV: SSD KV Cache Engine Open-Sourced",
@@ -333,7 +669,7 @@
    },
    "url": "https://ai.xplorekit.online/open-source/minimax-mflashkv-open-source-ssd",
    "live": false,
-   "checked": "2026-12-10T06:28:29.753769+00:00"
+   "checked": "2026-12-10T09:29:20.747838+00:00"
   },
   {
    "title": "Spotify Layoffs: 400 Jobs Cut as AI Reshapes Music",
@@ -427,7 +763,7 @@
       "k": "slug",
       "label": "Permalink short and clean (≤ 60 characters)",
       "ok": true,
-      "note": "/jobs-and-labor/spotify-layoffs-400-jobs-cut"
+      "note": "/jobs/spotify-layoffs-400-jobs-cut"
      },
      {
       "k": "words",
@@ -497,9 +833,9 @@
     "crop": "50% 50%",
     "zoom": "1"
    },
-   "url": "https://ai.xplorekit.online/jobs-and-labor/spotify-layoffs-400-jobs-cut",
-   "live": false,
-   "checked": "2026-12-10T06:28:29.753769+00:00"
+   "url": "https://ai.xplorekit.online/jobs/spotify-layoffs-400-jobs-cut",
+   "live": true,
+   "checked": "2026-12-10T09:29:20.747838+00:00"
   },
   {
    "title": "SK Telecom Slims Down A.X K2 Model With Nota for A.ll",
@@ -665,7 +1001,7 @@
    },
    "url": "https://ai.xplorekit.online/frontier-models/x-k2-model-slimmed-down",
    "live": true,
-   "checked": "2026-12-10T06:28:29.753769+00:00"
+   "checked": "2026-12-10T09:29:20.747838+00:00"
   },
   {
    "title": "Moreh, Freenew Pair Up on Physical AI Defense Systems",
@@ -831,7 +1167,7 @@
    },
    "url": "https://ai.xplorekit.online/robotics/physical-ai-defense-moreh-freenew",
    "live": true,
-   "checked": "2026-12-10T06:28:29.753769+00:00"
+   "checked": "2026-12-10T09:29:20.747838+00:00"
   },
   {
    "title": "Mecka Raises $126M Series C to Supply Robot Learning Data",
@@ -999,7 +1335,7 @@
    },
    "url": "https://ai.xplorekit.online/startups-and-funding/robot-learning-data-mecka-126m",
    "live": false,
-   "checked": "2026-12-10T06:28:29.753769+00:00"
+   "checked": "2026-12-10T09:29:20.747838+00:00"
   },
   {
    "title": "Pocket FM ElevenLabs Tools Reach 300,000 Writers",
@@ -1165,7 +1501,7 @@
    },
    "url": "https://ai.xplorekit.online/media-and-creators/pocket-fm-elevenlabs-300-000",
    "live": true,
-   "checked": "2026-12-10T06:28:29.753769+00:00"
+   "checked": "2026-12-10T09:29:20.747838+00:00"
   },
   {
    "title": "Google AI Ultra Plan Now Works in Third-Party Coding Agents",
@@ -1337,7 +1673,7 @@
    },
    "url": "https://ai.xplorekit.online/frontier-models/google-ai-ultra-plan-opens",
    "live": false,
-   "checked": "2026-12-10T06:28:29.753769+00:00"
+   "checked": "2026-12-10T09:29:20.747838+00:00"
   },
   {
    "title": "Cohere Transcribe 2.0 Brings Open Speech Recognition to 14 Languages",
@@ -1505,7 +1841,7 @@
    },
    "url": "https://ai.xplorekit.online/open-source/cohere-transcribe-2-0-open",
    "live": false,
-   "checked": "2026-12-10T06:28:29.753769+00:00"
+   "checked": "2026-12-10T09:29:20.747838+00:00"
   },
   {
    "title": "Urban Company Scales Partner Support 6x With Voice Agents",
@@ -1671,7 +2007,7 @@
    },
    "url": "https://ai.xplorekit.online/enterprise/voice-agents-urban-company-scale",
    "live": true,
-   "checked": "2026-12-10T06:28:29.753769+00:00"
+   "checked": "2026-12-10T09:29:20.747838+00:00"
   },
   {
    "title": "Google Gemini Agent Goes Global for Enterprise Teams",
@@ -1837,7 +2173,7 @@
    },
    "url": "https://ai.xplorekit.online/enterprise/gemini-agent-google-launches-globally",
    "live": true,
-   "checked": "2026-12-10T06:28:29.753769+00:00"
+   "checked": "2026-12-10T09:29:20.747838+00:00"
   },
   {
    "title": "AgentCore Payments Brings Agentic Payments to AWS Agents",
@@ -2005,7 +2341,7 @@
    },
    "url": "https://ai.xplorekit.online/enterprise/agentic-payments-aws-agentcore-adds",
    "live": false,
-   "checked": "2026-12-10T06:28:29.753769+00:00"
+   "checked": "2026-12-10T09:29:20.747838+00:00"
   },
   {
    "title": "Google builds an AI research assistant for South Africa",
@@ -2173,7 +2509,7 @@
    },
    "url": "https://ai.xplorekit.online/regulation/ai-research-assistant-policymakers-google",
    "live": false,
-   "checked": "2026-12-10T06:28:29.753769+00:00"
+   "checked": "2026-12-10T09:29:20.747838+00:00"
   },
   {
    "title": "MyLLM 1.0 Is an AI Subscription Gateway for Whole Teams",
@@ -2339,7 +2675,7 @@
    },
    "url": "https://ai.xplorekit.online/open-source/ai-subscription-gateway-myllm-1",
    "live": true,
-   "checked": "2026-12-10T06:28:29.753769+00:00"
+   "checked": "2026-12-10T09:29:20.747838+00:00"
   },
   {
    "title": "Gemini agent for work rolls out globally with new \"Minis\"",
@@ -2511,7 +2847,7 @@
    },
    "url": "https://ai.xplorekit.online/enterprise/gemini-agent-work-rolls-out",
    "live": true,
-   "checked": "2026-12-10T06:28:29.753769+00:00"
+   "checked": "2026-12-10T09:29:20.747838+00:00"
   },
   {
    "title": "AI 2027 report: how its forecasts hold up after 18 months",
@@ -2677,7 +3013,7 @@
    },
    "url": "https://ai.xplorekit.online/safety-and-security/ai-2027-report-forecast-track",
    "live": true,
-   "checked": "2026-12-10T06:28:29.753769+00:00"
+   "checked": "2026-12-10T09:29:20.747838+00:00"
   },
   {
    "title": "Nano Banana 3: Google's Image Model Adds Editable Layers",
@@ -2850,7 +3186,7 @@
    },
    "url": "https://ai.xplorekit.online/frontier-models/nano-banana-3-google-layered-20261209",
    "live": true,
-   "checked": "2026-12-10T06:28:29.753769+00:00"
+   "checked": "2026-12-10T09:29:20.747838+00:00"
   },
   {
    "title": "Gemini 4 Live Cuts Voice Latency to 0.39 Seconds",
@@ -3023,7 +3359,7 @@
    },
    "url": "https://ai.xplorekit.online/frontier-models/gemini-4-live-0-39s",
    "live": true,
-   "checked": "2026-12-10T06:28:29.753769+00:00"
+   "checked": "2026-12-10T09:29:20.747838+00:00"
   },
   {
    "title": "ShengShu's Vidu S3 Brings Real-Time AI Avatar Open Weights",
@@ -3191,7 +3527,7 @@
    },
    "url": "https://ai.xplorekit.online/open-source/real-time-ai-avatar-vidu",
    "live": false,
-   "checked": "2026-12-10T06:28:29.753769+00:00"
+   "checked": "2026-12-10T09:29:20.747838+00:00"
   },
   {
    "title": "Open-weight model Kimi K3.1 Pro matches Claude Mythos 5 on cyber tests",
@@ -3360,7 +3696,7 @@
    },
    "url": "https://ai.xplorekit.online/safety-and-security/open-weight-model-matches-claude",
    "live": false,
-   "checked": "2026-12-10T06:28:29.753769+00:00"
+   "checked": "2026-12-10T09:29:20.747838+00:00"
   },
   {
    "title": "Sovereign Defense AI Alliance Launched by NC AI and Hyundai",
@@ -3526,7 +3862,7 @@
    },
    "url": "https://ai.xplorekit.online/geopolitics/sovereign-defense-ai-alliance-nc",
    "live": true,
-   "checked": "2026-12-10T06:28:29.753769+00:00"
+   "checked": "2026-12-10T09:29:20.747838+00:00"
   },
   {
    "title": "Nano Banana 3: Google's Layered Image Model Reaches Free Users",
@@ -3700,7 +4036,7 @@
    },
    "url": "https://ai.xplorekit.online/frontier-models/nano-banana-3-google-layered",
    "live": true,
-   "checked": "2026-12-10T06:28:29.753769+00:00"
+   "checked": "2026-12-10T09:29:20.747838+00:00"
   },
   {
    "title": "OpenAI Update-Aware Reasoning: Model Avoids Cheating on Its Own",
@@ -3869,7 +4205,7 @@
    },
    "url": "https://ai.xplorekit.online/safety-and-security/update-aware-reasoning-openai-internal",
    "live": true,
-   "checked": "2026-12-10T06:28:29.753769+00:00"
+   "checked": "2026-12-10T09:29:20.747838+00:00"
   },
   {
    "title": "Chonnam National University Plans a GPU Cluster for Regional Schools",
@@ -4037,7 +4373,7 @@
    },
    "url": "https://ai.xplorekit.online/education/gpu-cluster-chonnam-national-university",
    "live": true,
-   "checked": "2026-12-10T06:28:29.753769+00:00"
+   "checked": "2026-12-10T09:29:20.747838+00:00"
   },
   {
    "title": "Seoul National University Shows AI Content Leadership Projects",
@@ -4203,7 +4539,7 @@
    },
    "url": "https://ai.xplorekit.online/education/ai-content-leadership-course-snu",
    "live": true,
-   "checked": "2026-12-10T06:28:29.753769+00:00"
+   "checked": "2026-12-10T09:29:20.747838+00:00"
   },
   {
    "title": "Neuromorphic AI Chip Runs YOLO on 0.5 W, AA-Battery Power",
@@ -4371,7 +4707,7 @@
    },
    "url": "https://ai.xplorekit.online/semiconductors/neuromorphic-ai-chip-runs-yolo",
    "live": true,
-   "checked": "2026-12-10T06:28:29.753769+00:00"
+   "checked": "2026-12-10T09:29:20.747838+00:00"
   },
   {
    "title": "Agent Swarm Scaling: Altman's New Axis for AI Progress",
@@ -4537,7 +4873,7 @@
    },
    "url": "https://ai.xplorekit.online/frontier-models/agent-swarm-scaling-altman-next",
    "live": true,
-   "checked": "2026-12-10T06:28:29.753769+00:00"
+   "checked": "2026-12-10T09:29:20.747838+00:00"
   },
   {
    "title": "Meta Muse Ember 1.1 Matches GPT-6.2 Sol at Half the Cost",
@@ -4705,7 +5041,7 @@
    },
    "url": "https://ai.xplorekit.online/frontier-models/muse-ember-1-meta-small",
    "live": true,
-   "checked": "2026-12-10T06:28:29.753769+00:00"
+   "checked": "2026-12-10T09:29:20.747838+00:00"
   },
   {
    "title": "Amazon Transcribe Synchronous API Returns Transcripts in Seconds",
@@ -4871,7 +5207,7 @@
    },
    "url": "https://ai.xplorekit.online/enterprise/amazon-transcribe-synchronous-api-changes",
    "live": true,
-   "checked": "2026-12-10T06:28:29.753769+00:00"
+   "checked": "2026-12-10T09:29:20.747838+00:00"
   },
   {
    "title": "Strands Box on Amazon Bedrock AgentCore: Sandboxed AI Agents",
@@ -5037,7 +5373,7 @@
    },
    "url": "https://ai.xplorekit.online/safety-and-security/strands-box-agentcore-sandboxed-agent",
    "live": true,
-   "checked": "2026-12-10T06:28:29.753769+00:00"
+   "checked": "2026-12-10T09:29:20.747838+00:00"
   },
   {
    "title": "Nano Banana 3: Google's Image Model Adds Layers and Styles",
@@ -5210,7 +5546,7 @@
    },
    "url": "https://ai.xplorekit.online/frontier-models/nano-banana-3-google-new",
    "live": true,
-   "checked": "2026-12-10T06:28:29.753769+00:00"
+   "checked": "2026-12-10T09:29:20.747838+00:00"
   },
   {
    "title": "Ask Advisor in Google Analytics Reviews 2026 With Gemini",
@@ -5376,7 +5712,7 @@
    },
    "url": "https://ai.xplorekit.online/enterprise/ask-advisor-google-analytics-gemini",
    "live": true,
-   "checked": "2026-12-10T06:28:29.753769+00:00"
+   "checked": "2026-12-10T09:29:20.747838+00:00"
   },
   {
    "title": "Perplexity Computer Brings AI Agents to Local NVIDIA Hardware",
@@ -5542,7 +5878,7 @@
    },
    "url": "https://ai.xplorekit.online/enterprise/perplexity-computer-runs-agents-nvidia",
    "live": true,
-   "checked": "2026-12-10T06:28:29.753769+00:00"
+   "checked": "2026-12-10T09:29:20.747838+00:00"
   },
   {
    "title": "Open-Source AI and US Dominance: A Chinese Analyst's Warning",
@@ -5708,7 +6044,7 @@
    },
    "url": "https://ai.xplorekit.online/geopolitics/open-source-ai-us-dominance",
    "live": true,
-   "checked": "2026-12-10T06:28:29.753769+00:00"
+   "checked": "2026-12-10T09:29:20.747838+00:00"
   },
   {
    "title": "Pixel Watch 5 LTE Hits Record-Low Price at Amazon",
@@ -5874,7 +6210,7 @@
    },
    "url": "https://ai.xplorekit.online/devices/pixel-watch-5-lte-price",
    "live": true,
-   "checked": "2026-12-10T06:28:29.753769+00:00"
+   "checked": "2026-12-10T09:29:20.747838+00:00"
   },
   {
    "title": "Suno Launches Human Creation Badge for AI Music",
@@ -6040,7 +6376,7 @@
    },
    "url": "https://ai.xplorekit.online/media-and-creators/human-creation-badge-suno-ai",
    "live": true,
-   "checked": "2026-12-10T06:28:29.753769+00:00"
+   "checked": "2026-12-10T09:29:20.747838+00:00"
   },
   {
    "title": "KT and Nvidia Team Up on AI-Based 6G for Physical AI",
@@ -6206,7 +6542,7 @@
    },
    "url": "https://ai.xplorekit.online/semiconductors/ai-based-6g-kt-nvidia",
    "live": true,
-   "checked": "2026-12-10T06:28:29.753769+00:00"
+   "checked": "2026-12-10T09:29:20.747838+00:00"
   },
   {
    "title": "Suleyman: Microsoft AI model lag behind OpenAI is deliberate",
@@ -6375,7 +6711,7 @@
    },
    "url": "https://ai.xplorekit.online/frontier-models/microsoft-ai-model-lag-deliberate",
    "live": true,
-   "checked": "2026-12-10T06:28:29.753769+00:00"
+   "checked": "2026-12-10T09:29:20.747838+00:00"
   },
   {
    "title": "Claude Code feedback drafts spend user tokens, critics say",
