@@ -1,34 +1,31 @@
 {
- "last_run": "2026-12-11T12:30:56.299896+00:00",
+ "last_run": "2026-12-11T15:30:44.042534+00:00",
  "run": {
-  "at": "2026-12-11T12:30:56.299896+00:00",
-  "seconds": 171,
-  "written": 2,
-  "failed": 1,
+  "at": "2026-12-11T15:30:44.042534+00:00",
+  "seconds": 188,
+  "written": 3,
+  "failed": 0,
   "accounts": 1,
   "picked": 3,
   "batch": [
    {
-    "title": "ElevenLabs Impact Album Puts AI-Restored Voices on Record",
-    "file": "2026-12-11-elevenlabs-impact-album-puts-ai-restored-voices-record.md",
+    "title": "Gemini Transcribe 1: What Google's New Speech Models Offer",
+    "file": "2026-12-11-gemini-transcribe-1-google-s-new-speech-models-offer.md",
+    "status": "live"
+   },
+   {
+    "title": "How to Pay for ChatGPT From Russia: Limits Companies Face",
+    "file": "2026-12-11-pay-for-chatgpt-from-russia-limits-companies-face.md",
     "status": "review"
    },
    {
-    "title": "Unitree RobotSkills Goes Open Source for Robot Tasks",
-    "file": "2026-12-11-unitree-robotskills-goes-open-source-robot-tasks.md",
+    "title": "OpenAI Shanghai subsidiary targets its device supply chain",
+    "file": "2026-12-11-openai-shanghai-subsidiary-targets-device-supply-chain.md",
     "status": "live"
    }
   ]
  },
  "runs": [
-  {
-   "at": "2026-12-06T14:22:05.213683+00:00",
-   "seconds": 155,
-   "written": 2,
-   "failed": 3,
-   "accounts": 1,
-   "picked": 5
-  },
   {
    "at": "2026-12-06T14:48:31.146925+00:00",
    "seconds": 185,
@@ -945,24 +942,544 @@
      "status": "live"
     }
    ]
+  },
+  {
+   "at": "2026-12-11T15:30:44.042534+00:00",
+   "seconds": 188,
+   "written": 3,
+   "failed": 0,
+   "accounts": 1,
+   "picked": 3,
+   "batch": [
+    {
+     "title": "Gemini Transcribe 1: What Google's New Speech Models Offer",
+     "file": "2026-12-11-gemini-transcribe-1-google-s-new-speech-models-offer.md",
+     "status": "live"
+    },
+    {
+     "title": "How to Pay for ChatGPT From Russia: Limits Companies Face",
+     "file": "2026-12-11-pay-for-chatgpt-from-russia-limits-companies-face.md",
+     "status": "review"
+    },
+    {
+     "title": "OpenAI Shanghai subsidiary targets its device supply chain",
+     "file": "2026-12-11-openai-shanghai-subsidiary-targets-device-supply-chain.md",
+     "status": "live"
+    }
+   ]
   }
  ],
  "mode": "draft",
  "accounts_configured": 1,
  "accounts_used": {
-  "account-1": 6
+  "account-1": 5
  },
  "target_configured": true,
  "target_label": "",
  "target_repo": "MirzaNumanBaig/AI-xplorekit",
  "site_url": "https://ai.xplorekit.online",
  "model": "sonnet",
- "written_last_run": 2,
- "errors": [
-  "ChatGPT aposenta os modos de voz Avançado e Padrão; saiba o … → meta wording in draft: the excerpt"
- ],
- "posts_total": 123,
+ "written_last_run": 3,
+ "errors": [],
+ "posts_total": 126,
  "posts": [
+  {
+   "title": "Gemini Transcribe 1: What Google's New Speech Models Offer",
+   "slug": "gemini-transcribe-1-google-s-new-speech-models-offer",
+   "date": "2026-12-11T15:30:44.042534+00:00",
+   "draft": false,
+   "status": "live",
+   "flags": [],
+   "langs": [
+    "de",
+    "ja",
+    "pt",
+    "ru"
+   ],
+   "sources": [
+    "Habr AI",
+    "t3n",
+    "TecMundo",
+    "GIGAZINE"
+   ],
+   "account": "account-1",
+   "file": "2026-12-11-gemini-transcribe-1-google-s-new-speech-models-offer.md",
+   "tags": [
+    "google",
+    "gemini",
+    "speech recognition",
+    "transcription",
+    "audio ai"
+   ],
+   "category": "Frontier Models",
+   "writer_name": "AI Xplorekit Team",
+   "description": "Google released Gemini Transcribe 1 and Transcribe Live 1 on Dec 10, 2026, with 93 languages and lower prices, but speaker labels have limits.",
+   "address": "gemini-transcribe-1-google-new",
+   "category_slug": "frontier-models",
+   "words": 795,
+   "seo": {
+    "score": 100,
+    "checks": [
+     {
+      "k": "title",
+      "label": "Title (≤ 65 characters)",
+      "ok": true,
+      "note": "58 characters"
+     },
+     {
+      "k": "seo_title",
+      "label": "Meta title (≤ 60 characters)",
+      "ok": true,
+      "note": "47 characters"
+     },
+     {
+      "k": "desc",
+      "label": "Meta description (70–160 characters)",
+      "ok": true,
+      "note": "142 characters"
+     },
+     {
+      "k": "kw",
+      "label": "Focus keyword set",
+      "ok": true,
+      "note": "gemini transcribe 1"
+     },
+     {
+      "k": "kw_title",
+      "label": "Keyword in title",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_desc",
+      "label": "Keyword in meta description",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_first",
+      "label": "Keyword in first paragraph",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_head",
+      "label": "Keyword in a heading",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_slug",
+      "label": "Keyword in permalink",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "slug",
+      "label": "Permalink short and clean (≤ 60 characters)",
+      "ok": true,
+      "note": "/frontier-models/gemini-transcribe-1-google-new"
+     },
+     {
+      "k": "words",
+      "label": "Length (≥ 450 words)",
+      "ok": true,
+      "note": "795 words"
+     },
+     {
+      "k": "cat",
+      "label": "Category assigned",
+      "ok": true,
+      "note": "Frontier Models"
+     },
+     {
+      "k": "aeo_take",
+      "label": "Key takeaways block (AEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "aeo_faq",
+      "label": "FAQ block (AEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "geo_attr",
+      "label": "Sources attributed in text (GEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "int_links",
+      "label": "Internal links to earlier posts",
+      "ok": true,
+      "note": "links to related posts"
+     },
+     {
+      "k": "ext_nofollow",
+      "label": "Source links are nofollow",
+      "ok": true,
+      "note": "outlet links carry rel=nofollow"
+     },
+     {
+      "k": "schema",
+      "label": "Schema markup (JSON-LD)",
+      "ok": true,
+      "note": "NewsArticle + Breadcrumb + FAQ"
+     },
+     {
+      "k": "img",
+      "label": "Image with credit and alt text",
+      "ok": true,
+      "note": "open-licence image"
+     },
+     {
+      "k": "src",
+      "label": "Sources listed",
+      "ok": true,
+      "note": "4 source(s)"
+     }
+    ]
+   },
+   "image": {
+    "src": "/img/posts/2026-12-11-gemini-transcribe-1-google-s-new-speech-models-offer.jpg",
+    "credit": "Image: “Google Gemini MUST BE BANNED”, PatrickRich, CC0, via Openverse",
+    "crop": "50% 50%",
+    "zoom": "1"
+   },
+   "url": "https://ai.xplorekit.online/frontier-models/gemini-transcribe-1-google-new",
+   "live": false,
+   "checked": "2026-12-11T15:30:44.042534+00:00"
+  },
+  {
+   "title": "How to Pay for ChatGPT From Russia: Limits Companies Face",
+   "slug": "pay-for-chatgpt-from-russia-limits-companies-face",
+   "date": "2026-12-11T15:30:44.042534+00:00",
+   "draft": true,
+   "status": "review",
+   "flags": [
+    "SEO: Keyword in a heading"
+   ],
+   "langs": [
+    "ru"
+   ],
+   "sources": [
+    "Habr AI"
+   ],
+   "account": "account-1",
+   "file": "2026-12-11-pay-for-chatgpt-from-russia-limits-companies-face.md",
+   "tags": [
+    "chatgpt",
+    "openai",
+    "russia",
+    "payments",
+    "enterprise"
+   ],
+   "category": "Enterprise",
+   "writer_name": "AI Xplorekit Team",
+   "description": "How to pay for ChatGPT from Russia: Habr says cards fail, OpenAI doesn't support the country, and payment agents can't lift access limits.",
+   "address": "pay-chatgpt-russia-business-limits",
+   "category_slug": "enterprise",
+   "words": 697,
+   "seo": {
+    "score": 95,
+    "checks": [
+     {
+      "k": "title",
+      "label": "Title (≤ 65 characters)",
+      "ok": true,
+      "note": "57 characters"
+     },
+     {
+      "k": "seo_title",
+      "label": "Meta title (≤ 60 characters)",
+      "ok": true,
+      "note": "51 characters"
+     },
+     {
+      "k": "desc",
+      "label": "Meta description (70–160 characters)",
+      "ok": true,
+      "note": "138 characters"
+     },
+     {
+      "k": "kw",
+      "label": "Focus keyword set",
+      "ok": true,
+      "note": "pay for chatgpt from russia"
+     },
+     {
+      "k": "kw_title",
+      "label": "Keyword in title",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_desc",
+      "label": "Keyword in meta description",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_first",
+      "label": "Keyword in first paragraph",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_head",
+      "label": "Keyword in a heading",
+      "ok": false,
+      "note": ""
+     },
+     {
+      "k": "kw_slug",
+      "label": "Keyword in permalink",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "slug",
+      "label": "Permalink short and clean (≤ 60 characters)",
+      "ok": true,
+      "note": "/enterprise/pay-chatgpt-russia-business-limits"
+     },
+     {
+      "k": "words",
+      "label": "Length (≥ 450 words)",
+      "ok": true,
+      "note": "697 words"
+     },
+     {
+      "k": "cat",
+      "label": "Category assigned",
+      "ok": true,
+      "note": "Enterprise"
+     },
+     {
+      "k": "aeo_take",
+      "label": "Key takeaways block (AEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "aeo_faq",
+      "label": "FAQ block (AEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "geo_attr",
+      "label": "Sources attributed in text (GEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "int_links",
+      "label": "Internal links to earlier posts",
+      "ok": true,
+      "note": "links to related posts"
+     },
+     {
+      "k": "ext_nofollow",
+      "label": "Source links are nofollow",
+      "ok": true,
+      "note": "outlet links carry rel=nofollow"
+     },
+     {
+      "k": "schema",
+      "label": "Schema markup (JSON-LD)",
+      "ok": true,
+      "note": "NewsArticle + Breadcrumb + FAQ"
+     },
+     {
+      "k": "img",
+      "label": "Image with credit and alt text",
+      "ok": true,
+      "note": "open-licence image"
+     },
+     {
+      "k": "src",
+      "label": "Sources listed",
+      "ok": true,
+      "note": "1 source(s)"
+     }
+    ]
+   },
+   "image": {
+    "src": "/img/posts/2026-12-11-pay-for-chatgpt-from-russia-limits-companies-face.jpg",
+    "credit": "Image: “ChatGPT schreibt eine fiktive Geschichte mit Microsoft Windows-Elementen 2024122”, ChatGPT: OpenAI\nPrompts & Screenshot: PantheraLeo1359531 😺 (talk), Public domain, via Wikimedia Commons",
+    "crop": "50% 50%",
+    "zoom": "1"
+   },
+   "url": "https://ai.xplorekit.online/enterprise/pay-chatgpt-russia-business-limits",
+   "live": false,
+   "checked": "2026-12-11T15:30:44.042534+00:00"
+  },
+  {
+   "title": "OpenAI Shanghai subsidiary targets its device supply chain",
+   "slug": "openai-shanghai-subsidiary-targets-device-supply-chain",
+   "date": "2026-12-11T15:30:44.042534+00:00",
+   "draft": false,
+   "status": "live",
+   "flags": [],
+   "langs": [
+    "de"
+   ],
+   "sources": [
+    "heise online"
+   ],
+   "account": "account-1",
+   "file": "2026-12-11-openai-shanghai-subsidiary-targets-device-supply-chain.md",
+   "tags": [
+    "openai",
+    "china",
+    "supply chain",
+    "ai hardware",
+    "shanghai"
+   ],
+   "category": "Wearables & Devices",
+   "writer_name": "AI Xplorekit Team",
+   "description": "The OpenAI Shanghai subsidiary is a small trading firm meant to support its supply chain; its first AI device is due no earlier than late February 2027.",
+   "address": "openai-shanghai-subsidiary-we-know",
+   "category_slug": "wearables-and-devices",
+   "words": 741,
+   "seo": {
+    "score": 100,
+    "checks": [
+     {
+      "k": "title",
+      "label": "Title (≤ 65 characters)",
+      "ok": true,
+      "note": "58 characters"
+     },
+     {
+      "k": "seo_title",
+      "label": "Meta title (≤ 60 characters)",
+      "ok": true,
+      "note": "40 characters"
+     },
+     {
+      "k": "desc",
+      "label": "Meta description (70–160 characters)",
+      "ok": true,
+      "note": "152 characters"
+     },
+     {
+      "k": "kw",
+      "label": "Focus keyword set",
+      "ok": true,
+      "note": "openai shanghai subsidiary"
+     },
+     {
+      "k": "kw_title",
+      "label": "Keyword in title",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_desc",
+      "label": "Keyword in meta description",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_first",
+      "label": "Keyword in first paragraph",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_head",
+      "label": "Keyword in a heading",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_slug",
+      "label": "Keyword in permalink",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "slug",
+      "label": "Permalink short and clean (≤ 60 characters)",
+      "ok": true,
+      "note": "/wearables-and-devices/openai-shanghai-subsidiary-we-know"
+     },
+     {
+      "k": "words",
+      "label": "Length (≥ 450 words)",
+      "ok": true,
+      "note": "741 words"
+     },
+     {
+      "k": "cat",
+      "label": "Category assigned",
+      "ok": true,
+      "note": "Wearables & Devices"
+     },
+     {
+      "k": "aeo_take",
+      "label": "Key takeaways block (AEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "aeo_faq",
+      "label": "FAQ block (AEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "geo_attr",
+      "label": "Sources attributed in text (GEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "int_links",
+      "label": "Internal links to earlier posts",
+      "ok": true,
+      "note": "links to related posts"
+     },
+     {
+      "k": "ext_nofollow",
+      "label": "Source links are nofollow",
+      "ok": true,
+      "note": "outlet links carry rel=nofollow"
+     },
+     {
+      "k": "schema",
+      "label": "Schema markup (JSON-LD)",
+      "ok": true,
+      "note": "NewsArticle + Breadcrumb + FAQ"
+     },
+     {
+      "k": "img",
+      "label": "Image with credit and alt text",
+      "ok": true,
+      "note": "open-licence image"
+     },
+     {
+      "k": "src",
+      "label": "Sources listed",
+      "ok": true,
+      "note": "1 source(s)"
+     }
+    ]
+   },
+   "image": {
+    "src": "/img/posts/2026-12-11-openai-shanghai-subsidiary-targets-device-supply-chain.jpg",
+    "credit": "Image: “Midjourney: 25 variations of an industrial warehouse”, kevin dooley, CC BY 2.0, via Openverse",
+    "crop": "50% 50%",
+    "zoom": "1"
+   },
+   "url": "https://ai.xplorekit.online/wearables-and-devices/openai-shanghai-subsidiary-we-know",
+   "live": false,
+   "checked": "2026-12-11T15:30:44.042534+00:00"
+  },
   {
    "title": "ElevenLabs Impact Album Puts AI-Restored Voices on Record",
    "slug": "elevenlabs-impact-album-puts-ai-restored-voices-record",
@@ -1126,7 +1643,7 @@
    },
    "url": "https://ai.xplorekit.online/health-and-science/elevenlabs-impact-album-ai-restored",
    "live": false,
-   "checked": "2026-12-11T12:30:56.299896+00:00"
+   "checked": "2026-12-11T15:30:44.042534+00:00"
   },
   {
    "title": "Unitree RobotSkills Goes Open Source for Robot Tasks",
@@ -1288,8 +1805,8 @@
     "zoom": "1"
    },
    "url": "https://ai.xplorekit.online/robotics/unitree-robotskills-open-sourced",
-   "live": false,
-   "checked": "2026-12-11T12:30:56.299896+00:00"
+   "live": true,
+   "checked": "2026-12-11T15:30:44.042534+00:00"
   },
   {
    "title": "Google Engineer Resigns Over Reckless AI Race, Weapons Pledge",
@@ -1454,7 +1971,7 @@
    },
    "url": "https://ai.xplorekit.online/safety-and-security/google-engineer-resigns-ai-race",
    "live": false,
-   "checked": "2026-12-11T12:30:56.299896+00:00"
+   "checked": "2026-12-11T15:30:44.042534+00:00"
   },
   {
    "title": "GPU cluster failure response gets its own AI agent benchmark",
@@ -1617,7 +2134,7 @@
    },
    "url": "https://ai.xplorekit.online/research/gpu-cluster-failure-benchmark-vessl",
    "live": true,
-   "checked": "2026-12-11T12:30:56.299896+00:00"
+   "checked": "2026-12-11T15:30:44.042534+00:00"
   },
   {
    "title": "Clion and Ten Partner on GPU Operations Management in Korea",
@@ -1780,7 +2297,7 @@
    },
    "url": "https://ai.xplorekit.online/data-centers/gpu-operations-management-clion-ten",
    "live": true,
-   "checked": "2026-12-11T12:30:56.299896+00:00"
+   "checked": "2026-12-11T15:30:44.042534+00:00"
   },
   {
    "title": "Google Launches Gemini Transcribe 1 for 93-Language Speech",
@@ -1943,7 +2460,7 @@
    },
    "url": "https://ai.xplorekit.online/enterprise/gemini-transcribe-1-google-93",
    "live": true,
-   "checked": "2026-12-11T12:30:56.299896+00:00"
+   "checked": "2026-12-11T15:30:44.042534+00:00"
   },
   {
    "title": "DeepSeek IPO Targets $250 Billion Valuation, Reuters Reports",
@@ -2110,7 +2627,7 @@
    },
    "url": "https://ai.xplorekit.online/startups-and-funding/deepseek-ipo-targets-250-billion",
    "live": false,
-   "checked": "2026-12-11T12:30:56.299896+00:00"
+   "checked": "2026-12-11T15:30:44.042534+00:00"
   },
   {
    "title": "Liner AI Station: Seoul Metro Stop Gets an AI Brand Name",
@@ -2273,7 +2790,7 @@
    },
    "url": "https://ai.xplorekit.online/startups/liner-ai-station-first-name",
    "live": true,
-   "checked": "2026-12-11T12:30:56.299896+00:00"
+   "checked": "2026-12-11T15:30:44.042534+00:00"
   },
   {
    "title": "Build a Conversational Voice Agent on WebRTC With Amazon IVS",
@@ -2437,7 +2954,7 @@
    },
    "url": "https://ai.xplorekit.online/enterprise/conversational-voice-agent-amazon-ivs",
    "live": true,
-   "checked": "2026-12-11T12:30:56.299896+00:00"
+   "checked": "2026-12-11T15:30:44.042534+00:00"
   },
   {
    "title": "Meta Muse AI Agent Adds Adobe Tools, With Privacy Questions",
@@ -2607,7 +3124,7 @@
    },
    "url": "https://ai.xplorekit.online/enterprise/meta-muse-ai-agent-gains",
    "live": false,
-   "checked": "2026-12-11T12:30:56.299896+00:00"
+   "checked": "2026-12-11T15:30:44.042534+00:00"
   },
   {
    "title": "Gartner Sees Smart Robot Market Hitting $54 Billion in 2027",
@@ -2770,7 +3287,7 @@
    },
    "url": "https://ai.xplorekit.online/robotics/smart-robot-market-gartner-forecasts",
    "live": true,
-   "checked": "2026-12-11T12:30:56.299896+00:00"
+   "checked": "2026-12-11T15:30:44.042534+00:00"
   },
   {
    "title": "Nvidia AI Chip Leasing Plan Aims to Curb Smuggling to China",
@@ -2937,7 +3454,7 @@
    },
    "url": "https://ai.xplorekit.online/semiconductors/nvidia-ai-chip-leasing-plan",
    "live": false,
-   "checked": "2026-12-11T12:30:56.299896+00:00"
+   "checked": "2026-12-11T15:30:44.042534+00:00"
   },
   {
    "title": "LG cyber incident: Korea opens joint probe into 3 affiliates",
@@ -3100,7 +3617,7 @@
    },
    "url": "https://ai.xplorekit.online/safety-and-security/lg-cyber-incident-korea-probes",
    "live": true,
-   "checked": "2026-12-11T12:30:56.299896+00:00"
+   "checked": "2026-12-11T15:30:44.042534+00:00"
   },
   {
    "title": "UniCredit AI agents beat targets in Polish banking app",
@@ -3263,7 +3780,7 @@
    },
    "url": "https://ai.xplorekit.online/enterprise/unicredit-ai-agents-beat-targets",
    "live": true,
-   "checked": "2026-12-11T12:30:56.299896+00:00"
+   "checked": "2026-12-11T15:30:44.042534+00:00"
   },
   {
    "title": "Jamf Agentic AI Assistant: Built on Amazon Bedrock AgentCore",
@@ -3426,7 +3943,7 @@
    },
    "url": "https://ai.xplorekit.online/enterprise/jamf-agentic-ai-assistant-bedrock",
    "live": true,
-   "checked": "2026-12-11T12:30:56.299896+00:00"
+   "checked": "2026-12-11T15:30:44.042534+00:00"
   },
   {
    "title": "Claude Duet drops its waitlist in 150+ countries",
@@ -3594,7 +4111,7 @@
    },
    "url": "https://ai.xplorekit.online/frontier-models/claude-duet-launches-without-waitlist",
    "live": true,
-   "checked": "2026-12-11T12:30:56.299896+00:00"
+   "checked": "2026-12-11T15:30:44.042534+00:00"
   },
   {
    "title": "Gemini Transcribe 1 Cuts Error Rates and Prices at Google",
@@ -3760,7 +4277,7 @@
    },
    "url": "https://ai.xplorekit.online/frontier-models/gemini-transcribe-1-lower-errors",
    "live": true,
-   "checked": "2026-12-11T12:30:56.299896+00:00"
+   "checked": "2026-12-11T15:30:44.042534+00:00"
   },
   {
    "title": "Agent failure tracking: AgentCore continuous insights",
@@ -3926,7 +4443,7 @@
    },
    "url": "https://ai.xplorekit.online/enterprise/agent-failure-tracking-amazon-bedrock",
    "live": false,
-   "checked": "2026-12-11T12:30:56.299896+00:00"
+   "checked": "2026-12-11T15:30:44.042534+00:00"
   },
   {
    "title": "Anthropic's Amodei Is Time Person of the Year 2026",
@@ -4091,7 +4608,7 @@
    },
    "url": "https://ai.xplorekit.online/frontier-models/time-person-year-2026-dario",
    "live": true,
-   "checked": "2026-12-11T12:30:56.299896+00:00"
+   "checked": "2026-12-11T15:30:44.042534+00:00"
   },
   {
    "title": "MockOptix Lets Teams Unit Test NVIDIA OptiX Code Faster",
@@ -4254,7 +4771,7 @@
    },
    "url": "https://ai.xplorekit.online/enterprise/mockoptix-unit-testing-nvidia-optix",
    "live": true,
-   "checked": "2026-12-11T12:30:56.299896+00:00"
+   "checked": "2026-12-11T15:30:44.042534+00:00"
   },
   {
    "title": "SageMaker AI Optimizer Aims to Speed Up Data Preparation",
@@ -4419,7 +4936,7 @@
    },
    "url": "https://ai.xplorekit.online/enterprise/sagemaker-ai-optimizer-faster-data",
    "live": true,
-   "checked": "2026-12-11T12:30:56.299896+00:00"
+   "checked": "2026-12-11T15:30:44.042534+00:00"
   },
   {
    "title": "AI Agent Governance: Hyland and AWS Build Agent Passports",
@@ -4582,7 +5099,7 @@
    },
    "url": "https://ai.xplorekit.online/enterprise/ai-agent-governance-hyland-aws",
    "live": true,
-   "checked": "2026-12-11T12:30:56.299896+00:00"
+   "checked": "2026-12-11T15:30:44.042534+00:00"
   },
   {
    "title": "Next Olmo open model to train on Google Cloud TPUs",
@@ -4745,7 +5262,7 @@
    },
    "url": "https://ai.xplorekit.online/open-source/olmo-open-model-next-train",
    "live": true,
-   "checked": "2026-12-11T12:30:56.299896+00:00"
+   "checked": "2026-12-11T15:30:44.042534+00:00"
   },
   {
    "title": "Google Android XR Glasses Hands-On: Stylish, Still Rough",
@@ -4908,7 +5425,7 @@
    },
    "url": "https://ai.xplorekit.online/devices/android-xr-glasses-google-hands",
    "live": true,
-   "checked": "2026-12-11T12:30:56.299896+00:00"
+   "checked": "2026-12-11T15:30:44.042534+00:00"
   },
   {
    "title": "OpenAI Shares Resources for Human Rights Defenders Using AI",
@@ -5071,7 +5588,7 @@
    },
    "url": "https://ai.xplorekit.online/safety-and-security/human-rights-defenders-openai-resources",
    "live": true,
-   "checked": "2026-12-11T12:30:56.299896+00:00"
+   "checked": "2026-12-11T15:30:44.042534+00:00"
   },
   {
    "title": "ChatGPT dots is testing phone calls made on your behalf",
@@ -5239,7 +5756,7 @@
    },
    "url": "https://ai.xplorekit.online/frontier-models/chatgpt-dots-tests-phone-calls",
    "live": true,
-   "checked": "2026-12-11T12:30:56.299896+00:00"
+   "checked": "2026-12-11T15:30:44.042534+00:00"
   },
   {
    "title": "Anthropic Explore lets teams share and remix Claude apps",
@@ -5402,506 +5919,7 @@
    },
    "url": "https://ai.xplorekit.online/enterprise/anthropic-explore-share-reuse-claude",
    "live": true,
-   "checked": "2026-12-11T12:30:56.299896+00:00"
-  },
-  {
-   "title": "Black Forest Labs Robotics: Image AI Startup Buys Mimic",
-   "slug": "black-forest-labs-robotics-image-ai-startup-buys-mimic",
-   "date": "2026-12-10T12:28:59.450353+00:00",
-   "draft": false,
-   "status": "live",
-   "flags": [
-    "secondhand or unconfirmed claims"
-   ],
-   "langs": [
-    "de",
-    "en"
-   ],
-   "sources": [
-    "The Decoder",
-    "Golem.de",
-    "Sifted",
-    "WIRED AI"
-   ],
-   "account": "account-1",
-   "file": "2026-12-10-black-forest-labs-robotics-image-ai-startup-buys-mimic.md",
-   "tags": [
-    "black forest labs",
-    "robotics",
-    "acquisitions",
-    "physical ai",
-    "europe"
-   ],
-   "category": "Robotics",
-   "writer_name": "AI Xplorekit Team",
-   "description": "Black Forest Labs Robotics launches after the image-AI startup bought Zurich's mimic robotics, a move into factory robots with 60+ staff.",
-   "address": "black-forest-labs-robotics-launches",
-   "category_slug": "robotics",
-   "words": 722,
-   "seo": {
-    "score": 100,
-    "checks": [
-     {
-      "k": "title",
-      "label": "Title (≤ 65 characters)",
-      "ok": true,
-      "note": "55 characters"
-     },
-     {
-      "k": "seo_title",
-      "label": "Meta title (≤ 60 characters)",
-      "ok": true,
-      "note": "50 characters"
-     },
-     {
-      "k": "desc",
-      "label": "Meta description (70–160 characters)",
-      "ok": true,
-      "note": "137 characters"
-     },
-     {
-      "k": "kw",
-      "label": "Focus keyword set",
-      "ok": true,
-      "note": "black forest labs robotics"
-     },
-     {
-      "k": "kw_title",
-      "label": "Keyword in title",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "kw_desc",
-      "label": "Keyword in meta description",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "kw_first",
-      "label": "Keyword in first paragraph",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "kw_head",
-      "label": "Keyword in a heading",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "kw_slug",
-      "label": "Keyword in permalink",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "slug",
-      "label": "Permalink short and clean (≤ 60 characters)",
-      "ok": true,
-      "note": "/robotics/black-forest-labs-robotics-launches"
-     },
-     {
-      "k": "words",
-      "label": "Length (≥ 450 words)",
-      "ok": true,
-      "note": "722 words"
-     },
-     {
-      "k": "cat",
-      "label": "Category assigned",
-      "ok": true,
-      "note": "Robotics"
-     },
-     {
-      "k": "aeo_take",
-      "label": "Key takeaways block (AEO)",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "aeo_faq",
-      "label": "FAQ block (AEO)",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "geo_attr",
-      "label": "Sources attributed in text (GEO)",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "int_links",
-      "label": "Internal links to earlier posts",
-      "ok": true,
-      "note": "links to related posts"
-     },
-     {
-      "k": "ext_nofollow",
-      "label": "Source links are nofollow",
-      "ok": true,
-      "note": "outlet links carry rel=nofollow"
-     },
-     {
-      "k": "schema",
-      "label": "Schema markup (JSON-LD)",
-      "ok": true,
-      "note": "NewsArticle + Breadcrumb + FAQ"
-     },
-     {
-      "k": "img",
-      "label": "Image with credit and alt text",
-      "ok": true,
-      "note": "open-licence image"
-     },
-     {
-      "k": "src",
-      "label": "Sources listed",
-      "ok": true,
-      "note": "4 source(s)"
-     }
-    ]
-   },
-   "image": {
-    "src": "/img/posts/2026-12-10-black-forest-labs-robotics-image-ai-startup-buys-mimic.jpg",
-    "credit": "Image: “Curiosity - Robot Geologist and Chemist in One!”, NASA/JPL-Caltech, Public domain, via Wikimedia Commons",
-    "crop": "50% 50%",
-    "zoom": "1"
-   },
-   "url": "https://ai.xplorekit.online/robotics/black-forest-labs-robotics-launches",
-   "live": true,
-   "checked": "2026-12-11T12:30:56.299896+00:00"
-  },
-  {
-   "title": "Tether's TranscribePsy2 Is an Open Speech Recognition Model",
-   "slug": "open-speech-recognition-tether-s-transcribepsy2-model",
-   "date": "2026-12-10T09:29:20.747838+00:00",
-   "draft": false,
-   "status": "live",
-   "flags": [
-    "SEO: Keyword in a heading"
-   ],
-   "langs": [
-    "en"
-   ],
-   "sources": [
-    "Hugging Face Blog"
-   ],
-   "account": "account-1",
-   "file": "2026-12-10-open-speech-recognition-tether-s-transcribepsy2-model.md",
-   "tags": [
-    "speech recognition",
-    "open source",
-    "tether",
-    "on-device ai",
-    "hugging face"
-   ],
-   "category": "Open Source",
-   "writer_name": "AI Xplorekit Team",
-   "description": "Tether AI Research released TranscribePsy2, open speech recognition models for 25 European languages that run on phones and GPUs.",
-   "address": "open-speech-recognition-tether-transcribepsy2",
-   "category_slug": "open-source",
-   "words": 676,
-   "seo": {
-    "score": 95,
-    "checks": [
-     {
-      "k": "title",
-      "label": "Title (≤ 65 characters)",
-      "ok": true,
-      "note": "59 characters"
-     },
-     {
-      "k": "seo_title",
-      "label": "Meta title (≤ 60 characters)",
-      "ok": true,
-      "note": "55 characters"
-     },
-     {
-      "k": "desc",
-      "label": "Meta description (70–160 characters)",
-      "ok": true,
-      "note": "129 characters"
-     },
-     {
-      "k": "kw",
-      "label": "Focus keyword set",
-      "ok": true,
-      "note": "open speech recognition"
-     },
-     {
-      "k": "kw_title",
-      "label": "Keyword in title",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "kw_desc",
-      "label": "Keyword in meta description",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "kw_first",
-      "label": "Keyword in first paragraph",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "kw_head",
-      "label": "Keyword in a heading",
-      "ok": false,
-      "note": ""
-     },
-     {
-      "k": "kw_slug",
-      "label": "Keyword in permalink",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "slug",
-      "label": "Permalink short and clean (≤ 60 characters)",
-      "ok": true,
-      "note": "/open-source/open-speech-recognition-tether-transcribepsy2"
-     },
-     {
-      "k": "words",
-      "label": "Length (≥ 450 words)",
-      "ok": true,
-      "note": "676 words"
-     },
-     {
-      "k": "cat",
-      "label": "Category assigned",
-      "ok": true,
-      "note": "Open Source"
-     },
-     {
-      "k": "aeo_take",
-      "label": "Key takeaways block (AEO)",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "aeo_faq",
-      "label": "FAQ block (AEO)",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "geo_attr",
-      "label": "Sources attributed in text (GEO)",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "int_links",
-      "label": "Internal links to earlier posts",
-      "ok": true,
-      "note": "links to related posts"
-     },
-     {
-      "k": "ext_nofollow",
-      "label": "Source links are nofollow",
-      "ok": true,
-      "note": "outlet links carry rel=nofollow"
-     },
-     {
-      "k": "schema",
-      "label": "Schema markup (JSON-LD)",
-      "ok": true,
-      "note": "NewsArticle + Breadcrumb + FAQ"
-     },
-     {
-      "k": "img",
-      "label": "Image with credit and alt text",
-      "ok": true,
-      "note": "open-licence image"
-     },
-     {
-      "k": "src",
-      "label": "Sources listed",
-      "ok": true,
-      "note": "1 source(s)"
-     }
-    ]
-   },
-   "image": {
-    "src": "/img/posts/2026-12-10-open-speech-recognition-tether-s-transcribepsy2-model.jpg",
-    "credit": "Image: “Vocalinux settings window (About)”, Jatin K Malik, CC BY-SA 4.0, via Wikimedia Commons",
-    "crop": "50% 50%",
-    "zoom": "1"
-   },
-   "url": "https://ai.xplorekit.online/open-source/open-speech-recognition-tether-transcribepsy2",
-   "live": true,
-   "checked": "2026-12-11T12:30:56.299896+00:00"
-  },
-  {
-   "title": "Anthropic: AI safety training alone is not enough",
-   "slug": "ai-safety-training-anthropic-alone-not-enough",
-   "date": "2026-12-10T09:29:20.747838+00:00",
-   "draft": false,
-   "status": "live",
-   "flags": [
-    "SEO: Keyword in a heading"
-   ],
-   "langs": [
-    "ko"
-   ],
-   "sources": [
-    "AI Times Korea"
-   ],
-   "account": "account-1",
-   "file": "2026-12-10-ai-safety-training-anthropic-alone-not-enough.md",
-   "tags": [
-    "anthropic",
-    "alignment",
-    "pretraining",
-    "ai safety",
-    "research"
-   ],
-   "category": "Safety & Security",
-   "writer_name": "AI Xplorekit Team",
-   "description": "Anthropic researchers say AI safety training alone is not enough, since some behaviors learned in pretraining data persist after alignment.",
-   "address": "ai-safety-training-alone-enough",
-   "category_slug": "safety-and-security",
-   "words": 642,
-   "seo": {
-    "score": 95,
-    "checks": [
-     {
-      "k": "title",
-      "label": "Title (≤ 65 characters)",
-      "ok": true,
-      "note": "49 characters"
-     },
-     {
-      "k": "seo_title",
-      "label": "Meta title (≤ 60 characters)",
-      "ok": true,
-      "note": "54 characters"
-     },
-     {
-      "k": "desc",
-      "label": "Meta description (70–160 characters)",
-      "ok": true,
-      "note": "139 characters"
-     },
-     {
-      "k": "kw",
-      "label": "Focus keyword set",
-      "ok": true,
-      "note": "ai safety training"
-     },
-     {
-      "k": "kw_title",
-      "label": "Keyword in title",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "kw_desc",
-      "label": "Keyword in meta description",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "kw_first",
-      "label": "Keyword in first paragraph",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "kw_head",
-      "label": "Keyword in a heading",
-      "ok": false,
-      "note": ""
-     },
-     {
-      "k": "kw_slug",
-      "label": "Keyword in permalink",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "slug",
-      "label": "Permalink short and clean (≤ 60 characters)",
-      "ok": true,
-      "note": "/safety-and-security/ai-safety-training-alone-enough"
-     },
-     {
-      "k": "words",
-      "label": "Length (≥ 450 words)",
-      "ok": true,
-      "note": "642 words"
-     },
-     {
-      "k": "cat",
-      "label": "Category assigned",
-      "ok": true,
-      "note": "Safety & Security"
-     },
-     {
-      "k": "aeo_take",
-      "label": "Key takeaways block (AEO)",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "aeo_faq",
-      "label": "FAQ block (AEO)",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "geo_attr",
-      "label": "Sources attributed in text (GEO)",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "int_links",
-      "label": "Internal links to earlier posts",
-      "ok": true,
-      "note": "links to related posts"
-     },
-     {
-      "k": "ext_nofollow",
-      "label": "Source links are nofollow",
-      "ok": true,
-      "note": "outlet links carry rel=nofollow"
-     },
-     {
-      "k": "schema",
-      "label": "Schema markup (JSON-LD)",
-      "ok": true,
-      "note": "NewsArticle + Breadcrumb + FAQ"
-     },
-     {
-      "k": "img",
-      "label": "Image with credit and alt text",
-      "ok": true,
-      "note": "open-licence image"
-     },
-     {
-      "k": "src",
-      "label": "Sources listed",
-      "ok": true,
-      "note": "1 source(s)"
-     }
-    ]
-   },
-   "image": {
-    "src": "/img/posts/2026-12-10-ai-safety-training-anthropic-alone-not-enough.jpg",
-    "credit": "Image: “Kamal Bahamdan & Noblesse Des Tess - 2013 Longines Global Champions Tour”, Fanny Schertzer, CC BY 3.0, via Wikimedia Commons",
-    "crop": "50% 50%",
-    "zoom": "1"
-   },
-   "url": "https://ai.xplorekit.online/safety-and-security/ai-safety-training-alone-enough",
-   "live": true,
-   "checked": "2026-12-11T12:30:56.299896+00:00"
+   "checked": "2026-12-11T15:30:44.042534+00:00"
   }
  ]
 }
