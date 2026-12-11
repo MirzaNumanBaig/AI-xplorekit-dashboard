@@ -1,39 +1,26 @@
 {
- "last_run": "2026-12-11T09:30:29.496153+00:00",
+ "last_run": "2026-12-11T12:30:56.299896+00:00",
  "run": {
-  "at": "2026-12-11T09:30:29.496153+00:00",
-  "seconds": 178,
-  "written": 3,
-  "failed": 0,
+  "at": "2026-12-11T12:30:56.299896+00:00",
+  "seconds": 171,
+  "written": 2,
+  "failed": 1,
   "accounts": 1,
   "picked": 3,
   "batch": [
    {
-    "title": "Google Engineer Resigns Over Reckless AI Race, Weapons Pledge",
-    "file": "2026-12-11-google-engineer-resigns-reckless-ai-race-weapons-pledge.md",
+    "title": "ElevenLabs Impact Album Puts AI-Restored Voices on Record",
+    "file": "2026-12-11-elevenlabs-impact-album-puts-ai-restored-voices-record.md",
     "status": "review"
    },
    {
-    "title": "GPU cluster failure response gets its own AI agent benchmark",
-    "file": "2026-12-11-gpu-cluster-failure-response-gets-own-ai-agent-benchmark.md",
-    "status": "live"
-   },
-   {
-    "title": "Clion and Ten Partner on GPU Operations Management in Korea",
-    "file": "2026-12-11-gpu-operations-management-clion-ten-partner-korea.md",
+    "title": "Unitree RobotSkills Goes Open Source for Robot Tasks",
+    "file": "2026-12-11-unitree-robotskills-goes-open-source-robot-tasks.md",
     "status": "live"
    }
   ]
  },
  "runs": [
-  {
-   "at": "2026-12-06T14:13:17.804933+00:00",
-   "seconds": 165,
-   "written": 4,
-   "failed": 1,
-   "accounts": 1,
-   "picked": 5
-  },
   {
    "at": "2026-12-06T14:22:05.213683+00:00",
    "seconds": 155,
@@ -938,6 +925,26 @@
      "status": "live"
     }
    ]
+  },
+  {
+   "at": "2026-12-11T12:30:56.299896+00:00",
+   "seconds": 171,
+   "written": 2,
+   "failed": 1,
+   "accounts": 1,
+   "picked": 3,
+   "batch": [
+    {
+     "title": "ElevenLabs Impact Album Puts AI-Restored Voices on Record",
+     "file": "2026-12-11-elevenlabs-impact-album-puts-ai-restored-voices-record.md",
+     "status": "review"
+    },
+    {
+     "title": "Unitree RobotSkills Goes Open Source for Robot Tasks",
+     "file": "2026-12-11-unitree-robotskills-goes-open-source-robot-tasks.md",
+     "status": "live"
+    }
+   ]
   }
  ],
  "mode": "draft",
@@ -950,10 +957,340 @@
  "target_repo": "MirzaNumanBaig/AI-xplorekit",
  "site_url": "https://ai.xplorekit.online",
  "model": "sonnet",
- "written_last_run": 3,
- "errors": [],
- "posts_total": 121,
+ "written_last_run": 2,
+ "errors": [
+  "ChatGPT aposenta os modos de voz Avançado e Padrão; saiba o … → meta wording in draft: the excerpt"
+ ],
+ "posts_total": 123,
  "posts": [
+  {
+   "title": "ElevenLabs Impact Album Puts AI-Restored Voices on Record",
+   "slug": "elevenlabs-impact-album-puts-ai-restored-voices-record",
+   "date": "2026-12-11T12:30:56.299896+00:00",
+   "draft": true,
+   "status": "review",
+   "flags": [
+    "SEO: Keyword in first paragraph"
+   ],
+   "langs": [
+    "en"
+   ],
+   "sources": [
+    "ElevenLabs"
+   ],
+   "account": "account-1",
+   "file": "2026-12-11-elevenlabs-impact-album-puts-ai-restored-voices-record.md",
+   "tags": [
+    "elevenlabs",
+    "voice ai",
+    "music",
+    "accessibility",
+    "eleven v4"
+   ],
+   "category": "Health & Science",
+   "writer_name": "AI Xplorekit Team",
+   "description": "The ElevenLabs Impact Album, Volume 1 features seven artists singing in AI-restored voices; here is what was released and why it matters.",
+   "address": "elevenlabs-impact-album-ai-restored",
+   "category_slug": "health-and-science",
+   "words": 707,
+   "seo": {
+    "score": 95,
+    "checks": [
+     {
+      "k": "title",
+      "label": "Title (≤ 65 characters)",
+      "ok": true,
+      "note": "57 characters"
+     },
+     {
+      "k": "seo_title",
+      "label": "Meta title (≤ 60 characters)",
+      "ok": true,
+      "note": "49 characters"
+     },
+     {
+      "k": "desc",
+      "label": "Meta description (70–160 characters)",
+      "ok": true,
+      "note": "137 characters"
+     },
+     {
+      "k": "kw",
+      "label": "Focus keyword set",
+      "ok": true,
+      "note": "elevenlabs impact album"
+     },
+     {
+      "k": "kw_title",
+      "label": "Keyword in title",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_desc",
+      "label": "Keyword in meta description",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_first",
+      "label": "Keyword in first paragraph",
+      "ok": false,
+      "note": ""
+     },
+     {
+      "k": "kw_head",
+      "label": "Keyword in a heading",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_slug",
+      "label": "Keyword in permalink",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "slug",
+      "label": "Permalink short and clean (≤ 60 characters)",
+      "ok": true,
+      "note": "/health-and-science/elevenlabs-impact-album-ai-restored"
+     },
+     {
+      "k": "words",
+      "label": "Length (≥ 450 words)",
+      "ok": true,
+      "note": "707 words"
+     },
+     {
+      "k": "cat",
+      "label": "Category assigned",
+      "ok": true,
+      "note": "Health & Science"
+     },
+     {
+      "k": "aeo_take",
+      "label": "Key takeaways block (AEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "aeo_faq",
+      "label": "FAQ block (AEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "geo_attr",
+      "label": "Sources attributed in text (GEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "int_links",
+      "label": "Internal links to earlier posts",
+      "ok": true,
+      "note": "links to related posts"
+     },
+     {
+      "k": "ext_nofollow",
+      "label": "Source links are nofollow",
+      "ok": true,
+      "note": "outlet links carry rel=nofollow"
+     },
+     {
+      "k": "schema",
+      "label": "Schema markup (JSON-LD)",
+      "ok": true,
+      "note": "NewsArticle + Breadcrumb + FAQ"
+     },
+     {
+      "k": "img",
+      "label": "Image with credit and alt text",
+      "ok": true,
+      "note": "open-licence image"
+     },
+     {
+      "k": "src",
+      "label": "Sources listed",
+      "ok": true,
+      "note": "1 source(s)"
+     }
+    ]
+   },
+   "image": {
+    "src": "/img/posts/2026-12-11-elevenlabs-impact-album-puts-ai-restored-voices-record.jpg",
+    "credit": "Image: “Elevenlabs meeetup@gurugram”, Himesh23, CC BY-SA 4.0, via Wikimedia Commons",
+    "crop": "50% 50%",
+    "zoom": "1"
+   },
+   "url": "https://ai.xplorekit.online/health-and-science/elevenlabs-impact-album-ai-restored",
+   "live": false,
+   "checked": "2026-12-11T12:30:56.299896+00:00"
+  },
+  {
+   "title": "Unitree RobotSkills Goes Open Source for Robot Tasks",
+   "slug": "unitree-robotskills-goes-open-source-robot-tasks",
+   "date": "2026-12-11T12:30:56.299896+00:00",
+   "draft": false,
+   "status": "live",
+   "flags": [],
+   "langs": [
+    "zh"
+   ],
+   "sources": [
+    "IT之家"
+   ],
+   "account": "account-1",
+   "file": "2026-12-11-unitree-robotskills-goes-open-source-robot-tasks.md",
+   "tags": [
+    "unitree",
+    "robotics",
+    "open source",
+    "ai agents",
+    "embodied ai"
+   ],
+   "category": "Robotics",
+   "writer_name": "AI Xplorekit Team",
+   "description": "Unitree RobotSkills, an open-source skill library from Unitree, lets robots paint and play chess via AI agents without training models, IT之家 reports.",
+   "address": "unitree-robotskills-open-sourced",
+   "category_slug": "robotics",
+   "words": 738,
+   "seo": {
+    "score": 100,
+    "checks": [
+     {
+      "k": "title",
+      "label": "Title (≤ 65 characters)",
+      "ok": true,
+      "note": "52 characters"
+     },
+     {
+      "k": "seo_title",
+      "label": "Meta title (≤ 60 characters)",
+      "ok": true,
+      "note": "46 characters"
+     },
+     {
+      "k": "desc",
+      "label": "Meta description (70–160 characters)",
+      "ok": true,
+      "note": "149 characters"
+     },
+     {
+      "k": "kw",
+      "label": "Focus keyword set",
+      "ok": true,
+      "note": "unitree robotskills"
+     },
+     {
+      "k": "kw_title",
+      "label": "Keyword in title",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_desc",
+      "label": "Keyword in meta description",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_first",
+      "label": "Keyword in first paragraph",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_head",
+      "label": "Keyword in a heading",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_slug",
+      "label": "Keyword in permalink",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "slug",
+      "label": "Permalink short and clean (≤ 60 characters)",
+      "ok": true,
+      "note": "/robotics/unitree-robotskills-open-sourced"
+     },
+     {
+      "k": "words",
+      "label": "Length (≥ 450 words)",
+      "ok": true,
+      "note": "738 words"
+     },
+     {
+      "k": "cat",
+      "label": "Category assigned",
+      "ok": true,
+      "note": "Robotics"
+     },
+     {
+      "k": "aeo_take",
+      "label": "Key takeaways block (AEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "aeo_faq",
+      "label": "FAQ block (AEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "geo_attr",
+      "label": "Sources attributed in text (GEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "int_links",
+      "label": "Internal links to earlier posts",
+      "ok": true,
+      "note": "links to related posts"
+     },
+     {
+      "k": "ext_nofollow",
+      "label": "Source links are nofollow",
+      "ok": true,
+      "note": "outlet links carry rel=nofollow"
+     },
+     {
+      "k": "schema",
+      "label": "Schema markup (JSON-LD)",
+      "ok": true,
+      "note": "NewsArticle + Breadcrumb + FAQ"
+     },
+     {
+      "k": "img",
+      "label": "Image with credit and alt text",
+      "ok": true,
+      "note": "open-licence image"
+     },
+     {
+      "k": "src",
+      "label": "Sources listed",
+      "ok": true,
+      "note": "1 source(s)"
+     }
+    ]
+   },
+   "image": {
+    "src": "/img/posts/2026-12-11-unitree-robotskills-goes-open-source-robot-tasks.jpg",
+    "credit": "Image: “Unitree robot dog - Romanian Land Forces Day 2023”, Sgt. Amber Edwards, Public domain, via Wikimedia Commons",
+    "crop": "50% 50%",
+    "zoom": "1"
+   },
+   "url": "https://ai.xplorekit.online/robotics/unitree-robotskills-open-sourced",
+   "live": false,
+   "checked": "2026-12-11T12:30:56.299896+00:00"
+  },
   {
    "title": "Google Engineer Resigns Over Reckless AI Race, Weapons Pledge",
    "slug": "google-engineer-resigns-reckless-ai-race-weapons-pledge",
@@ -1117,7 +1454,7 @@
    },
    "url": "https://ai.xplorekit.online/safety-and-security/google-engineer-resigns-ai-race",
    "live": false,
-   "checked": "2026-12-11T09:30:29.496153+00:00"
+   "checked": "2026-12-11T12:30:56.299896+00:00"
   },
   {
    "title": "GPU cluster failure response gets its own AI agent benchmark",
@@ -1208,7 +1545,7 @@
       "k": "slug",
       "label": "Permalink short and clean (≤ 60 characters)",
       "ok": true,
-      "note": "/research-and-benchmarks/gpu-cluster-failure-benchmark-vessl"
+      "note": "/research/gpu-cluster-failure-benchmark-vessl"
      },
      {
       "k": "words",
@@ -1278,9 +1615,9 @@
     "crop": "50% 50%",
     "zoom": "1"
    },
-   "url": "https://ai.xplorekit.online/research-and-benchmarks/gpu-cluster-failure-benchmark-vessl",
-   "live": false,
-   "checked": "2026-12-11T09:30:29.496153+00:00"
+   "url": "https://ai.xplorekit.online/research/gpu-cluster-failure-benchmark-vessl",
+   "live": true,
+   "checked": "2026-12-11T12:30:56.299896+00:00"
   },
   {
    "title": "Clion and Ten Partner on GPU Operations Management in Korea",
@@ -1442,8 +1779,8 @@
     "zoom": "1"
    },
    "url": "https://ai.xplorekit.online/data-centers/gpu-operations-management-clion-ten",
-   "live": false,
-   "checked": "2026-12-11T09:30:29.496153+00:00"
+   "live": true,
+   "checked": "2026-12-11T12:30:56.299896+00:00"
   },
   {
    "title": "Google Launches Gemini Transcribe 1 for 93-Language Speech",
@@ -1606,7 +1943,7 @@
    },
    "url": "https://ai.xplorekit.online/enterprise/gemini-transcribe-1-google-93",
    "live": true,
-   "checked": "2026-12-11T09:30:29.496153+00:00"
+   "checked": "2026-12-11T12:30:56.299896+00:00"
   },
   {
    "title": "DeepSeek IPO Targets $250 Billion Valuation, Reuters Reports",
@@ -1773,7 +2110,7 @@
    },
    "url": "https://ai.xplorekit.online/startups-and-funding/deepseek-ipo-targets-250-billion",
    "live": false,
-   "checked": "2026-12-11T09:30:29.496153+00:00"
+   "checked": "2026-12-11T12:30:56.299896+00:00"
   },
   {
    "title": "Liner AI Station: Seoul Metro Stop Gets an AI Brand Name",
@@ -1936,7 +2273,7 @@
    },
    "url": "https://ai.xplorekit.online/startups/liner-ai-station-first-name",
    "live": true,
-   "checked": "2026-12-11T09:30:29.496153+00:00"
+   "checked": "2026-12-11T12:30:56.299896+00:00"
   },
   {
    "title": "Build a Conversational Voice Agent on WebRTC With Amazon IVS",
@@ -2100,7 +2437,7 @@
    },
    "url": "https://ai.xplorekit.online/enterprise/conversational-voice-agent-amazon-ivs",
    "live": true,
-   "checked": "2026-12-11T09:30:29.496153+00:00"
+   "checked": "2026-12-11T12:30:56.299896+00:00"
   },
   {
    "title": "Meta Muse AI Agent Adds Adobe Tools, With Privacy Questions",
@@ -2270,7 +2607,7 @@
    },
    "url": "https://ai.xplorekit.online/enterprise/meta-muse-ai-agent-gains",
    "live": false,
-   "checked": "2026-12-11T09:30:29.496153+00:00"
+   "checked": "2026-12-11T12:30:56.299896+00:00"
   },
   {
    "title": "Gartner Sees Smart Robot Market Hitting $54 Billion in 2027",
@@ -2433,7 +2770,7 @@
    },
    "url": "https://ai.xplorekit.online/robotics/smart-robot-market-gartner-forecasts",
    "live": true,
-   "checked": "2026-12-11T09:30:29.496153+00:00"
+   "checked": "2026-12-11T12:30:56.299896+00:00"
   },
   {
    "title": "Nvidia AI Chip Leasing Plan Aims to Curb Smuggling to China",
@@ -2600,7 +2937,7 @@
    },
    "url": "https://ai.xplorekit.online/semiconductors/nvidia-ai-chip-leasing-plan",
    "live": false,
-   "checked": "2026-12-11T09:30:29.496153+00:00"
+   "checked": "2026-12-11T12:30:56.299896+00:00"
   },
   {
    "title": "LG cyber incident: Korea opens joint probe into 3 affiliates",
@@ -2763,7 +3100,7 @@
    },
    "url": "https://ai.xplorekit.online/safety-and-security/lg-cyber-incident-korea-probes",
    "live": true,
-   "checked": "2026-12-11T09:30:29.496153+00:00"
+   "checked": "2026-12-11T12:30:56.299896+00:00"
   },
   {
    "title": "UniCredit AI agents beat targets in Polish banking app",
@@ -2926,7 +3263,7 @@
    },
    "url": "https://ai.xplorekit.online/enterprise/unicredit-ai-agents-beat-targets",
    "live": true,
-   "checked": "2026-12-11T09:30:29.496153+00:00"
+   "checked": "2026-12-11T12:30:56.299896+00:00"
   },
   {
    "title": "Jamf Agentic AI Assistant: Built on Amazon Bedrock AgentCore",
@@ -3089,7 +3426,7 @@
    },
    "url": "https://ai.xplorekit.online/enterprise/jamf-agentic-ai-assistant-bedrock",
    "live": true,
-   "checked": "2026-12-11T09:30:29.496153+00:00"
+   "checked": "2026-12-11T12:30:56.299896+00:00"
   },
   {
    "title": "Claude Duet drops its waitlist in 150+ countries",
@@ -3257,7 +3594,7 @@
    },
    "url": "https://ai.xplorekit.online/frontier-models/claude-duet-launches-without-waitlist",
    "live": true,
-   "checked": "2026-12-11T09:30:29.496153+00:00"
+   "checked": "2026-12-11T12:30:56.299896+00:00"
   },
   {
    "title": "Gemini Transcribe 1 Cuts Error Rates and Prices at Google",
@@ -3423,7 +3760,7 @@
    },
    "url": "https://ai.xplorekit.online/frontier-models/gemini-transcribe-1-lower-errors",
    "live": true,
-   "checked": "2026-12-11T09:30:29.496153+00:00"
+   "checked": "2026-12-11T12:30:56.299896+00:00"
   },
   {
    "title": "Agent failure tracking: AgentCore continuous insights",
@@ -3589,7 +3926,7 @@
    },
    "url": "https://ai.xplorekit.online/enterprise/agent-failure-tracking-amazon-bedrock",
    "live": false,
-   "checked": "2026-12-11T09:30:29.496153+00:00"
+   "checked": "2026-12-11T12:30:56.299896+00:00"
   },
   {
    "title": "Anthropic's Amodei Is Time Person of the Year 2026",
@@ -3754,7 +4091,7 @@
    },
    "url": "https://ai.xplorekit.online/frontier-models/time-person-year-2026-dario",
    "live": true,
-   "checked": "2026-12-11T09:30:29.496153+00:00"
+   "checked": "2026-12-11T12:30:56.299896+00:00"
   },
   {
    "title": "MockOptix Lets Teams Unit Test NVIDIA OptiX Code Faster",
@@ -3917,7 +4254,7 @@
    },
    "url": "https://ai.xplorekit.online/enterprise/mockoptix-unit-testing-nvidia-optix",
    "live": true,
-   "checked": "2026-12-11T09:30:29.496153+00:00"
+   "checked": "2026-12-11T12:30:56.299896+00:00"
   },
   {
    "title": "SageMaker AI Optimizer Aims to Speed Up Data Preparation",
@@ -4082,7 +4419,7 @@
    },
    "url": "https://ai.xplorekit.online/enterprise/sagemaker-ai-optimizer-faster-data",
    "live": true,
-   "checked": "2026-12-11T09:30:29.496153+00:00"
+   "checked": "2026-12-11T12:30:56.299896+00:00"
   },
   {
    "title": "AI Agent Governance: Hyland and AWS Build Agent Passports",
@@ -4245,7 +4582,7 @@
    },
    "url": "https://ai.xplorekit.online/enterprise/ai-agent-governance-hyland-aws",
    "live": true,
-   "checked": "2026-12-11T09:30:29.496153+00:00"
+   "checked": "2026-12-11T12:30:56.299896+00:00"
   },
   {
    "title": "Next Olmo open model to train on Google Cloud TPUs",
@@ -4408,7 +4745,7 @@
    },
    "url": "https://ai.xplorekit.online/open-source/olmo-open-model-next-train",
    "live": true,
-   "checked": "2026-12-11T09:30:29.496153+00:00"
+   "checked": "2026-12-11T12:30:56.299896+00:00"
   },
   {
    "title": "Google Android XR Glasses Hands-On: Stylish, Still Rough",
@@ -4571,7 +4908,7 @@
    },
    "url": "https://ai.xplorekit.online/devices/android-xr-glasses-google-hands",
    "live": true,
-   "checked": "2026-12-11T09:30:29.496153+00:00"
+   "checked": "2026-12-11T12:30:56.299896+00:00"
   },
   {
    "title": "OpenAI Shares Resources for Human Rights Defenders Using AI",
@@ -4734,7 +5071,7 @@
    },
    "url": "https://ai.xplorekit.online/safety-and-security/human-rights-defenders-openai-resources",
    "live": true,
-   "checked": "2026-12-11T09:30:29.496153+00:00"
+   "checked": "2026-12-11T12:30:56.299896+00:00"
   },
   {
    "title": "ChatGPT dots is testing phone calls made on your behalf",
@@ -4902,7 +5239,7 @@
    },
    "url": "https://ai.xplorekit.online/frontier-models/chatgpt-dots-tests-phone-calls",
    "live": true,
-   "checked": "2026-12-11T09:30:29.496153+00:00"
+   "checked": "2026-12-11T12:30:56.299896+00:00"
   },
   {
    "title": "Anthropic Explore lets teams share and remix Claude apps",
@@ -5065,7 +5402,7 @@
    },
    "url": "https://ai.xplorekit.online/enterprise/anthropic-explore-share-reuse-claude",
    "live": true,
-   "checked": "2026-12-11T09:30:29.496153+00:00"
+   "checked": "2026-12-11T12:30:56.299896+00:00"
   },
   {
    "title": "Black Forest Labs Robotics: Image AI Startup Buys Mimic",
@@ -5234,7 +5571,7 @@
    },
    "url": "https://ai.xplorekit.online/robotics/black-forest-labs-robotics-launches",
    "live": true,
-   "checked": "2026-12-11T09:30:29.496153+00:00"
+   "checked": "2026-12-11T12:30:56.299896+00:00"
   },
   {
    "title": "Tether's TranscribePsy2 Is an Open Speech Recognition Model",
@@ -5399,7 +5736,7 @@
    },
    "url": "https://ai.xplorekit.online/open-source/open-speech-recognition-tether-transcribepsy2",
    "live": true,
-   "checked": "2026-12-11T09:30:29.496153+00:00"
+   "checked": "2026-12-11T12:30:56.299896+00:00"
   },
   {
    "title": "Anthropic: AI safety training alone is not enough",
@@ -5564,336 +5901,7 @@
    },
    "url": "https://ai.xplorekit.online/safety-and-security/ai-safety-training-alone-enough",
    "live": true,
-   "checked": "2026-12-11T09:30:29.496153+00:00"
-  },
-  {
-   "title": "San Francisco Giants Use ElevenCreative for Sponsorship Mockups",
-   "slug": "sponsorship-mockups-san-francisco-giants-use-elevencreative",
-   "date": "2026-12-10T06:28:29.753769+00:00",
-   "draft": false,
-   "status": "live",
-   "flags": [],
-   "langs": [
-    "en"
-   ],
-   "sources": [
-    "ElevenLabs"
-   ],
-   "account": "account-1",
-   "file": "2026-12-10-sponsorship-mockups-san-francisco-giants-use-elevencreative.md",
-   "tags": [
-    "elevenlabs",
-    "elevencreative",
-    "sports",
-    "generative ai",
-    "enterprise"
-   ],
-   "category": "Enterprise",
-   "writer_name": "AI Xplorekit Team",
-   "description": "The San Francisco Giants use ElevenCreative Flows to build sponsorship mockups for about 200 brands, ElevenLabs says in a customer story.",
-   "address": "sponsorship-mockups-giants-use-elevencreative",
-   "category_slug": "enterprise",
-   "words": 737,
-   "seo": {
-    "score": 100,
-    "checks": [
-     {
-      "k": "title",
-      "label": "Title (≤ 65 characters)",
-      "ok": true,
-      "note": "63 characters"
-     },
-     {
-      "k": "seo_title",
-      "label": "Meta title (≤ 60 characters)",
-      "ok": true,
-      "note": "49 characters"
-     },
-     {
-      "k": "desc",
-      "label": "Meta description (70–160 characters)",
-      "ok": true,
-      "note": "137 characters"
-     },
-     {
-      "k": "kw",
-      "label": "Focus keyword set",
-      "ok": true,
-      "note": "sponsorship mockups"
-     },
-     {
-      "k": "kw_title",
-      "label": "Keyword in title",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "kw_desc",
-      "label": "Keyword in meta description",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "kw_first",
-      "label": "Keyword in first paragraph",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "kw_head",
-      "label": "Keyword in a heading",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "kw_slug",
-      "label": "Keyword in permalink",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "slug",
-      "label": "Permalink short and clean (≤ 60 characters)",
-      "ok": true,
-      "note": "/enterprise/sponsorship-mockups-giants-use-elevencreative"
-     },
-     {
-      "k": "words",
-      "label": "Length (≥ 450 words)",
-      "ok": true,
-      "note": "737 words"
-     },
-     {
-      "k": "cat",
-      "label": "Category assigned",
-      "ok": true,
-      "note": "Enterprise"
-     },
-     {
-      "k": "aeo_take",
-      "label": "Key takeaways block (AEO)",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "aeo_faq",
-      "label": "FAQ block (AEO)",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "geo_attr",
-      "label": "Sources attributed in text (GEO)",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "int_links",
-      "label": "Internal links to earlier posts",
-      "ok": true,
-      "note": "links to related posts"
-     },
-     {
-      "k": "ext_nofollow",
-      "label": "Source links are nofollow",
-      "ok": true,
-      "note": "outlet links carry rel=nofollow"
-     },
-     {
-      "k": "schema",
-      "label": "Schema markup (JSON-LD)",
-      "ok": true,
-      "note": "NewsArticle + Breadcrumb + FAQ"
-     },
-     {
-      "k": "img",
-      "label": "Image with credit and alt text",
-      "ok": true,
-      "note": "open-licence image"
-     },
-     {
-      "k": "src",
-      "label": "Sources listed",
-      "ok": true,
-      "note": "1 source(s)"
-     }
-    ]
-   },
-   "image": {
-    "src": "/img/posts/2026-12-10-sponsorship-mockups-san-francisco-giants-use-elevencreative.jpg",
-    "credit": "Image: “Sikorsky H-19 Chickasaw Interior”, Eric Friedebach, CC BY 2.0, via Wikimedia Commons",
-    "crop": "50% 50%",
-    "zoom": "1"
-   },
-   "url": "https://ai.xplorekit.online/enterprise/sponsorship-mockups-giants-use-elevencreative",
-   "live": true,
-   "checked": "2026-12-11T09:30:29.496153+00:00"
-  },
-  {
-   "title": "MiniMax MFlashKV: SSD KV Cache Engine Open-Sourced",
-   "slug": "minimax-mflashkv-ssd-kv-cache-engine-open-sourced",
-   "date": "2026-12-10T06:28:29.753769+00:00",
-   "draft": false,
-   "status": "live",
-   "flags": [
-    "SEO: Keyword in meta description",
-    "SEO: Keyword in a heading"
-   ],
-   "langs": [
-    "en"
-   ],
-   "sources": [
-    "MarkTechPost"
-   ],
-   "account": "account-1",
-   "file": "2026-12-10-minimax-mflashkv-ssd-kv-cache-engine-open-sourced.md",
-   "tags": [
-    "minimax",
-    "kv cache",
-    "sparse attention",
-    "nvme",
-    "open source"
-   ],
-   "category": "Open Source",
-   "writer_name": "AI Xplorekit Team",
-   "description": "MiniMax open-sourced MFlashKV, an SSD KV cache engine it says matches all-HBM throughput on M4 agent traces. Here is what it does and its catch.",
-   "address": "minimax-mflashkv-open-source-ssd",
-   "category_slug": "open-source",
-   "words": 670,
-   "seo": {
-    "score": 90,
-    "checks": [
-     {
-      "k": "title",
-      "label": "Title (≤ 65 characters)",
-      "ok": true,
-      "note": "50 characters"
-     },
-     {
-      "k": "seo_title",
-      "label": "Meta title (≤ 60 characters)",
-      "ok": true,
-      "note": "49 characters"
-     },
-     {
-      "k": "desc",
-      "label": "Meta description (70–160 characters)",
-      "ok": true,
-      "note": "144 characters"
-     },
-     {
-      "k": "kw",
-      "label": "Focus keyword set",
-      "ok": true,
-      "note": "minimax mflashkv"
-     },
-     {
-      "k": "kw_title",
-      "label": "Keyword in title",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "kw_desc",
-      "label": "Keyword in meta description",
-      "ok": false,
-      "note": ""
-     },
-     {
-      "k": "kw_first",
-      "label": "Keyword in first paragraph",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "kw_head",
-      "label": "Keyword in a heading",
-      "ok": false,
-      "note": ""
-     },
-     {
-      "k": "kw_slug",
-      "label": "Keyword in permalink",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "slug",
-      "label": "Permalink short and clean (≤ 60 characters)",
-      "ok": true,
-      "note": "/open-source/minimax-mflashkv-open-source-ssd"
-     },
-     {
-      "k": "words",
-      "label": "Length (≥ 450 words)",
-      "ok": true,
-      "note": "670 words"
-     },
-     {
-      "k": "cat",
-      "label": "Category assigned",
-      "ok": true,
-      "note": "Open Source"
-     },
-     {
-      "k": "aeo_take",
-      "label": "Key takeaways block (AEO)",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "aeo_faq",
-      "label": "FAQ block (AEO)",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "geo_attr",
-      "label": "Sources attributed in text (GEO)",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "int_links",
-      "label": "Internal links to earlier posts",
-      "ok": true,
-      "note": "links to related posts"
-     },
-     {
-      "k": "ext_nofollow",
-      "label": "Source links are nofollow",
-      "ok": true,
-      "note": "outlet links carry rel=nofollow"
-     },
-     {
-      "k": "schema",
-      "label": "Schema markup (JSON-LD)",
-      "ok": true,
-      "note": "NewsArticle + Breadcrumb + FAQ"
-     },
-     {
-      "k": "img",
-      "label": "Image with credit and alt text",
-      "ok": true,
-      "note": "open-licence image"
-     },
-     {
-      "k": "src",
-      "label": "Sources listed",
-      "ok": true,
-      "note": "1 source(s)"
-     }
-    ]
-   },
-   "image": {
-    "src": "/img/posts/2026-12-10-minimax-mflashkv-ssd-kv-cache-engine-open-sourced.jpg",
-    "credit": "Image: “Fosdem 2026 - 07”, Benjamin Bellamy, CC BY-SA 4.0, via Wikimedia Commons",
-    "crop": "50% 50%",
-    "zoom": "1"
-   },
-   "url": "https://ai.xplorekit.online/open-source/minimax-mflashkv-open-source-ssd",
-   "live": true,
-   "checked": "2026-12-11T09:30:29.496153+00:00"
+   "checked": "2026-12-11T12:30:56.299896+00:00"
   }
  ]
 }
