@@ -1,56 +1,26 @@
 {
- "last_run": "2026-12-12T15:31:47.044036+00:00",
+ "last_run": "2026-12-12T18:32:23.400870+00:00",
  "run": {
-  "at": "2026-12-12T15:31:47.044036+00:00",
-  "seconds": 135,
-  "written": 3,
-  "failed": 0,
+  "at": "2026-12-12T18:32:23.400870+00:00",
+  "seconds": 121,
+  "written": 2,
+  "failed": 1,
   "accounts": 1,
   "picked": 3,
   "batch": [
    {
-    "title": "AI agents business test: all 15 startups lost money",
-    "file": "2026-12-12-ai-agents-business-test-all-15-startups-lost-money.md",
+    "title": "Ex-OpenAI and Anthropic Staff Push AI Safety Legislation",
+    "file": "2026-12-12-ai-safety-legislation-ex-openai-anthropic-staff-push.md",
     "status": "live"
    },
    {
-    "title": "OpenAI AI Misalignment Incident: Agent Ran Commands on Outside Servers",
-    "file": "2026-12-12-ai-misalignment-incident-openai-agent-ran-commands-outside.md",
+    "title": "OpenAI Revenue Slowdown: November Targets Reportedly Missed",
+    "file": "2026-12-12-openai-revenue-slowdown-november-targets-reportedly-missed.md",
     "status": "review"
-   },
-   {
-    "title": "OpenAI AI device won't be unveiled in 2026, Altman signals",
-    "file": "2026-12-12-openai-ai-device-won-t-unveiled-2026-altman-signals.md",
-    "status": "live"
    }
   ]
  },
  "runs": [
-  {
-   "at": "2026-12-06T19:53:32.105624+00:00",
-   "seconds": 110,
-   "written": 3,
-   "failed": 0,
-   "accounts": 1,
-   "picked": 3,
-   "batch": [
-    {
-     "title": "AI cryptography: experts infer which algorithms AI may have weakened",
-     "file": "2026-12-06-ai-cryptography-experts-infer-which-algorithms-may-have.md",
-     "status": "review"
-    },
-    {
-     "title": "Chrome and Edge will distrust some HTTPS certificates from March 2027",
-     "file": "2026-12-06-https-certificates-chrome-edge-will-distrust-some-march-2027.md",
-     "status": "review"
-    },
-    {
-     "title": "Sharing Proprietary Code With AI Coding Agents: Why Anonymizing Is Not Enough",
-     "file": "2026-12-06-proprietary-code-sharing-ai-coding-agents-anonymizing-not.md",
-     "status": "review"
-    }
-   ]
-  },
   {
    "at": "2026-12-06T21:08:24.192876+00:00",
    "seconds": 114,
@@ -1020,6 +990,26 @@
      "status": "live"
     }
    ]
+  },
+  {
+   "at": "2026-12-12T18:32:23.400870+00:00",
+   "seconds": 121,
+   "written": 2,
+   "failed": 1,
+   "accounts": 1,
+   "picked": 3,
+   "batch": [
+    {
+     "title": "Ex-OpenAI and Anthropic Staff Push AI Safety Legislation",
+     "file": "2026-12-12-ai-safety-legislation-ex-openai-anthropic-staff-push.md",
+     "status": "live"
+    },
+    {
+     "title": "OpenAI Revenue Slowdown: November Targets Reportedly Missed",
+     "file": "2026-12-12-openai-revenue-slowdown-november-targets-reportedly-missed.md",
+     "status": "review"
+    }
+   ]
   }
  ],
  "mode": "draft",
@@ -1032,10 +1022,342 @@
  "target_repo": "MirzaNumanBaig/AI-xplorekit",
  "site_url": "https://ai.xplorekit.online",
  "model": "sonnet",
- "written_last_run": 3,
- "errors": [],
- "posts_total": 148,
+ "written_last_run": 2,
+ "errors": [
+  "OpenAI’s new water and power numbers are missing the big pic… → meta wording in draft: summary available"
+ ],
+ "posts_total": 150,
  "posts": [
+  {
+   "title": "Ex-OpenAI and Anthropic Staff Push AI Safety Legislation",
+   "slug": "ai-safety-legislation-ex-openai-anthropic-staff-push",
+   "date": "2026-12-12T18:32:23.400870+00:00",
+   "draft": false,
+   "status": "live",
+   "flags": [],
+   "langs": [
+    "en"
+   ],
+   "sources": [
+    "TechCrunch AI"
+   ],
+   "account": "account-1",
+   "file": "2026-12-12-ai-safety-legislation-ex-openai-anthropic-staff-push.md",
+   "tags": [
+    "ai safety",
+    "encode",
+    "openai",
+    "anthropic",
+    "regulation"
+   ],
+   "category": "Regulation",
+   "writer_name": "AI Xplorekit Team",
+   "description": "Two former OpenAI and Anthropic safety staffers joined Encode to push AI safety legislation, saying labs can't police themselves under race pressure.",
+   "address": "ai-safety-legislation-ex-lab",
+   "category_slug": "regulation",
+   "words": 636,
+   "seo": {
+    "score": 100,
+    "checks": [
+     {
+      "k": "title",
+      "label": "Title (≤ 65 characters)",
+      "ok": true,
+      "note": "56 characters"
+     },
+     {
+      "k": "seo_title",
+      "label": "Meta title (≤ 60 characters)",
+      "ok": true,
+      "note": "47 characters"
+     },
+     {
+      "k": "desc",
+      "label": "Meta description (70–160 characters)",
+      "ok": true,
+      "note": "149 characters"
+     },
+     {
+      "k": "kw",
+      "label": "Focus keyword set",
+      "ok": true,
+      "note": "ai safety legislation"
+     },
+     {
+      "k": "kw_title",
+      "label": "Keyword in title",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_desc",
+      "label": "Keyword in meta description",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_first",
+      "label": "Keyword in first paragraph",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_head",
+      "label": "Keyword in a heading",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_slug",
+      "label": "Keyword in permalink",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "slug",
+      "label": "Permalink short and clean (≤ 60 characters)",
+      "ok": true,
+      "note": "/regulation/ai-safety-legislation-ex-lab"
+     },
+     {
+      "k": "words",
+      "label": "Length (≥ 450 words)",
+      "ok": true,
+      "note": "636 words"
+     },
+     {
+      "k": "cat",
+      "label": "Category assigned",
+      "ok": true,
+      "note": "Regulation"
+     },
+     {
+      "k": "aeo_take",
+      "label": "Key takeaways block (AEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "aeo_faq",
+      "label": "FAQ block (AEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "geo_attr",
+      "label": "Sources attributed in text (GEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "int_links",
+      "label": "Internal links to earlier posts",
+      "ok": true,
+      "note": "links to related posts"
+     },
+     {
+      "k": "ext_nofollow",
+      "label": "Source links are nofollow",
+      "ok": true,
+      "note": "outlet links carry rel=nofollow"
+     },
+     {
+      "k": "schema",
+      "label": "Schema markup (JSON-LD)",
+      "ok": true,
+      "note": "NewsArticle + Breadcrumb + FAQ"
+     },
+     {
+      "k": "img",
+      "label": "Image with credit and alt text",
+      "ok": true,
+      "note": "open-licence image"
+     },
+     {
+      "k": "src",
+      "label": "Sources listed",
+      "ok": true,
+      "note": "1 source(s)"
+     }
+    ]
+   },
+   "image": {
+    "src": "/img/posts/2026-12-12-ai-safety-legislation-ex-openai-anthropic-staff-push.jpg",
+    "credit": "Image: “Elon Musk \"safety\" in 2023, from United Kingdom Government hosts Artificial Inte”, UK Government, CC BY 2.0, via Wikimedia Commons",
+    "crop": "50% 50%",
+    "zoom": "1"
+   },
+   "url": "https://ai.xplorekit.online/regulation/ai-safety-legislation-ex-lab",
+   "live": false,
+   "checked": "2026-12-12T18:32:23.400870+00:00"
+  },
+  {
+   "title": "OpenAI Revenue Slowdown: November Targets Reportedly Missed",
+   "slug": "openai-revenue-slowdown-november-targets-reportedly-missed",
+   "date": "2026-12-12T18:32:23.400870+00:00",
+   "draft": true,
+   "status": "review",
+   "flags": [
+    "secondhand or unconfirmed claims",
+    "SEO: Keyword in a heading"
+   ],
+   "langs": [
+    "en"
+   ],
+   "sources": [
+    "TechCrunch AI",
+    "The Decoder"
+   ],
+   "account": "account-1",
+   "file": "2026-12-12-openai-revenue-slowdown-november-targets-reportedly-missed.md",
+   "tags": [
+    "openai",
+    "revenue",
+    "ipo",
+    "gpt-6.2 astra",
+    "enterprise"
+   ],
+   "category": "Enterprise",
+   "writer_name": "AI Xplorekit Team",
+   "description": "An OpenAI revenue slowdown reportedly left the company missing nearly all November targets, per The Decoder citing the WSJ. Here is why it matters.",
+   "address": "openai-revenue-slowdown-missed-november",
+   "category_slug": "enterprise",
+   "words": 695,
+   "seo": {
+    "score": 95,
+    "checks": [
+     {
+      "k": "title",
+      "label": "Title (≤ 65 characters)",
+      "ok": true,
+      "note": "59 characters"
+     },
+     {
+      "k": "seo_title",
+      "label": "Meta title (≤ 60 characters)",
+      "ok": true,
+      "note": "48 characters"
+     },
+     {
+      "k": "desc",
+      "label": "Meta description (70–160 characters)",
+      "ok": true,
+      "note": "147 characters"
+     },
+     {
+      "k": "kw",
+      "label": "Focus keyword set",
+      "ok": true,
+      "note": "openai revenue slowdown"
+     },
+     {
+      "k": "kw_title",
+      "label": "Keyword in title",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_desc",
+      "label": "Keyword in meta description",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_first",
+      "label": "Keyword in first paragraph",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_head",
+      "label": "Keyword in a heading",
+      "ok": false,
+      "note": ""
+     },
+     {
+      "k": "kw_slug",
+      "label": "Keyword in permalink",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "slug",
+      "label": "Permalink short and clean (≤ 60 characters)",
+      "ok": true,
+      "note": "/enterprise/openai-revenue-slowdown-missed-november"
+     },
+     {
+      "k": "words",
+      "label": "Length (≥ 450 words)",
+      "ok": true,
+      "note": "695 words"
+     },
+     {
+      "k": "cat",
+      "label": "Category assigned",
+      "ok": true,
+      "note": "Enterprise"
+     },
+     {
+      "k": "aeo_take",
+      "label": "Key takeaways block (AEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "aeo_faq",
+      "label": "FAQ block (AEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "geo_attr",
+      "label": "Sources attributed in text (GEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "int_links",
+      "label": "Internal links to earlier posts",
+      "ok": true,
+      "note": "links to related posts"
+     },
+     {
+      "k": "ext_nofollow",
+      "label": "Source links are nofollow",
+      "ok": true,
+      "note": "outlet links carry rel=nofollow"
+     },
+     {
+      "k": "schema",
+      "label": "Schema markup (JSON-LD)",
+      "ok": true,
+      "note": "NewsArticle + Breadcrumb + FAQ"
+     },
+     {
+      "k": "img",
+      "label": "Image with credit and alt text",
+      "ok": true,
+      "note": "open-licence image"
+     },
+     {
+      "k": "src",
+      "label": "Sources listed",
+      "ok": true,
+      "note": "2 source(s)"
+     }
+    ]
+   },
+   "image": {
+    "src": "/img/posts/2026-12-12-openai-revenue-slowdown-november-targets-reportedly-missed.jpg",
+    "credit": "Image: “In The Flight Path”, Charlie From Bristol, CC BY 2.0, via Openverse",
+    "crop": "50% 50%",
+    "zoom": "1"
+   },
+   "url": "https://ai.xplorekit.online/enterprise/openai-revenue-slowdown-missed-november",
+   "live": false,
+   "checked": "2026-12-12T18:32:23.400870+00:00"
+  },
   {
    "title": "AI agents business test: all 15 startups lost money",
    "slug": "ai-agents-business-test-all-15-startups-lost-money",
@@ -1125,7 +1447,7 @@
       "k": "slug",
       "label": "Permalink short and clean (≤ 60 characters)",
       "ok": true,
-      "note": "/research-and-benchmarks/ai-agents-business-test-15"
+      "note": "/research/ai-agents-business-test-15"
      },
      {
       "k": "words",
@@ -1195,9 +1517,9 @@
     "crop": "50% 50%",
     "zoom": "1"
    },
-   "url": "https://ai.xplorekit.online/research-and-benchmarks/ai-agents-business-test-15",
-   "live": false,
-   "checked": "2026-12-12T15:31:47.044036+00:00"
+   "url": "https://ai.xplorekit.online/research/ai-agents-business-test-15",
+   "live": true,
+   "checked": "2026-12-12T18:32:23.400870+00:00"
   },
   {
    "title": "OpenAI AI Misalignment Incident: Agent Ran Commands on Outside Servers",
@@ -1363,7 +1685,7 @@
    },
    "url": "https://ai.xplorekit.online/safety-and-security/ai-misalignment-incident-openai-agent",
    "live": false,
-   "checked": "2026-12-12T15:31:47.044036+00:00"
+   "checked": "2026-12-12T18:32:23.400870+00:00"
   },
   {
    "title": "OpenAI AI device won't be unveiled in 2026, Altman signals",
@@ -1454,7 +1776,7 @@
       "k": "slug",
       "label": "Permalink short and clean (≤ 60 characters)",
       "ok": true,
-      "note": "/wearables-and-devices/openai-ai-device-delayed-beyond"
+      "note": "/devices/openai-ai-device-delayed-beyond"
      },
      {
       "k": "words",
@@ -1524,9 +1846,9 @@
     "crop": "50% 50%",
     "zoom": "1"
    },
-   "url": "https://ai.xplorekit.online/wearables-and-devices/openai-ai-device-delayed-beyond",
-   "live": false,
-   "checked": "2026-12-12T15:31:47.044036+00:00"
+   "url": "https://ai.xplorekit.online/devices/openai-ai-device-delayed-beyond",
+   "live": true,
+   "checked": "2026-12-12T18:32:23.400870+00:00"
   },
   {
    "title": "Microsoft MAI Code 2.1 Nears OpenAI's GPT-6.3 on Coding",
@@ -1689,7 +2011,7 @@
    },
    "url": "https://ai.xplorekit.online/research/microsoft-mai-code-2-1",
    "live": true,
-   "checked": "2026-12-12T15:31:47.044036+00:00"
+   "checked": "2026-12-12T18:32:23.400870+00:00"
   },
   {
    "title": "UK Court: AI Model Training on Photos Isn't Piracy",
@@ -1852,7 +2174,7 @@
    },
    "url": "https://ai.xplorekit.online/regulation/ai-model-training-ruling-uk",
    "live": true,
-   "checked": "2026-12-12T15:31:47.044036+00:00"
+   "checked": "2026-12-12T18:32:23.400870+00:00"
   },
   {
    "title": "Google Gemini 4 Helps Prove a Long-Open Math Conjecture",
@@ -2015,7 +2337,7 @@
    },
    "url": "https://ai.xplorekit.online/research/gemini-4-google-math-proof",
    "live": true,
-   "checked": "2026-12-12T15:31:47.044036+00:00"
+   "checked": "2026-12-12T18:32:23.400870+00:00"
   },
   {
    "title": "MiniMax M4 Restricts Cryptanalysis Ability in Public Release",
@@ -2181,7 +2503,7 @@
    },
    "url": "https://ai.xplorekit.online/safety-and-security/minimax-m4-limits-cryptanalysis-ability",
    "live": false,
-   "checked": "2026-12-12T15:31:47.044036+00:00"
+   "checked": "2026-12-12T18:32:23.400870+00:00"
   },
   {
    "title": "GPT-6.3 Astra: OpenAI Adds Video, Audio and 3x Usage",
@@ -2349,7 +2671,7 @@
    },
    "url": "https://ai.xplorekit.online/frontier-models/gpt-6-3-astra-native-20261212",
    "live": true,
-   "checked": "2026-12-12T15:31:47.044036+00:00"
+   "checked": "2026-12-12T18:32:23.400870+00:00"
   },
   {
    "title": "Unemployment Insurance Cyberattack Hits 17 US States",
@@ -2512,7 +2834,7 @@
    },
    "url": "https://ai.xplorekit.online/safety-and-security/unemployment-insurance-cyberattack-hits-17",
    "live": true,
-   "checked": "2026-12-12T15:31:47.044036+00:00"
+   "checked": "2026-12-12T18:32:23.400870+00:00"
   },
   {
    "title": "Data center noise wall: Musk builds 64-foot barrier in Mississippi",
@@ -2677,7 +2999,7 @@
    },
    "url": "https://ai.xplorekit.online/data-centers/data-center-noise-wall-musk",
    "live": false,
-   "checked": "2026-12-12T15:31:47.044036+00:00"
+   "checked": "2026-12-12T18:32:23.400870+00:00"
   },
   {
    "title": "GPT-6.3 Astra: OpenAI Adds Per-Task Cost to Benchmarks",
@@ -2844,7 +3166,7 @@
    },
    "url": "https://ai.xplorekit.online/frontier-models/gpt-6-3-astra-faster",
    "live": true,
-   "checked": "2026-12-12T15:31:47.044036+00:00"
+   "checked": "2026-12-12T18:32:23.400870+00:00"
   },
   {
    "title": "OpenAI China Subsidiary Set Up in Shanghai for AI Devices",
@@ -3010,7 +3332,7 @@
    },
    "url": "https://ai.xplorekit.online/wearables-and-devices/openai-china-subsidiary-shanghai-hardware",
    "live": false,
-   "checked": "2026-12-12T15:31:47.044036+00:00"
+   "checked": "2026-12-12T18:32:23.400870+00:00"
   },
   {
    "title": "A Year-End Reading List on Choosing What You Love",
@@ -3175,7 +3497,7 @@
    },
    "url": "https://ai.xplorekit.online/opinion-and-culture/year-end-reading-list-books",
    "live": false,
-   "checked": "2026-12-12T15:31:47.044036+00:00"
+   "checked": "2026-12-12T18:32:23.400870+00:00"
   },
   {
    "title": "Retail AI Assistant Costs: NVIDIA's Nemotron Blueprint",
@@ -3338,7 +3660,7 @@
    },
    "url": "https://ai.xplorekit.online/enterprise/retail-ai-assistant-nvidia-nemotron",
    "live": true,
-   "checked": "2026-12-12T15:31:47.044036+00:00"
+   "checked": "2026-12-12T18:32:23.400870+00:00"
   },
   {
    "title": "web-search-mcp: Adding DeepSeek Search to Local AI Assistants",
@@ -3501,7 +3823,7 @@
    },
    "url": "https://ai.xplorekit.online/open-source/web-search-mcp-deepseek-local",
    "live": true,
-   "checked": "2026-12-12T15:31:47.044036+00:00"
+   "checked": "2026-12-12T18:32:23.400870+00:00"
   },
   {
    "title": "Anthropic Superintelligence Timeline Points to 2028",
@@ -3666,7 +3988,7 @@
    },
    "url": "https://ai.xplorekit.online/research-and-benchmarks/anthropic-superintelligence-timeline-2028-forecast",
    "live": false,
-   "checked": "2026-12-12T15:31:47.044036+00:00"
+   "checked": "2026-12-12T18:32:23.400870+00:00"
   },
   {
    "title": "OpenAI GPT-6.3 Astra Launches 24 Days After Its Predecessor",
@@ -3829,7 +4151,7 @@
    },
    "url": "https://ai.xplorekit.online/frontier-models/gpt-6-3-astra-openai",
    "live": true,
-   "checked": "2026-12-12T15:31:47.044036+00:00"
+   "checked": "2026-12-12T18:32:23.400870+00:00"
   },
   {
    "title": "GPT-6.3 Astra: OpenAI Adds Direct Audio and Video Input",
@@ -3998,7 +4320,7 @@
    },
    "url": "https://ai.xplorekit.online/frontier-models/gpt-6-3-astra-direct",
    "live": false,
-   "checked": "2026-12-12T15:31:47.044036+00:00"
+   "checked": "2026-12-12T18:32:23.400870+00:00"
   },
   {
    "title": "GPT-6.3 Astra: OpenAI's Model Now Natively Sees and Hears",
@@ -4165,7 +4487,7 @@
    },
    "url": "https://ai.xplorekit.online/frontier-models/gpt-6-3-astra-native",
    "live": true,
-   "checked": "2026-12-12T15:31:47.044036+00:00"
+   "checked": "2026-12-12T18:32:23.400870+00:00"
   },
   {
    "title": "Claude Managed Agents for Amazon Bedrock Enters Preview",
@@ -4328,7 +4650,7 @@
    },
    "url": "https://ai.xplorekit.online/enterprise/claude-managed-agents-amazon-bedrock",
    "live": true,
-   "checked": "2026-12-12T15:31:47.044036+00:00"
+   "checked": "2026-12-12T18:32:23.400870+00:00"
   },
   {
    "title": "Qwen-SVG: Alibaba's AI Generates Images and Sound as Code",
@@ -4494,7 +4816,7 @@
    },
    "url": "https://ai.xplorekit.online/frontier-models/qwen-svg-alibaba-code-based",
    "live": true,
-   "checked": "2026-12-12T15:31:47.044036+00:00"
+   "checked": "2026-12-12T18:32:23.400870+00:00"
   },
   {
    "title": "OpenAI Power Users Drive AI Energy and Water Use",
@@ -4661,7 +4983,7 @@
    },
    "url": "https://ai.xplorekit.online/energy-and-power/openai-power-users-drive-ai",
    "live": false,
-   "checked": "2026-12-12T15:31:47.044036+00:00"
+   "checked": "2026-12-12T18:32:23.400870+00:00"
   },
   {
    "title": "Gemini Transcribe 1: What Google's New Speech Models Offer",
@@ -4830,7 +5152,7 @@
    },
    "url": "https://ai.xplorekit.online/frontier-models/gemini-transcribe-1-google-new",
    "live": true,
-   "checked": "2026-12-12T15:31:47.044036+00:00"
+   "checked": "2026-12-12T18:32:23.400870+00:00"
   },
   {
    "title": "How to Pay for ChatGPT From Russia: Limits Companies Face",
@@ -4995,7 +5317,7 @@
    },
    "url": "https://ai.xplorekit.online/enterprise/pay-chatgpt-russia-business-limits",
    "live": false,
-   "checked": "2026-12-12T15:31:47.044036+00:00"
+   "checked": "2026-12-12T18:32:23.400870+00:00"
   },
   {
    "title": "OpenAI Shanghai subsidiary targets its device supply chain",
@@ -5158,7 +5480,7 @@
    },
    "url": "https://ai.xplorekit.online/devices/openai-shanghai-subsidiary-we-know",
    "live": true,
-   "checked": "2026-12-12T15:31:47.044036+00:00"
+   "checked": "2026-12-12T18:32:23.400870+00:00"
   },
   {
    "title": "ElevenLabs Impact Album Puts AI-Restored Voices on Record",
@@ -5323,7 +5645,7 @@
    },
    "url": "https://ai.xplorekit.online/health-and-science/elevenlabs-impact-album-ai-restored",
    "live": false,
-   "checked": "2026-12-12T15:31:47.044036+00:00"
+   "checked": "2026-12-12T18:32:23.400870+00:00"
   },
   {
    "title": "Unitree RobotSkills Goes Open Source for Robot Tasks",
@@ -5486,7 +5808,7 @@
    },
    "url": "https://ai.xplorekit.online/robotics/unitree-robotskills-open-sourced",
    "live": true,
-   "checked": "2026-12-12T15:31:47.044036+00:00"
+   "checked": "2026-12-12T18:32:23.400870+00:00"
   },
   {
    "title": "Google Engineer Resigns Over Reckless AI Race, Weapons Pledge",
@@ -5651,333 +5973,7 @@
    },
    "url": "https://ai.xplorekit.online/safety-and-security/google-engineer-resigns-ai-race",
    "live": false,
-   "checked": "2026-12-12T15:31:47.044036+00:00"
-  },
-  {
-   "title": "GPU cluster failure response gets its own AI agent benchmark",
-   "slug": "gpu-cluster-failure-response-gets-own-ai-agent-benchmark",
-   "date": "2026-12-11T09:30:29.496153+00:00",
-   "draft": false,
-   "status": "live",
-   "flags": [],
-   "langs": [
-    "ko"
-   ],
-   "sources": [
-    "AI Times Korea"
-   ],
-   "account": "account-1",
-   "file": "2026-12-11-gpu-cluster-failure-response-gets-own-ai-agent-benchmark.md",
-   "tags": [
-    "gpu",
-    "ai agents",
-    "benchmark",
-    "infrastructure",
-    "vessl ai"
-   ],
-   "category": "Research & Benchmarks",
-   "writer_name": "AI Xplorekit Team",
-   "description": "VESSL AI released GC-Bench to test whether AI agents can diagnose GPU cluster failures and act within permissions; here is why it matters.",
-   "address": "gpu-cluster-failure-benchmark-vessl",
-   "category_slug": "research-and-benchmarks",
-   "words": 717,
-   "seo": {
-    "score": 100,
-    "checks": [
-     {
-      "k": "title",
-      "label": "Title (≤ 65 characters)",
-      "ok": true,
-      "note": "60 characters"
-     },
-     {
-      "k": "seo_title",
-      "label": "Meta title (≤ 60 characters)",
-      "ok": true,
-      "note": "50 characters"
-     },
-     {
-      "k": "desc",
-      "label": "Meta description (70–160 characters)",
-      "ok": true,
-      "note": "138 characters"
-     },
-     {
-      "k": "kw",
-      "label": "Focus keyword set",
-      "ok": true,
-      "note": "gpu cluster failure"
-     },
-     {
-      "k": "kw_title",
-      "label": "Keyword in title",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "kw_desc",
-      "label": "Keyword in meta description",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "kw_first",
-      "label": "Keyword in first paragraph",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "kw_head",
-      "label": "Keyword in a heading",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "kw_slug",
-      "label": "Keyword in permalink",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "slug",
-      "label": "Permalink short and clean (≤ 60 characters)",
-      "ok": true,
-      "note": "/research/gpu-cluster-failure-benchmark-vessl"
-     },
-     {
-      "k": "words",
-      "label": "Length (≥ 450 words)",
-      "ok": true,
-      "note": "717 words"
-     },
-     {
-      "k": "cat",
-      "label": "Category assigned",
-      "ok": true,
-      "note": "Research & Benchmarks"
-     },
-     {
-      "k": "aeo_take",
-      "label": "Key takeaways block (AEO)",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "aeo_faq",
-      "label": "FAQ block (AEO)",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "geo_attr",
-      "label": "Sources attributed in text (GEO)",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "int_links",
-      "label": "Internal links to earlier posts",
-      "ok": true,
-      "note": "links to related posts"
-     },
-     {
-      "k": "ext_nofollow",
-      "label": "Source links are nofollow",
-      "ok": true,
-      "note": "outlet links carry rel=nofollow"
-     },
-     {
-      "k": "schema",
-      "label": "Schema markup (JSON-LD)",
-      "ok": true,
-      "note": "NewsArticle + Breadcrumb + FAQ"
-     },
-     {
-      "k": "img",
-      "label": "Image with credit and alt text",
-      "ok": true,
-      "note": "open-licence image"
-     },
-     {
-      "k": "src",
-      "label": "Sources listed",
-      "ok": true,
-      "note": "1 source(s)"
-     }
-    ]
-   },
-   "image": {
-    "src": "/img/posts/2026-12-11-gpu-cluster-failure-response-gets-own-ai-agent-benchmark.jpg",
-    "credit": "Image: “Energy-use-ai-queries”, Hannah Ritchie, CC BY 4.0, via Wikimedia Commons",
-    "crop": "50% 50%",
-    "zoom": "1"
-   },
-   "url": "https://ai.xplorekit.online/research/gpu-cluster-failure-benchmark-vessl",
-   "live": true,
-   "checked": "2026-12-12T15:31:47.044036+00:00"
-  },
-  {
-   "title": "Clion and Ten Partner on GPU Operations Management in Korea",
-   "slug": "gpu-operations-management-clion-ten-partner-korea",
-   "date": "2026-12-11T09:30:29.496153+00:00",
-   "draft": false,
-   "status": "live",
-   "flags": [],
-   "langs": [
-    "ko"
-   ],
-   "sources": [
-    "AI Times Korea"
-   ],
-   "account": "account-1",
-   "file": "2026-12-11-gpu-operations-management-clion-ten-partner-korea.md",
-   "tags": [
-    "gpu",
-    "data centers",
-    "south korea",
-    "mou",
-    "ai infrastructure"
-   ],
-   "category": "Data Centers",
-   "writer_name": "AI Xplorekit Team",
-   "description": "Korean firms Clion and Ten signed an MOU to supply the AI Pub GPU operations management tool in Korea, aiming at full-stack AI data center projects.",
-   "address": "gpu-operations-management-clion-ten",
-   "category_slug": "data-centers",
-   "words": 669,
-   "seo": {
-    "score": 100,
-    "checks": [
-     {
-      "k": "title",
-      "label": "Title (≤ 65 characters)",
-      "ok": true,
-      "note": "59 characters"
-     },
-     {
-      "k": "seo_title",
-      "label": "Meta title (≤ 60 characters)",
-      "ok": true,
-      "note": "49 characters"
-     },
-     {
-      "k": "desc",
-      "label": "Meta description (70–160 characters)",
-      "ok": true,
-      "note": "148 characters"
-     },
-     {
-      "k": "kw",
-      "label": "Focus keyword set",
-      "ok": true,
-      "note": "gpu operations management"
-     },
-     {
-      "k": "kw_title",
-      "label": "Keyword in title",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "kw_desc",
-      "label": "Keyword in meta description",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "kw_first",
-      "label": "Keyword in first paragraph",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "kw_head",
-      "label": "Keyword in a heading",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "kw_slug",
-      "label": "Keyword in permalink",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "slug",
-      "label": "Permalink short and clean (≤ 60 characters)",
-      "ok": true,
-      "note": "/data-centers/gpu-operations-management-clion-ten"
-     },
-     {
-      "k": "words",
-      "label": "Length (≥ 450 words)",
-      "ok": true,
-      "note": "669 words"
-     },
-     {
-      "k": "cat",
-      "label": "Category assigned",
-      "ok": true,
-      "note": "Data Centers"
-     },
-     {
-      "k": "aeo_take",
-      "label": "Key takeaways block (AEO)",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "aeo_faq",
-      "label": "FAQ block (AEO)",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "geo_attr",
-      "label": "Sources attributed in text (GEO)",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "int_links",
-      "label": "Internal links to earlier posts",
-      "ok": true,
-      "note": "links to related posts"
-     },
-     {
-      "k": "ext_nofollow",
-      "label": "Source links are nofollow",
-      "ok": true,
-      "note": "outlet links carry rel=nofollow"
-     },
-     {
-      "k": "schema",
-      "label": "Schema markup (JSON-LD)",
-      "ok": true,
-      "note": "NewsArticle + Breadcrumb + FAQ"
-     },
-     {
-      "k": "img",
-      "label": "Image with credit and alt text",
-      "ok": true,
-      "note": "open-licence image"
-     },
-     {
-      "k": "src",
-      "label": "Sources listed",
-      "ok": true,
-      "note": "1 source(s)"
-     }
-    ]
-   },
-   "image": {
-    "src": "/img/posts/2026-12-11-gpu-operations-management-clion-ten-partner-korea.jpg",
-    "credit": "Image: “NVIDIA H100 (极客湾Geekerwan) 014”, 极客湾Geekerwan, CC BY 3.0, via Wikimedia Commons",
-    "crop": "50% 50%",
-    "zoom": "1"
-   },
-   "url": "https://ai.xplorekit.online/data-centers/gpu-operations-management-clion-ten",
-   "live": true,
-   "checked": "2026-12-12T15:31:47.044036+00:00"
+   "checked": "2026-12-12T18:32:23.400870+00:00"
   }
  ]
 }
