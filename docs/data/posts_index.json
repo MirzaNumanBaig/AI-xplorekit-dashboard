@@ -1,6 +1,506 @@
 {
  "posts": [
   {
+   "title": "Retail AI Assistant Costs: NVIDIA's Nemotron Blueprint",
+   "slug": "retail-ai-assistant-costs-nvidia-s-nemotron-blueprint",
+   "date": "2026-12-12T00:30:57.440027+00:00",
+   "draft": false,
+   "status": "live",
+   "flags": [],
+   "langs": [
+    "en"
+   ],
+   "sources": [
+    "NVIDIA Developer"
+   ],
+   "source_urls": [
+    "https://developer.nvidia.com/blog/serve-more-shoppers-at-once-scale-your-retail-ai-assistant-with-nvidia-nemotron/"
+   ],
+   "account": "account-1",
+   "file": "2026-12-12-retail-ai-assistant-costs-nvidia-s-nemotron-blueprint.md",
+   "tags": [
+    "nvidia",
+    "nemotron",
+    "retail",
+    "inference",
+    "vllm"
+   ],
+   "category": "Enterprise",
+   "writer_name": "AI Xplorekit Team",
+   "description": "NVIDIA published a blueprint to help retailers measure and cut inference costs of a retail AI assistant; prefix caching was a key lever.",
+   "address": "retail-ai-assistant-nvidia-nemotron",
+   "category_slug": "enterprise",
+   "words": 848,
+   "seo": {
+    "score": 100,
+    "checks": [
+     {
+      "k": "title",
+      "label": "Title (≤ 65 characters)",
+      "ok": true,
+      "note": "54 characters"
+     },
+     {
+      "k": "seo_title",
+      "label": "Meta title (≤ 60 characters)",
+      "ok": true,
+      "note": "51 characters"
+     },
+     {
+      "k": "desc",
+      "label": "Meta description (70–160 characters)",
+      "ok": true,
+      "note": "136 characters"
+     },
+     {
+      "k": "kw",
+      "label": "Focus keyword set",
+      "ok": true,
+      "note": "retail ai assistant"
+     },
+     {
+      "k": "kw_title",
+      "label": "Keyword in title",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_desc",
+      "label": "Keyword in meta description",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_first",
+      "label": "Keyword in first paragraph",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_head",
+      "label": "Keyword in a heading",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_slug",
+      "label": "Keyword in permalink",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "slug",
+      "label": "Permalink short and clean (≤ 60 characters)",
+      "ok": true,
+      "note": "/enterprise/retail-ai-assistant-nvidia-nemotron"
+     },
+     {
+      "k": "words",
+      "label": "Length (≥ 450 words)",
+      "ok": true,
+      "note": "848 words"
+     },
+     {
+      "k": "cat",
+      "label": "Category assigned",
+      "ok": true,
+      "note": "Enterprise"
+     },
+     {
+      "k": "aeo_take",
+      "label": "Key takeaways block (AEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "aeo_faq",
+      "label": "FAQ block (AEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "geo_attr",
+      "label": "Sources attributed in text (GEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "int_links",
+      "label": "Internal links to earlier posts",
+      "ok": true,
+      "note": "links to related posts"
+     },
+     {
+      "k": "ext_nofollow",
+      "label": "Source links are nofollow",
+      "ok": true,
+      "note": "outlet links carry rel=nofollow"
+     },
+     {
+      "k": "schema",
+      "label": "Schema markup (JSON-LD)",
+      "ok": true,
+      "note": "NewsArticle + Breadcrumb + FAQ"
+     },
+     {
+      "k": "img",
+      "label": "Image with credit and alt text",
+      "ok": true,
+      "note": "open-licence image"
+     },
+     {
+      "k": "src",
+      "label": "Sources listed",
+      "ok": true,
+      "note": "1 source(s)"
+     }
+    ]
+   },
+   "image": {
+    "src": "/img/posts/2026-12-12-retail-ai-assistant-costs-nvidia-s-nemotron-blueprint.jpg",
+    "credit": "Image: “standing desk in den / kitchen”, blakespot, CC BY 2.0, via Openverse",
+    "crop": "50% 50%",
+    "zoom": "1"
+   },
+   "url": "https://ai.xplorekit.online/enterprise/retail-ai-assistant-nvidia-nemotron",
+   "live": false,
+   "checked": "2026-12-12T00:30:57.440027+00:00"
+  },
+  {
+   "title": "web-search-mcp: Adding DeepSeek Search to Local AI Assistants",
+   "slug": "web-search-mcp-adding-deepseek-local-ai-assistants",
+   "date": "2026-12-12T00:30:57.440027+00:00",
+   "draft": false,
+   "status": "live",
+   "flags": [],
+   "langs": [
+    "ru"
+   ],
+   "sources": [
+    "Habr AI"
+   ],
+   "source_urls": [
+    "https://habr.com/ru/articles/1119144/?utm_campaign=1119144&utm_source=habrahabr&utm_medium=rss"
+   ],
+   "account": "account-1",
+   "file": "2026-12-12-web-search-mcp-adding-deepseek-local-ai-assistants.md",
+   "tags": [
+    "mcp",
+    "deepseek",
+    "web search",
+    "local ai",
+    "tutorial"
+   ],
+   "category": "Open Source",
+   "writer_name": "AI Xplorekit Team",
+   "description": "A Habr tutorial builds web-search-mcp, an MCP server wrapping DeepSeek Search API for local LLM stacks, at $0.75 per 1,000 requests.",
+   "address": "web-search-mcp-deepseek-local",
+   "category_slug": "open-source",
+   "words": 822,
+   "seo": {
+    "score": 100,
+    "checks": [
+     {
+      "k": "title",
+      "label": "Title (≤ 65 characters)",
+      "ok": true,
+      "note": "61 characters"
+     },
+     {
+      "k": "seo_title",
+      "label": "Meta title (≤ 60 characters)",
+      "ok": true,
+      "note": "44 characters"
+     },
+     {
+      "k": "desc",
+      "label": "Meta description (70–160 characters)",
+      "ok": true,
+      "note": "132 characters"
+     },
+     {
+      "k": "kw",
+      "label": "Focus keyword set",
+      "ok": true,
+      "note": "web-search-mcp"
+     },
+     {
+      "k": "kw_title",
+      "label": "Keyword in title",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_desc",
+      "label": "Keyword in meta description",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_first",
+      "label": "Keyword in first paragraph",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_head",
+      "label": "Keyword in a heading",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_slug",
+      "label": "Keyword in permalink",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "slug",
+      "label": "Permalink short and clean (≤ 60 characters)",
+      "ok": true,
+      "note": "/open-source/web-search-mcp-deepseek-local"
+     },
+     {
+      "k": "words",
+      "label": "Length (≥ 450 words)",
+      "ok": true,
+      "note": "822 words"
+     },
+     {
+      "k": "cat",
+      "label": "Category assigned",
+      "ok": true,
+      "note": "Open Source"
+     },
+     {
+      "k": "aeo_take",
+      "label": "Key takeaways block (AEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "aeo_faq",
+      "label": "FAQ block (AEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "geo_attr",
+      "label": "Sources attributed in text (GEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "int_links",
+      "label": "Internal links to earlier posts",
+      "ok": true,
+      "note": "links to related posts"
+     },
+     {
+      "k": "ext_nofollow",
+      "label": "Source links are nofollow",
+      "ok": true,
+      "note": "outlet links carry rel=nofollow"
+     },
+     {
+      "k": "schema",
+      "label": "Schema markup (JSON-LD)",
+      "ok": true,
+      "note": "NewsArticle + Breadcrumb + FAQ"
+     },
+     {
+      "k": "img",
+      "label": "Image with credit and alt text",
+      "ok": true,
+      "note": "open-licence image"
+     },
+     {
+      "k": "src",
+      "label": "Sources listed",
+      "ok": true,
+      "note": "1 source(s)"
+     }
+    ]
+   },
+   "image": {
+    "src": "/img/posts/2026-12-12-web-search-mcp-adding-deepseek-local-ai-assistants.jpg",
+    "credit": "Image: “PETERSON AIR FORCE BASE, Colo (070512-F-9999W-002)”, Public domain, via Wikimedia Commons",
+    "crop": "50% 50%",
+    "zoom": "1"
+   },
+   "url": "https://ai.xplorekit.online/open-source/web-search-mcp-deepseek-local",
+   "live": false,
+   "checked": "2026-12-12T00:30:57.440027+00:00"
+  },
+  {
+   "title": "Anthropic Superintelligence Timeline Points to 2028",
+   "slug": "anthropic-superintelligence-timeline-points-2028",
+   "date": "2026-12-12T00:30:57.440027+00:00",
+   "draft": true,
+   "status": "review",
+   "flags": [
+    "SEO: Keyword in a heading"
+   ],
+   "langs": [
+    "ko"
+   ],
+   "sources": [
+    "AI Times Korea"
+   ],
+   "source_urls": [
+    "https://www.aitimes.com/news/articleView.html?idxno=218338"
+   ],
+   "account": "account-1",
+   "file": "2026-12-12-anthropic-superintelligence-timeline-points-2028.md",
+   "tags": [
+    "anthropic",
+    "superintelligence",
+    "recursive self-improvement",
+    "ai forecasting",
+    "metr"
+   ],
+   "category": "Research & Benchmarks",
+   "writer_name": "AI Xplorekit Team",
+   "description": "An Anthropic superintelligence timeline paper puts over 50% odds on AI beating top human experts at most cognitive tasks by end of 2028.",
+   "address": "anthropic-superintelligence-timeline-2028-forecast",
+   "category_slug": "research-and-benchmarks",
+   "words": 815,
+   "seo": {
+    "score": 95,
+    "checks": [
+     {
+      "k": "title",
+      "label": "Title (≤ 65 characters)",
+      "ok": true,
+      "note": "51 characters"
+     },
+     {
+      "k": "seo_title",
+      "label": "Meta title (≤ 60 characters)",
+      "ok": true,
+      "note": "51 characters"
+     },
+     {
+      "k": "desc",
+      "label": "Meta description (70–160 characters)",
+      "ok": true,
+      "note": "136 characters"
+     },
+     {
+      "k": "kw",
+      "label": "Focus keyword set",
+      "ok": true,
+      "note": "anthropic superintelligence timeline"
+     },
+     {
+      "k": "kw_title",
+      "label": "Keyword in title",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_desc",
+      "label": "Keyword in meta description",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_first",
+      "label": "Keyword in first paragraph",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_head",
+      "label": "Keyword in a heading",
+      "ok": false,
+      "note": ""
+     },
+     {
+      "k": "kw_slug",
+      "label": "Keyword in permalink",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "slug",
+      "label": "Permalink short and clean (≤ 60 characters)",
+      "ok": true,
+      "note": "/research-and-benchmarks/anthropic-superintelligence-timeline-2028-forecast"
+     },
+     {
+      "k": "words",
+      "label": "Length (≥ 450 words)",
+      "ok": true,
+      "note": "815 words"
+     },
+     {
+      "k": "cat",
+      "label": "Category assigned",
+      "ok": true,
+      "note": "Research & Benchmarks"
+     },
+     {
+      "k": "aeo_take",
+      "label": "Key takeaways block (AEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "aeo_faq",
+      "label": "FAQ block (AEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "geo_attr",
+      "label": "Sources attributed in text (GEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "int_links",
+      "label": "Internal links to earlier posts",
+      "ok": true,
+      "note": "links to related posts"
+     },
+     {
+      "k": "ext_nofollow",
+      "label": "Source links are nofollow",
+      "ok": true,
+      "note": "outlet links carry rel=nofollow"
+     },
+     {
+      "k": "schema",
+      "label": "Schema markup (JSON-LD)",
+      "ok": true,
+      "note": "NewsArticle + Breadcrumb + FAQ"
+     },
+     {
+      "k": "img",
+      "label": "Image with credit and alt text",
+      "ok": true,
+      "note": "open-licence image"
+     },
+     {
+      "k": "src",
+      "label": "Sources listed",
+      "ok": true,
+      "note": "1 source(s)"
+     }
+    ]
+   },
+   "image": {
+    "src": "/img/posts/2026-12-12-anthropic-superintelligence-timeline-points-2028.jpg",
+    "credit": "Image: “Ultrasonic Research Laboratory”, Radvino, CC BY-SA 4.0, via Wikimedia Commons",
+    "crop": "50% 50%",
+    "zoom": "1"
+   },
+   "url": "https://ai.xplorekit.online/research-and-benchmarks/anthropic-superintelligence-timeline-2028-forecast",
+   "live": false,
+   "checked": "2026-12-12T00:30:57.440027+00:00"
+  },
+  {
    "title": "OpenAI GPT-6.3 Astra Launches 24 Days After Its Predecessor",
    "slug": "gpt-6-3-astra-openai-launches-24-days-predecessor",
    "date": "2026-12-11T21:30:51.210842+00:00",
@@ -163,8 +663,8 @@
     "zoom": "1"
    },
    "url": "https://ai.xplorekit.online/frontier-models/gpt-6-3-astra-openai",
-   "live": false,
-   "checked": "2026-12-11T21:30:51.210842+00:00"
+   "live": true,
+   "checked": "2026-12-12T00:30:57.440027+00:00"
   },
   {
    "title": "GPT-6.3 Astra: OpenAI Adds Direct Audio and Video Input",
@@ -339,7 +839,7 @@
    },
    "url": "https://ai.xplorekit.online/frontier-models/gpt-6-3-astra-direct",
    "live": false,
-   "checked": "2026-12-11T21:30:51.210842+00:00"
+   "checked": "2026-12-12T00:30:57.440027+00:00"
   },
   {
    "title": "GPT-6.3 Astra: OpenAI's Model Now Natively Sees and Hears",
@@ -511,8 +1011,8 @@
     "zoom": "1"
    },
    "url": "https://ai.xplorekit.online/frontier-models/gpt-6-3-astra-native",
-   "live": false,
-   "checked": "2026-12-11T21:30:51.210842+00:00"
+   "live": true,
+   "checked": "2026-12-12T00:30:57.440027+00:00"
   },
   {
    "title": "Claude Managed Agents for Amazon Bedrock Enters Preview",
@@ -678,7 +1178,7 @@
    },
    "url": "https://ai.xplorekit.online/enterprise/claude-managed-agents-amazon-bedrock",
    "live": true,
-   "checked": "2026-12-11T21:30:51.210842+00:00"
+   "checked": "2026-12-12T00:30:57.440027+00:00"
   },
   {
    "title": "Qwen-SVG: Alibaba's AI Generates Images and Sound as Code",
@@ -849,7 +1349,7 @@
    },
    "url": "https://ai.xplorekit.online/frontier-models/qwen-svg-alibaba-code-based",
    "live": true,
-   "checked": "2026-12-11T21:30:51.210842+00:00"
+   "checked": "2026-12-12T00:30:57.440027+00:00"
   },
   {
    "title": "OpenAI Power Users Drive AI Energy and Water Use",
@@ -1020,7 +1520,7 @@
    },
    "url": "https://ai.xplorekit.online/energy-and-power/openai-power-users-drive-ai",
    "live": false,
-   "checked": "2026-12-11T21:30:51.210842+00:00"
+   "checked": "2026-12-12T00:30:57.440027+00:00"
   },
   {
    "title": "Gemini Transcribe 1: What Google's New Speech Models Offer",
@@ -1195,7 +1695,7 @@
    },
    "url": "https://ai.xplorekit.online/frontier-models/gemini-transcribe-1-google-new",
    "live": true,
-   "checked": "2026-12-11T21:30:51.210842+00:00"
+   "checked": "2026-12-12T00:30:57.440027+00:00"
   },
   {
    "title": "How to Pay for ChatGPT From Russia: Limits Companies Face",
@@ -1363,7 +1863,7 @@
    },
    "url": "https://ai.xplorekit.online/enterprise/pay-chatgpt-russia-business-limits",
    "live": false,
-   "checked": "2026-12-11T21:30:51.210842+00:00"
+   "checked": "2026-12-12T00:30:57.440027+00:00"
   },
   {
    "title": "OpenAI Shanghai subsidiary targets its device supply chain",
@@ -1529,7 +2029,7 @@
    },
    "url": "https://ai.xplorekit.online/devices/openai-shanghai-subsidiary-we-know",
    "live": true,
-   "checked": "2026-12-11T21:30:51.210842+00:00"
+   "checked": "2026-12-12T00:30:57.440027+00:00"
   },
   {
    "title": "ElevenLabs Impact Album Puts AI-Restored Voices on Record",
@@ -1697,7 +2197,7 @@
    },
    "url": "https://ai.xplorekit.online/health-and-science/elevenlabs-impact-album-ai-restored",
    "live": false,
-   "checked": "2026-12-11T21:30:51.210842+00:00"
+   "checked": "2026-12-12T00:30:57.440027+00:00"
   },
   {
    "title": "Unitree RobotSkills Goes Open Source for Robot Tasks",
@@ -1863,7 +2363,7 @@
    },
    "url": "https://ai.xplorekit.online/robotics/unitree-robotskills-open-sourced",
    "live": true,
-   "checked": "2026-12-11T21:30:51.210842+00:00"
+   "checked": "2026-12-12T00:30:57.440027+00:00"
   },
   {
    "title": "Google Engineer Resigns Over Reckless AI Race, Weapons Pledge",
@@ -2031,7 +2531,7 @@
    },
    "url": "https://ai.xplorekit.online/safety-and-security/google-engineer-resigns-ai-race",
    "live": false,
-   "checked": "2026-12-11T21:30:51.210842+00:00"
+   "checked": "2026-12-12T00:30:57.440027+00:00"
   },
   {
    "title": "GPU cluster failure response gets its own AI agent benchmark",
@@ -2197,7 +2697,7 @@
    },
    "url": "https://ai.xplorekit.online/research/gpu-cluster-failure-benchmark-vessl",
    "live": true,
-   "checked": "2026-12-11T21:30:51.210842+00:00"
+   "checked": "2026-12-12T00:30:57.440027+00:00"
   },
   {
    "title": "Clion and Ten Partner on GPU Operations Management in Korea",
@@ -2363,7 +2863,7 @@
    },
    "url": "https://ai.xplorekit.online/data-centers/gpu-operations-management-clion-ten",
    "live": true,
-   "checked": "2026-12-11T21:30:51.210842+00:00"
+   "checked": "2026-12-12T00:30:57.440027+00:00"
   },
   {
    "title": "Google Launches Gemini Transcribe 1 for 93-Language Speech",
@@ -2529,7 +3029,7 @@
    },
    "url": "https://ai.xplorekit.online/enterprise/gemini-transcribe-1-google-93",
    "live": true,
-   "checked": "2026-12-11T21:30:51.210842+00:00"
+   "checked": "2026-12-12T00:30:57.440027+00:00"
   },
   {
    "title": "DeepSeek IPO Targets $250 Billion Valuation, Reuters Reports",
@@ -2699,7 +3199,7 @@
    },
    "url": "https://ai.xplorekit.online/startups-and-funding/deepseek-ipo-targets-250-billion",
    "live": false,
-   "checked": "2026-12-11T21:30:51.210842+00:00"
+   "checked": "2026-12-12T00:30:57.440027+00:00"
   },
   {
    "title": "Liner AI Station: Seoul Metro Stop Gets an AI Brand Name",
@@ -2865,7 +3365,7 @@
    },
    "url": "https://ai.xplorekit.online/startups/liner-ai-station-first-name",
    "live": true,
-   "checked": "2026-12-11T21:30:51.210842+00:00"
+   "checked": "2026-12-12T00:30:57.440027+00:00"
   },
   {
    "title": "Build a Conversational Voice Agent on WebRTC With Amazon IVS",
@@ -3033,7 +3533,7 @@
    },
    "url": "https://ai.xplorekit.online/enterprise/conversational-voice-agent-amazon-ivs",
    "live": true,
-   "checked": "2026-12-11T21:30:51.210842+00:00"
+   "checked": "2026-12-12T00:30:57.440027+00:00"
   },
   {
    "title": "Meta Muse AI Agent Adds Adobe Tools, With Privacy Questions",
@@ -3209,7 +3709,7 @@
    },
    "url": "https://ai.xplorekit.online/enterprise/meta-muse-ai-agent-gains",
    "live": false,
-   "checked": "2026-12-11T21:30:51.210842+00:00"
+   "checked": "2026-12-12T00:30:57.440027+00:00"
   },
   {
    "title": "Gartner Sees Smart Robot Market Hitting $54 Billion in 2027",
@@ -3375,7 +3875,7 @@
    },
    "url": "https://ai.xplorekit.online/robotics/smart-robot-market-gartner-forecasts",
    "live": true,
-   "checked": "2026-12-11T21:30:51.210842+00:00"
+   "checked": "2026-12-12T00:30:57.440027+00:00"
   },
   {
    "title": "Nvidia AI Chip Leasing Plan Aims to Curb Smuggling to China",
@@ -3545,7 +4045,7 @@
    },
    "url": "https://ai.xplorekit.online/semiconductors/nvidia-ai-chip-leasing-plan",
    "live": false,
-   "checked": "2026-12-11T21:30:51.210842+00:00"
+   "checked": "2026-12-12T00:30:57.440027+00:00"
   },
   {
    "title": "LG cyber incident: Korea opens joint probe into 3 affiliates",
@@ -3711,7 +4211,7 @@
    },
    "url": "https://ai.xplorekit.online/safety-and-security/lg-cyber-incident-korea-probes",
    "live": true,
-   "checked": "2026-12-11T21:30:51.210842+00:00"
+   "checked": "2026-12-12T00:30:57.440027+00:00"
   },
   {
    "title": "UniCredit AI agents beat targets in Polish banking app",
@@ -3877,7 +4377,7 @@
    },
    "url": "https://ai.xplorekit.online/enterprise/unicredit-ai-agents-beat-targets",
    "live": true,
-   "checked": "2026-12-11T21:30:51.210842+00:00"
+   "checked": "2026-12-12T00:30:57.440027+00:00"
   },
   {
    "title": "Jamf Agentic AI Assistant: Built on Amazon Bedrock AgentCore",
@@ -4043,7 +4543,7 @@
    },
    "url": "https://ai.xplorekit.online/enterprise/jamf-agentic-ai-assistant-bedrock",
    "live": true,
-   "checked": "2026-12-11T21:30:51.210842+00:00"
+   "checked": "2026-12-12T00:30:57.440027+00:00"
   },
   {
    "title": "Claude Duet drops its waitlist in 150+ countries",
@@ -4217,7 +4717,7 @@
    },
    "url": "https://ai.xplorekit.online/frontier-models/claude-duet-launches-without-waitlist",
    "live": true,
-   "checked": "2026-12-11T21:30:51.210842+00:00"
+   "checked": "2026-12-12T00:30:57.440027+00:00"
   },
   {
    "title": "Gemini Transcribe 1 Cuts Error Rates and Prices at Google",
@@ -4389,7 +4889,7 @@
    },
    "url": "https://ai.xplorekit.online/frontier-models/gemini-transcribe-1-lower-errors",
    "live": true,
-   "checked": "2026-12-11T21:30:51.210842+00:00"
+   "checked": "2026-12-12T00:30:57.440027+00:00"
   },
   {
    "title": "Agent failure tracking: AgentCore continuous insights",
@@ -4558,7 +5058,7 @@
    },
    "url": "https://ai.xplorekit.online/enterprise/agent-failure-tracking-amazon-bedrock",
    "live": false,
-   "checked": "2026-12-11T21:30:51.210842+00:00"
+   "checked": "2026-12-12T00:30:57.440027+00:00"
   },
   {
    "title": "Anthropic's Amodei Is Time Person of the Year 2026",
@@ -4726,7 +5226,7 @@
    },
    "url": "https://ai.xplorekit.online/frontier-models/time-person-year-2026-dario",
    "live": true,
-   "checked": "2026-12-11T21:30:51.210842+00:00"
+   "checked": "2026-12-12T00:30:57.440027+00:00"
   },
   {
    "title": "MockOptix Lets Teams Unit Test NVIDIA OptiX Code Faster",
@@ -4892,7 +5392,7 @@
    },
    "url": "https://ai.xplorekit.online/enterprise/mockoptix-unit-testing-nvidia-optix",
    "live": true,
-   "checked": "2026-12-11T21:30:51.210842+00:00"
+   "checked": "2026-12-12T00:30:57.440027+00:00"
   },
   {
    "title": "SageMaker AI Optimizer Aims to Speed Up Data Preparation",
@@ -5060,7 +5560,7 @@
    },
    "url": "https://ai.xplorekit.online/enterprise/sagemaker-ai-optimizer-faster-data",
    "live": true,
-   "checked": "2026-12-11T21:30:51.210842+00:00"
+   "checked": "2026-12-12T00:30:57.440027+00:00"
   },
   {
    "title": "AI Agent Governance: Hyland and AWS Build Agent Passports",
@@ -5226,7 +5726,7 @@
    },
    "url": "https://ai.xplorekit.online/enterprise/ai-agent-governance-hyland-aws",
    "live": true,
-   "checked": "2026-12-11T21:30:51.210842+00:00"
+   "checked": "2026-12-12T00:30:57.440027+00:00"
   },
   {
    "title": "Next Olmo open model to train on Google Cloud TPUs",
@@ -5392,7 +5892,7 @@
    },
    "url": "https://ai.xplorekit.online/open-source/olmo-open-model-next-train",
    "live": true,
-   "checked": "2026-12-11T21:30:51.210842+00:00"
+   "checked": "2026-12-12T00:30:57.440027+00:00"
   },
   {
    "title": "Google Android XR Glasses Hands-On: Stylish, Still Rough",
@@ -5558,7 +6058,7 @@
    },
    "url": "https://ai.xplorekit.online/devices/android-xr-glasses-google-hands",
    "live": true,
-   "checked": "2026-12-11T21:30:51.210842+00:00"
+   "checked": "2026-12-12T00:30:57.440027+00:00"
   },
   {
    "title": "OpenAI Shares Resources for Human Rights Defenders Using AI",
@@ -5724,7 +6224,7 @@
    },
    "url": "https://ai.xplorekit.online/safety-and-security/human-rights-defenders-openai-resources",
    "live": true,
-   "checked": "2026-12-11T21:30:51.210842+00:00"
+   "checked": "2026-12-12T00:30:57.440027+00:00"
   },
   {
    "title": "ChatGPT dots is testing phone calls made on your behalf",
@@ -5898,7 +6398,7 @@
    },
    "url": "https://ai.xplorekit.online/frontier-models/chatgpt-dots-tests-phone-calls",
    "live": true,
-   "checked": "2026-12-11T21:30:51.210842+00:00"
+   "checked": "2026-12-12T00:30:57.440027+00:00"
   },
   {
    "title": "Anthropic Explore lets teams share and remix Claude apps",
@@ -6064,7 +6564,7 @@
    },
    "url": "https://ai.xplorekit.online/enterprise/anthropic-explore-share-reuse-claude",
    "live": true,
-   "checked": "2026-12-11T21:30:51.210842+00:00"
+   "checked": "2026-12-12T00:30:57.440027+00:00"
   },
   {
    "title": "Black Forest Labs Robotics: Image AI Startup Buys Mimic",
@@ -6239,7 +6739,7 @@
    },
    "url": "https://ai.xplorekit.online/robotics/black-forest-labs-robotics-launches",
    "live": true,
-   "checked": "2026-12-11T21:30:51.210842+00:00"
+   "checked": "2026-12-12T00:30:57.440027+00:00"
   },
   {
    "title": "Tether's TranscribePsy2 Is an Open Speech Recognition Model",
