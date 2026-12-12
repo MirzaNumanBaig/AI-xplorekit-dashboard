@@ -2459,6 +2459,51 @@
    "output_tokens": 3179,
    "cache_read_tokens": 1298,
    "cache_creation_tokens": 10709
+  },
+  {
+   "at": "2026-12-12T09:31:38.050668+00:00",
+   "title": "MS, 자체 코딩 AI로 오픈AI 맹추격…GPT-6.3과 2점 차",
+   "file": "",
+   "ok": false,
+   "attempts": 2,
+   "account": "account-1",
+   "turns": 2,
+   "seconds": 29.4,
+   "cost_usd": 0.0763,
+   "input_tokens": 4,
+   "output_tokens": 3916,
+   "cache_read_tokens": 1298,
+   "cache_creation_tokens": 9248
+  },
+  {
+   "at": "2026-12-12T09:31:38.050668+00:00",
+   "title": "Google Gemini 4 Helps Prove a Long-Open Math Conjecture",
+   "file": "2026-12-12-gemini-4-google-helps-prove-long-open-math-conjecture.md",
+   "ok": true,
+   "attempts": 1,
+   "account": "account-1",
+   "turns": 1,
+   "seconds": 11.2,
+   "cost_usd": 0.0321,
+   "input_tokens": 2,
+   "output_tokens": 1394,
+   "cache_read_tokens": 649,
+   "cache_creation_tokens": 4533
+  },
+  {
+   "at": "2026-12-12T09:31:38.050668+00:00",
+   "title": "MiniMax M4 Restricts Cryptanalysis Ability in Public Release",
+   "file": "2026-12-12-minimax-m4-restricts-cryptanalysis-ability-public-release.md",
+   "ok": true,
+   "attempts": 2,
+   "account": "account-1",
+   "turns": 2,
+   "seconds": 23.1,
+   "cost_usd": 0.0657,
+   "input_tokens": 4,
+   "output_tokens": 2863,
+   "cache_read_tokens": 1298,
+   "cache_creation_tokens": 9240
   }
  ],
  "images": [
@@ -3640,6 +3685,24 @@
    "license": "Public domain",
    "credit": "Image: “JPL aerodynamic noise facility 383-5765ac”, NASA, Public domain, via Wikimedia Commons",
    "page": "https://commons.wikimedia.org/wiki/File:JPL_aerodynamic_noise_facility_383-5765ac.jpg"
+  },
+  {
+   "at": "2026-12-12T09:31:38.050668+00:00",
+   "post": "Google Gemini 4 Helps Prove a Long-Open Math Conjecture",
+   "file": "2026-12-12-gemini-4-google-helps-prove-long-open-math-conjecture.md",
+   "source": "Wikimedia Commons",
+   "license": "Public domain",
+   "credit": "Image: “Gemini 4 Flown Silver Fliteline Medallion”, Commissioned by NASA astronaut office, unknown manufacturer (attributed to \"Fliteline\"), Public domain, via Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Gemini_4_Flown_Silver_Fliteline_Medallion.jpg"
+  },
+  {
+   "at": "2026-12-12T09:31:38.050668+00:00",
+   "post": "MiniMax M4 Restricts Cryptanalysis Ability in Public Release",
+   "file": "2026-12-12-minimax-m4-restricts-cryptanalysis-ability-public-release.md",
+   "source": "Wikimedia Commons",
+   "license": "CC BY 2.0",
+   "credit": "Image: “EU2024BE 240118 Brussels Cybersecurity Summit Square JNZT 0031”, belgium24.eu, CC BY 2.0, via Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:EU2024BE_240118_Brussels_Cybersecurity_Summit_Square_JNZT_0031.jpg"
   }
  ]
 }
