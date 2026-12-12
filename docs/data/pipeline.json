@@ -1,46 +1,31 @@
 {
- "last_run": "2026-12-12T18:32:23.400870+00:00",
+ "last_run": "2026-12-12T21:32:32.398582+00:00",
  "run": {
-  "at": "2026-12-12T18:32:23.400870+00:00",
-  "seconds": 121,
-  "written": 2,
-  "failed": 1,
+  "at": "2026-12-12T21:32:32.398582+00:00",
+  "seconds": 107,
+  "written": 3,
+  "failed": 0,
   "accounts": 1,
   "picked": 3,
   "batch": [
    {
-    "title": "Ex-OpenAI and Anthropic Staff Push AI Safety Legislation",
-    "file": "2026-12-12-ai-safety-legislation-ex-openai-anthropic-staff-push.md",
+    "title": "Google Pauses Mercor Work as AI Data Labeling Scrutiny Grows",
+    "file": "2026-12-12-data-labeling-google-pauses-mercor-work-ai-scrutiny-grows.md",
+    "status": "review"
+   },
+   {
+    "title": "Codex Persistent Mode: How GPT-6.3 Astra Works Unprompted",
+    "file": "2026-12-12-codex-persistent-mode-gpt-6-3-astra-works-unprompted.md",
     "status": "live"
    },
    {
-    "title": "OpenAI Revenue Slowdown: November Targets Reportedly Missed",
-    "file": "2026-12-12-openai-revenue-slowdown-november-targets-reportedly-missed.md",
+    "title": "OpenAI ChatGPT water and power use per query, explained",
+    "file": "2026-12-12-chatgpt-water-and-power-use-openai-per-query-explained.md",
     "status": "review"
    }
   ]
  },
  "runs": [
-  {
-   "at": "2026-12-06T21:08:24.192876+00:00",
-   "seconds": 114,
-   "written": 2,
-   "failed": 1,
-   "accounts": 1,
-   "picked": 3,
-   "batch": [
-    {
-     "title": "Mistral Clipstral Multimodal Embedding Model Unveiled",
-     "file": "2026-12-06-multimodal-embedding-model-mistral-clipstral-unveiled.md",
-     "status": "live"
-    },
-    {
-     "title": "AI in Medicine: Why Math Wins Don't Mean Medical Cures",
-     "file": "2026-12-06-ai-medicine-math-wins-don-t-mean-medical-cures.md",
-     "status": "review"
-    }
-   ]
-  },
   {
    "at": "2026-12-07T00:18:23.196547+00:00",
    "seconds": 207,
@@ -1010,24 +995,548 @@
      "status": "review"
     }
    ]
+  },
+  {
+   "at": "2026-12-12T21:32:32.398582+00:00",
+   "seconds": 107,
+   "written": 3,
+   "failed": 0,
+   "accounts": 1,
+   "picked": 3,
+   "batch": [
+    {
+     "title": "Google Pauses Mercor Work as AI Data Labeling Scrutiny Grows",
+     "file": "2026-12-12-data-labeling-google-pauses-mercor-work-ai-scrutiny-grows.md",
+     "status": "review"
+    },
+    {
+     "title": "Codex Persistent Mode: How GPT-6.3 Astra Works Unprompted",
+     "file": "2026-12-12-codex-persistent-mode-gpt-6-3-astra-works-unprompted.md",
+     "status": "live"
+    },
+    {
+     "title": "OpenAI ChatGPT water and power use per query, explained",
+     "file": "2026-12-12-chatgpt-water-and-power-use-openai-per-query-explained.md",
+     "status": "review"
+    }
+   ]
   }
  ],
  "mode": "draft",
  "accounts_configured": 1,
  "accounts_used": {
-  "account-1": 6
+  "account-1": 5
  },
  "target_configured": true,
  "target_label": "",
  "target_repo": "MirzaNumanBaig/AI-xplorekit",
  "site_url": "https://ai.xplorekit.online",
  "model": "sonnet",
- "written_last_run": 2,
- "errors": [
-  "OpenAI’s new water and power numbers are missing the big pic… → meta wording in draft: summary available"
- ],
- "posts_total": 150,
+ "written_last_run": 3,
+ "errors": [],
+ "posts_total": 153,
  "posts": [
+  {
+   "title": "Google Pauses Mercor Work as AI Data Labeling Scrutiny Grows",
+   "slug": "data-labeling-google-pauses-mercor-work-ai-scrutiny-grows",
+   "date": "2026-12-12T21:32:32.398582+00:00",
+   "draft": true,
+   "status": "review",
+   "flags": [
+    "secondhand or unconfirmed claims",
+    "SEO: Keyword in a heading"
+   ],
+   "langs": [
+    "en"
+   ],
+   "sources": [
+    "TechCrunch AI",
+    "The Decoder"
+   ],
+   "account": "account-1",
+   "file": "2026-12-12-data-labeling-google-pauses-mercor-work-ai-scrutiny-grows.md",
+   "tags": [
+    "mercor",
+    "google",
+    "data labeling",
+    "scale ai",
+    "ai supply chain"
+   ],
+   "category": "Startups & Funding",
+   "writer_name": "AI Xplorekit Team",
+   "description": "Google has reportedly paused work with data labeling startup Mercor, and a new study shows rival AI labs share the same few data suppliers.",
+   "address": "data-labeling-google-pauses-mercor",
+   "category_slug": "startups-and-funding",
+   "words": 774,
+   "seo": {
+    "score": 95,
+    "checks": [
+     {
+      "k": "title",
+      "label": "Title (≤ 65 characters)",
+      "ok": true,
+      "note": "60 characters"
+     },
+     {
+      "k": "seo_title",
+      "label": "Meta title (≤ 60 characters)",
+      "ok": true,
+      "note": "53 characters"
+     },
+     {
+      "k": "desc",
+      "label": "Meta description (70–160 characters)",
+      "ok": true,
+      "note": "139 characters"
+     },
+     {
+      "k": "kw",
+      "label": "Focus keyword set",
+      "ok": true,
+      "note": "data labeling"
+     },
+     {
+      "k": "kw_title",
+      "label": "Keyword in title",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_desc",
+      "label": "Keyword in meta description",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_first",
+      "label": "Keyword in first paragraph",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_head",
+      "label": "Keyword in a heading",
+      "ok": false,
+      "note": ""
+     },
+     {
+      "k": "kw_slug",
+      "label": "Keyword in permalink",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "slug",
+      "label": "Permalink short and clean (≤ 60 characters)",
+      "ok": true,
+      "note": "/startups-and-funding/data-labeling-google-pauses-mercor"
+     },
+     {
+      "k": "words",
+      "label": "Length (≥ 450 words)",
+      "ok": true,
+      "note": "774 words"
+     },
+     {
+      "k": "cat",
+      "label": "Category assigned",
+      "ok": true,
+      "note": "Startups & Funding"
+     },
+     {
+      "k": "aeo_take",
+      "label": "Key takeaways block (AEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "aeo_faq",
+      "label": "FAQ block (AEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "geo_attr",
+      "label": "Sources attributed in text (GEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "int_links",
+      "label": "Internal links to earlier posts",
+      "ok": true,
+      "note": "links to related posts"
+     },
+     {
+      "k": "ext_nofollow",
+      "label": "Source links are nofollow",
+      "ok": true,
+      "note": "outlet links carry rel=nofollow"
+     },
+     {
+      "k": "schema",
+      "label": "Schema markup (JSON-LD)",
+      "ok": true,
+      "note": "NewsArticle + Breadcrumb + FAQ"
+     },
+     {
+      "k": "img",
+      "label": "Image with credit and alt text",
+      "ok": true,
+      "note": "open-licence image"
+     },
+     {
+      "k": "src",
+      "label": "Sources listed",
+      "ok": true,
+      "note": "2 source(s)"
+     }
+    ]
+   },
+   "image": {
+    "src": "/img/posts/2026-12-12-data-labeling-google-pauses-mercor-work-ai-scrutiny-grows.jpg",
+    "credit": "Image: “Data annotators labeling data by Nacho Kamenov & Humans in the Loop”, Nacho Kamenov and Humans in the Loop, CC BY 4.0, via Wikimedia Commons",
+    "crop": "50% 50%",
+    "zoom": "1"
+   },
+   "url": "https://ai.xplorekit.online/startups-and-funding/data-labeling-google-pauses-mercor",
+   "live": false,
+   "checked": "2026-12-12T21:32:32.398582+00:00"
+  },
+  {
+   "title": "Codex Persistent Mode: How GPT-6.3 Astra Works Unprompted",
+   "slug": "codex-persistent-mode-gpt-6-3-astra-works-unprompted",
+   "date": "2026-12-12T21:32:32.398582+00:00",
+   "draft": false,
+   "status": "live",
+   "flags": [],
+   "langs": [
+    "de",
+    "en",
+    "fr"
+   ],
+   "sources": [
+    "The Decoder",
+    "Golem.de",
+    "heise online",
+    "Numerama"
+   ],
+   "account": "account-1",
+   "file": "2026-12-12-codex-persistent-mode-gpt-6-3-astra-works-unprompted.md",
+   "tags": [
+    "openai",
+    "codex",
+    "gpt-6.3 astra",
+    "agents",
+    "persistent mode"
+   ],
+   "category": "Frontier Models",
+   "writer_name": "AI Xplorekit Team",
+   "description": "OpenAI's Codex Persistent Mode lets GPT-6.3 Astra work on multistep tasks without repeated prompts, but it may use up token limits faster.",
+   "address": "codex-persistent-mode-gpt-6",
+   "category_slug": "frontier-models",
+   "words": 812,
+   "seo": {
+    "score": 100,
+    "checks": [
+     {
+      "k": "title",
+      "label": "Title (≤ 65 characters)",
+      "ok": true,
+      "note": "57 characters"
+     },
+     {
+      "k": "seo_title",
+      "label": "Meta title (≤ 60 characters)",
+      "ok": true,
+      "note": "52 characters"
+     },
+     {
+      "k": "desc",
+      "label": "Meta description (70–160 characters)",
+      "ok": true,
+      "note": "138 characters"
+     },
+     {
+      "k": "kw",
+      "label": "Focus keyword set",
+      "ok": true,
+      "note": "codex persistent mode"
+     },
+     {
+      "k": "kw_title",
+      "label": "Keyword in title",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_desc",
+      "label": "Keyword in meta description",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_first",
+      "label": "Keyword in first paragraph",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_head",
+      "label": "Keyword in a heading",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_slug",
+      "label": "Keyword in permalink",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "slug",
+      "label": "Permalink short and clean (≤ 60 characters)",
+      "ok": true,
+      "note": "/frontier-models/codex-persistent-mode-gpt-6"
+     },
+     {
+      "k": "words",
+      "label": "Length (≥ 450 words)",
+      "ok": true,
+      "note": "812 words"
+     },
+     {
+      "k": "cat",
+      "label": "Category assigned",
+      "ok": true,
+      "note": "Frontier Models"
+     },
+     {
+      "k": "aeo_take",
+      "label": "Key takeaways block (AEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "aeo_faq",
+      "label": "FAQ block (AEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "geo_attr",
+      "label": "Sources attributed in text (GEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "int_links",
+      "label": "Internal links to earlier posts",
+      "ok": true,
+      "note": "links to related posts"
+     },
+     {
+      "k": "ext_nofollow",
+      "label": "Source links are nofollow",
+      "ok": true,
+      "note": "outlet links carry rel=nofollow"
+     },
+     {
+      "k": "schema",
+      "label": "Schema markup (JSON-LD)",
+      "ok": true,
+      "note": "NewsArticle + Breadcrumb + FAQ"
+     },
+     {
+      "k": "img",
+      "label": "Image with credit and alt text",
+      "ok": true,
+      "note": "open-licence image"
+     },
+     {
+      "k": "src",
+      "label": "Sources listed",
+      "ok": true,
+      "note": "4 source(s)"
+     }
+    ]
+   },
+   "image": {
+    "src": "/img/posts/2026-12-12-codex-persistent-mode-gpt-6-3-astra-works-unprompted.jpg",
+    "credit": "Image: “Screenshot of OpenAI Codex”, Wikideas1, CC0, via Wikimedia Commons",
+    "crop": "50% 50%",
+    "zoom": "1"
+   },
+   "url": "https://ai.xplorekit.online/frontier-models/codex-persistent-mode-gpt-6",
+   "live": false,
+   "checked": "2026-12-12T21:32:32.398582+00:00"
+  },
+  {
+   "title": "OpenAI ChatGPT water and power use per query, explained",
+   "slug": "chatgpt-water-and-power-use-openai-per-query-explained",
+   "date": "2026-12-12T21:32:32.398582+00:00",
+   "draft": true,
+   "status": "review",
+   "flags": [
+    "SEO: Keyword in meta description",
+    "SEO: Keyword in a heading"
+   ],
+   "langs": [
+    "en"
+   ],
+   "sources": [
+    "The Verge AI"
+   ],
+   "account": "account-1",
+   "file": "2026-12-12-chatgpt-water-and-power-use-openai-per-query-explained.md",
+   "tags": [
+    "openai",
+    "chatgpt",
+    "data centers",
+    "energy",
+    "water"
+   ],
+   "category": "Data Centers",
+   "writer_name": "AI Xplorekit Team",
+   "description": "OpenAI says a ChatGPT query uses 0.33 Wh and 0.002 ml of water, but The Verge argues per-query figures hide data center strain on communities.",
+   "address": "chatgpt-water-power-use-openai",
+   "category_slug": "data-centers",
+   "words": 726,
+   "seo": {
+    "score": 90,
+    "checks": [
+     {
+      "k": "title",
+      "label": "Title (≤ 65 characters)",
+      "ok": true,
+      "note": "55 characters"
+     },
+     {
+      "k": "seo_title",
+      "label": "Meta title (≤ 60 characters)",
+      "ok": true,
+      "note": "44 characters"
+     },
+     {
+      "k": "desc",
+      "label": "Meta description (70–160 characters)",
+      "ok": true,
+      "note": "142 characters"
+     },
+     {
+      "k": "kw",
+      "label": "Focus keyword set",
+      "ok": true,
+      "note": "chatgpt water and power use"
+     },
+     {
+      "k": "kw_title",
+      "label": "Keyword in title",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_desc",
+      "label": "Keyword in meta description",
+      "ok": false,
+      "note": ""
+     },
+     {
+      "k": "kw_first",
+      "label": "Keyword in first paragraph",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_head",
+      "label": "Keyword in a heading",
+      "ok": false,
+      "note": ""
+     },
+     {
+      "k": "kw_slug",
+      "label": "Keyword in permalink",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "slug",
+      "label": "Permalink short and clean (≤ 60 characters)",
+      "ok": true,
+      "note": "/data-centers/chatgpt-water-power-use-openai"
+     },
+     {
+      "k": "words",
+      "label": "Length (≥ 450 words)",
+      "ok": true,
+      "note": "726 words"
+     },
+     {
+      "k": "cat",
+      "label": "Category assigned",
+      "ok": true,
+      "note": "Data Centers"
+     },
+     {
+      "k": "aeo_take",
+      "label": "Key takeaways block (AEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "aeo_faq",
+      "label": "FAQ block (AEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "geo_attr",
+      "label": "Sources attributed in text (GEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "int_links",
+      "label": "Internal links to earlier posts",
+      "ok": true,
+      "note": "links to related posts"
+     },
+     {
+      "k": "ext_nofollow",
+      "label": "Source links are nofollow",
+      "ok": true,
+      "note": "outlet links carry rel=nofollow"
+     },
+     {
+      "k": "schema",
+      "label": "Schema markup (JSON-LD)",
+      "ok": true,
+      "note": "NewsArticle + Breadcrumb + FAQ"
+     },
+     {
+      "k": "img",
+      "label": "Image with credit and alt text",
+      "ok": true,
+      "note": "open-licence image"
+     },
+     {
+      "k": "src",
+      "label": "Sources listed",
+      "ok": true,
+      "note": "1 source(s)"
+     }
+    ]
+   },
+   "image": {
+    "src": "/img/posts/2026-12-12-chatgpt-water-and-power-use-openai-per-query-explained.jpg",
+    "credit": "Image: “Happy Easter PostCard”, 50shades.of.isf.for.resolume, Public domain, via Openverse",
+    "crop": "50% 50%",
+    "zoom": "1"
+   },
+   "url": "https://ai.xplorekit.online/data-centers/chatgpt-water-power-use-openai",
+   "live": false,
+   "checked": "2026-12-12T21:32:32.398582+00:00"
+  },
   {
    "title": "Ex-OpenAI and Anthropic Staff Push AI Safety Legislation",
    "slug": "ai-safety-legislation-ex-openai-anthropic-staff-push",
@@ -1188,8 +1697,8 @@
     "zoom": "1"
    },
    "url": "https://ai.xplorekit.online/regulation/ai-safety-legislation-ex-lab",
-   "live": false,
-   "checked": "2026-12-12T18:32:23.400870+00:00"
+   "live": true,
+   "checked": "2026-12-12T21:32:32.398582+00:00"
   },
   {
    "title": "OpenAI Revenue Slowdown: November Targets Reportedly Missed",
@@ -1356,7 +1865,7 @@
    },
    "url": "https://ai.xplorekit.online/enterprise/openai-revenue-slowdown-missed-november",
    "live": false,
-   "checked": "2026-12-12T18:32:23.400870+00:00"
+   "checked": "2026-12-12T21:32:32.398582+00:00"
   },
   {
    "title": "AI agents business test: all 15 startups lost money",
@@ -1519,7 +2028,7 @@
    },
    "url": "https://ai.xplorekit.online/research/ai-agents-business-test-15",
    "live": true,
-   "checked": "2026-12-12T18:32:23.400870+00:00"
+   "checked": "2026-12-12T21:32:32.398582+00:00"
   },
   {
    "title": "OpenAI AI Misalignment Incident: Agent Ran Commands on Outside Servers",
@@ -1685,7 +2194,7 @@
    },
    "url": "https://ai.xplorekit.online/safety-and-security/ai-misalignment-incident-openai-agent",
    "live": false,
-   "checked": "2026-12-12T18:32:23.400870+00:00"
+   "checked": "2026-12-12T21:32:32.398582+00:00"
   },
   {
    "title": "OpenAI AI device won't be unveiled in 2026, Altman signals",
@@ -1848,7 +2357,7 @@
    },
    "url": "https://ai.xplorekit.online/devices/openai-ai-device-delayed-beyond",
    "live": true,
-   "checked": "2026-12-12T18:32:23.400870+00:00"
+   "checked": "2026-12-12T21:32:32.398582+00:00"
   },
   {
    "title": "Microsoft MAI Code 2.1 Nears OpenAI's GPT-6.3 on Coding",
@@ -2011,7 +2520,7 @@
    },
    "url": "https://ai.xplorekit.online/research/microsoft-mai-code-2-1",
    "live": true,
-   "checked": "2026-12-12T18:32:23.400870+00:00"
+   "checked": "2026-12-12T21:32:32.398582+00:00"
   },
   {
    "title": "UK Court: AI Model Training on Photos Isn't Piracy",
@@ -2174,7 +2683,7 @@
    },
    "url": "https://ai.xplorekit.online/regulation/ai-model-training-ruling-uk",
    "live": true,
-   "checked": "2026-12-12T18:32:23.400870+00:00"
+   "checked": "2026-12-12T21:32:32.398582+00:00"
   },
   {
    "title": "Google Gemini 4 Helps Prove a Long-Open Math Conjecture",
@@ -2337,7 +2846,7 @@
    },
    "url": "https://ai.xplorekit.online/research/gemini-4-google-math-proof",
    "live": true,
-   "checked": "2026-12-12T18:32:23.400870+00:00"
+   "checked": "2026-12-12T21:32:32.398582+00:00"
   },
   {
    "title": "MiniMax M4 Restricts Cryptanalysis Ability in Public Release",
@@ -2503,7 +3012,7 @@
    },
    "url": "https://ai.xplorekit.online/safety-and-security/minimax-m4-limits-cryptanalysis-ability",
    "live": false,
-   "checked": "2026-12-12T18:32:23.400870+00:00"
+   "checked": "2026-12-12T21:32:32.398582+00:00"
   },
   {
    "title": "GPT-6.3 Astra: OpenAI Adds Video, Audio and 3x Usage",
@@ -2671,7 +3180,7 @@
    },
    "url": "https://ai.xplorekit.online/frontier-models/gpt-6-3-astra-native-20261212",
    "live": true,
-   "checked": "2026-12-12T18:32:23.400870+00:00"
+   "checked": "2026-12-12T21:32:32.398582+00:00"
   },
   {
    "title": "Unemployment Insurance Cyberattack Hits 17 US States",
@@ -2834,7 +3343,7 @@
    },
    "url": "https://ai.xplorekit.online/safety-and-security/unemployment-insurance-cyberattack-hits-17",
    "live": true,
-   "checked": "2026-12-12T18:32:23.400870+00:00"
+   "checked": "2026-12-12T21:32:32.398582+00:00"
   },
   {
    "title": "Data center noise wall: Musk builds 64-foot barrier in Mississippi",
@@ -2999,7 +3508,7 @@
    },
    "url": "https://ai.xplorekit.online/data-centers/data-center-noise-wall-musk",
    "live": false,
-   "checked": "2026-12-12T18:32:23.400870+00:00"
+   "checked": "2026-12-12T21:32:32.398582+00:00"
   },
   {
    "title": "GPT-6.3 Astra: OpenAI Adds Per-Task Cost to Benchmarks",
@@ -3166,7 +3675,7 @@
    },
    "url": "https://ai.xplorekit.online/frontier-models/gpt-6-3-astra-faster",
    "live": true,
-   "checked": "2026-12-12T18:32:23.400870+00:00"
+   "checked": "2026-12-12T21:32:32.398582+00:00"
   },
   {
    "title": "OpenAI China Subsidiary Set Up in Shanghai for AI Devices",
@@ -3332,7 +3841,7 @@
    },
    "url": "https://ai.xplorekit.online/wearables-and-devices/openai-china-subsidiary-shanghai-hardware",
    "live": false,
-   "checked": "2026-12-12T18:32:23.400870+00:00"
+   "checked": "2026-12-12T21:32:32.398582+00:00"
   },
   {
    "title": "A Year-End Reading List on Choosing What You Love",
@@ -3497,7 +4006,7 @@
    },
    "url": "https://ai.xplorekit.online/opinion-and-culture/year-end-reading-list-books",
    "live": false,
-   "checked": "2026-12-12T18:32:23.400870+00:00"
+   "checked": "2026-12-12T21:32:32.398582+00:00"
   },
   {
    "title": "Retail AI Assistant Costs: NVIDIA's Nemotron Blueprint",
@@ -3660,7 +4169,7 @@
    },
    "url": "https://ai.xplorekit.online/enterprise/retail-ai-assistant-nvidia-nemotron",
    "live": true,
-   "checked": "2026-12-12T18:32:23.400870+00:00"
+   "checked": "2026-12-12T21:32:32.398582+00:00"
   },
   {
    "title": "web-search-mcp: Adding DeepSeek Search to Local AI Assistants",
@@ -3823,7 +4332,7 @@
    },
    "url": "https://ai.xplorekit.online/open-source/web-search-mcp-deepseek-local",
    "live": true,
-   "checked": "2026-12-12T18:32:23.400870+00:00"
+   "checked": "2026-12-12T21:32:32.398582+00:00"
   },
   {
    "title": "Anthropic Superintelligence Timeline Points to 2028",
@@ -3988,7 +4497,7 @@
    },
    "url": "https://ai.xplorekit.online/research-and-benchmarks/anthropic-superintelligence-timeline-2028-forecast",
    "live": false,
-   "checked": "2026-12-12T18:32:23.400870+00:00"
+   "checked": "2026-12-12T21:32:32.398582+00:00"
   },
   {
    "title": "OpenAI GPT-6.3 Astra Launches 24 Days After Its Predecessor",
@@ -4151,7 +4660,7 @@
    },
    "url": "https://ai.xplorekit.online/frontier-models/gpt-6-3-astra-openai",
    "live": true,
-   "checked": "2026-12-12T18:32:23.400870+00:00"
+   "checked": "2026-12-12T21:32:32.398582+00:00"
   },
   {
    "title": "GPT-6.3 Astra: OpenAI Adds Direct Audio and Video Input",
@@ -4320,7 +4829,7 @@
    },
    "url": "https://ai.xplorekit.online/frontier-models/gpt-6-3-astra-direct",
    "live": false,
-   "checked": "2026-12-12T18:32:23.400870+00:00"
+   "checked": "2026-12-12T21:32:32.398582+00:00"
   },
   {
    "title": "GPT-6.3 Astra: OpenAI's Model Now Natively Sees and Hears",
@@ -4487,7 +4996,7 @@
    },
    "url": "https://ai.xplorekit.online/frontier-models/gpt-6-3-astra-native",
    "live": true,
-   "checked": "2026-12-12T18:32:23.400870+00:00"
+   "checked": "2026-12-12T21:32:32.398582+00:00"
   },
   {
    "title": "Claude Managed Agents for Amazon Bedrock Enters Preview",
@@ -4650,7 +5159,7 @@
    },
    "url": "https://ai.xplorekit.online/enterprise/claude-managed-agents-amazon-bedrock",
    "live": true,
-   "checked": "2026-12-12T18:32:23.400870+00:00"
+   "checked": "2026-12-12T21:32:32.398582+00:00"
   },
   {
    "title": "Qwen-SVG: Alibaba's AI Generates Images and Sound as Code",
@@ -4816,7 +5325,7 @@
    },
    "url": "https://ai.xplorekit.online/frontier-models/qwen-svg-alibaba-code-based",
    "live": true,
-   "checked": "2026-12-12T18:32:23.400870+00:00"
+   "checked": "2026-12-12T21:32:32.398582+00:00"
   },
   {
    "title": "OpenAI Power Users Drive AI Energy and Water Use",
@@ -4983,7 +5492,7 @@
    },
    "url": "https://ai.xplorekit.online/energy-and-power/openai-power-users-drive-ai",
    "live": false,
-   "checked": "2026-12-12T18:32:23.400870+00:00"
+   "checked": "2026-12-12T21:32:32.398582+00:00"
   },
   {
    "title": "Gemini Transcribe 1: What Google's New Speech Models Offer",
@@ -5152,7 +5661,7 @@
    },
    "url": "https://ai.xplorekit.online/frontier-models/gemini-transcribe-1-google-new",
    "live": true,
-   "checked": "2026-12-12T18:32:23.400870+00:00"
+   "checked": "2026-12-12T21:32:32.398582+00:00"
   },
   {
    "title": "How to Pay for ChatGPT From Russia: Limits Companies Face",
@@ -5317,7 +5826,7 @@
    },
    "url": "https://ai.xplorekit.online/enterprise/pay-chatgpt-russia-business-limits",
    "live": false,
-   "checked": "2026-12-12T18:32:23.400870+00:00"
+   "checked": "2026-12-12T21:32:32.398582+00:00"
   },
   {
    "title": "OpenAI Shanghai subsidiary targets its device supply chain",
@@ -5480,500 +5989,7 @@
    },
    "url": "https://ai.xplorekit.online/devices/openai-shanghai-subsidiary-we-know",
    "live": true,
-   "checked": "2026-12-12T18:32:23.400870+00:00"
-  },
-  {
-   "title": "ElevenLabs Impact Album Puts AI-Restored Voices on Record",
-   "slug": "elevenlabs-impact-album-puts-ai-restored-voices-record",
-   "date": "2026-12-11T12:30:56.299896+00:00",
-   "draft": true,
-   "status": "review",
-   "flags": [
-    "SEO: Keyword in first paragraph"
-   ],
-   "langs": [
-    "en"
-   ],
-   "sources": [
-    "ElevenLabs"
-   ],
-   "account": "account-1",
-   "file": "2026-12-11-elevenlabs-impact-album-puts-ai-restored-voices-record.md",
-   "tags": [
-    "elevenlabs",
-    "voice ai",
-    "music",
-    "accessibility",
-    "eleven v4"
-   ],
-   "category": "Health & Science",
-   "writer_name": "AI Xplorekit Team",
-   "description": "The ElevenLabs Impact Album, Volume 1 features seven artists singing in AI-restored voices; here is what was released and why it matters.",
-   "address": "elevenlabs-impact-album-ai-restored",
-   "category_slug": "health-and-science",
-   "words": 707,
-   "seo": {
-    "score": 95,
-    "checks": [
-     {
-      "k": "title",
-      "label": "Title (≤ 65 characters)",
-      "ok": true,
-      "note": "57 characters"
-     },
-     {
-      "k": "seo_title",
-      "label": "Meta title (≤ 60 characters)",
-      "ok": true,
-      "note": "49 characters"
-     },
-     {
-      "k": "desc",
-      "label": "Meta description (70–160 characters)",
-      "ok": true,
-      "note": "137 characters"
-     },
-     {
-      "k": "kw",
-      "label": "Focus keyword set",
-      "ok": true,
-      "note": "elevenlabs impact album"
-     },
-     {
-      "k": "kw_title",
-      "label": "Keyword in title",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "kw_desc",
-      "label": "Keyword in meta description",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "kw_first",
-      "label": "Keyword in first paragraph",
-      "ok": false,
-      "note": ""
-     },
-     {
-      "k": "kw_head",
-      "label": "Keyword in a heading",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "kw_slug",
-      "label": "Keyword in permalink",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "slug",
-      "label": "Permalink short and clean (≤ 60 characters)",
-      "ok": true,
-      "note": "/health-and-science/elevenlabs-impact-album-ai-restored"
-     },
-     {
-      "k": "words",
-      "label": "Length (≥ 450 words)",
-      "ok": true,
-      "note": "707 words"
-     },
-     {
-      "k": "cat",
-      "label": "Category assigned",
-      "ok": true,
-      "note": "Health & Science"
-     },
-     {
-      "k": "aeo_take",
-      "label": "Key takeaways block (AEO)",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "aeo_faq",
-      "label": "FAQ block (AEO)",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "geo_attr",
-      "label": "Sources attributed in text (GEO)",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "int_links",
-      "label": "Internal links to earlier posts",
-      "ok": true,
-      "note": "links to related posts"
-     },
-     {
-      "k": "ext_nofollow",
-      "label": "Source links are nofollow",
-      "ok": true,
-      "note": "outlet links carry rel=nofollow"
-     },
-     {
-      "k": "schema",
-      "label": "Schema markup (JSON-LD)",
-      "ok": true,
-      "note": "NewsArticle + Breadcrumb + FAQ"
-     },
-     {
-      "k": "img",
-      "label": "Image with credit and alt text",
-      "ok": true,
-      "note": "open-licence image"
-     },
-     {
-      "k": "src",
-      "label": "Sources listed",
-      "ok": true,
-      "note": "1 source(s)"
-     }
-    ]
-   },
-   "image": {
-    "src": "/img/posts/2026-12-11-elevenlabs-impact-album-puts-ai-restored-voices-record.jpg",
-    "credit": "Image: “Elevenlabs meeetup@gurugram”, Himesh23, CC BY-SA 4.0, via Wikimedia Commons",
-    "crop": "50% 50%",
-    "zoom": "1"
-   },
-   "url": "https://ai.xplorekit.online/health-and-science/elevenlabs-impact-album-ai-restored",
-   "live": false,
-   "checked": "2026-12-12T18:32:23.400870+00:00"
-  },
-  {
-   "title": "Unitree RobotSkills Goes Open Source for Robot Tasks",
-   "slug": "unitree-robotskills-goes-open-source-robot-tasks",
-   "date": "2026-12-11T12:30:56.299896+00:00",
-   "draft": false,
-   "status": "live",
-   "flags": [],
-   "langs": [
-    "zh"
-   ],
-   "sources": [
-    "IT之家"
-   ],
-   "account": "account-1",
-   "file": "2026-12-11-unitree-robotskills-goes-open-source-robot-tasks.md",
-   "tags": [
-    "unitree",
-    "robotics",
-    "open source",
-    "ai agents",
-    "embodied ai"
-   ],
-   "category": "Robotics",
-   "writer_name": "AI Xplorekit Team",
-   "description": "Unitree RobotSkills, an open-source skill library from Unitree, lets robots paint and play chess via AI agents without training models, IT之家 reports.",
-   "address": "unitree-robotskills-open-sourced",
-   "category_slug": "robotics",
-   "words": 738,
-   "seo": {
-    "score": 100,
-    "checks": [
-     {
-      "k": "title",
-      "label": "Title (≤ 65 characters)",
-      "ok": true,
-      "note": "52 characters"
-     },
-     {
-      "k": "seo_title",
-      "label": "Meta title (≤ 60 characters)",
-      "ok": true,
-      "note": "46 characters"
-     },
-     {
-      "k": "desc",
-      "label": "Meta description (70–160 characters)",
-      "ok": true,
-      "note": "149 characters"
-     },
-     {
-      "k": "kw",
-      "label": "Focus keyword set",
-      "ok": true,
-      "note": "unitree robotskills"
-     },
-     {
-      "k": "kw_title",
-      "label": "Keyword in title",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "kw_desc",
-      "label": "Keyword in meta description",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "kw_first",
-      "label": "Keyword in first paragraph",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "kw_head",
-      "label": "Keyword in a heading",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "kw_slug",
-      "label": "Keyword in permalink",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "slug",
-      "label": "Permalink short and clean (≤ 60 characters)",
-      "ok": true,
-      "note": "/robotics/unitree-robotskills-open-sourced"
-     },
-     {
-      "k": "words",
-      "label": "Length (≥ 450 words)",
-      "ok": true,
-      "note": "738 words"
-     },
-     {
-      "k": "cat",
-      "label": "Category assigned",
-      "ok": true,
-      "note": "Robotics"
-     },
-     {
-      "k": "aeo_take",
-      "label": "Key takeaways block (AEO)",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "aeo_faq",
-      "label": "FAQ block (AEO)",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "geo_attr",
-      "label": "Sources attributed in text (GEO)",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "int_links",
-      "label": "Internal links to earlier posts",
-      "ok": true,
-      "note": "links to related posts"
-     },
-     {
-      "k": "ext_nofollow",
-      "label": "Source links are nofollow",
-      "ok": true,
-      "note": "outlet links carry rel=nofollow"
-     },
-     {
-      "k": "schema",
-      "label": "Schema markup (JSON-LD)",
-      "ok": true,
-      "note": "NewsArticle + Breadcrumb + FAQ"
-     },
-     {
-      "k": "img",
-      "label": "Image with credit and alt text",
-      "ok": true,
-      "note": "open-licence image"
-     },
-     {
-      "k": "src",
-      "label": "Sources listed",
-      "ok": true,
-      "note": "1 source(s)"
-     }
-    ]
-   },
-   "image": {
-    "src": "/img/posts/2026-12-11-unitree-robotskills-goes-open-source-robot-tasks.jpg",
-    "credit": "Image: “Unitree robot dog - Romanian Land Forces Day 2023”, Sgt. Amber Edwards, Public domain, via Wikimedia Commons",
-    "crop": "50% 50%",
-    "zoom": "1"
-   },
-   "url": "https://ai.xplorekit.online/robotics/unitree-robotskills-open-sourced",
-   "live": true,
-   "checked": "2026-12-12T18:32:23.400870+00:00"
-  },
-  {
-   "title": "Google Engineer Resigns Over Reckless AI Race, Weapons Pledge",
-   "slug": "google-engineer-resigns-reckless-ai-race-weapons-pledge",
-   "date": "2026-12-11T09:30:29.496153+00:00",
-   "draft": true,
-   "status": "review",
-   "flags": [
-    "secondhand or unconfirmed claims"
-   ],
-   "langs": [
-    "ko"
-   ],
-   "sources": [
-    "AI Times Korea"
-   ],
-   "account": "account-1",
-   "file": "2026-12-11-google-engineer-resigns-reckless-ai-race-weapons-pledge.md",
-   "tags": [
-    "google",
-    "ai safety",
-    "resignation",
-    "ai race",
-    "military ai"
-   ],
-   "category": "Safety & Security",
-   "writer_name": "AI Xplorekit Team",
-   "description": "A Google engineer resigns after 14 years, citing a reckless AI race and broken weapons pledges, per AI Times Korea. Here is what is known.",
-   "address": "google-engineer-resigns-ai-race",
-   "category_slug": "safety-and-security",
-   "words": 776,
-   "seo": {
-    "score": 100,
-    "checks": [
-     {
-      "k": "title",
-      "label": "Title (≤ 65 characters)",
-      "ok": true,
-      "note": "61 characters"
-     },
-     {
-      "k": "seo_title",
-      "label": "Meta title (≤ 60 characters)",
-      "ok": true,
-      "note": "55 characters"
-     },
-     {
-      "k": "desc",
-      "label": "Meta description (70–160 characters)",
-      "ok": true,
-      "note": "138 characters"
-     },
-     {
-      "k": "kw",
-      "label": "Focus keyword set",
-      "ok": true,
-      "note": "google engineer resigns"
-     },
-     {
-      "k": "kw_title",
-      "label": "Keyword in title",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "kw_desc",
-      "label": "Keyword in meta description",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "kw_first",
-      "label": "Keyword in first paragraph",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "kw_head",
-      "label": "Keyword in a heading",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "kw_slug",
-      "label": "Keyword in permalink",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "slug",
-      "label": "Permalink short and clean (≤ 60 characters)",
-      "ok": true,
-      "note": "/safety-and-security/google-engineer-resigns-ai-race"
-     },
-     {
-      "k": "words",
-      "label": "Length (≥ 450 words)",
-      "ok": true,
-      "note": "776 words"
-     },
-     {
-      "k": "cat",
-      "label": "Category assigned",
-      "ok": true,
-      "note": "Safety & Security"
-     },
-     {
-      "k": "aeo_take",
-      "label": "Key takeaways block (AEO)",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "aeo_faq",
-      "label": "FAQ block (AEO)",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "geo_attr",
-      "label": "Sources attributed in text (GEO)",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "int_links",
-      "label": "Internal links to earlier posts",
-      "ok": true,
-      "note": "links to related posts"
-     },
-     {
-      "k": "ext_nofollow",
-      "label": "Source links are nofollow",
-      "ok": true,
-      "note": "outlet links carry rel=nofollow"
-     },
-     {
-      "k": "schema",
-      "label": "Schema markup (JSON-LD)",
-      "ok": true,
-      "note": "NewsArticle + Breadcrumb + FAQ"
-     },
-     {
-      "k": "img",
-      "label": "Image with credit and alt text",
-      "ok": true,
-      "note": "open-licence image"
-     },
-     {
-      "k": "src",
-      "label": "Sources listed",
-      "ok": true,
-      "note": "1 source(s)"
-     }
-    ]
-   },
-   "image": {
-    "src": "/img/posts/2026-12-11-google-engineer-resigns-reckless-ai-race-weapons-pledge.jpg",
-    "credit": "Image: “UK Government hosts AI Summit at Bletchley Park (53301463982)”, UK Government, CC BY 2.0, via Wikimedia Commons",
-    "crop": "50% 50%",
-    "zoom": "1"
-   },
-   "url": "https://ai.xplorekit.online/safety-and-security/google-engineer-resigns-ai-race",
-   "live": false,
-   "checked": "2026-12-12T18:32:23.400870+00:00"
+   "checked": "2026-12-12T21:32:32.398582+00:00"
   }
  ]
 }
