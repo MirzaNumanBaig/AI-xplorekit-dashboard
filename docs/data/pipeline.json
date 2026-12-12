@@ -1,66 +1,31 @@
 {
- "last_run": "2026-12-12T03:31:29.330562+00:00",
+ "last_run": "2026-12-12T06:31:29.484378+00:00",
  "run": {
-  "at": "2026-12-12T03:31:29.330562+00:00",
-  "seconds": 105,
+  "at": "2026-12-12T06:31:29.484378+00:00",
+  "seconds": 104,
   "written": 3,
   "failed": 0,
   "accounts": 1,
   "picked": 3,
   "batch": [
    {
-    "title": "GPT-6.3 Astra: OpenAI Adds Per-Task Cost to Benchmarks",
-    "file": "2026-12-12-gpt-6-3-astra-openai-adds-per-task-cost-benchmarks.md",
+    "title": "GPT-6.3 Astra: OpenAI Adds Video, Audio and 3x Usage",
+    "file": "2026-12-12-gpt-6-3-astra-openai-adds-video-audio-3x-usage.md",
     "status": "live"
    },
    {
-    "title": "OpenAI China Subsidiary Set Up in Shanghai for AI Devices",
-    "file": "2026-12-12-openai-china-subsidiary-set-up-shanghai-ai-devices.md",
-    "status": "review"
+    "title": "Unemployment Insurance Cyberattack Hits 17 US States",
+    "file": "2026-12-12-unemployment-insurance-cyberattack-hits-17-us-states.md",
+    "status": "live"
    },
    {
-    "title": "A Year-End Reading List on Choosing What You Love",
-    "file": "2026-12-12-year-end-reading-list-choosing-you-love.md",
+    "title": "Data center noise wall: Musk builds 64-foot barrier in Mississippi",
+    "file": "2026-12-12-data-center-noise-wall-musk-builds-64-foot-barrier.md",
     "status": "review"
    }
   ]
  },
  "runs": [
-  {
-   "at": "2026-12-06T19:15:47.270411+00:00",
-   "seconds": 159,
-   "written": 5,
-   "failed": 0,
-   "accounts": 1,
-   "picked": 5,
-   "batch": [
-    {
-     "title": "Why LLM hallucinations persist: Habr revisits the Avianca case",
-     "file": "2026-12-06-why-llm-hallucinations-persist-habr-revisits-the-avianca-case.md",
-     "status": "review"
-    },
-    {
-     "title": "Hinton's radiologist prediction: how a 2016 AI forecast went wrong",
-     "file": "2026-12-06-hinton-s-radiologist-prediction-how-a-2016-ai-forecast-went-wrong.md",
-     "status": "review"
-    },
-    {
-     "title": "One LLM prompting tip: tell chatbots to skip the meta-information",
-     "file": "2026-12-06-one-llm-prompting-tip-tell-chatbots-to-skip-the-meta-information.md",
-     "status": "review"
-    },
-    {
-     "title": "Apple reportedly weighs an AI assistant app store, says Bloomberg's Gurman",
-     "file": "2026-12-06-apple-reportedly-weighs-an-ai-assistant-app-store-says-bloomberg-s.md",
-     "status": "review"
-    },
-    {
-     "title": "US Attorney General Says No Evidence of Crimes by Nvidia's Jensen Huang",
-     "file": "2026-12-06-us-attorney-general-says-no-evidence-of-crimes-by-nvidia-s-jensen.md",
-     "status": "review"
-    }
-   ]
-  },
   {
    "at": "2026-12-06T19:25:50.475855+00:00",
    "seconds": 147,
@@ -1018,12 +983,37 @@
      "status": "review"
     }
    ]
+  },
+  {
+   "at": "2026-12-12T06:31:29.484378+00:00",
+   "seconds": 104,
+   "written": 3,
+   "failed": 0,
+   "accounts": 1,
+   "picked": 3,
+   "batch": [
+    {
+     "title": "GPT-6.3 Astra: OpenAI Adds Video, Audio and 3x Usage",
+     "file": "2026-12-12-gpt-6-3-astra-openai-adds-video-audio-3x-usage.md",
+     "status": "live"
+    },
+    {
+     "title": "Unemployment Insurance Cyberattack Hits 17 US States",
+     "file": "2026-12-12-unemployment-insurance-cyberattack-hits-17-us-states.md",
+     "status": "live"
+    },
+    {
+     "title": "Data center noise wall: Musk builds 64-foot barrier in Mississippi",
+     "file": "2026-12-12-data-center-noise-wall-musk-builds-64-foot-barrier.md",
+     "status": "review"
+    }
+   ]
   }
  ],
  "mode": "draft",
  "accounts_configured": 1,
  "accounts_used": {
-  "account-1": 4
+  "account-1": 5
  },
  "target_configured": true,
  "target_label": "",
@@ -1032,8 +1022,504 @@
  "model": "sonnet",
  "written_last_run": 3,
  "errors": [],
- "posts_total": 138,
+ "posts_total": 141,
  "posts": [
+  {
+   "title": "GPT-6.3 Astra: OpenAI Adds Video, Audio and 3x Usage",
+   "slug": "gpt-6-3-astra-openai-adds-video-audio-3x-usage",
+   "date": "2026-12-12T06:31:29.484378+00:00",
+   "draft": false,
+   "status": "live",
+   "flags": [],
+   "langs": [
+    "en",
+    "ja",
+    "zh"
+   ],
+   "sources": [
+    "Latent Space",
+    "IT之家",
+    "ITmedia AI+",
+    "爱范儿 ifanr"
+   ],
+   "account": "account-1",
+   "file": "2026-12-12-gpt-6-3-astra-openai-adds-video-audio-3x-usage.md",
+   "tags": [
+    "openai",
+    "gpt-6.3 astra",
+    "codex",
+    "chatgpt",
+    "multimodal"
+   ],
+   "category": "Frontier Models",
+   "writer_name": "AI Xplorekit Team",
+   "description": "OpenAI launched GPT-6.3 Astra on its 11th anniversary, with native video and audio, a Persistent mode and roughly 3x more usage at the same price.",
+   "address": "gpt-6-3-astra-native-20261212",
+   "category_slug": "frontier-models",
+   "words": 795,
+   "seo": {
+    "score": 100,
+    "checks": [
+     {
+      "k": "title",
+      "label": "Title (≤ 65 characters)",
+      "ok": true,
+      "note": "52 characters"
+     },
+     {
+      "k": "seo_title",
+      "label": "Meta title (≤ 60 characters)",
+      "ok": true,
+      "note": "47 characters"
+     },
+     {
+      "k": "desc",
+      "label": "Meta description (70–160 characters)",
+      "ok": true,
+      "note": "146 characters"
+     },
+     {
+      "k": "kw",
+      "label": "Focus keyword set",
+      "ok": true,
+      "note": "gpt-6.3 astra"
+     },
+     {
+      "k": "kw_title",
+      "label": "Keyword in title",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_desc",
+      "label": "Keyword in meta description",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_first",
+      "label": "Keyword in first paragraph",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_head",
+      "label": "Keyword in a heading",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_slug",
+      "label": "Keyword in permalink",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "slug",
+      "label": "Permalink short and clean (≤ 60 characters)",
+      "ok": true,
+      "note": "/frontier-models/gpt-6-3-astra-native-20261212"
+     },
+     {
+      "k": "words",
+      "label": "Length (≥ 450 words)",
+      "ok": true,
+      "note": "795 words"
+     },
+     {
+      "k": "cat",
+      "label": "Category assigned",
+      "ok": true,
+      "note": "Frontier Models"
+     },
+     {
+      "k": "aeo_take",
+      "label": "Key takeaways block (AEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "aeo_faq",
+      "label": "FAQ block (AEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "geo_attr",
+      "label": "Sources attributed in text (GEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "int_links",
+      "label": "Internal links to earlier posts",
+      "ok": true,
+      "note": "links to related posts"
+     },
+     {
+      "k": "ext_nofollow",
+      "label": "Source links are nofollow",
+      "ok": true,
+      "note": "outlet links carry rel=nofollow"
+     },
+     {
+      "k": "schema",
+      "label": "Schema markup (JSON-LD)",
+      "ok": true,
+      "note": "NewsArticle + Breadcrumb + FAQ"
+     },
+     {
+      "k": "img",
+      "label": "Image with credit and alt text",
+      "ok": true,
+      "note": "open-licence image"
+     },
+     {
+      "k": "src",
+      "label": "Sources listed",
+      "ok": true,
+      "note": "4 source(s)"
+     }
+    ]
+   },
+   "image": {
+    "src": "/img/posts/2026-12-12-gpt-6-3-astra-openai-adds-video-audio-3x-usage.jpg",
+    "credit": "Image: “Aurora borealis over Eielson Air Force Base, Alaska”, United States Air Force photo by Senior Airman Joshua Strang, Public domain, via Wikimedia Commons",
+    "crop": "50% 50%",
+    "zoom": "1"
+   },
+   "url": "https://ai.xplorekit.online/frontier-models/gpt-6-3-astra-native-20261212",
+   "live": false,
+   "checked": "2026-12-12T06:31:29.484378+00:00"
+  },
+  {
+   "title": "Unemployment Insurance Cyberattack Hits 17 US States",
+   "slug": "unemployment-insurance-cyberattack-hits-17-us-states",
+   "date": "2026-12-12T06:31:29.484378+00:00",
+   "draft": false,
+   "status": "live",
+   "flags": [],
+   "langs": [
+    "ko"
+   ],
+   "sources": [
+    "AI Times Korea"
+   ],
+   "account": "account-1",
+   "file": "2026-12-12-unemployment-insurance-cyberattack-hits-17-us-states.md",
+   "tags": [
+    "cybersecurity",
+    "ai attacks",
+    "unemployment insurance",
+    "maryland",
+    "critical infrastructure"
+   ],
+   "category": "Safety & Security",
+   "writer_name": "AI Xplorekit Team",
+   "description": "An unemployment insurance cyberattack hit at least 17 US states, and Maryland declared an emergency over suspected AI use, per AI Times Korea.",
+   "address": "unemployment-insurance-cyberattack-hits-17",
+   "category_slug": "safety-and-security",
+   "words": 784,
+   "seo": {
+    "score": 100,
+    "checks": [
+     {
+      "k": "title",
+      "label": "Title (≤ 65 characters)",
+      "ok": true,
+      "note": "52 characters"
+     },
+     {
+      "k": "seo_title",
+      "label": "Meta title (≤ 60 characters)",
+      "ok": true,
+      "note": "52 characters"
+     },
+     {
+      "k": "desc",
+      "label": "Meta description (70–160 characters)",
+      "ok": true,
+      "note": "142 characters"
+     },
+     {
+      "k": "kw",
+      "label": "Focus keyword set",
+      "ok": true,
+      "note": "unemployment insurance cyberattack"
+     },
+     {
+      "k": "kw_title",
+      "label": "Keyword in title",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_desc",
+      "label": "Keyword in meta description",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_first",
+      "label": "Keyword in first paragraph",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_head",
+      "label": "Keyword in a heading",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_slug",
+      "label": "Keyword in permalink",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "slug",
+      "label": "Permalink short and clean (≤ 60 characters)",
+      "ok": true,
+      "note": "/safety-and-security/unemployment-insurance-cyberattack-hits-17"
+     },
+     {
+      "k": "words",
+      "label": "Length (≥ 450 words)",
+      "ok": true,
+      "note": "784 words"
+     },
+     {
+      "k": "cat",
+      "label": "Category assigned",
+      "ok": true,
+      "note": "Safety & Security"
+     },
+     {
+      "k": "aeo_take",
+      "label": "Key takeaways block (AEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "aeo_faq",
+      "label": "FAQ block (AEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "geo_attr",
+      "label": "Sources attributed in text (GEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "int_links",
+      "label": "Internal links to earlier posts",
+      "ok": true,
+      "note": "links to related posts"
+     },
+     {
+      "k": "ext_nofollow",
+      "label": "Source links are nofollow",
+      "ok": true,
+      "note": "outlet links carry rel=nofollow"
+     },
+     {
+      "k": "schema",
+      "label": "Schema markup (JSON-LD)",
+      "ok": true,
+      "note": "NewsArticle + Breadcrumb + FAQ"
+     },
+     {
+      "k": "img",
+      "label": "Image with credit and alt text",
+      "ok": true,
+      "note": "open-licence image"
+     },
+     {
+      "k": "src",
+      "label": "Sources listed",
+      "ok": true,
+      "note": "1 source(s)"
+     }
+    ]
+   },
+   "image": {
+    "src": "/img/posts/2026-12-12-unemployment-insurance-cyberattack-hits-17-us-states.jpg",
+    "credit": "Image: “Preserve Evidence”, iPredator, CC0, via Openverse",
+    "crop": "50% 50%",
+    "zoom": "1"
+   },
+   "url": "https://ai.xplorekit.online/safety-and-security/unemployment-insurance-cyberattack-hits-17",
+   "live": false,
+   "checked": "2026-12-12T06:31:29.484378+00:00"
+  },
+  {
+   "title": "Data center noise wall: Musk builds 64-foot barrier in Mississippi",
+   "slug": "data-center-noise-wall-musk-builds-64-foot-barrier",
+   "date": "2026-12-12T06:31:29.484378+00:00",
+   "draft": true,
+   "status": "review",
+   "flags": [
+    "SEO: Title (≤ 65 characters)"
+   ],
+   "langs": [
+    "ko"
+   ],
+   "sources": [
+    "AI Times Korea"
+   ],
+   "account": "account-1",
+   "file": "2026-12-12-data-center-noise-wall-musk-builds-64-foot-barrier.md",
+   "tags": [
+    "data centers",
+    "xai",
+    "spacex",
+    "mississippi",
+    "noise"
+   ],
+   "category": "Data Centers",
+   "writer_name": "AI Xplorekit Team",
+   "description": "A data center noise wall 64 feet tall is going up in Southaven, Mississippi, after residents complained and sued over turbine noise.",
+   "address": "data-center-noise-wall-musk",
+   "category_slug": "data-centers",
+   "words": 731,
+   "seo": {
+    "score": 95,
+    "checks": [
+     {
+      "k": "title",
+      "label": "Title (≤ 65 characters)",
+      "ok": false,
+      "note": "66 characters"
+     },
+     {
+      "k": "seo_title",
+      "label": "Meta title (≤ 60 characters)",
+      "ok": true,
+      "note": "46 characters"
+     },
+     {
+      "k": "desc",
+      "label": "Meta description (70–160 characters)",
+      "ok": true,
+      "note": "132 characters"
+     },
+     {
+      "k": "kw",
+      "label": "Focus keyword set",
+      "ok": true,
+      "note": "data center noise wall"
+     },
+     {
+      "k": "kw_title",
+      "label": "Keyword in title",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_desc",
+      "label": "Keyword in meta description",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_first",
+      "label": "Keyword in first paragraph",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_head",
+      "label": "Keyword in a heading",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_slug",
+      "label": "Keyword in permalink",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "slug",
+      "label": "Permalink short and clean (≤ 60 characters)",
+      "ok": true,
+      "note": "/data-centers/data-center-noise-wall-musk"
+     },
+     {
+      "k": "words",
+      "label": "Length (≥ 450 words)",
+      "ok": true,
+      "note": "731 words"
+     },
+     {
+      "k": "cat",
+      "label": "Category assigned",
+      "ok": true,
+      "note": "Data Centers"
+     },
+     {
+      "k": "aeo_take",
+      "label": "Key takeaways block (AEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "aeo_faq",
+      "label": "FAQ block (AEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "geo_attr",
+      "label": "Sources attributed in text (GEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "int_links",
+      "label": "Internal links to earlier posts",
+      "ok": true,
+      "note": "links to related posts"
+     },
+     {
+      "k": "ext_nofollow",
+      "label": "Source links are nofollow",
+      "ok": true,
+      "note": "outlet links carry rel=nofollow"
+     },
+     {
+      "k": "schema",
+      "label": "Schema markup (JSON-LD)",
+      "ok": true,
+      "note": "NewsArticle + Breadcrumb + FAQ"
+     },
+     {
+      "k": "img",
+      "label": "Image with credit and alt text",
+      "ok": true,
+      "note": "open-licence image"
+     },
+     {
+      "k": "src",
+      "label": "Sources listed",
+      "ok": true,
+      "note": "1 source(s)"
+     }
+    ]
+   },
+   "image": {
+    "src": "/img/posts/2026-12-12-data-center-noise-wall-musk-builds-64-foot-barrier.jpg",
+    "credit": "Image: “JPL aerodynamic noise facility 383-5765ac”, NASA, Public domain, via Wikimedia Commons",
+    "crop": "50% 50%",
+    "zoom": "1"
+   },
+   "url": "https://ai.xplorekit.online/data-centers/data-center-noise-wall-musk",
+   "live": false,
+   "checked": "2026-12-12T06:31:29.484378+00:00"
+  },
   {
    "title": "GPT-6.3 Astra: OpenAI Adds Per-Task Cost to Benchmarks",
    "slug": "gpt-6-3-astra-openai-adds-per-task-cost-benchmarks",
@@ -1198,8 +1684,8 @@
     "zoom": "1"
    },
    "url": "https://ai.xplorekit.online/frontier-models/gpt-6-3-astra-faster",
-   "live": false,
-   "checked": "2026-12-12T03:31:29.330562+00:00"
+   "live": true,
+   "checked": "2026-12-12T06:31:29.484378+00:00"
   },
   {
    "title": "OpenAI China Subsidiary Set Up in Shanghai for AI Devices",
@@ -1365,7 +1851,7 @@
    },
    "url": "https://ai.xplorekit.online/wearables-and-devices/openai-china-subsidiary-shanghai-hardware",
    "live": false,
-   "checked": "2026-12-12T03:31:29.330562+00:00"
+   "checked": "2026-12-12T06:31:29.484378+00:00"
   },
   {
    "title": "A Year-End Reading List on Choosing What You Love",
@@ -1530,7 +2016,7 @@
    },
    "url": "https://ai.xplorekit.online/opinion-and-culture/year-end-reading-list-books",
    "live": false,
-   "checked": "2026-12-12T03:31:29.330562+00:00"
+   "checked": "2026-12-12T06:31:29.484378+00:00"
   },
   {
    "title": "Retail AI Assistant Costs: NVIDIA's Nemotron Blueprint",
@@ -1693,7 +2179,7 @@
    },
    "url": "https://ai.xplorekit.online/enterprise/retail-ai-assistant-nvidia-nemotron",
    "live": true,
-   "checked": "2026-12-12T03:31:29.330562+00:00"
+   "checked": "2026-12-12T06:31:29.484378+00:00"
   },
   {
    "title": "web-search-mcp: Adding DeepSeek Search to Local AI Assistants",
@@ -1856,7 +2342,7 @@
    },
    "url": "https://ai.xplorekit.online/open-source/web-search-mcp-deepseek-local",
    "live": true,
-   "checked": "2026-12-12T03:31:29.330562+00:00"
+   "checked": "2026-12-12T06:31:29.484378+00:00"
   },
   {
    "title": "Anthropic Superintelligence Timeline Points to 2028",
@@ -2021,7 +2507,7 @@
    },
    "url": "https://ai.xplorekit.online/research-and-benchmarks/anthropic-superintelligence-timeline-2028-forecast",
    "live": false,
-   "checked": "2026-12-12T03:31:29.330562+00:00"
+   "checked": "2026-12-12T06:31:29.484378+00:00"
   },
   {
    "title": "OpenAI GPT-6.3 Astra Launches 24 Days After Its Predecessor",
@@ -2184,7 +2670,7 @@
    },
    "url": "https://ai.xplorekit.online/frontier-models/gpt-6-3-astra-openai",
    "live": true,
-   "checked": "2026-12-12T03:31:29.330562+00:00"
+   "checked": "2026-12-12T06:31:29.484378+00:00"
   },
   {
    "title": "GPT-6.3 Astra: OpenAI Adds Direct Audio and Video Input",
@@ -2353,7 +2839,7 @@
    },
    "url": "https://ai.xplorekit.online/frontier-models/gpt-6-3-astra-direct",
    "live": false,
-   "checked": "2026-12-12T03:31:29.330562+00:00"
+   "checked": "2026-12-12T06:31:29.484378+00:00"
   },
   {
    "title": "GPT-6.3 Astra: OpenAI's Model Now Natively Sees and Hears",
@@ -2520,7 +3006,7 @@
    },
    "url": "https://ai.xplorekit.online/frontier-models/gpt-6-3-astra-native",
    "live": true,
-   "checked": "2026-12-12T03:31:29.330562+00:00"
+   "checked": "2026-12-12T06:31:29.484378+00:00"
   },
   {
    "title": "Claude Managed Agents for Amazon Bedrock Enters Preview",
@@ -2683,7 +3169,7 @@
    },
    "url": "https://ai.xplorekit.online/enterprise/claude-managed-agents-amazon-bedrock",
    "live": true,
-   "checked": "2026-12-12T03:31:29.330562+00:00"
+   "checked": "2026-12-12T06:31:29.484378+00:00"
   },
   {
    "title": "Qwen-SVG: Alibaba's AI Generates Images and Sound as Code",
@@ -2849,7 +3335,7 @@
    },
    "url": "https://ai.xplorekit.online/frontier-models/qwen-svg-alibaba-code-based",
    "live": true,
-   "checked": "2026-12-12T03:31:29.330562+00:00"
+   "checked": "2026-12-12T06:31:29.484378+00:00"
   },
   {
    "title": "OpenAI Power Users Drive AI Energy and Water Use",
@@ -3016,7 +3502,7 @@
    },
    "url": "https://ai.xplorekit.online/energy-and-power/openai-power-users-drive-ai",
    "live": false,
-   "checked": "2026-12-12T03:31:29.330562+00:00"
+   "checked": "2026-12-12T06:31:29.484378+00:00"
   },
   {
    "title": "Gemini Transcribe 1: What Google's New Speech Models Offer",
@@ -3185,7 +3671,7 @@
    },
    "url": "https://ai.xplorekit.online/frontier-models/gemini-transcribe-1-google-new",
    "live": true,
-   "checked": "2026-12-12T03:31:29.330562+00:00"
+   "checked": "2026-12-12T06:31:29.484378+00:00"
   },
   {
    "title": "How to Pay for ChatGPT From Russia: Limits Companies Face",
@@ -3350,7 +3836,7 @@
    },
    "url": "https://ai.xplorekit.online/enterprise/pay-chatgpt-russia-business-limits",
    "live": false,
-   "checked": "2026-12-12T03:31:29.330562+00:00"
+   "checked": "2026-12-12T06:31:29.484378+00:00"
   },
   {
    "title": "OpenAI Shanghai subsidiary targets its device supply chain",
@@ -3513,7 +3999,7 @@
    },
    "url": "https://ai.xplorekit.online/devices/openai-shanghai-subsidiary-we-know",
    "live": true,
-   "checked": "2026-12-12T03:31:29.330562+00:00"
+   "checked": "2026-12-12T06:31:29.484378+00:00"
   },
   {
    "title": "ElevenLabs Impact Album Puts AI-Restored Voices on Record",
@@ -3678,7 +4164,7 @@
    },
    "url": "https://ai.xplorekit.online/health-and-science/elevenlabs-impact-album-ai-restored",
    "live": false,
-   "checked": "2026-12-12T03:31:29.330562+00:00"
+   "checked": "2026-12-12T06:31:29.484378+00:00"
   },
   {
    "title": "Unitree RobotSkills Goes Open Source for Robot Tasks",
@@ -3841,7 +4327,7 @@
    },
    "url": "https://ai.xplorekit.online/robotics/unitree-robotskills-open-sourced",
    "live": true,
-   "checked": "2026-12-12T03:31:29.330562+00:00"
+   "checked": "2026-12-12T06:31:29.484378+00:00"
   },
   {
    "title": "Google Engineer Resigns Over Reckless AI Race, Weapons Pledge",
@@ -4006,7 +4492,7 @@
    },
    "url": "https://ai.xplorekit.online/safety-and-security/google-engineer-resigns-ai-race",
    "live": false,
-   "checked": "2026-12-12T03:31:29.330562+00:00"
+   "checked": "2026-12-12T06:31:29.484378+00:00"
   },
   {
    "title": "GPU cluster failure response gets its own AI agent benchmark",
@@ -4169,7 +4655,7 @@
    },
    "url": "https://ai.xplorekit.online/research/gpu-cluster-failure-benchmark-vessl",
    "live": true,
-   "checked": "2026-12-12T03:31:29.330562+00:00"
+   "checked": "2026-12-12T06:31:29.484378+00:00"
   },
   {
    "title": "Clion and Ten Partner on GPU Operations Management in Korea",
@@ -4332,7 +4818,7 @@
    },
    "url": "https://ai.xplorekit.online/data-centers/gpu-operations-management-clion-ten",
    "live": true,
-   "checked": "2026-12-12T03:31:29.330562+00:00"
+   "checked": "2026-12-12T06:31:29.484378+00:00"
   },
   {
    "title": "Google Launches Gemini Transcribe 1 for 93-Language Speech",
@@ -4495,7 +4981,7 @@
    },
    "url": "https://ai.xplorekit.online/enterprise/gemini-transcribe-1-google-93",
    "live": true,
-   "checked": "2026-12-12T03:31:29.330562+00:00"
+   "checked": "2026-12-12T06:31:29.484378+00:00"
   },
   {
    "title": "DeepSeek IPO Targets $250 Billion Valuation, Reuters Reports",
@@ -4662,7 +5148,7 @@
    },
    "url": "https://ai.xplorekit.online/startups-and-funding/deepseek-ipo-targets-250-billion",
    "live": false,
-   "checked": "2026-12-12T03:31:29.330562+00:00"
+   "checked": "2026-12-12T06:31:29.484378+00:00"
   },
   {
    "title": "Liner AI Station: Seoul Metro Stop Gets an AI Brand Name",
@@ -4825,7 +5311,7 @@
    },
    "url": "https://ai.xplorekit.online/startups/liner-ai-station-first-name",
    "live": true,
-   "checked": "2026-12-12T03:31:29.330562+00:00"
+   "checked": "2026-12-12T06:31:29.484378+00:00"
   },
   {
    "title": "Build a Conversational Voice Agent on WebRTC With Amazon IVS",
@@ -4989,7 +5475,7 @@
    },
    "url": "https://ai.xplorekit.online/enterprise/conversational-voice-agent-amazon-ivs",
    "live": true,
-   "checked": "2026-12-12T03:31:29.330562+00:00"
+   "checked": "2026-12-12T06:31:29.484378+00:00"
   },
   {
    "title": "Meta Muse AI Agent Adds Adobe Tools, With Privacy Questions",
@@ -5159,7 +5645,7 @@
    },
    "url": "https://ai.xplorekit.online/enterprise/meta-muse-ai-agent-gains",
    "live": false,
-   "checked": "2026-12-12T03:31:29.330562+00:00"
+   "checked": "2026-12-12T06:31:29.484378+00:00"
   },
   {
    "title": "Gartner Sees Smart Robot Market Hitting $54 Billion in 2027",
@@ -5322,7 +5808,7 @@
    },
    "url": "https://ai.xplorekit.online/robotics/smart-robot-market-gartner-forecasts",
    "live": true,
-   "checked": "2026-12-12T03:31:29.330562+00:00"
+   "checked": "2026-12-12T06:31:29.484378+00:00"
   },
   {
    "title": "Nvidia AI Chip Leasing Plan Aims to Curb Smuggling to China",
@@ -5489,496 +5975,7 @@
    },
    "url": "https://ai.xplorekit.online/semiconductors/nvidia-ai-chip-leasing-plan",
    "live": false,
-   "checked": "2026-12-12T03:31:29.330562+00:00"
-  },
-  {
-   "title": "LG cyber incident: Korea opens joint probe into 3 affiliates",
-   "slug": "lg-cyber-incident-korea-opens-joint-probe-3-affiliates",
-   "date": "2026-12-11T03:29:24.951666+00:00",
-   "draft": false,
-   "status": "live",
-   "flags": [],
-   "langs": [
-    "ko"
-   ],
-   "sources": [
-    "AI Times Korea"
-   ],
-   "account": "account-1",
-   "file": "2026-12-11-lg-cyber-incident-korea-opens-joint-probe-3-affiliates.md",
-   "tags": [
-    "lg",
-    "cybersecurity",
-    "south korea",
-    "kisa",
-    "data breach"
-   ],
-   "category": "Safety & Security",
-   "writer_name": "AI Xplorekit Team",
-   "description": "Korea's science ministry formed a public-private team to probe a linked LG cyber incident at LG Energy Solution, LG Electronics and LG CNS.",
-   "address": "lg-cyber-incident-korea-probes",
-   "category_slug": "safety-and-security",
-   "words": 770,
-   "seo": {
-    "score": 100,
-    "checks": [
-     {
-      "k": "title",
-      "label": "Title (≤ 65 characters)",
-      "ok": true,
-      "note": "60 characters"
-     },
-     {
-      "k": "seo_title",
-      "label": "Meta title (≤ 60 characters)",
-      "ok": true,
-      "note": "48 characters"
-     },
-     {
-      "k": "desc",
-      "label": "Meta description (70–160 characters)",
-      "ok": true,
-      "note": "139 characters"
-     },
-     {
-      "k": "kw",
-      "label": "Focus keyword set",
-      "ok": true,
-      "note": "lg cyber incident"
-     },
-     {
-      "k": "kw_title",
-      "label": "Keyword in title",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "kw_desc",
-      "label": "Keyword in meta description",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "kw_first",
-      "label": "Keyword in first paragraph",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "kw_head",
-      "label": "Keyword in a heading",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "kw_slug",
-      "label": "Keyword in permalink",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "slug",
-      "label": "Permalink short and clean (≤ 60 characters)",
-      "ok": true,
-      "note": "/safety-and-security/lg-cyber-incident-korea-probes"
-     },
-     {
-      "k": "words",
-      "label": "Length (≥ 450 words)",
-      "ok": true,
-      "note": "770 words"
-     },
-     {
-      "k": "cat",
-      "label": "Category assigned",
-      "ok": true,
-      "note": "Safety & Security"
-     },
-     {
-      "k": "aeo_take",
-      "label": "Key takeaways block (AEO)",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "aeo_faq",
-      "label": "FAQ block (AEO)",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "geo_attr",
-      "label": "Sources attributed in text (GEO)",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "int_links",
-      "label": "Internal links to earlier posts",
-      "ok": true,
-      "note": "links to related posts"
-     },
-     {
-      "k": "ext_nofollow",
-      "label": "Source links are nofollow",
-      "ok": true,
-      "note": "outlet links carry rel=nofollow"
-     },
-     {
-      "k": "schema",
-      "label": "Schema markup (JSON-LD)",
-      "ok": true,
-      "note": "NewsArticle + Breadcrumb + FAQ"
-     },
-     {
-      "k": "img",
-      "label": "Image with credit and alt text",
-      "ok": true,
-      "note": "open-licence image"
-     },
-     {
-      "k": "src",
-      "label": "Sources listed",
-      "ok": true,
-      "note": "1 source(s)"
-     }
-    ]
-   },
-   "image": {
-    "src": "/img/posts/2026-12-11-lg-cyber-incident-korea-opens-joint-probe-3-affiliates.jpg",
-    "credit": "Image: “Sec Nielsen with fellow ministers at 2018 FCM (2)”, Office of U.S. Homeland Security Secretary, Public domain, via Wikimedia Commons",
-    "crop": "50% 50%",
-    "zoom": "1"
-   },
-   "url": "https://ai.xplorekit.online/safety-and-security/lg-cyber-incident-korea-probes",
-   "live": true,
-   "checked": "2026-12-12T03:31:29.330562+00:00"
-  },
-  {
-   "title": "UniCredit AI agents beat targets in Polish banking app",
-   "slug": "unicredit-ai-agents-beat-targets-polish-banking-app",
-   "date": "2026-12-11T00:29:38.474312+00:00",
-   "draft": false,
-   "status": "live",
-   "flags": [],
-   "langs": [
-    "en"
-   ],
-   "sources": [
-    "ElevenLabs"
-   ],
-   "account": "account-1",
-   "file": "2026-12-11-unicredit-ai-agents-beat-targets-polish-banking-app.md",
-   "tags": [
-    "unicredit",
-    "elevenlabs",
-    "banking",
-    "voice ai",
-    "ai agents"
-   ],
-   "category": "Enterprise",
-   "writer_name": "AI Xplorekit Team",
-   "description": "UniCredit AI agents built on ElevenLabs' ElevenAgents answered 120,000+ questions in Poland, and clients accept offers over three times the target.",
-   "address": "unicredit-ai-agents-beat-targets",
-   "category_slug": "enterprise",
-   "words": 746,
-   "seo": {
-    "score": 100,
-    "checks": [
-     {
-      "k": "title",
-      "label": "Title (≤ 65 characters)",
-      "ok": true,
-      "note": "54 characters"
-     },
-     {
-      "k": "seo_title",
-      "label": "Meta title (≤ 60 characters)",
-      "ok": true,
-      "note": "46 characters"
-     },
-     {
-      "k": "desc",
-      "label": "Meta description (70–160 characters)",
-      "ok": true,
-      "note": "147 characters"
-     },
-     {
-      "k": "kw",
-      "label": "Focus keyword set",
-      "ok": true,
-      "note": "unicredit ai agents"
-     },
-     {
-      "k": "kw_title",
-      "label": "Keyword in title",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "kw_desc",
-      "label": "Keyword in meta description",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "kw_first",
-      "label": "Keyword in first paragraph",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "kw_head",
-      "label": "Keyword in a heading",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "kw_slug",
-      "label": "Keyword in permalink",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "slug",
-      "label": "Permalink short and clean (≤ 60 characters)",
-      "ok": true,
-      "note": "/enterprise/unicredit-ai-agents-beat-targets"
-     },
-     {
-      "k": "words",
-      "label": "Length (≥ 450 words)",
-      "ok": true,
-      "note": "746 words"
-     },
-     {
-      "k": "cat",
-      "label": "Category assigned",
-      "ok": true,
-      "note": "Enterprise"
-     },
-     {
-      "k": "aeo_take",
-      "label": "Key takeaways block (AEO)",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "aeo_faq",
-      "label": "FAQ block (AEO)",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "geo_attr",
-      "label": "Sources attributed in text (GEO)",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "int_links",
-      "label": "Internal links to earlier posts",
-      "ok": true,
-      "note": "links to related posts"
-     },
-     {
-      "k": "ext_nofollow",
-      "label": "Source links are nofollow",
-      "ok": true,
-      "note": "outlet links carry rel=nofollow"
-     },
-     {
-      "k": "schema",
-      "label": "Schema markup (JSON-LD)",
-      "ok": true,
-      "note": "NewsArticle + Breadcrumb + FAQ"
-     },
-     {
-      "k": "img",
-      "label": "Image with credit and alt text",
-      "ok": true,
-      "note": "open-licence image"
-     },
-     {
-      "k": "src",
-      "label": "Sources listed",
-      "ok": true,
-      "note": "1 source(s)"
-     }
-    ]
-   },
-   "image": {
-    "src": "/img/posts/2026-12-11-unicredit-ai-agents-beat-targets-polish-banking-app.jpg",
-    "credit": "Image: “Tainan Office, Nuvoton Technology stele 20220618”, Solomon203, CC BY-SA 4.0, via Wikimedia Commons",
-    "crop": "50% 50%",
-    "zoom": "1"
-   },
-   "url": "https://ai.xplorekit.online/enterprise/unicredit-ai-agents-beat-targets",
-   "live": true,
-   "checked": "2026-12-12T03:31:29.330562+00:00"
-  },
-  {
-   "title": "Jamf Agentic AI Assistant: Built on Amazon Bedrock AgentCore",
-   "slug": "jamf-agentic-ai-assistant-built-amazon-bedrock-agentcore",
-   "date": "2026-12-11T00:29:38.474312+00:00",
-   "draft": false,
-   "status": "live",
-   "flags": [],
-   "langs": [
-    "en"
-   ],
-   "sources": [
-    "AWS Machine Learning"
-   ],
-   "account": "account-1",
-   "file": "2026-12-11-jamf-agentic-ai-assistant-built-amazon-bedrock-agentcore.md",
-   "tags": [
-    "jamf",
-    "amazon bedrock",
-    "agentcore",
-    "strands agents",
-    "apple device management"
-   ],
-   "category": "Enterprise",
-   "writer_name": "AI Xplorekit Team",
-   "description": "The Jamf agentic AI assistant lets IT admins query Apple fleets in plain language, built on AWS Bedrock AgentCore; usage is up about 3x.",
-   "address": "jamf-agentic-ai-assistant-bedrock",
-   "category_slug": "enterprise",
-   "words": 772,
-   "seo": {
-    "score": 100,
-    "checks": [
-     {
-      "k": "title",
-      "label": "Title (≤ 65 characters)",
-      "ok": true,
-      "note": "60 characters"
-     },
-     {
-      "k": "seo_title",
-      "label": "Meta title (≤ 60 characters)",
-      "ok": true,
-      "note": "46 characters"
-     },
-     {
-      "k": "desc",
-      "label": "Meta description (70–160 characters)",
-      "ok": true,
-      "note": "136 characters"
-     },
-     {
-      "k": "kw",
-      "label": "Focus keyword set",
-      "ok": true,
-      "note": "jamf agentic ai assistant"
-     },
-     {
-      "k": "kw_title",
-      "label": "Keyword in title",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "kw_desc",
-      "label": "Keyword in meta description",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "kw_first",
-      "label": "Keyword in first paragraph",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "kw_head",
-      "label": "Keyword in a heading",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "kw_slug",
-      "label": "Keyword in permalink",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "slug",
-      "label": "Permalink short and clean (≤ 60 characters)",
-      "ok": true,
-      "note": "/enterprise/jamf-agentic-ai-assistant-bedrock"
-     },
-     {
-      "k": "words",
-      "label": "Length (≥ 450 words)",
-      "ok": true,
-      "note": "772 words"
-     },
-     {
-      "k": "cat",
-      "label": "Category assigned",
-      "ok": true,
-      "note": "Enterprise"
-     },
-     {
-      "k": "aeo_take",
-      "label": "Key takeaways block (AEO)",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "aeo_faq",
-      "label": "FAQ block (AEO)",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "geo_attr",
-      "label": "Sources attributed in text (GEO)",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "int_links",
-      "label": "Internal links to earlier posts",
-      "ok": true,
-      "note": "links to related posts"
-     },
-     {
-      "k": "ext_nofollow",
-      "label": "Source links are nofollow",
-      "ok": true,
-      "note": "outlet links carry rel=nofollow"
-     },
-     {
-      "k": "schema",
-      "label": "Schema markup (JSON-LD)",
-      "ok": true,
-      "note": "NewsArticle + Breadcrumb + FAQ"
-     },
-     {
-      "k": "img",
-      "label": "Image with credit and alt text",
-      "ok": true,
-      "note": "open-licence image"
-     },
-     {
-      "k": "src",
-      "label": "Sources listed",
-      "ok": true,
-      "note": "1 source(s)"
-     }
-    ]
-   },
-   "image": {
-    "src": "/img/posts/2026-12-11-jamf-agentic-ai-assistant-built-amazon-bedrock-agentcore.jpg",
-    "credit": "Image: “Sony RX100 III”, Janitors, CC BY 2.0, via Openverse",
-    "crop": "50% 50%",
-    "zoom": "1"
-   },
-   "url": "https://ai.xplorekit.online/enterprise/jamf-agentic-ai-assistant-bedrock",
-   "live": true,
-   "checked": "2026-12-12T03:31:29.330562+00:00"
+   "checked": "2026-12-12T06:31:29.484378+00:00"
   }
  ]
 }
