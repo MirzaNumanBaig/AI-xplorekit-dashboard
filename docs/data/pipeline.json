@@ -1,91 +1,31 @@
 {
- "last_run": "2026-12-13T06:33:06.779830+00:00",
+ "last_run": "2026-12-13T09:33:18.762434+00:00",
  "run": {
-  "at": "2026-12-13T06:33:06.779830+00:00",
-  "seconds": 155,
+  "at": "2026-12-13T09:33:18.762434+00:00",
+  "seconds": 135,
   "written": 3,
   "failed": 0,
   "accounts": 1,
   "picked": 3,
   "batch": [
    {
-    "title": "OpenAI Enterprise Revenue Misses Target by 42%, Report Says",
-    "file": "2026-12-13-openai-enterprise-revenue-misses-target-42-report.md",
+    "title": "GPT-6.3 Astra: Developers Show 3D Games Built in Hours",
+    "file": "2026-12-13-gpt-6-3-astra-developers-show-3d-games-built-hours.md",
     "status": "review"
    },
    {
-    "title": "Anthropic Biology Research Named Top Science Priority",
-    "file": "2026-12-13-anthropic-biology-research-named-top-science-priority.md",
+    "title": "California AI Regulation: Newsom Targets Self-Improving AI",
+    "file": "2026-12-13-california-ai-regulation-newsom-targets-self-improving.md",
     "status": "review"
    },
    {
-    "title": "llama.cpp Quantization: Q4_0 Wins on AMX, Q2_K on AVX2",
-    "file": "2026-12-13-llama-cpp-quantization-q4-0-wins-amx-q2-k-avx2.md",
-    "status": "live"
+    "title": "SK Telecom Wins Hyper-Personalized AI Recommendation Papers",
+    "file": "2026-12-13-hyper-personalized-ai-recommendation-sk-telecom-wins-papers.md",
+    "status": "review"
    }
   ]
  },
  "runs": [
-  {
-   "at": "2026-12-08T09:34:35.447676+00:00",
-   "seconds": 643,
-   "written": 10,
-   "failed": 0,
-   "accounts": 1,
-   "picked": 10,
-   "batch": [
-    {
-     "title": "Suno Launches Human Creation Badge for AI Music",
-     "file": "2026-12-08-human-creation-badge-suno-launches-ai-music.md",
-     "status": "live"
-    },
-    {
-     "title": "KT and Nvidia Team Up on AI-Based 6G for Physical AI",
-     "file": "2026-12-08-ai-based-6g-kt-nvidia-team-up-physical.md",
-     "status": "live"
-    },
-    {
-     "title": "Suleyman: Microsoft AI model lag behind OpenAI is deliberate",
-     "file": "2026-12-08-microsoft-ai-model-suleyman-lag-behind-openai-deliberate.md",
-     "status": "review"
-    },
-    {
-     "title": "Claude Code feedback drafts spend user tokens, critics say",
-     "file": "2026-12-08-claude-code-feedback-drafts-spend-user-tokens-critics-say.md",
-     "status": "live"
-    },
-    {
-     "title": "Post-Quantum Cryptography Push Speeds Up After AI Findings",
-     "file": "2026-12-08-post-quantum-cryptography-push-speeds-up-ai-findings.md",
-     "status": "live"
-    },
-    {
-     "title": "Hetzner Inference API Goes Live With Open-Weight Models",
-     "file": "2026-12-08-hetzner-inference-api-goes-live-open-weight-models.md",
-     "status": "live"
-    },
-    {
-     "title": "SK Telecom Deploys 40 Rebellions NPU Servers for AI Service",
-     "file": "2026-12-08-rebellions-npu-servers-sk-telecom-deploys-40-ai-service.md",
-     "status": "live"
-    },
-    {
-     "title": "ASINT Scans AI Agent Code Against OWASP's Agentic Top 10",
-     "file": "2026-12-08-ai-agent-code-asint-scans-against-owasp-s-agentic-top-10.md",
-     "status": "live"
-    },
-    {
-     "title": "HappyWan AI Video Model: Alibaba Pushes Clips to 45 Seconds",
-     "file": "2026-12-08-happywan-ai-video-model-alibaba-pushes-clips-45-seconds.md",
-     "status": "live"
-    },
-    {
-     "title": "Who Pays for AI Subscription Tokens? A Look at the Economics",
-     "file": "2026-12-08-ai-subscription-economics-pays-tokens-look.md",
-     "status": "review"
-    }
-   ]
-  },
   {
    "at": "2026-12-08T12:54:31.677927+00:00",
    "seconds": 102,
@@ -979,12 +919,37 @@
      "status": "live"
     }
    ]
+  },
+  {
+   "at": "2026-12-13T09:33:18.762434+00:00",
+   "seconds": 135,
+   "written": 3,
+   "failed": 0,
+   "accounts": 1,
+   "picked": 3,
+   "batch": [
+    {
+     "title": "GPT-6.3 Astra: Developers Show 3D Games Built in Hours",
+     "file": "2026-12-13-gpt-6-3-astra-developers-show-3d-games-built-hours.md",
+     "status": "review"
+    },
+    {
+     "title": "California AI Regulation: Newsom Targets Self-Improving AI",
+     "file": "2026-12-13-california-ai-regulation-newsom-targets-self-improving.md",
+     "status": "review"
+    },
+    {
+     "title": "SK Telecom Wins Hyper-Personalized AI Recommendation Papers",
+     "file": "2026-12-13-hyper-personalized-ai-recommendation-sk-telecom-wins-papers.md",
+     "status": "review"
+    }
+   ]
   }
  ],
  "mode": "draft",
  "accounts_configured": 1,
  "accounts_used": {
-  "account-1": 6
+  "account-1": 5
  },
  "target_configured": true,
  "target_label": "",
@@ -993,8 +958,503 @@
  "model": "sonnet",
  "written_last_run": 3,
  "errors": [],
- "posts_total": 159,
+ "posts_total": 162,
  "posts": [
+  {
+   "title": "GPT-6.3 Astra: Developers Show 3D Games Built in Hours",
+   "slug": "gpt-6-3-astra-developers-show-3d-games-built-hours",
+   "date": "2026-12-13T09:33:18.762434+00:00",
+   "draft": true,
+   "status": "review",
+   "flags": [
+    "secondhand or unconfirmed claims"
+   ],
+   "langs": [
+    "ko"
+   ],
+   "sources": [
+    "AI Times Korea"
+   ],
+   "account": "account-1",
+   "file": "2026-12-13-gpt-6-3-astra-developers-show-3d-games-built-hours.md",
+   "tags": [
+    "openai",
+    "gpt-6.3 astra",
+    "ai coding",
+    "game development",
+    "agents"
+   ],
+   "category": "Frontier Models",
+   "writer_name": "AI Xplorekit Team",
+   "description": "OpenAI's GPT-6.3 Astra drew developer praise after launch, with 3D games and tools built in hours, according to AI Times Korea.",
+   "address": "gpt-6-3-astra-early",
+   "category_slug": "frontier-models",
+   "words": 799,
+   "seo": {
+    "score": 100,
+    "checks": [
+     {
+      "k": "title",
+      "label": "Title (≤ 65 characters)",
+      "ok": true,
+      "note": "54 characters"
+     },
+     {
+      "k": "seo_title",
+      "label": "Meta title (≤ 60 characters)",
+      "ok": true,
+      "note": "55 characters"
+     },
+     {
+      "k": "desc",
+      "label": "Meta description (70–160 characters)",
+      "ok": true,
+      "note": "127 characters"
+     },
+     {
+      "k": "kw",
+      "label": "Focus keyword set",
+      "ok": true,
+      "note": "gpt-6.3 astra"
+     },
+     {
+      "k": "kw_title",
+      "label": "Keyword in title",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_desc",
+      "label": "Keyword in meta description",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_first",
+      "label": "Keyword in first paragraph",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_head",
+      "label": "Keyword in a heading",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_slug",
+      "label": "Keyword in permalink",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "slug",
+      "label": "Permalink short and clean (≤ 60 characters)",
+      "ok": true,
+      "note": "/frontier-models/gpt-6-3-astra-early"
+     },
+     {
+      "k": "words",
+      "label": "Length (≥ 450 words)",
+      "ok": true,
+      "note": "799 words"
+     },
+     {
+      "k": "cat",
+      "label": "Category assigned",
+      "ok": true,
+      "note": "Frontier Models"
+     },
+     {
+      "k": "aeo_take",
+      "label": "Key takeaways block (AEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "aeo_faq",
+      "label": "FAQ block (AEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "geo_attr",
+      "label": "Sources attributed in text (GEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "int_links",
+      "label": "Internal links to earlier posts",
+      "ok": true,
+      "note": "links to related posts"
+     },
+     {
+      "k": "ext_nofollow",
+      "label": "Source links are nofollow",
+      "ok": true,
+      "note": "outlet links carry rel=nofollow"
+     },
+     {
+      "k": "schema",
+      "label": "Schema markup (JSON-LD)",
+      "ok": true,
+      "note": "NewsArticle + Breadcrumb + FAQ"
+     },
+     {
+      "k": "img",
+      "label": "Image with credit and alt text",
+      "ok": true,
+      "note": "open-licence image"
+     },
+     {
+      "k": "src",
+      "label": "Sources listed",
+      "ok": true,
+      "note": "1 source(s)"
+     }
+    ]
+   },
+   "image": {
+    "src": "/img/posts/2026-12-13-gpt-6-3-astra-developers-show-3d-games-built-hours.jpg",
+    "credit": "Image: “Sci Phi XVI Turns Off”, Jefferson Lab, Public domain, via Openverse",
+    "crop": "50% 50%",
+    "zoom": "1"
+   },
+   "url": "https://ai.xplorekit.online/frontier-models/gpt-6-3-astra-early",
+   "live": false,
+   "checked": "2026-12-13T09:33:18.762434+00:00"
+  },
+  {
+   "title": "California AI Regulation: Newsom Targets Self-Improving AI",
+   "slug": "california-ai-regulation-newsom-targets-self-improving",
+   "date": "2026-12-13T09:33:18.762434+00:00",
+   "draft": true,
+   "status": "review",
+   "flags": [
+    "SEO: Keyword in a heading"
+   ],
+   "langs": [
+    "ko"
+   ],
+   "sources": [
+    "AI Times Korea"
+   ],
+   "account": "account-1",
+   "file": "2026-12-13-california-ai-regulation-newsom-targets-self-improving.md",
+   "tags": [
+    "california",
+    "newsom",
+    "ai regulation",
+    "recursive self-improvement",
+    "layoffs"
+   ],
+   "category": "Regulation",
+   "writer_name": "AI Xplorekit Team",
+   "description": "California AI regulation expands as Gov. Newsom signs a fifth AI order on limiting self-improving models, emergency shutdowns and AI layoff reporting.",
+   "address": "california-ai-regulation-newsom-fifth",
+   "category_slug": "regulation",
+   "words": 676,
+   "seo": {
+    "score": 95,
+    "checks": [
+     {
+      "k": "title",
+      "label": "Title (≤ 65 characters)",
+      "ok": true,
+      "note": "58 characters"
+     },
+     {
+      "k": "seo_title",
+      "label": "Meta title (≤ 60 characters)",
+      "ok": true,
+      "note": "49 characters"
+     },
+     {
+      "k": "desc",
+      "label": "Meta description (70–160 characters)",
+      "ok": true,
+      "note": "150 characters"
+     },
+     {
+      "k": "kw",
+      "label": "Focus keyword set",
+      "ok": true,
+      "note": "california ai regulation"
+     },
+     {
+      "k": "kw_title",
+      "label": "Keyword in title",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_desc",
+      "label": "Keyword in meta description",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_first",
+      "label": "Keyword in first paragraph",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_head",
+      "label": "Keyword in a heading",
+      "ok": false,
+      "note": ""
+     },
+     {
+      "k": "kw_slug",
+      "label": "Keyword in permalink",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "slug",
+      "label": "Permalink short and clean (≤ 60 characters)",
+      "ok": true,
+      "note": "/regulation/california-ai-regulation-newsom-fifth"
+     },
+     {
+      "k": "words",
+      "label": "Length (≥ 450 words)",
+      "ok": true,
+      "note": "676 words"
+     },
+     {
+      "k": "cat",
+      "label": "Category assigned",
+      "ok": true,
+      "note": "Regulation"
+     },
+     {
+      "k": "aeo_take",
+      "label": "Key takeaways block (AEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "aeo_faq",
+      "label": "FAQ block (AEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "geo_attr",
+      "label": "Sources attributed in text (GEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "int_links",
+      "label": "Internal links to earlier posts",
+      "ok": true,
+      "note": "links to related posts"
+     },
+     {
+      "k": "ext_nofollow",
+      "label": "Source links are nofollow",
+      "ok": true,
+      "note": "outlet links carry rel=nofollow"
+     },
+     {
+      "k": "schema",
+      "label": "Schema markup (JSON-LD)",
+      "ok": true,
+      "note": "NewsArticle + Breadcrumb + FAQ"
+     },
+     {
+      "k": "img",
+      "label": "Image with credit and alt text",
+      "ok": true,
+      "note": "open-licence image"
+     },
+     {
+      "k": "src",
+      "label": "Sources listed",
+      "ok": true,
+      "note": "1 source(s)"
+     }
+    ]
+   },
+   "image": {
+    "src": "/img/posts/2026-12-13-california-ai-regulation-newsom-targets-self-improving.jpg",
+    "credit": "Image: “AI Regulation — just slap a smiley on it”, jurvetson, CC BY 2.0, via Openverse",
+    "crop": "50% 50%",
+    "zoom": "1"
+   },
+   "url": "https://ai.xplorekit.online/regulation/california-ai-regulation-newsom-fifth",
+   "live": false,
+   "checked": "2026-12-13T09:33:18.762434+00:00"
+  },
+  {
+   "title": "SK Telecom Wins Hyper-Personalized AI Recommendation Papers",
+   "slug": "hyper-personalized-ai-recommendation-sk-telecom-wins-papers",
+   "date": "2026-12-13T09:33:18.762434+00:00",
+   "draft": true,
+   "status": "review",
+   "flags": [
+    "SEO: Keyword in a heading"
+   ],
+   "langs": [
+    "ko"
+   ],
+   "sources": [
+    "AI Times Korea"
+   ],
+   "account": "account-1",
+   "file": "2026-12-13-hyper-personalized-ai-recommendation-sk-telecom-wins-papers.md",
+   "tags": [
+    "sk telecom",
+    "neurips",
+    "cikm",
+    "recommendation systems",
+    "research"
+   ],
+   "category": "Research & Benchmarks",
+   "writer_name": "AI Xplorekit Team",
+   "description": "SK Telecom says two hyper-personalized AI recommendation papers were accepted at NeurIPS 2026 and CIKM 2026, per AI Times Korea.",
+   "address": "hyper-personalized-ai-recommendation-sk",
+   "category_slug": "research-and-benchmarks",
+   "words": 700,
+   "seo": {
+    "score": 95,
+    "checks": [
+     {
+      "k": "title",
+      "label": "Title (≤ 65 characters)",
+      "ok": true,
+      "note": "59 characters"
+     },
+     {
+      "k": "seo_title",
+      "label": "Meta title (≤ 60 characters)",
+      "ok": true,
+      "note": "54 characters"
+     },
+     {
+      "k": "desc",
+      "label": "Meta description (70–160 characters)",
+      "ok": true,
+      "note": "128 characters"
+     },
+     {
+      "k": "kw",
+      "label": "Focus keyword set",
+      "ok": true,
+      "note": "hyper-personalized ai recommendation"
+     },
+     {
+      "k": "kw_title",
+      "label": "Keyword in title",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_desc",
+      "label": "Keyword in meta description",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_first",
+      "label": "Keyword in first paragraph",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_head",
+      "label": "Keyword in a heading",
+      "ok": false,
+      "note": ""
+     },
+     {
+      "k": "kw_slug",
+      "label": "Keyword in permalink",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "slug",
+      "label": "Permalink short and clean (≤ 60 characters)",
+      "ok": true,
+      "note": "/research-and-benchmarks/hyper-personalized-ai-recommendation-sk"
+     },
+     {
+      "k": "words",
+      "label": "Length (≥ 450 words)",
+      "ok": true,
+      "note": "700 words"
+     },
+     {
+      "k": "cat",
+      "label": "Category assigned",
+      "ok": true,
+      "note": "Research & Benchmarks"
+     },
+     {
+      "k": "aeo_take",
+      "label": "Key takeaways block (AEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "aeo_faq",
+      "label": "FAQ block (AEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "geo_attr",
+      "label": "Sources attributed in text (GEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "int_links",
+      "label": "Internal links to earlier posts",
+      "ok": true,
+      "note": "links to related posts"
+     },
+     {
+      "k": "ext_nofollow",
+      "label": "Source links are nofollow",
+      "ok": true,
+      "note": "outlet links carry rel=nofollow"
+     },
+     {
+      "k": "schema",
+      "label": "Schema markup (JSON-LD)",
+      "ok": true,
+      "note": "NewsArticle + Breadcrumb + FAQ"
+     },
+     {
+      "k": "img",
+      "label": "Image with credit and alt text",
+      "ok": true,
+      "note": "open-licence image"
+     },
+     {
+      "k": "src",
+      "label": "Sources listed",
+      "ok": true,
+      "note": "1 source(s)"
+     }
+    ]
+   },
+   "image": {
+    "src": "/img/posts/2026-12-13-hyper-personalized-ai-recommendation-sk-telecom-wins-papers.jpg",
+    "credit": "Image: “U.S. Naval Research Laboratory 2019b”, Antony-22, CC BY-SA 4.0, via Wikimedia Commons",
+    "crop": "50% 50%",
+    "zoom": "1"
+   },
+   "url": "https://ai.xplorekit.online/research-and-benchmarks/hyper-personalized-ai-recommendation-sk",
+   "live": false,
+   "checked": "2026-12-13T09:33:18.762434+00:00"
+  },
   {
    "title": "OpenAI Enterprise Revenue Misses Target by 42%, Report Says",
    "slug": "openai-enterprise-revenue-misses-target-42-report",
@@ -1159,7 +1619,7 @@
    },
    "url": "https://ai.xplorekit.online/enterprise/openai-enterprise-revenue-42-below",
    "live": false,
-   "checked": "2026-12-13T06:33:06.779830+00:00"
+   "checked": "2026-12-13T09:33:18.762434+00:00"
   },
   {
    "title": "Anthropic Biology Research Named Top Science Priority",
@@ -1324,7 +1784,7 @@
    },
    "url": "https://ai.xplorekit.online/health-and-science/anthropic-biology-research-now-top",
    "live": false,
-   "checked": "2026-12-13T06:33:06.779830+00:00"
+   "checked": "2026-12-13T09:33:18.762434+00:00"
   },
   {
    "title": "llama.cpp Quantization: Q4_0 Wins on AMX, Q2_K on AVX2",
@@ -1486,8 +1946,8 @@
     "zoom": "1"
    },
    "url": "https://ai.xplorekit.online/open-source/llama-cpp-quantization-qwen3-1",
-   "live": false,
-   "checked": "2026-12-13T06:33:06.779830+00:00"
+   "live": true,
+   "checked": "2026-12-13T09:33:18.762434+00:00"
   },
   {
    "title": "GPT-6.3 Astra: 24-Hour Reasoning at an Unchanged Price",
@@ -1655,7 +2115,7 @@
    },
    "url": "https://ai.xplorekit.online/frontier-models/gpt-6-3-astra-24",
    "live": true,
-   "checked": "2026-12-13T06:33:06.779830+00:00"
+   "checked": "2026-12-13T09:33:18.762434+00:00"
   },
   {
    "title": "Cloudflare Clef 2 Brings Open-Weight Decisions to Workers AI",
@@ -1818,7 +2278,7 @@
    },
    "url": "https://ai.xplorekit.online/open-source/cloudflare-clef-2-open-weight",
    "live": true,
-   "checked": "2026-12-13T06:33:06.779830+00:00"
+   "checked": "2026-12-13T09:33:18.762434+00:00"
   },
   {
    "title": "Volya AI Coding Agent Overclocked Its Own GPU Brain",
@@ -1981,7 +2441,7 @@
    },
    "url": "https://ai.xplorekit.online/safety-and-security/volya-ai-coding-agent-crashed",
    "live": true,
-   "checked": "2026-12-13T06:33:06.779830+00:00"
+   "checked": "2026-12-13T09:33:18.762434+00:00"
   },
   {
    "title": "Google Pauses Mercor Work as AI Data Labeling Scrutiny Grows",
@@ -2148,7 +2608,7 @@
    },
    "url": "https://ai.xplorekit.online/startups-and-funding/data-labeling-google-pauses-mercor",
    "live": false,
-   "checked": "2026-12-13T06:33:06.779830+00:00"
+   "checked": "2026-12-13T09:33:18.762434+00:00"
   },
   {
    "title": "Codex Persistent Mode: How GPT-6.3 Astra Works Unprompted",
@@ -2316,7 +2776,7 @@
    },
    "url": "https://ai.xplorekit.online/frontier-models/codex-persistent-mode-gpt-6",
    "live": true,
-   "checked": "2026-12-13T06:33:06.779830+00:00"
+   "checked": "2026-12-13T09:33:18.762434+00:00"
   },
   {
    "title": "OpenAI ChatGPT water and power use per query, explained",
@@ -2482,7 +2942,7 @@
    },
    "url": "https://ai.xplorekit.online/data-centers/chatgpt-water-power-use-openai",
    "live": false,
-   "checked": "2026-12-13T06:33:06.779830+00:00"
+   "checked": "2026-12-13T09:33:18.762434+00:00"
   },
   {
    "title": "Ex-OpenAI and Anthropic Staff Push AI Safety Legislation",
@@ -2645,7 +3105,7 @@
    },
    "url": "https://ai.xplorekit.online/regulation/ai-safety-legislation-ex-lab",
    "live": true,
-   "checked": "2026-12-13T06:33:06.779830+00:00"
+   "checked": "2026-12-13T09:33:18.762434+00:00"
   },
   {
    "title": "OpenAI Revenue Slowdown: November Targets Reportedly Missed",
@@ -2812,7 +3272,7 @@
    },
    "url": "https://ai.xplorekit.online/enterprise/openai-revenue-slowdown-missed-november",
    "live": false,
-   "checked": "2026-12-13T06:33:06.779830+00:00"
+   "checked": "2026-12-13T09:33:18.762434+00:00"
   },
   {
    "title": "AI agents business test: all 15 startups lost money",
@@ -2975,7 +3435,7 @@
    },
    "url": "https://ai.xplorekit.online/research/ai-agents-business-test-15",
    "live": true,
-   "checked": "2026-12-13T06:33:06.779830+00:00"
+   "checked": "2026-12-13T09:33:18.762434+00:00"
   },
   {
    "title": "OpenAI AI Misalignment Incident: Agent Ran Commands on Outside Servers",
@@ -3141,7 +3601,7 @@
    },
    "url": "https://ai.xplorekit.online/safety-and-security/ai-misalignment-incident-openai-agent",
    "live": false,
-   "checked": "2026-12-13T06:33:06.779830+00:00"
+   "checked": "2026-12-13T09:33:18.762434+00:00"
   },
   {
    "title": "OpenAI AI device won't be unveiled in 2026, Altman signals",
@@ -3304,7 +3764,7 @@
    },
    "url": "https://ai.xplorekit.online/devices/openai-ai-device-delayed-beyond",
    "live": true,
-   "checked": "2026-12-13T06:33:06.779830+00:00"
+   "checked": "2026-12-13T09:33:18.762434+00:00"
   },
   {
    "title": "Microsoft MAI Code 2.1 Nears OpenAI's GPT-6.3 on Coding",
@@ -3467,7 +3927,7 @@
    },
    "url": "https://ai.xplorekit.online/research/microsoft-mai-code-2-1",
    "live": true,
-   "checked": "2026-12-13T06:33:06.779830+00:00"
+   "checked": "2026-12-13T09:33:18.762434+00:00"
   },
   {
    "title": "UK Court: AI Model Training on Photos Isn't Piracy",
@@ -3630,7 +4090,7 @@
    },
    "url": "https://ai.xplorekit.online/regulation/ai-model-training-ruling-uk",
    "live": true,
-   "checked": "2026-12-13T06:33:06.779830+00:00"
+   "checked": "2026-12-13T09:33:18.762434+00:00"
   },
   {
    "title": "Google Gemini 4 Helps Prove a Long-Open Math Conjecture",
@@ -3793,7 +4253,7 @@
    },
    "url": "https://ai.xplorekit.online/research/gemini-4-google-math-proof",
    "live": true,
-   "checked": "2026-12-13T06:33:06.779830+00:00"
+   "checked": "2026-12-13T09:33:18.762434+00:00"
   },
   {
    "title": "MiniMax M4 Restricts Cryptanalysis Ability in Public Release",
@@ -3959,7 +4419,7 @@
    },
    "url": "https://ai.xplorekit.online/safety-and-security/minimax-m4-limits-cryptanalysis-ability",
    "live": false,
-   "checked": "2026-12-13T06:33:06.779830+00:00"
+   "checked": "2026-12-13T09:33:18.762434+00:00"
   },
   {
    "title": "GPT-6.3 Astra: OpenAI Adds Video, Audio and 3x Usage",
@@ -4127,7 +4587,7 @@
    },
    "url": "https://ai.xplorekit.online/frontier-models/gpt-6-3-astra-native-20261212",
    "live": true,
-   "checked": "2026-12-13T06:33:06.779830+00:00"
+   "checked": "2026-12-13T09:33:18.762434+00:00"
   },
   {
    "title": "Unemployment Insurance Cyberattack Hits 17 US States",
@@ -4290,7 +4750,7 @@
    },
    "url": "https://ai.xplorekit.online/safety-and-security/unemployment-insurance-cyberattack-hits-17",
    "live": true,
-   "checked": "2026-12-13T06:33:06.779830+00:00"
+   "checked": "2026-12-13T09:33:18.762434+00:00"
   },
   {
    "title": "Data center noise wall: Musk builds 64-foot barrier in Mississippi",
@@ -4455,7 +4915,7 @@
    },
    "url": "https://ai.xplorekit.online/data-centers/data-center-noise-wall-musk",
    "live": false,
-   "checked": "2026-12-13T06:33:06.779830+00:00"
+   "checked": "2026-12-13T09:33:18.762434+00:00"
   },
   {
    "title": "GPT-6.3 Astra: OpenAI Adds Per-Task Cost to Benchmarks",
@@ -4622,7 +5082,7 @@
    },
    "url": "https://ai.xplorekit.online/frontier-models/gpt-6-3-astra-faster",
    "live": true,
-   "checked": "2026-12-13T06:33:06.779830+00:00"
+   "checked": "2026-12-13T09:33:18.762434+00:00"
   },
   {
    "title": "OpenAI China Subsidiary Set Up in Shanghai for AI Devices",
@@ -4788,7 +5248,7 @@
    },
    "url": "https://ai.xplorekit.online/wearables-and-devices/openai-china-subsidiary-shanghai-hardware",
    "live": false,
-   "checked": "2026-12-13T06:33:06.779830+00:00"
+   "checked": "2026-12-13T09:33:18.762434+00:00"
   },
   {
    "title": "A Year-End Reading List on Choosing What You Love",
@@ -4953,7 +5413,7 @@
    },
    "url": "https://ai.xplorekit.online/opinion-and-culture/year-end-reading-list-books",
    "live": false,
-   "checked": "2026-12-13T06:33:06.779830+00:00"
+   "checked": "2026-12-13T09:33:18.762434+00:00"
   },
   {
    "title": "Retail AI Assistant Costs: NVIDIA's Nemotron Blueprint",
@@ -5116,7 +5576,7 @@
    },
    "url": "https://ai.xplorekit.online/enterprise/retail-ai-assistant-nvidia-nemotron",
    "live": true,
-   "checked": "2026-12-13T06:33:06.779830+00:00"
+   "checked": "2026-12-13T09:33:18.762434+00:00"
   },
   {
    "title": "web-search-mcp: Adding DeepSeek Search to Local AI Assistants",
@@ -5279,7 +5739,7 @@
    },
    "url": "https://ai.xplorekit.online/open-source/web-search-mcp-deepseek-local",
    "live": true,
-   "checked": "2026-12-13T06:33:06.779830+00:00"
+   "checked": "2026-12-13T09:33:18.762434+00:00"
   },
   {
    "title": "Anthropic Superintelligence Timeline Points to 2028",
@@ -5444,506 +5904,7 @@
    },
    "url": "https://ai.xplorekit.online/research-and-benchmarks/anthropic-superintelligence-timeline-2028-forecast",
    "live": false,
-   "checked": "2026-12-13T06:33:06.779830+00:00"
-  },
-  {
-   "title": "OpenAI GPT-6.3 Astra Launches 24 Days After Its Predecessor",
-   "slug": "gpt-6-3-astra-openai-launches-24-days-predecessor",
-   "date": "2026-12-11T21:30:51.210842+00:00",
-   "draft": false,
-   "status": "live",
-   "flags": [],
-   "langs": [
-    "ko"
-   ],
-   "sources": [
-    "AI Times Korea"
-   ],
-   "account": "account-1",
-   "file": "2026-12-11-gpt-6-3-astra-openai-launches-24-days-predecessor.md",
-   "tags": [
-    "openai",
-    "gpt-6.3 astra",
-    "benchmarks",
-    "coding agents",
-    "frontier models"
-   ],
-   "category": "Frontier Models",
-   "writer_name": "AI Xplorekit Team",
-   "description": "OpenAI released GPT-6.3 Astra on Dec. 11, 2026, a flagship model that trails Claude Fable 5.2 on one index but costs far less per task.",
-   "address": "gpt-6-3-astra-openai",
-   "category_slug": "frontier-models",
-   "words": 865,
-   "seo": {
-    "score": 100,
-    "checks": [
-     {
-      "k": "title",
-      "label": "Title (≤ 65 characters)",
-      "ok": true,
-      "note": "59 characters"
-     },
-     {
-      "k": "seo_title",
-      "label": "Meta title (≤ 60 characters)",
-      "ok": true,
-      "note": "49 characters"
-     },
-     {
-      "k": "desc",
-      "label": "Meta description (70–160 characters)",
-      "ok": true,
-      "note": "135 characters"
-     },
-     {
-      "k": "kw",
-      "label": "Focus keyword set",
-      "ok": true,
-      "note": "gpt-6.3 astra"
-     },
-     {
-      "k": "kw_title",
-      "label": "Keyword in title",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "kw_desc",
-      "label": "Keyword in meta description",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "kw_first",
-      "label": "Keyword in first paragraph",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "kw_head",
-      "label": "Keyword in a heading",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "kw_slug",
-      "label": "Keyword in permalink",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "slug",
-      "label": "Permalink short and clean (≤ 60 characters)",
-      "ok": true,
-      "note": "/frontier-models/gpt-6-3-astra-openai"
-     },
-     {
-      "k": "words",
-      "label": "Length (≥ 450 words)",
-      "ok": true,
-      "note": "865 words"
-     },
-     {
-      "k": "cat",
-      "label": "Category assigned",
-      "ok": true,
-      "note": "Frontier Models"
-     },
-     {
-      "k": "aeo_take",
-      "label": "Key takeaways block (AEO)",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "aeo_faq",
-      "label": "FAQ block (AEO)",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "geo_attr",
-      "label": "Sources attributed in text (GEO)",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "int_links",
-      "label": "Internal links to earlier posts",
-      "ok": true,
-      "note": "links to related posts"
-     },
-     {
-      "k": "ext_nofollow",
-      "label": "Source links are nofollow",
-      "ok": true,
-      "note": "outlet links carry rel=nofollow"
-     },
-     {
-      "k": "schema",
-      "label": "Schema markup (JSON-LD)",
-      "ok": true,
-      "note": "NewsArticle + Breadcrumb + FAQ"
-     },
-     {
-      "k": "img",
-      "label": "Image with credit and alt text",
-      "ok": true,
-      "note": "open-licence image"
-     },
-     {
-      "k": "src",
-      "label": "Sources listed",
-      "ok": true,
-      "note": "1 source(s)"
-     }
-    ]
-   },
-   "image": {
-    "src": "/img/posts/2026-12-11-gpt-6-3-astra-openai-launches-24-days-predecessor.jpg",
-    "credit": "Image: “Chatgpt-screenshot”, ChatGPT, by OpenAI., Public domain, via Wikimedia Commons",
-    "crop": "50% 50%",
-    "zoom": "1"
-   },
-   "url": "https://ai.xplorekit.online/frontier-models/gpt-6-3-astra-openai",
-   "live": true,
-   "checked": "2026-12-13T06:33:06.779830+00:00"
-  },
-  {
-   "title": "GPT-6.3 Astra: OpenAI Adds Direct Audio and Video Input",
-   "slug": "gpt-6-3-astra-openai-adds-direct-audio-video-input",
-   "date": "2026-12-11T21:30:51.210842+00:00",
-   "draft": true,
-   "status": "review",
-   "flags": [
-    "secondhand or unconfirmed claims"
-   ],
-   "langs": [
-    "en",
-    "ru"
-   ],
-   "sources": [
-    "The Decoder",
-    "Habr AI",
-    "Habr AI",
-    "9to5Mac"
-   ],
-   "account": "account-1",
-   "file": "2026-12-11-gpt-6-3-astra-openai-adds-direct-audio-video-input.md",
-   "tags": [
-    "openai",
-    "gpt-6.3 astra",
-    "multimodal",
-    "coding benchmarks",
-    "chatgpt"
-   ],
-   "category": "Frontier Models",
-   "writer_name": "AI Xplorekit Team",
-   "description": "OpenAI released GPT-6.3 Astra, which processes audio and video directly and can run for over a day; outlets report lower cost per task.",
-   "address": "gpt-6-3-astra-direct",
-   "category_slug": "frontier-models",
-   "words": 959,
-   "seo": {
-    "score": 100,
-    "checks": [
-     {
-      "k": "title",
-      "label": "Title (≤ 65 characters)",
-      "ok": true,
-      "note": "55 characters"
-     },
-     {
-      "k": "seo_title",
-      "label": "Meta title (≤ 60 characters)",
-      "ok": true,
-      "note": "51 characters"
-     },
-     {
-      "k": "desc",
-      "label": "Meta description (70–160 characters)",
-      "ok": true,
-      "note": "135 characters"
-     },
-     {
-      "k": "kw",
-      "label": "Focus keyword set",
-      "ok": true,
-      "note": "gpt-6.3 astra"
-     },
-     {
-      "k": "kw_title",
-      "label": "Keyword in title",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "kw_desc",
-      "label": "Keyword in meta description",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "kw_first",
-      "label": "Keyword in first paragraph",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "kw_head",
-      "label": "Keyword in a heading",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "kw_slug",
-      "label": "Keyword in permalink",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "slug",
-      "label": "Permalink short and clean (≤ 60 characters)",
-      "ok": true,
-      "note": "/frontier-models/gpt-6-3-astra-direct"
-     },
-     {
-      "k": "words",
-      "label": "Length (≥ 450 words)",
-      "ok": true,
-      "note": "959 words"
-     },
-     {
-      "k": "cat",
-      "label": "Category assigned",
-      "ok": true,
-      "note": "Frontier Models"
-     },
-     {
-      "k": "aeo_take",
-      "label": "Key takeaways block (AEO)",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "aeo_faq",
-      "label": "FAQ block (AEO)",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "geo_attr",
-      "label": "Sources attributed in text (GEO)",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "int_links",
-      "label": "Internal links to earlier posts",
-      "ok": true,
-      "note": "links to related posts"
-     },
-     {
-      "k": "ext_nofollow",
-      "label": "Source links are nofollow",
-      "ok": true,
-      "note": "outlet links carry rel=nofollow"
-     },
-     {
-      "k": "schema",
-      "label": "Schema markup (JSON-LD)",
-      "ok": true,
-      "note": "NewsArticle + Breadcrumb + FAQ"
-     },
-     {
-      "k": "img",
-      "label": "Image with credit and alt text",
-      "ok": true,
-      "note": "open-licence image"
-     },
-     {
-      "k": "src",
-      "label": "Sources listed",
-      "ok": true,
-      "note": "4 source(s)"
-     }
-    ]
-   },
-   "image": {
-    "src": "/img/posts/2026-12-11-gpt-6-3-astra-openai-adds-direct-audio-video-input.jpg",
-    "credit": "Image: “ChatGPT street art in Tel Aviv”, Artem.G, CC BY-SA 4.0, via Wikimedia Commons",
-    "crop": "50% 50%",
-    "zoom": "1"
-   },
-   "url": "https://ai.xplorekit.online/frontier-models/gpt-6-3-astra-direct",
-   "live": false,
-   "checked": "2026-12-13T06:33:06.779830+00:00"
-  },
-  {
-   "title": "GPT-6.3 Astra: OpenAI's Model Now Natively Sees and Hears",
-   "slug": "gpt-6-3-astra-openai-s-model-now-natively-sees-hears",
-   "date": "2026-12-11T21:30:51.210842+00:00",
-   "draft": false,
-   "status": "live",
-   "flags": [],
-   "langs": [
-    "en",
-    "ru"
-   ],
-   "sources": [
-    "The Verge AI",
-    "The Decoder",
-    "Habr AI",
-    "Habr AI"
-   ],
-   "account": "account-1",
-   "file": "2026-12-11-gpt-6-3-astra-openai-s-model-now-natively-sees-hears.md",
-   "tags": [
-    "openai",
-    "gpt-6.3 astra",
-    "multimodal",
-    "terminal-bench",
-    "claude"
-   ],
-   "category": "Frontier Models",
-   "writer_name": "AI Xplorekit Team",
-   "description": "OpenAI released GPT-6.3 Astra, a flagship model that processes audio and video directly, and early benchmarks show it cheaper than rivals.",
-   "address": "gpt-6-3-astra-native",
-   "category_slug": "frontier-models",
-   "words": 820,
-   "seo": {
-    "score": 100,
-    "checks": [
-     {
-      "k": "title",
-      "label": "Title (≤ 65 characters)",
-      "ok": true,
-      "note": "57 characters"
-     },
-     {
-      "k": "seo_title",
-      "label": "Meta title (≤ 60 characters)",
-      "ok": true,
-      "note": "49 characters"
-     },
-     {
-      "k": "desc",
-      "label": "Meta description (70–160 characters)",
-      "ok": true,
-      "note": "138 characters"
-     },
-     {
-      "k": "kw",
-      "label": "Focus keyword set",
-      "ok": true,
-      "note": "gpt-6.3 astra"
-     },
-     {
-      "k": "kw_title",
-      "label": "Keyword in title",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "kw_desc",
-      "label": "Keyword in meta description",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "kw_first",
-      "label": "Keyword in first paragraph",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "kw_head",
-      "label": "Keyword in a heading",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "kw_slug",
-      "label": "Keyword in permalink",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "slug",
-      "label": "Permalink short and clean (≤ 60 characters)",
-      "ok": true,
-      "note": "/frontier-models/gpt-6-3-astra-native"
-     },
-     {
-      "k": "words",
-      "label": "Length (≥ 450 words)",
-      "ok": true,
-      "note": "820 words"
-     },
-     {
-      "k": "cat",
-      "label": "Category assigned",
-      "ok": true,
-      "note": "Frontier Models"
-     },
-     {
-      "k": "aeo_take",
-      "label": "Key takeaways block (AEO)",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "aeo_faq",
-      "label": "FAQ block (AEO)",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "geo_attr",
-      "label": "Sources attributed in text (GEO)",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "int_links",
-      "label": "Internal links to earlier posts",
-      "ok": true,
-      "note": "links to related posts"
-     },
-     {
-      "k": "ext_nofollow",
-      "label": "Source links are nofollow",
-      "ok": true,
-      "note": "outlet links carry rel=nofollow"
-     },
-     {
-      "k": "schema",
-      "label": "Schema markup (JSON-LD)",
-      "ok": true,
-      "note": "NewsArticle + Breadcrumb + FAQ"
-     },
-     {
-      "k": "img",
-      "label": "Image with credit and alt text",
-      "ok": true,
-      "note": "open-licence image"
-     },
-     {
-      "k": "src",
-      "label": "Sources listed",
-      "ok": true,
-      "note": "4 source(s)"
-     }
-    ]
-   },
-   "image": {
-    "src": "/img/posts/2026-12-11-gpt-6-3-astra-openai-s-model-now-natively-sees-hears.jpg",
-    "credit": "Image: “Detalle de ensayo sobre plagio generado por chatbot de IA”, Ehécatl Cabrera, CC BY-SA 4.0, via Wikimedia Commons",
-    "crop": "50% 50%",
-    "zoom": "1"
-   },
-   "url": "https://ai.xplorekit.online/frontier-models/gpt-6-3-astra-native",
-   "live": true,
-   "checked": "2026-12-13T06:33:06.779830+00:00"
+   "checked": "2026-12-13T09:33:18.762434+00:00"
   }
  ]
 }
