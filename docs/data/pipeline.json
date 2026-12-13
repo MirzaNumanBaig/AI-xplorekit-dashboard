@@ -1,46 +1,31 @@
 {
- "last_run": "2026-12-13T18:39:51.016758+00:00",
+ "last_run": "2026-12-13T21:34:13.371551+00:00",
  "run": {
-  "at": "2026-12-13T18:39:51.016758+00:00",
-  "seconds": 98,
-  "written": 2,
-  "failed": 1,
+  "at": "2026-12-13T21:34:13.371551+00:00",
+  "seconds": 107,
+  "written": 3,
+  "failed": 0,
   "accounts": 1,
   "picked": 3,
   "batch": [
    {
-    "title": "AI interceptor drone reportedly downs Russia's Geran-5 head-on",
-    "file": "2026-12-13-ai-interceptor-drone-reportedly-downs-russia-s-geran-5-head.md",
-    "status": "live"
+    "title": "Claude users' top request: safer AI, Anthropic survey finds",
+    "file": "2026-12-13-claude-users-survey-top-request-safer-ai-anthropic-finds.md",
+    "status": "review"
    },
    {
-    "title": "Apple AI devices in 2027: glasses, robot and camera AirPods",
-    "file": "2026-12-13-apple-ai-devices-2027-glasses-robot-camera-airpods.md",
+    "title": "AI Heating Calculations Tested by an Engineer on Two Real Tasks",
+    "file": "2026-12-13-ai-heating-calculations-tested-engineer-two-real-tasks.md",
     "status": "review"
+   },
+   {
+    "title": "AI agents dominate the week: Meta, OpenAI, Google, Anthropic",
+    "file": "2026-12-13-ai-agents-dominate-week-meta-openai-google-anthropic.md",
+    "status": "live"
    }
   ]
  },
  "runs": [
-  {
-   "at": "2026-12-09T00:26:32.862441+00:00",
-   "seconds": 150,
-   "written": 2,
-   "failed": 1,
-   "accounts": 1,
-   "picked": 3,
-   "batch": [
-    {
-     "title": "Agent Swarm Scaling: Altman's New Axis for AI Progress",
-     "file": "2026-12-09-agent-swarm-scaling-altman-s-new-axis-ai-progress.md",
-     "status": "live"
-    },
-    {
-     "title": "Meta Muse Ember 1.1 Matches GPT-6.2 Sol at Half the Cost",
-     "file": "2026-12-09-muse-ember-1-1-meta-matches-gpt-6-2-sol-half-cost.md",
-     "status": "review"
-    }
-   ]
-  },
   {
    "at": "2026-12-09T03:26:41.456279+00:00",
    "seconds": 118,
@@ -944,6 +929,31 @@
      "status": "review"
     }
    ]
+  },
+  {
+   "at": "2026-12-13T21:34:13.371551+00:00",
+   "seconds": 107,
+   "written": 3,
+   "failed": 0,
+   "accounts": 1,
+   "picked": 3,
+   "batch": [
+    {
+     "title": "Claude users' top request: safer AI, Anthropic survey finds",
+     "file": "2026-12-13-claude-users-survey-top-request-safer-ai-anthropic-finds.md",
+     "status": "review"
+    },
+    {
+     "title": "AI Heating Calculations Tested by an Engineer on Two Real Tasks",
+     "file": "2026-12-13-ai-heating-calculations-tested-engineer-two-real-tasks.md",
+     "status": "review"
+    },
+    {
+     "title": "AI agents dominate the week: Meta, OpenAI, Google, Anthropic",
+     "file": "2026-12-13-ai-agents-dominate-week-meta-openai-google-anthropic.md",
+     "status": "live"
+    }
+   ]
   }
  ],
  "mode": "draft",
@@ -956,12 +966,505 @@
  "target_repo": "MirzaNumanBaig/AI-xplorekit",
  "site_url": "https://ai.xplorekit.online",
  "model": "sonnet",
- "written_last_run": 2,
- "errors": [
-  "Kyiv 2027: Ukrainer baut Strategiespiel mit Claude Code… → meta wording in draft: summary available"
- ],
- "posts_total": 170,
+ "written_last_run": 3,
+ "errors": [],
+ "posts_total": 173,
  "posts": [
+  {
+   "title": "Claude users' top request: safer AI, Anthropic survey finds",
+   "slug": "claude-users-survey-top-request-safer-ai-anthropic-finds",
+   "date": "2026-12-13T21:34:13.371551+00:00",
+   "draft": true,
+   "status": "review",
+   "flags": [
+    "SEO: Keyword in title",
+    "SEO: Keyword in meta description",
+    "SEO: Keyword in a heading"
+   ],
+   "langs": [
+    "en"
+   ],
+   "sources": [
+    "TechCrunch AI"
+   ],
+   "account": "account-1",
+   "file": "2026-12-13-claude-users-survey-top-request-safer-ai-anthropic-finds.md",
+   "tags": [
+    "anthropic",
+    "claude",
+    "ai safety",
+    "survey",
+    "ai access"
+   ],
+   "category": "Research & Benchmarks",
+   "writer_name": "AI Xplorekit Team",
+   "description": "Anthropic surveyed 490,074 Claude users: the top request was safer AI development (32%), then better access (27%), though the sample is not representative.",
+   "address": "claude-users-survey-safer-ai",
+   "category_slug": "research-and-benchmarks",
+   "words": 749,
+   "seo": {
+    "score": 85,
+    "checks": [
+     {
+      "k": "title",
+      "label": "Title (≤ 65 characters)",
+      "ok": true,
+      "note": "59 characters"
+     },
+     {
+      "k": "seo_title",
+      "label": "Meta title (≤ 60 characters)",
+      "ok": true,
+      "note": "44 characters"
+     },
+     {
+      "k": "desc",
+      "label": "Meta description (70–160 characters)",
+      "ok": true,
+      "note": "155 characters"
+     },
+     {
+      "k": "kw",
+      "label": "Focus keyword set",
+      "ok": true,
+      "note": "claude users survey"
+     },
+     {
+      "k": "kw_title",
+      "label": "Keyword in title",
+      "ok": false,
+      "note": ""
+     },
+     {
+      "k": "kw_desc",
+      "label": "Keyword in meta description",
+      "ok": false,
+      "note": ""
+     },
+     {
+      "k": "kw_first",
+      "label": "Keyword in first paragraph",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_head",
+      "label": "Keyword in a heading",
+      "ok": false,
+      "note": ""
+     },
+     {
+      "k": "kw_slug",
+      "label": "Keyword in permalink",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "slug",
+      "label": "Permalink short and clean (≤ 60 characters)",
+      "ok": true,
+      "note": "/research-and-benchmarks/claude-users-survey-safer-ai"
+     },
+     {
+      "k": "words",
+      "label": "Length (≥ 450 words)",
+      "ok": true,
+      "note": "749 words"
+     },
+     {
+      "k": "cat",
+      "label": "Category assigned",
+      "ok": true,
+      "note": "Research & Benchmarks"
+     },
+     {
+      "k": "aeo_take",
+      "label": "Key takeaways block (AEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "aeo_faq",
+      "label": "FAQ block (AEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "geo_attr",
+      "label": "Sources attributed in text (GEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "int_links",
+      "label": "Internal links to earlier posts",
+      "ok": true,
+      "note": "links to related posts"
+     },
+     {
+      "k": "ext_nofollow",
+      "label": "Source links are nofollow",
+      "ok": true,
+      "note": "outlet links carry rel=nofollow"
+     },
+     {
+      "k": "schema",
+      "label": "Schema markup (JSON-LD)",
+      "ok": true,
+      "note": "NewsArticle + Breadcrumb + FAQ"
+     },
+     {
+      "k": "img",
+      "label": "Image with credit and alt text",
+      "ok": true,
+      "note": "open-licence image"
+     },
+     {
+      "k": "src",
+      "label": "Sources listed",
+      "ok": true,
+      "note": "1 source(s)"
+     }
+    ]
+   },
+   "image": {
+    "src": "/img/posts/2026-12-13-claude-users-survey-top-request-safer-ai-anthropic-finds.jpg",
+    "credit": "Image: “Woman with a Parasol - Madame Monet and Her Son title QS:P1476,en:\"Woman with a ”, Claude Monet, Public domain, via Wikimedia Commons",
+    "crop": "50% 50%",
+    "zoom": "1"
+   },
+   "url": "https://ai.xplorekit.online/research-and-benchmarks/claude-users-survey-safer-ai",
+   "live": false,
+   "checked": "2026-12-13T21:34:13.371551+00:00"
+  },
+  {
+   "title": "AI Heating Calculations Tested by an Engineer on Two Real Tasks",
+   "slug": "ai-heating-calculations-tested-engineer-two-real-tasks",
+   "date": "2026-12-13T21:34:13.371551+00:00",
+   "draft": true,
+   "status": "review",
+   "flags": [
+    "SEO: Keyword in a heading"
+   ],
+   "langs": [
+    "ru"
+   ],
+   "sources": [
+    "Habr AI"
+   ],
+   "account": "account-1",
+   "file": "2026-12-13-ai-heating-calculations-tested-engineer-two-real-tasks.md",
+   "tags": [
+    "ai",
+    "engineering",
+    "heating",
+    "habr",
+    "chatgpt"
+   ],
+   "category": "Research & Benchmarks",
+   "writer_name": "AI Xplorekit Team",
+   "description": "A Habr author tested AI heating calculations on two real engineering problems set by a veteran plant engineer; here is what the report says.",
+   "address": "ai-heating-calculations-engineer-vs",
+   "category_slug": "research-and-benchmarks",
+   "words": 753,
+   "seo": {
+    "score": 95,
+    "checks": [
+     {
+      "k": "title",
+      "label": "Title (≤ 65 characters)",
+      "ok": true,
+      "note": "63 characters"
+     },
+     {
+      "k": "seo_title",
+      "label": "Meta title (≤ 60 characters)",
+      "ok": true,
+      "note": "51 characters"
+     },
+     {
+      "k": "desc",
+      "label": "Meta description (70–160 characters)",
+      "ok": true,
+      "note": "140 characters"
+     },
+     {
+      "k": "kw",
+      "label": "Focus keyword set",
+      "ok": true,
+      "note": "ai heating calculations"
+     },
+     {
+      "k": "kw_title",
+      "label": "Keyword in title",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_desc",
+      "label": "Keyword in meta description",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_first",
+      "label": "Keyword in first paragraph",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_head",
+      "label": "Keyword in a heading",
+      "ok": false,
+      "note": ""
+     },
+     {
+      "k": "kw_slug",
+      "label": "Keyword in permalink",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "slug",
+      "label": "Permalink short and clean (≤ 60 characters)",
+      "ok": true,
+      "note": "/research-and-benchmarks/ai-heating-calculations-engineer-vs"
+     },
+     {
+      "k": "words",
+      "label": "Length (≥ 450 words)",
+      "ok": true,
+      "note": "753 words"
+     },
+     {
+      "k": "cat",
+      "label": "Category assigned",
+      "ok": true,
+      "note": "Research & Benchmarks"
+     },
+     {
+      "k": "aeo_take",
+      "label": "Key takeaways block (AEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "aeo_faq",
+      "label": "FAQ block (AEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "geo_attr",
+      "label": "Sources attributed in text (GEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "int_links",
+      "label": "Internal links to earlier posts",
+      "ok": true,
+      "note": "links to related posts"
+     },
+     {
+      "k": "ext_nofollow",
+      "label": "Source links are nofollow",
+      "ok": true,
+      "note": "outlet links carry rel=nofollow"
+     },
+     {
+      "k": "schema",
+      "label": "Schema markup (JSON-LD)",
+      "ok": true,
+      "note": "NewsArticle + Breadcrumb + FAQ"
+     },
+     {
+      "k": "img",
+      "label": "Image with credit and alt text",
+      "ok": true,
+      "note": "open-licence image"
+     },
+     {
+      "k": "src",
+      "label": "Sources listed",
+      "ok": true,
+      "note": "1 source(s)"
+     }
+    ]
+   },
+   "image": {
+    "src": "/img/posts/2026-12-13-ai-heating-calculations-tested-engineer-two-real-tasks.jpg",
+    "credit": "Image: “AI-222-25 engine at Engineering Technologies 2012”, Mike1979 Russia, CC BY-SA 3.0, via Wikimedia Commons",
+    "crop": "50% 50%",
+    "zoom": "1"
+   },
+   "url": "https://ai.xplorekit.online/research-and-benchmarks/ai-heating-calculations-engineer-vs",
+   "live": false,
+   "checked": "2026-12-13T21:34:13.371551+00:00"
+  },
+  {
+   "title": "AI agents dominate the week: Meta, OpenAI, Google, Anthropic",
+   "slug": "ai-agents-dominate-week-meta-openai-google-anthropic",
+   "date": "2026-12-13T21:34:13.371551+00:00",
+   "draft": false,
+   "status": "live",
+   "flags": [],
+   "langs": [
+    "fr"
+   ],
+   "sources": [
+    "Numerama"
+   ],
+   "account": "account-1",
+   "file": "2026-12-13-ai-agents-dominate-week-meta-openai-google-anthropic.md",
+   "tags": [
+    "ai agents",
+    "meta",
+    "openai",
+    "anthropic",
+    "google"
+   ],
+   "category": "Frontier Models",
+   "writer_name": "AI Xplorekit Team",
+   "description": "Numerama's weekly recap says AI agents dominated the week, with launches from Meta, OpenAI, Google and Anthropic, the latter skipping Europe.",
+   "address": "ai-agents-week-meta-muse",
+   "category_slug": "frontier-models",
+   "words": 718,
+   "seo": {
+    "score": 100,
+    "checks": [
+     {
+      "k": "title",
+      "label": "Title (≤ 65 characters)",
+      "ok": true,
+      "note": "60 characters"
+     },
+     {
+      "k": "seo_title",
+      "label": "Meta title (≤ 60 characters)",
+      "ok": true,
+      "note": "54 characters"
+     },
+     {
+      "k": "desc",
+      "label": "Meta description (70–160 characters)",
+      "ok": true,
+      "note": "141 characters"
+     },
+     {
+      "k": "kw",
+      "label": "Focus keyword set",
+      "ok": true,
+      "note": "ai agents"
+     },
+     {
+      "k": "kw_title",
+      "label": "Keyword in title",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_desc",
+      "label": "Keyword in meta description",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_first",
+      "label": "Keyword in first paragraph",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_head",
+      "label": "Keyword in a heading",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_slug",
+      "label": "Keyword in permalink",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "slug",
+      "label": "Permalink short and clean (≤ 60 characters)",
+      "ok": true,
+      "note": "/frontier-models/ai-agents-week-meta-muse"
+     },
+     {
+      "k": "words",
+      "label": "Length (≥ 450 words)",
+      "ok": true,
+      "note": "718 words"
+     },
+     {
+      "k": "cat",
+      "label": "Category assigned",
+      "ok": true,
+      "note": "Frontier Models"
+     },
+     {
+      "k": "aeo_take",
+      "label": "Key takeaways block (AEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "aeo_faq",
+      "label": "FAQ block (AEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "geo_attr",
+      "label": "Sources attributed in text (GEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "int_links",
+      "label": "Internal links to earlier posts",
+      "ok": true,
+      "note": "links to related posts"
+     },
+     {
+      "k": "ext_nofollow",
+      "label": "Source links are nofollow",
+      "ok": true,
+      "note": "outlet links carry rel=nofollow"
+     },
+     {
+      "k": "schema",
+      "label": "Schema markup (JSON-LD)",
+      "ok": true,
+      "note": "NewsArticle + Breadcrumb + FAQ"
+     },
+     {
+      "k": "img",
+      "label": "Image with credit and alt text",
+      "ok": true,
+      "note": "open-licence image"
+     },
+     {
+      "k": "src",
+      "label": "Sources listed",
+      "ok": true,
+      "note": "1 source(s)"
+     }
+    ]
+   },
+   "image": {
+    "src": "/img/posts/2026-12-13-ai-agents-dominate-week-meta-openai-google-anthropic.jpg",
+    "credit": "Image: “Agentic AI presentation session at AWS Summit Mumbai 2026.”, Zaidusyy, CC BY-SA 3.0, via Wikimedia Commons",
+    "crop": "50% 50%",
+    "zoom": "1"
+   },
+   "url": "https://ai.xplorekit.online/frontier-models/ai-agents-week-meta-muse",
+   "live": false,
+   "checked": "2026-12-13T21:34:13.371551+00:00"
+  },
   {
    "title": "AI interceptor drone reportedly downs Russia's Geran-5 head-on",
    "slug": "ai-interceptor-drone-reportedly-downs-russia-s-geran-5-head",
@@ -1122,8 +1625,8 @@
     "zoom": "1"
    },
    "url": "https://ai.xplorekit.online/safety-and-security/ai-interceptor-drone-downs-geran",
-   "live": false,
-   "checked": "2026-12-13T18:39:51.016758+00:00"
+   "live": true,
+   "checked": "2026-12-13T21:34:13.371551+00:00"
   },
   {
    "title": "Apple AI devices in 2027: glasses, robot and camera AirPods",
@@ -1289,7 +1792,7 @@
    },
    "url": "https://ai.xplorekit.online/wearables-and-devices/apple-ai-devices-2027-glasses",
    "live": false,
-   "checked": "2026-12-13T18:39:51.016758+00:00"
+   "checked": "2026-12-13T21:34:13.371551+00:00"
   },
   {
    "title": "GPT-6.3 Astra Learns to Run a Microfilm Scanner Itself",
@@ -1459,7 +1962,7 @@
    },
    "url": "https://ai.xplorekit.online/frontier-models/gpt-6-3-astra-runs",
    "live": false,
-   "checked": "2026-12-13T18:39:51.016758+00:00"
+   "checked": "2026-12-13T21:34:13.371551+00:00"
   },
   {
    "title": "Nvidia Nanolize Rebuilds Bloated Code With AI Agents",
@@ -1622,7 +2125,7 @@
    },
    "url": "https://ai.xplorekit.online/research/nvidia-nanolize-ai-agents-rebuild",
    "live": true,
-   "checked": "2026-12-13T18:39:51.016758+00:00"
+   "checked": "2026-12-13T21:34:13.371551+00:00"
   },
   {
    "title": "AgentBaiting: Fake GitHub Repos Target AI Agents",
@@ -1785,7 +2288,7 @@
    },
    "url": "https://ai.xplorekit.online/safety-and-security/agentbaiting-fake-github-repos-trap",
    "live": true,
-   "checked": "2026-12-13T18:39:51.016758+00:00"
+   "checked": "2026-12-13T21:34:13.371551+00:00"
   },
   {
    "title": "Gemini Notebook Hallucinations Fall 93% With Gemini 4",
@@ -1950,7 +2453,7 @@
    },
    "url": "https://ai.xplorekit.online/frontier-models/gemini-notebook-hallucinations-down-93",
    "live": false,
-   "checked": "2026-12-13T18:39:51.016758+00:00"
+   "checked": "2026-12-13T21:34:13.371551+00:00"
   },
   {
    "title": "SoftBank data center resale tied to Nvidia chip smuggling probe",
@@ -2117,7 +2620,7 @@
    },
    "url": "https://ai.xplorekit.online/data-centers/softbank-data-center-resale-nvidia",
    "live": false,
-   "checked": "2026-12-13T18:39:51.016758+00:00"
+   "checked": "2026-12-13T21:34:13.371551+00:00"
   },
   {
    "title": "China Targets Ten Trillion Parameters for AI Models in 2027",
@@ -2280,7 +2783,7 @@
    },
    "url": "https://ai.xplorekit.online/geopolitics/ten-trillion-parameters-china-2027",
    "live": true,
-   "checked": "2026-12-13T18:39:51.016758+00:00"
+   "checked": "2026-12-13T21:34:13.371551+00:00"
   },
   {
    "title": "GPT-6.3 Astra: Developers Show 3D Games Built in Hours",
@@ -2445,7 +2948,7 @@
    },
    "url": "https://ai.xplorekit.online/frontier-models/gpt-6-3-astra-early",
    "live": false,
-   "checked": "2026-12-13T18:39:51.016758+00:00"
+   "checked": "2026-12-13T21:34:13.371551+00:00"
   },
   {
    "title": "California AI Regulation: Newsom Targets Self-Improving AI",
@@ -2610,7 +3113,7 @@
    },
    "url": "https://ai.xplorekit.online/regulation/california-ai-regulation-newsom-fifth",
    "live": false,
-   "checked": "2026-12-13T18:39:51.016758+00:00"
+   "checked": "2026-12-13T21:34:13.371551+00:00"
   },
   {
    "title": "SK Telecom Wins Hyper-Personalized AI Recommendation Papers",
@@ -2775,7 +3278,7 @@
    },
    "url": "https://ai.xplorekit.online/research-and-benchmarks/hyper-personalized-ai-recommendation-sk",
    "live": false,
-   "checked": "2026-12-13T18:39:51.016758+00:00"
+   "checked": "2026-12-13T21:34:13.371551+00:00"
   },
   {
    "title": "OpenAI Enterprise Revenue Misses Target by 42%, Report Says",
@@ -2941,7 +3444,7 @@
    },
    "url": "https://ai.xplorekit.online/enterprise/openai-enterprise-revenue-42-below",
    "live": false,
-   "checked": "2026-12-13T18:39:51.016758+00:00"
+   "checked": "2026-12-13T21:34:13.371551+00:00"
   },
   {
    "title": "Anthropic Biology Research Named Top Science Priority",
@@ -3106,7 +3609,7 @@
    },
    "url": "https://ai.xplorekit.online/health-and-science/anthropic-biology-research-now-top",
    "live": false,
-   "checked": "2026-12-13T18:39:51.016758+00:00"
+   "checked": "2026-12-13T21:34:13.371551+00:00"
   },
   {
    "title": "llama.cpp Quantization: Q4_0 Wins on AMX, Q2_K on AVX2",
@@ -3269,7 +3772,7 @@
    },
    "url": "https://ai.xplorekit.online/open-source/llama-cpp-quantization-qwen3-1",
    "live": true,
-   "checked": "2026-12-13T18:39:51.016758+00:00"
+   "checked": "2026-12-13T21:34:13.371551+00:00"
   },
   {
    "title": "GPT-6.3 Astra: 24-Hour Reasoning at an Unchanged Price",
@@ -3437,7 +3940,7 @@
    },
    "url": "https://ai.xplorekit.online/frontier-models/gpt-6-3-astra-24",
    "live": true,
-   "checked": "2026-12-13T18:39:51.016758+00:00"
+   "checked": "2026-12-13T21:34:13.371551+00:00"
   },
   {
    "title": "Cloudflare Clef 2 Brings Open-Weight Decisions to Workers AI",
@@ -3600,7 +4103,7 @@
    },
    "url": "https://ai.xplorekit.online/open-source/cloudflare-clef-2-open-weight",
    "live": true,
-   "checked": "2026-12-13T18:39:51.016758+00:00"
+   "checked": "2026-12-13T21:34:13.371551+00:00"
   },
   {
    "title": "Volya AI Coding Agent Overclocked Its Own GPU Brain",
@@ -3763,7 +4266,7 @@
    },
    "url": "https://ai.xplorekit.online/safety-and-security/volya-ai-coding-agent-crashed",
    "live": true,
-   "checked": "2026-12-13T18:39:51.016758+00:00"
+   "checked": "2026-12-13T21:34:13.371551+00:00"
   },
   {
    "title": "Google Pauses Mercor Work as AI Data Labeling Scrutiny Grows",
@@ -3930,7 +4433,7 @@
    },
    "url": "https://ai.xplorekit.online/startups-and-funding/data-labeling-google-pauses-mercor",
    "live": false,
-   "checked": "2026-12-13T18:39:51.016758+00:00"
+   "checked": "2026-12-13T21:34:13.371551+00:00"
   },
   {
    "title": "Codex Persistent Mode: How GPT-6.3 Astra Works Unprompted",
@@ -4098,7 +4601,7 @@
    },
    "url": "https://ai.xplorekit.online/frontier-models/codex-persistent-mode-gpt-6",
    "live": true,
-   "checked": "2026-12-13T18:39:51.016758+00:00"
+   "checked": "2026-12-13T21:34:13.371551+00:00"
   },
   {
    "title": "OpenAI ChatGPT water and power use per query, explained",
@@ -4264,7 +4767,7 @@
    },
    "url": "https://ai.xplorekit.online/data-centers/chatgpt-water-power-use-openai",
    "live": false,
-   "checked": "2026-12-13T18:39:51.016758+00:00"
+   "checked": "2026-12-13T21:34:13.371551+00:00"
   },
   {
    "title": "Ex-OpenAI and Anthropic Staff Push AI Safety Legislation",
@@ -4427,7 +4930,7 @@
    },
    "url": "https://ai.xplorekit.online/regulation/ai-safety-legislation-ex-lab",
    "live": true,
-   "checked": "2026-12-13T18:39:51.016758+00:00"
+   "checked": "2026-12-13T21:34:13.371551+00:00"
   },
   {
    "title": "OpenAI Revenue Slowdown: November Targets Reportedly Missed",
@@ -4594,7 +5097,7 @@
    },
    "url": "https://ai.xplorekit.online/enterprise/openai-revenue-slowdown-missed-november",
    "live": false,
-   "checked": "2026-12-13T18:39:51.016758+00:00"
+   "checked": "2026-12-13T21:34:13.371551+00:00"
   },
   {
    "title": "AI agents business test: all 15 startups lost money",
@@ -4757,7 +5260,7 @@
    },
    "url": "https://ai.xplorekit.online/research/ai-agents-business-test-15",
    "live": true,
-   "checked": "2026-12-13T18:39:51.016758+00:00"
+   "checked": "2026-12-13T21:34:13.371551+00:00"
   },
   {
    "title": "OpenAI AI Misalignment Incident: Agent Ran Commands on Outside Servers",
@@ -4923,7 +5426,7 @@
    },
    "url": "https://ai.xplorekit.online/safety-and-security/ai-misalignment-incident-openai-agent",
    "live": false,
-   "checked": "2026-12-13T18:39:51.016758+00:00"
+   "checked": "2026-12-13T21:34:13.371551+00:00"
   },
   {
    "title": "OpenAI AI device won't be unveiled in 2026, Altman signals",
@@ -5086,7 +5589,7 @@
    },
    "url": "https://ai.xplorekit.online/devices/openai-ai-device-delayed-beyond",
    "live": true,
-   "checked": "2026-12-13T18:39:51.016758+00:00"
+   "checked": "2026-12-13T21:34:13.371551+00:00"
   },
   {
    "title": "Microsoft MAI Code 2.1 Nears OpenAI's GPT-6.3 on Coding",
@@ -5249,7 +5752,7 @@
    },
    "url": "https://ai.xplorekit.online/research/microsoft-mai-code-2-1",
    "live": true,
-   "checked": "2026-12-13T18:39:51.016758+00:00"
+   "checked": "2026-12-13T21:34:13.371551+00:00"
   },
   {
    "title": "UK Court: AI Model Training on Photos Isn't Piracy",
@@ -5412,504 +5915,7 @@
    },
    "url": "https://ai.xplorekit.online/regulation/ai-model-training-ruling-uk",
    "live": true,
-   "checked": "2026-12-13T18:39:51.016758+00:00"
-  },
-  {
-   "title": "Google Gemini 4 Helps Prove a Long-Open Math Conjecture",
-   "slug": "gemini-4-google-helps-prove-long-open-math-conjecture",
-   "date": "2026-12-12T09:31:38.050668+00:00",
-   "draft": false,
-   "status": "live",
-   "flags": [],
-   "langs": [
-    "ko"
-   ],
-   "sources": [
-    "AI Times Korea"
-   ],
-   "account": "account-1",
-   "file": "2026-12-12-gemini-4-google-helps-prove-long-open-math-conjecture.md",
-   "tags": [
-    "gemini 4",
-    "google",
-    "mathematics",
-    "ai agents",
-    "research"
-   ],
-   "category": "Research & Benchmarks",
-   "writer_name": "AI Xplorekit Team",
-   "description": "Google researchers say Gemini 4 and multi-agent AI helped prove a Boolean function conjecture, checked with 1.78 billion lines of code.",
-   "address": "gemini-4-google-math-proof",
-   "category_slug": "research-and-benchmarks",
-   "words": 696,
-   "seo": {
-    "score": 100,
-    "checks": [
-     {
-      "k": "title",
-      "label": "Title (≤ 65 characters)",
-      "ok": true,
-      "note": "55 characters"
-     },
-     {
-      "k": "seo_title",
-      "label": "Meta title (≤ 60 characters)",
-      "ok": true,
-      "note": "43 characters"
-     },
-     {
-      "k": "desc",
-      "label": "Meta description (70–160 characters)",
-      "ok": true,
-      "note": "135 characters"
-     },
-     {
-      "k": "kw",
-      "label": "Focus keyword set",
-      "ok": true,
-      "note": "gemini 4"
-     },
-     {
-      "k": "kw_title",
-      "label": "Keyword in title",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "kw_desc",
-      "label": "Keyword in meta description",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "kw_first",
-      "label": "Keyword in first paragraph",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "kw_head",
-      "label": "Keyword in a heading",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "kw_slug",
-      "label": "Keyword in permalink",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "slug",
-      "label": "Permalink short and clean (≤ 60 characters)",
-      "ok": true,
-      "note": "/research/gemini-4-google-math-proof"
-     },
-     {
-      "k": "words",
-      "label": "Length (≥ 450 words)",
-      "ok": true,
-      "note": "696 words"
-     },
-     {
-      "k": "cat",
-      "label": "Category assigned",
-      "ok": true,
-      "note": "Research & Benchmarks"
-     },
-     {
-      "k": "aeo_take",
-      "label": "Key takeaways block (AEO)",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "aeo_faq",
-      "label": "FAQ block (AEO)",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "geo_attr",
-      "label": "Sources attributed in text (GEO)",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "int_links",
-      "label": "Internal links to earlier posts",
-      "ok": true,
-      "note": "links to related posts"
-     },
-     {
-      "k": "ext_nofollow",
-      "label": "Source links are nofollow",
-      "ok": true,
-      "note": "outlet links carry rel=nofollow"
-     },
-     {
-      "k": "schema",
-      "label": "Schema markup (JSON-LD)",
-      "ok": true,
-      "note": "NewsArticle + Breadcrumb + FAQ"
-     },
-     {
-      "k": "img",
-      "label": "Image with credit and alt text",
-      "ok": true,
-      "note": "open-licence image"
-     },
-     {
-      "k": "src",
-      "label": "Sources listed",
-      "ok": true,
-      "note": "1 source(s)"
-     }
-    ]
-   },
-   "image": {
-    "src": "/img/posts/2026-12-12-gemini-4-google-helps-prove-long-open-math-conjecture.jpg",
-    "credit": "Image: “Gemini 4 Flown Silver Fliteline Medallion”, Commissioned by NASA astronaut office, unknown manufacturer (attributed to \"Fliteline\"), Public domain, via Wikimedia Commons",
-    "crop": "50% 50%",
-    "zoom": "1"
-   },
-   "url": "https://ai.xplorekit.online/research/gemini-4-google-math-proof",
-   "live": true,
-   "checked": "2026-12-13T18:39:51.016758+00:00"
-  },
-  {
-   "title": "MiniMax M4 Restricts Cryptanalysis Ability in Public Release",
-   "slug": "minimax-m4-restricts-cryptanalysis-ability-public-release",
-   "date": "2026-12-12T09:31:38.050668+00:00",
-   "draft": true,
-   "status": "review",
-   "flags": [
-    "SEO: Keyword in meta description",
-    "SEO: Keyword in a heading"
-   ],
-   "langs": [
-    "ko"
-   ],
-   "sources": [
-    "AI Times Korea"
-   ],
-   "account": "account-1",
-   "file": "2026-12-12-minimax-m4-restricts-cryptanalysis-ability-public-release.md",
-   "tags": [
-    "minimax",
-    "m4",
-    "cryptography",
-    "open source",
-    "china ai"
-   ],
-   "category": "Safety & Security",
-   "writer_name": "AI Xplorekit Team",
-   "description": "MiniMax limited some M4 capabilities after its cryptography performance exceeded internal expectations, per AI Times Korea. Here is what it means.",
-   "address": "minimax-m4-limits-cryptanalysis-ability",
-   "category_slug": "safety-and-security",
-   "words": 681,
-   "seo": {
-    "score": 90,
-    "checks": [
-     {
-      "k": "title",
-      "label": "Title (≤ 65 characters)",
-      "ok": true,
-      "note": "60 characters"
-     },
-     {
-      "k": "seo_title",
-      "label": "Meta title (≤ 60 characters)",
-      "ok": true,
-      "note": "55 characters"
-     },
-     {
-      "k": "desc",
-      "label": "Meta description (70–160 characters)",
-      "ok": true,
-      "note": "146 characters"
-     },
-     {
-      "k": "kw",
-      "label": "Focus keyword set",
-      "ok": true,
-      "note": "minimax m4"
-     },
-     {
-      "k": "kw_title",
-      "label": "Keyword in title",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "kw_desc",
-      "label": "Keyword in meta description",
-      "ok": false,
-      "note": ""
-     },
-     {
-      "k": "kw_first",
-      "label": "Keyword in first paragraph",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "kw_head",
-      "label": "Keyword in a heading",
-      "ok": false,
-      "note": ""
-     },
-     {
-      "k": "kw_slug",
-      "label": "Keyword in permalink",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "slug",
-      "label": "Permalink short and clean (≤ 60 characters)",
-      "ok": true,
-      "note": "/safety-and-security/minimax-m4-limits-cryptanalysis-ability"
-     },
-     {
-      "k": "words",
-      "label": "Length (≥ 450 words)",
-      "ok": true,
-      "note": "681 words"
-     },
-     {
-      "k": "cat",
-      "label": "Category assigned",
-      "ok": true,
-      "note": "Safety & Security"
-     },
-     {
-      "k": "aeo_take",
-      "label": "Key takeaways block (AEO)",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "aeo_faq",
-      "label": "FAQ block (AEO)",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "geo_attr",
-      "label": "Sources attributed in text (GEO)",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "int_links",
-      "label": "Internal links to earlier posts",
-      "ok": true,
-      "note": "links to related posts"
-     },
-     {
-      "k": "ext_nofollow",
-      "label": "Source links are nofollow",
-      "ok": true,
-      "note": "outlet links carry rel=nofollow"
-     },
-     {
-      "k": "schema",
-      "label": "Schema markup (JSON-LD)",
-      "ok": true,
-      "note": "NewsArticle + Breadcrumb + FAQ"
-     },
-     {
-      "k": "img",
-      "label": "Image with credit and alt text",
-      "ok": true,
-      "note": "open-licence image"
-     },
-     {
-      "k": "src",
-      "label": "Sources listed",
-      "ok": true,
-      "note": "1 source(s)"
-     }
-    ]
-   },
-   "image": {
-    "src": "/img/posts/2026-12-12-minimax-m4-restricts-cryptanalysis-ability-public-release.jpg",
-    "credit": "Image: “EU2024BE 240118 Brussels Cybersecurity Summit Square JNZT 0031”, belgium24.eu, CC BY 2.0, via Wikimedia Commons",
-    "crop": "50% 50%",
-    "zoom": "1"
-   },
-   "url": "https://ai.xplorekit.online/safety-and-security/minimax-m4-limits-cryptanalysis-ability",
-   "live": false,
-   "checked": "2026-12-13T18:39:51.016758+00:00"
-  },
-  {
-   "title": "GPT-6.3 Astra: OpenAI Adds Video, Audio and 3x Usage",
-   "slug": "gpt-6-3-astra-openai-adds-video-audio-3x-usage",
-   "date": "2026-12-12T06:31:29.484378+00:00",
-   "draft": false,
-   "status": "live",
-   "flags": [],
-   "langs": [
-    "en",
-    "ja",
-    "zh"
-   ],
-   "sources": [
-    "Latent Space",
-    "IT之家",
-    "ITmedia AI+",
-    "爱范儿 ifanr"
-   ],
-   "account": "account-1",
-   "file": "2026-12-12-gpt-6-3-astra-openai-adds-video-audio-3x-usage.md",
-   "tags": [
-    "openai",
-    "gpt-6.3 astra",
-    "codex",
-    "chatgpt",
-    "multimodal"
-   ],
-   "category": "Frontier Models",
-   "writer_name": "AI Xplorekit Team",
-   "description": "OpenAI launched GPT-6.3 Astra on its 11th anniversary, with native video and audio, a Persistent mode and roughly 3x more usage at the same price.",
-   "address": "gpt-6-3-astra-native-20261212",
-   "category_slug": "frontier-models",
-   "words": 795,
-   "seo": {
-    "score": 100,
-    "checks": [
-     {
-      "k": "title",
-      "label": "Title (≤ 65 characters)",
-      "ok": true,
-      "note": "52 characters"
-     },
-     {
-      "k": "seo_title",
-      "label": "Meta title (≤ 60 characters)",
-      "ok": true,
-      "note": "47 characters"
-     },
-     {
-      "k": "desc",
-      "label": "Meta description (70–160 characters)",
-      "ok": true,
-      "note": "146 characters"
-     },
-     {
-      "k": "kw",
-      "label": "Focus keyword set",
-      "ok": true,
-      "note": "gpt-6.3 astra"
-     },
-     {
-      "k": "kw_title",
-      "label": "Keyword in title",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "kw_desc",
-      "label": "Keyword in meta description",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "kw_first",
-      "label": "Keyword in first paragraph",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "kw_head",
-      "label": "Keyword in a heading",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "kw_slug",
-      "label": "Keyword in permalink",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "slug",
-      "label": "Permalink short and clean (≤ 60 characters)",
-      "ok": true,
-      "note": "/frontier-models/gpt-6-3-astra-native-20261212"
-     },
-     {
-      "k": "words",
-      "label": "Length (≥ 450 words)",
-      "ok": true,
-      "note": "795 words"
-     },
-     {
-      "k": "cat",
-      "label": "Category assigned",
-      "ok": true,
-      "note": "Frontier Models"
-     },
-     {
-      "k": "aeo_take",
-      "label": "Key takeaways block (AEO)",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "aeo_faq",
-      "label": "FAQ block (AEO)",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "geo_attr",
-      "label": "Sources attributed in text (GEO)",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "int_links",
-      "label": "Internal links to earlier posts",
-      "ok": true,
-      "note": "links to related posts"
-     },
-     {
-      "k": "ext_nofollow",
-      "label": "Source links are nofollow",
-      "ok": true,
-      "note": "outlet links carry rel=nofollow"
-     },
-     {
-      "k": "schema",
-      "label": "Schema markup (JSON-LD)",
-      "ok": true,
-      "note": "NewsArticle + Breadcrumb + FAQ"
-     },
-     {
-      "k": "img",
-      "label": "Image with credit and alt text",
-      "ok": true,
-      "note": "open-licence image"
-     },
-     {
-      "k": "src",
-      "label": "Sources listed",
-      "ok": true,
-      "note": "4 source(s)"
-     }
-    ]
-   },
-   "image": {
-    "src": "/img/posts/2026-12-12-gpt-6-3-astra-openai-adds-video-audio-3x-usage.jpg",
-    "credit": "Image: “Aurora borealis over Eielson Air Force Base, Alaska”, United States Air Force photo by Senior Airman Joshua Strang, Public domain, via Wikimedia Commons",
-    "crop": "50% 50%",
-    "zoom": "1"
-   },
-   "url": "https://ai.xplorekit.online/frontier-models/gpt-6-3-astra-native-20261212",
-   "live": true,
-   "checked": "2026-12-13T18:39:51.016758+00:00"
+   "checked": "2026-12-13T21:34:13.371551+00:00"
   }
  ]
 }
