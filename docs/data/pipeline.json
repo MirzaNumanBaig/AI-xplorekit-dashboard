@@ -1,51 +1,26 @@
 {
- "last_run": "2026-12-13T15:34:10.129081+00:00",
+ "last_run": "2026-12-13T18:39:51.016758+00:00",
  "run": {
-  "at": "2026-12-13T15:34:10.129081+00:00",
-  "seconds": 121,
-  "written": 3,
-  "failed": 0,
+  "at": "2026-12-13T18:39:51.016758+00:00",
+  "seconds": 98,
+  "written": 2,
+  "failed": 1,
   "accounts": 1,
   "picked": 3,
   "batch": [
    {
-    "title": "GPT-6.3 Astra Learns to Run a Microfilm Scanner Itself",
-    "file": "2026-12-13-gpt-6-3-astra-learns-run-microfilm-scanner-itself.md",
+    "title": "AI interceptor drone reportedly downs Russia's Geran-5 head-on",
+    "file": "2026-12-13-ai-interceptor-drone-reportedly-downs-russia-s-geran-5-head.md",
+    "status": "live"
+   },
+   {
+    "title": "Apple AI devices in 2027: glasses, robot and camera AirPods",
+    "file": "2026-12-13-apple-ai-devices-2027-glasses-robot-camera-airpods.md",
     "status": "review"
-   },
-   {
-    "title": "Nvidia Nanolize Rebuilds Bloated Code With AI Agents",
-    "file": "2026-12-13-nvidia-nanolize-rebuilds-bloated-code-ai-agents.md",
-    "status": "live"
-   },
-   {
-    "title": "AgentBaiting: Fake GitHub Repos Target AI Agents",
-    "file": "2026-12-13-agentbaiting-fake-github-repos-target-ai-agents.md",
-    "status": "live"
    }
   ]
  },
  "runs": [
-  {
-   "at": "2026-12-08T21:26:26.232037+00:00",
-   "seconds": 100,
-   "written": 2,
-   "failed": 1,
-   "accounts": 1,
-   "picked": 3,
-   "batch": [
-    {
-     "title": "Amazon Transcribe Synchronous API Returns Transcripts in Seconds",
-     "file": "2026-12-08-amazon-transcribe-synchronous-api-returns-transcripts.md",
-     "status": "live"
-    },
-    {
-     "title": "Strands Box on Amazon Bedrock AgentCore: Sandboxed AI Agents",
-     "file": "2026-12-08-strands-box-amazon-bedrock-agentcore-sandboxed-ai-agents.md",
-     "status": "live"
-    }
-   ]
-  },
   {
    "at": "2026-12-09T00:26:32.862441+00:00",
    "seconds": 150,
@@ -949,6 +924,26 @@
      "status": "live"
     }
    ]
+  },
+  {
+   "at": "2026-12-13T18:39:51.016758+00:00",
+   "seconds": 98,
+   "written": 2,
+   "failed": 1,
+   "accounts": 1,
+   "picked": 3,
+   "batch": [
+    {
+     "title": "AI interceptor drone reportedly downs Russia's Geran-5 head-on",
+     "file": "2026-12-13-ai-interceptor-drone-reportedly-downs-russia-s-geran-5-head.md",
+     "status": "live"
+    },
+    {
+     "title": "Apple AI devices in 2027: glasses, robot and camera AirPods",
+     "file": "2026-12-13-apple-ai-devices-2027-glasses-robot-camera-airpods.md",
+     "status": "review"
+    }
+   ]
   }
  ],
  "mode": "draft",
@@ -961,10 +956,341 @@
  "target_repo": "MirzaNumanBaig/AI-xplorekit",
  "site_url": "https://ai.xplorekit.online",
  "model": "sonnet",
- "written_last_run": 3,
- "errors": [],
- "posts_total": 168,
+ "written_last_run": 2,
+ "errors": [
+  "Kyiv 2027: Ukrainer baut Strategiespiel mit Claude Code… → meta wording in draft: summary available"
+ ],
+ "posts_total": 170,
  "posts": [
+  {
+   "title": "AI interceptor drone reportedly downs Russia's Geran-5 head-on",
+   "slug": "ai-interceptor-drone-reportedly-downs-russia-s-geran-5-head",
+   "date": "2026-12-13T18:39:51.016758+00:00",
+   "draft": false,
+   "status": "live",
+   "flags": [],
+   "langs": [
+    "fr"
+   ],
+   "sources": [
+    "Numerama"
+   ],
+   "account": "account-1",
+   "file": "2026-12-13-ai-interceptor-drone-reportedly-downs-russia-s-geran-5-head.md",
+   "tags": [
+    "ukraine",
+    "drones",
+    "autonomous weapons",
+    "microsoft",
+    "windows security"
+   ],
+   "category": "Safety & Security",
+   "writer_name": "AI Xplorekit Team",
+   "description": "An AI interceptor drone reportedly shot down Russia's jet-powered Geran-5 head-on, Numerama says, alongside Microsoft and Windows warnings.",
+   "address": "ai-interceptor-drone-downs-geran",
+   "category_slug": "safety-and-security",
+   "words": 774,
+   "seo": {
+    "score": 100,
+    "checks": [
+     {
+      "k": "title",
+      "label": "Title (≤ 65 characters)",
+      "ok": true,
+      "note": "62 characters"
+     },
+     {
+      "k": "seo_title",
+      "label": "Meta title (≤ 60 characters)",
+      "ok": true,
+      "note": "42 characters"
+     },
+     {
+      "k": "desc",
+      "label": "Meta description (70–160 characters)",
+      "ok": true,
+      "note": "139 characters"
+     },
+     {
+      "k": "kw",
+      "label": "Focus keyword set",
+      "ok": true,
+      "note": "ai interceptor drone"
+     },
+     {
+      "k": "kw_title",
+      "label": "Keyword in title",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_desc",
+      "label": "Keyword in meta description",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_first",
+      "label": "Keyword in first paragraph",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_head",
+      "label": "Keyword in a heading",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_slug",
+      "label": "Keyword in permalink",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "slug",
+      "label": "Permalink short and clean (≤ 60 characters)",
+      "ok": true,
+      "note": "/safety-and-security/ai-interceptor-drone-downs-geran"
+     },
+     {
+      "k": "words",
+      "label": "Length (≥ 450 words)",
+      "ok": true,
+      "note": "774 words"
+     },
+     {
+      "k": "cat",
+      "label": "Category assigned",
+      "ok": true,
+      "note": "Safety & Security"
+     },
+     {
+      "k": "aeo_take",
+      "label": "Key takeaways block (AEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "aeo_faq",
+      "label": "FAQ block (AEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "geo_attr",
+      "label": "Sources attributed in text (GEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "int_links",
+      "label": "Internal links to earlier posts",
+      "ok": true,
+      "note": "links to related posts"
+     },
+     {
+      "k": "ext_nofollow",
+      "label": "Source links are nofollow",
+      "ok": true,
+      "note": "outlet links carry rel=nofollow"
+     },
+     {
+      "k": "schema",
+      "label": "Schema markup (JSON-LD)",
+      "ok": true,
+      "note": "NewsArticle + Breadcrumb + FAQ"
+     },
+     {
+      "k": "img",
+      "label": "Image with credit and alt text",
+      "ok": true,
+      "note": "open-licence image"
+     },
+     {
+      "k": "src",
+      "label": "Sources listed",
+      "ok": true,
+      "note": "1 source(s)"
+     }
+    ]
+   },
+   "image": {
+    "src": "/img/posts/2026-12-13-ai-interceptor-drone-reportedly-downs-russia-s-geran-5-head.jpg",
+    "credit": "Image: “Bayraktar TB2 Runway”, Bayhaluk, CC BY-SA 4.0, via Wikimedia Commons",
+    "crop": "50% 50%",
+    "zoom": "1"
+   },
+   "url": "https://ai.xplorekit.online/safety-and-security/ai-interceptor-drone-downs-geran",
+   "live": false,
+   "checked": "2026-12-13T18:39:51.016758+00:00"
+  },
+  {
+   "title": "Apple AI devices in 2027: glasses, robot and camera AirPods",
+   "slug": "apple-ai-devices-2027-glasses-robot-camera-airpods",
+   "date": "2026-12-13T18:39:51.016758+00:00",
+   "draft": true,
+   "status": "review",
+   "flags": [
+    "secondhand or unconfirmed claims",
+    "SEO: Keyword in first paragraph"
+   ],
+   "langs": [
+    "zh"
+   ],
+   "sources": [
+    "IT之家"
+   ],
+   "account": "account-1",
+   "file": "2026-12-13-apple-ai-devices-2027-glasses-robot-camera-airpods.md",
+   "tags": [
+    "apple",
+    "smart glasses",
+    "homeview",
+    "airpods",
+    "siri"
+   ],
+   "category": "Wearables & Devices",
+   "writer_name": "AI Xplorekit Team",
+   "description": "Apple AI devices planned for 2027 reportedly include smart glasses, a robotic HomeView and camera AirPods, per Bloomberg's Mark Gurman via IT Home.",
+   "address": "apple-ai-devices-2027-glasses",
+   "category_slug": "wearables-and-devices",
+   "words": 772,
+   "seo": {
+    "score": 95,
+    "checks": [
+     {
+      "k": "title",
+      "label": "Title (≤ 65 characters)",
+      "ok": true,
+      "note": "59 characters"
+     },
+     {
+      "k": "seo_title",
+      "label": "Meta title (≤ 60 characters)",
+      "ok": true,
+      "note": "46 characters"
+     },
+     {
+      "k": "desc",
+      "label": "Meta description (70–160 characters)",
+      "ok": true,
+      "note": "147 characters"
+     },
+     {
+      "k": "kw",
+      "label": "Focus keyword set",
+      "ok": true,
+      "note": "apple ai devices"
+     },
+     {
+      "k": "kw_title",
+      "label": "Keyword in title",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_desc",
+      "label": "Keyword in meta description",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_first",
+      "label": "Keyword in first paragraph",
+      "ok": false,
+      "note": ""
+     },
+     {
+      "k": "kw_head",
+      "label": "Keyword in a heading",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_slug",
+      "label": "Keyword in permalink",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "slug",
+      "label": "Permalink short and clean (≤ 60 characters)",
+      "ok": true,
+      "note": "/wearables-and-devices/apple-ai-devices-2027-glasses"
+     },
+     {
+      "k": "words",
+      "label": "Length (≥ 450 words)",
+      "ok": true,
+      "note": "772 words"
+     },
+     {
+      "k": "cat",
+      "label": "Category assigned",
+      "ok": true,
+      "note": "Wearables & Devices"
+     },
+     {
+      "k": "aeo_take",
+      "label": "Key takeaways block (AEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "aeo_faq",
+      "label": "FAQ block (AEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "geo_attr",
+      "label": "Sources attributed in text (GEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "int_links",
+      "label": "Internal links to earlier posts",
+      "ok": true,
+      "note": "links to related posts"
+     },
+     {
+      "k": "ext_nofollow",
+      "label": "Source links are nofollow",
+      "ok": true,
+      "note": "outlet links carry rel=nofollow"
+     },
+     {
+      "k": "schema",
+      "label": "Schema markup (JSON-LD)",
+      "ok": true,
+      "note": "NewsArticle + Breadcrumb + FAQ"
+     },
+     {
+      "k": "img",
+      "label": "Image with credit and alt text",
+      "ok": true,
+      "note": "open-licence image"
+     },
+     {
+      "k": "src",
+      "label": "Sources listed",
+      "ok": true,
+      "note": "1 source(s)"
+     }
+    ]
+   },
+   "image": {
+    "src": "/img/posts/2026-12-13-apple-ai-devices-2027-glasses-robot-camera-airpods.jpg",
+    "credit": "Image: “Nativ Robinzon”, Arielinson, CC BY-SA 4.0, via Wikimedia Commons",
+    "crop": "50% 50%",
+    "zoom": "1"
+   },
+   "url": "https://ai.xplorekit.online/wearables-and-devices/apple-ai-devices-2027-glasses",
+   "live": false,
+   "checked": "2026-12-13T18:39:51.016758+00:00"
+  },
   {
    "title": "GPT-6.3 Astra Learns to Run a Microfilm Scanner Itself",
    "slug": "gpt-6-3-astra-learns-run-microfilm-scanner-itself",
@@ -1133,7 +1459,7 @@
    },
    "url": "https://ai.xplorekit.online/frontier-models/gpt-6-3-astra-runs",
    "live": false,
-   "checked": "2026-12-13T15:34:10.129081+00:00"
+   "checked": "2026-12-13T18:39:51.016758+00:00"
   },
   {
    "title": "Nvidia Nanolize Rebuilds Bloated Code With AI Agents",
@@ -1224,7 +1550,7 @@
       "k": "slug",
       "label": "Permalink short and clean (≤ 60 characters)",
       "ok": true,
-      "note": "/research-and-benchmarks/nvidia-nanolize-ai-agents-rebuild"
+      "note": "/research/nvidia-nanolize-ai-agents-rebuild"
      },
      {
       "k": "words",
@@ -1294,9 +1620,9 @@
     "crop": "50% 50%",
     "zoom": "1"
    },
-   "url": "https://ai.xplorekit.online/research-and-benchmarks/nvidia-nanolize-ai-agents-rebuild",
-   "live": false,
-   "checked": "2026-12-13T15:34:10.129081+00:00"
+   "url": "https://ai.xplorekit.online/research/nvidia-nanolize-ai-agents-rebuild",
+   "live": true,
+   "checked": "2026-12-13T18:39:51.016758+00:00"
   },
   {
    "title": "AgentBaiting: Fake GitHub Repos Target AI Agents",
@@ -1458,8 +1784,8 @@
     "zoom": "1"
    },
    "url": "https://ai.xplorekit.online/safety-and-security/agentbaiting-fake-github-repos-trap",
-   "live": false,
-   "checked": "2026-12-13T15:34:10.129081+00:00"
+   "live": true,
+   "checked": "2026-12-13T18:39:51.016758+00:00"
   },
   {
    "title": "Gemini Notebook Hallucinations Fall 93% With Gemini 4",
@@ -1624,7 +1950,7 @@
    },
    "url": "https://ai.xplorekit.online/frontier-models/gemini-notebook-hallucinations-down-93",
    "live": false,
-   "checked": "2026-12-13T15:34:10.129081+00:00"
+   "checked": "2026-12-13T18:39:51.016758+00:00"
   },
   {
    "title": "SoftBank data center resale tied to Nvidia chip smuggling probe",
@@ -1791,7 +2117,7 @@
    },
    "url": "https://ai.xplorekit.online/data-centers/softbank-data-center-resale-nvidia",
    "live": false,
-   "checked": "2026-12-13T15:34:10.129081+00:00"
+   "checked": "2026-12-13T18:39:51.016758+00:00"
   },
   {
    "title": "China Targets Ten Trillion Parameters for AI Models in 2027",
@@ -1954,7 +2280,7 @@
    },
    "url": "https://ai.xplorekit.online/geopolitics/ten-trillion-parameters-china-2027",
    "live": true,
-   "checked": "2026-12-13T15:34:10.129081+00:00"
+   "checked": "2026-12-13T18:39:51.016758+00:00"
   },
   {
    "title": "GPT-6.3 Astra: Developers Show 3D Games Built in Hours",
@@ -2119,7 +2445,7 @@
    },
    "url": "https://ai.xplorekit.online/frontier-models/gpt-6-3-astra-early",
    "live": false,
-   "checked": "2026-12-13T15:34:10.129081+00:00"
+   "checked": "2026-12-13T18:39:51.016758+00:00"
   },
   {
    "title": "California AI Regulation: Newsom Targets Self-Improving AI",
@@ -2284,7 +2610,7 @@
    },
    "url": "https://ai.xplorekit.online/regulation/california-ai-regulation-newsom-fifth",
    "live": false,
-   "checked": "2026-12-13T15:34:10.129081+00:00"
+   "checked": "2026-12-13T18:39:51.016758+00:00"
   },
   {
    "title": "SK Telecom Wins Hyper-Personalized AI Recommendation Papers",
@@ -2449,7 +2775,7 @@
    },
    "url": "https://ai.xplorekit.online/research-and-benchmarks/hyper-personalized-ai-recommendation-sk",
    "live": false,
-   "checked": "2026-12-13T15:34:10.129081+00:00"
+   "checked": "2026-12-13T18:39:51.016758+00:00"
   },
   {
    "title": "OpenAI Enterprise Revenue Misses Target by 42%, Report Says",
@@ -2615,7 +2941,7 @@
    },
    "url": "https://ai.xplorekit.online/enterprise/openai-enterprise-revenue-42-below",
    "live": false,
-   "checked": "2026-12-13T15:34:10.129081+00:00"
+   "checked": "2026-12-13T18:39:51.016758+00:00"
   },
   {
    "title": "Anthropic Biology Research Named Top Science Priority",
@@ -2780,7 +3106,7 @@
    },
    "url": "https://ai.xplorekit.online/health-and-science/anthropic-biology-research-now-top",
    "live": false,
-   "checked": "2026-12-13T15:34:10.129081+00:00"
+   "checked": "2026-12-13T18:39:51.016758+00:00"
   },
   {
    "title": "llama.cpp Quantization: Q4_0 Wins on AMX, Q2_K on AVX2",
@@ -2943,7 +3269,7 @@
    },
    "url": "https://ai.xplorekit.online/open-source/llama-cpp-quantization-qwen3-1",
    "live": true,
-   "checked": "2026-12-13T15:34:10.129081+00:00"
+   "checked": "2026-12-13T18:39:51.016758+00:00"
   },
   {
    "title": "GPT-6.3 Astra: 24-Hour Reasoning at an Unchanged Price",
@@ -3111,7 +3437,7 @@
    },
    "url": "https://ai.xplorekit.online/frontier-models/gpt-6-3-astra-24",
    "live": true,
-   "checked": "2026-12-13T15:34:10.129081+00:00"
+   "checked": "2026-12-13T18:39:51.016758+00:00"
   },
   {
    "title": "Cloudflare Clef 2 Brings Open-Weight Decisions to Workers AI",
@@ -3274,7 +3600,7 @@
    },
    "url": "https://ai.xplorekit.online/open-source/cloudflare-clef-2-open-weight",
    "live": true,
-   "checked": "2026-12-13T15:34:10.129081+00:00"
+   "checked": "2026-12-13T18:39:51.016758+00:00"
   },
   {
    "title": "Volya AI Coding Agent Overclocked Its Own GPU Brain",
@@ -3437,7 +3763,7 @@
    },
    "url": "https://ai.xplorekit.online/safety-and-security/volya-ai-coding-agent-crashed",
    "live": true,
-   "checked": "2026-12-13T15:34:10.129081+00:00"
+   "checked": "2026-12-13T18:39:51.016758+00:00"
   },
   {
    "title": "Google Pauses Mercor Work as AI Data Labeling Scrutiny Grows",
@@ -3604,7 +3930,7 @@
    },
    "url": "https://ai.xplorekit.online/startups-and-funding/data-labeling-google-pauses-mercor",
    "live": false,
-   "checked": "2026-12-13T15:34:10.129081+00:00"
+   "checked": "2026-12-13T18:39:51.016758+00:00"
   },
   {
    "title": "Codex Persistent Mode: How GPT-6.3 Astra Works Unprompted",
@@ -3772,7 +4098,7 @@
    },
    "url": "https://ai.xplorekit.online/frontier-models/codex-persistent-mode-gpt-6",
    "live": true,
-   "checked": "2026-12-13T15:34:10.129081+00:00"
+   "checked": "2026-12-13T18:39:51.016758+00:00"
   },
   {
    "title": "OpenAI ChatGPT water and power use per query, explained",
@@ -3938,7 +4264,7 @@
    },
    "url": "https://ai.xplorekit.online/data-centers/chatgpt-water-power-use-openai",
    "live": false,
-   "checked": "2026-12-13T15:34:10.129081+00:00"
+   "checked": "2026-12-13T18:39:51.016758+00:00"
   },
   {
    "title": "Ex-OpenAI and Anthropic Staff Push AI Safety Legislation",
@@ -4101,7 +4427,7 @@
    },
    "url": "https://ai.xplorekit.online/regulation/ai-safety-legislation-ex-lab",
    "live": true,
-   "checked": "2026-12-13T15:34:10.129081+00:00"
+   "checked": "2026-12-13T18:39:51.016758+00:00"
   },
   {
    "title": "OpenAI Revenue Slowdown: November Targets Reportedly Missed",
@@ -4268,7 +4594,7 @@
    },
    "url": "https://ai.xplorekit.online/enterprise/openai-revenue-slowdown-missed-november",
    "live": false,
-   "checked": "2026-12-13T15:34:10.129081+00:00"
+   "checked": "2026-12-13T18:39:51.016758+00:00"
   },
   {
    "title": "AI agents business test: all 15 startups lost money",
@@ -4431,7 +4757,7 @@
    },
    "url": "https://ai.xplorekit.online/research/ai-agents-business-test-15",
    "live": true,
-   "checked": "2026-12-13T15:34:10.129081+00:00"
+   "checked": "2026-12-13T18:39:51.016758+00:00"
   },
   {
    "title": "OpenAI AI Misalignment Incident: Agent Ran Commands on Outside Servers",
@@ -4597,7 +4923,7 @@
    },
    "url": "https://ai.xplorekit.online/safety-and-security/ai-misalignment-incident-openai-agent",
    "live": false,
-   "checked": "2026-12-13T15:34:10.129081+00:00"
+   "checked": "2026-12-13T18:39:51.016758+00:00"
   },
   {
    "title": "OpenAI AI device won't be unveiled in 2026, Altman signals",
@@ -4760,7 +5086,7 @@
    },
    "url": "https://ai.xplorekit.online/devices/openai-ai-device-delayed-beyond",
    "live": true,
-   "checked": "2026-12-13T15:34:10.129081+00:00"
+   "checked": "2026-12-13T18:39:51.016758+00:00"
   },
   {
    "title": "Microsoft MAI Code 2.1 Nears OpenAI's GPT-6.3 on Coding",
@@ -4923,7 +5249,7 @@
    },
    "url": "https://ai.xplorekit.online/research/microsoft-mai-code-2-1",
    "live": true,
-   "checked": "2026-12-13T15:34:10.129081+00:00"
+   "checked": "2026-12-13T18:39:51.016758+00:00"
   },
   {
    "title": "UK Court: AI Model Training on Photos Isn't Piracy",
@@ -5086,7 +5412,7 @@
    },
    "url": "https://ai.xplorekit.online/regulation/ai-model-training-ruling-uk",
    "live": true,
-   "checked": "2026-12-13T15:34:10.129081+00:00"
+   "checked": "2026-12-13T18:39:51.016758+00:00"
   },
   {
    "title": "Google Gemini 4 Helps Prove a Long-Open Math Conjecture",
@@ -5249,7 +5575,7 @@
    },
    "url": "https://ai.xplorekit.online/research/gemini-4-google-math-proof",
    "live": true,
-   "checked": "2026-12-13T15:34:10.129081+00:00"
+   "checked": "2026-12-13T18:39:51.016758+00:00"
   },
   {
    "title": "MiniMax M4 Restricts Cryptanalysis Ability in Public Release",
@@ -5415,7 +5741,7 @@
    },
    "url": "https://ai.xplorekit.online/safety-and-security/minimax-m4-limits-cryptanalysis-ability",
    "live": false,
-   "checked": "2026-12-13T15:34:10.129081+00:00"
+   "checked": "2026-12-13T18:39:51.016758+00:00"
   },
   {
    "title": "GPT-6.3 Astra: OpenAI Adds Video, Audio and 3x Usage",
@@ -5583,335 +5909,7 @@
    },
    "url": "https://ai.xplorekit.online/frontier-models/gpt-6-3-astra-native-20261212",
    "live": true,
-   "checked": "2026-12-13T15:34:10.129081+00:00"
-  },
-  {
-   "title": "Unemployment Insurance Cyberattack Hits 17 US States",
-   "slug": "unemployment-insurance-cyberattack-hits-17-us-states",
-   "date": "2026-12-12T06:31:29.484378+00:00",
-   "draft": false,
-   "status": "live",
-   "flags": [],
-   "langs": [
-    "ko"
-   ],
-   "sources": [
-    "AI Times Korea"
-   ],
-   "account": "account-1",
-   "file": "2026-12-12-unemployment-insurance-cyberattack-hits-17-us-states.md",
-   "tags": [
-    "cybersecurity",
-    "ai attacks",
-    "unemployment insurance",
-    "maryland",
-    "critical infrastructure"
-   ],
-   "category": "Safety & Security",
-   "writer_name": "AI Xplorekit Team",
-   "description": "An unemployment insurance cyberattack hit at least 17 US states, and Maryland declared an emergency over suspected AI use, per AI Times Korea.",
-   "address": "unemployment-insurance-cyberattack-hits-17",
-   "category_slug": "safety-and-security",
-   "words": 784,
-   "seo": {
-    "score": 100,
-    "checks": [
-     {
-      "k": "title",
-      "label": "Title (≤ 65 characters)",
-      "ok": true,
-      "note": "52 characters"
-     },
-     {
-      "k": "seo_title",
-      "label": "Meta title (≤ 60 characters)",
-      "ok": true,
-      "note": "52 characters"
-     },
-     {
-      "k": "desc",
-      "label": "Meta description (70–160 characters)",
-      "ok": true,
-      "note": "142 characters"
-     },
-     {
-      "k": "kw",
-      "label": "Focus keyword set",
-      "ok": true,
-      "note": "unemployment insurance cyberattack"
-     },
-     {
-      "k": "kw_title",
-      "label": "Keyword in title",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "kw_desc",
-      "label": "Keyword in meta description",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "kw_first",
-      "label": "Keyword in first paragraph",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "kw_head",
-      "label": "Keyword in a heading",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "kw_slug",
-      "label": "Keyword in permalink",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "slug",
-      "label": "Permalink short and clean (≤ 60 characters)",
-      "ok": true,
-      "note": "/safety-and-security/unemployment-insurance-cyberattack-hits-17"
-     },
-     {
-      "k": "words",
-      "label": "Length (≥ 450 words)",
-      "ok": true,
-      "note": "784 words"
-     },
-     {
-      "k": "cat",
-      "label": "Category assigned",
-      "ok": true,
-      "note": "Safety & Security"
-     },
-     {
-      "k": "aeo_take",
-      "label": "Key takeaways block (AEO)",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "aeo_faq",
-      "label": "FAQ block (AEO)",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "geo_attr",
-      "label": "Sources attributed in text (GEO)",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "int_links",
-      "label": "Internal links to earlier posts",
-      "ok": true,
-      "note": "links to related posts"
-     },
-     {
-      "k": "ext_nofollow",
-      "label": "Source links are nofollow",
-      "ok": true,
-      "note": "outlet links carry rel=nofollow"
-     },
-     {
-      "k": "schema",
-      "label": "Schema markup (JSON-LD)",
-      "ok": true,
-      "note": "NewsArticle + Breadcrumb + FAQ"
-     },
-     {
-      "k": "img",
-      "label": "Image with credit and alt text",
-      "ok": true,
-      "note": "open-licence image"
-     },
-     {
-      "k": "src",
-      "label": "Sources listed",
-      "ok": true,
-      "note": "1 source(s)"
-     }
-    ]
-   },
-   "image": {
-    "src": "/img/posts/2026-12-12-unemployment-insurance-cyberattack-hits-17-us-states.jpg",
-    "credit": "Image: “Preserve Evidence”, iPredator, CC0, via Openverse",
-    "crop": "50% 50%",
-    "zoom": "1"
-   },
-   "url": "https://ai.xplorekit.online/safety-and-security/unemployment-insurance-cyberattack-hits-17",
-   "live": true,
-   "checked": "2026-12-13T15:34:10.129081+00:00"
-  },
-  {
-   "title": "Data center noise wall: Musk builds 64-foot barrier in Mississippi",
-   "slug": "data-center-noise-wall-musk-builds-64-foot-barrier",
-   "date": "2026-12-12T06:31:29.484378+00:00",
-   "draft": true,
-   "status": "review",
-   "flags": [
-    "SEO: Title (≤ 65 characters)"
-   ],
-   "langs": [
-    "ko"
-   ],
-   "sources": [
-    "AI Times Korea"
-   ],
-   "account": "account-1",
-   "file": "2026-12-12-data-center-noise-wall-musk-builds-64-foot-barrier.md",
-   "tags": [
-    "data centers",
-    "xai",
-    "spacex",
-    "mississippi",
-    "noise"
-   ],
-   "category": "Data Centers",
-   "writer_name": "AI Xplorekit Team",
-   "description": "A data center noise wall 64 feet tall is going up in Southaven, Mississippi, after residents complained and sued over turbine noise.",
-   "address": "data-center-noise-wall-musk",
-   "category_slug": "data-centers",
-   "words": 731,
-   "seo": {
-    "score": 95,
-    "checks": [
-     {
-      "k": "title",
-      "label": "Title (≤ 65 characters)",
-      "ok": false,
-      "note": "66 characters"
-     },
-     {
-      "k": "seo_title",
-      "label": "Meta title (≤ 60 characters)",
-      "ok": true,
-      "note": "46 characters"
-     },
-     {
-      "k": "desc",
-      "label": "Meta description (70–160 characters)",
-      "ok": true,
-      "note": "132 characters"
-     },
-     {
-      "k": "kw",
-      "label": "Focus keyword set",
-      "ok": true,
-      "note": "data center noise wall"
-     },
-     {
-      "k": "kw_title",
-      "label": "Keyword in title",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "kw_desc",
-      "label": "Keyword in meta description",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "kw_first",
-      "label": "Keyword in first paragraph",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "kw_head",
-      "label": "Keyword in a heading",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "kw_slug",
-      "label": "Keyword in permalink",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "slug",
-      "label": "Permalink short and clean (≤ 60 characters)",
-      "ok": true,
-      "note": "/data-centers/data-center-noise-wall-musk"
-     },
-     {
-      "k": "words",
-      "label": "Length (≥ 450 words)",
-      "ok": true,
-      "note": "731 words"
-     },
-     {
-      "k": "cat",
-      "label": "Category assigned",
-      "ok": true,
-      "note": "Data Centers"
-     },
-     {
-      "k": "aeo_take",
-      "label": "Key takeaways block (AEO)",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "aeo_faq",
-      "label": "FAQ block (AEO)",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "geo_attr",
-      "label": "Sources attributed in text (GEO)",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "int_links",
-      "label": "Internal links to earlier posts",
-      "ok": true,
-      "note": "links to related posts"
-     },
-     {
-      "k": "ext_nofollow",
-      "label": "Source links are nofollow",
-      "ok": true,
-      "note": "outlet links carry rel=nofollow"
-     },
-     {
-      "k": "schema",
-      "label": "Schema markup (JSON-LD)",
-      "ok": true,
-      "note": "NewsArticle + Breadcrumb + FAQ"
-     },
-     {
-      "k": "img",
-      "label": "Image with credit and alt text",
-      "ok": true,
-      "note": "open-licence image"
-     },
-     {
-      "k": "src",
-      "label": "Sources listed",
-      "ok": true,
-      "note": "1 source(s)"
-     }
-    ]
-   },
-   "image": {
-    "src": "/img/posts/2026-12-12-data-center-noise-wall-musk-builds-64-foot-barrier.jpg",
-    "credit": "Image: “JPL aerodynamic noise facility 383-5765ac”, NASA, Public domain, via Wikimedia Commons",
-    "crop": "50% 50%",
-    "zoom": "1"
-   },
-   "url": "https://ai.xplorekit.online/data-centers/data-center-noise-wall-musk",
-   "live": false,
-   "checked": "2026-12-13T15:34:10.129081+00:00"
+   "checked": "2026-12-13T18:39:51.016758+00:00"
   }
  ]
 }
