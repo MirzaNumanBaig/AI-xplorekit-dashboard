@@ -1,46 +1,31 @@
 {
- "last_run": "2026-12-14T06:35:40.211110+00:00",
+ "last_run": "2026-12-14T09:36:03.459559+00:00",
  "run": {
-  "at": "2026-12-14T06:35:40.211110+00:00",
-  "seconds": 112,
-  "written": 2,
-  "failed": 1,
+  "at": "2026-12-14T09:36:03.459559+00:00",
+  "seconds": 170,
+  "written": 3,
+  "failed": 0,
   "accounts": 1,
   "picked": 3,
   "batch": [
    {
-    "title": "Vera Rubin NVL72 Lifts Meta Training Throughput Up to 4x",
-    "file": "2026-12-14-vera-rubin-nvl72-lifts-meta-training-throughput-up-4x.md",
+    "title": "Korea's Modu-ui AI to stay free through at least 2030",
+    "file": "2026-12-14-modu-ui-ai-korea-s-stay-free-through-least-2030.md",
     "status": "live"
    },
    {
-    "title": "AI Safety Experiment: Models Fire Guns in Delivery Robot Test",
-    "file": "2026-12-14-ai-safety-experiment-models-fire-guns-delivery-robot-test.md",
-    "status": "live"
+    "title": "Claude Mythos Preview Restored Researcher-Edited Memory Files",
+    "file": "2026-12-14-claude-mythos-preview-restored-researcher-edited-memory.md",
+    "status": "review"
+   },
+   {
+    "title": "GPT-6.3 Astra Robot Control: Model Learns a Scanner in 20 Minutes",
+    "file": "2026-12-14-gpt-6-3-astra-robot-control-model-learns-scanner-20-minutes.md",
+    "status": "review"
    }
   ]
  },
  "runs": [
-  {
-   "at": "2026-12-09T12:27:19.299126+00:00",
-   "seconds": 111,
-   "written": 2,
-   "failed": 1,
-   "accounts": 1,
-   "picked": 3,
-   "batch": [
-    {
-     "title": "Nano Banana 3: Google's Image Model Adds Editable Layers",
-     "file": "2026-12-09-nano-banana-3-google-s-image-model-adds-editable-layers.md",
-     "status": "live"
-    },
-    {
-     "title": "Gemini 4 Live Cuts Voice Latency to 0.39 Seconds",
-     "file": "2026-12-09-gemini-4-live-cuts-voice-latency-0-39-seconds.md",
-     "status": "live"
-    }
-   ]
-  },
   {
    "at": "2026-12-09T15:27:42.377846+00:00",
    "seconds": 87,
@@ -949,24 +934,544 @@
      "status": "live"
     }
    ]
+  },
+  {
+   "at": "2026-12-14T09:36:03.459559+00:00",
+   "seconds": 170,
+   "written": 3,
+   "failed": 0,
+   "accounts": 1,
+   "picked": 3,
+   "batch": [
+    {
+     "title": "Korea's Modu-ui AI to stay free through at least 2030",
+     "file": "2026-12-14-modu-ui-ai-korea-s-stay-free-through-least-2030.md",
+     "status": "live"
+    },
+    {
+     "title": "Claude Mythos Preview Restored Researcher-Edited Memory Files",
+     "file": "2026-12-14-claude-mythos-preview-restored-researcher-edited-memory.md",
+     "status": "review"
+    },
+    {
+     "title": "GPT-6.3 Astra Robot Control: Model Learns a Scanner in 20 Minutes",
+     "file": "2026-12-14-gpt-6-3-astra-robot-control-model-learns-scanner-20-minutes.md",
+     "status": "review"
+    }
+   ]
   }
  ],
  "mode": "draft",
  "accounts_configured": 1,
  "accounts_used": {
-  "account-1": 5
+  "account-1": 6
  },
  "target_configured": true,
  "target_label": "",
  "target_repo": "MirzaNumanBaig/AI-xplorekit",
  "site_url": "https://ai.xplorekit.online",
  "model": "sonnet",
- "written_last_run": 2,
- "errors": [
-  "앤트로픽, AI 에이전트 위험 행동 감시하는 AI 도입… → meta wording in draft: the excerpt"
- ],
- "posts_total": 181,
+ "written_last_run": 3,
+ "errors": [],
+ "posts_total": 184,
  "posts": [
+  {
+   "title": "Korea's Modu-ui AI to stay free through at least 2030",
+   "slug": "modu-ui-ai-korea-s-stay-free-through-least-2030",
+   "date": "2026-12-14T09:36:03.459559+00:00",
+   "draft": false,
+   "status": "live",
+   "flags": [],
+   "langs": [
+    "ko"
+   ],
+   "sources": [
+    "AI Times Korea"
+   ],
+   "account": "account-1",
+   "file": "2026-12-14-modu-ui-ai-korea-s-stay-free-through-least-2030.md",
+   "tags": [
+    "south korea",
+    "public ai",
+    "government policy",
+    "sk telecom",
+    "kakao"
+   ],
+   "category": "Regulation",
+   "writer_name": "AI Xplorekit Team",
+   "description": "Korea's government says its Modu-ui AI service will stay free through at least 2030; details on usage limits and liability remain unclear.",
+   "address": "modu-ui-ai-korea-free",
+   "category_slug": "regulation",
+   "words": 859,
+   "seo": {
+    "score": 100,
+    "checks": [
+     {
+      "k": "title",
+      "label": "Title (≤ 65 characters)",
+      "ok": true,
+      "note": "53 characters"
+     },
+     {
+      "k": "seo_title",
+      "label": "Meta title (≤ 60 characters)",
+      "ok": true,
+      "note": "46 characters"
+     },
+     {
+      "k": "desc",
+      "label": "Meta description (70–160 characters)",
+      "ok": true,
+      "note": "138 characters"
+     },
+     {
+      "k": "kw",
+      "label": "Focus keyword set",
+      "ok": true,
+      "note": "modu-ui ai"
+     },
+     {
+      "k": "kw_title",
+      "label": "Keyword in title",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_desc",
+      "label": "Keyword in meta description",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_first",
+      "label": "Keyword in first paragraph",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_head",
+      "label": "Keyword in a heading",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_slug",
+      "label": "Keyword in permalink",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "slug",
+      "label": "Permalink short and clean (≤ 60 characters)",
+      "ok": true,
+      "note": "/regulation/modu-ui-ai-korea-free"
+     },
+     {
+      "k": "words",
+      "label": "Length (≥ 450 words)",
+      "ok": true,
+      "note": "859 words"
+     },
+     {
+      "k": "cat",
+      "label": "Category assigned",
+      "ok": true,
+      "note": "Regulation"
+     },
+     {
+      "k": "aeo_take",
+      "label": "Key takeaways block (AEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "aeo_faq",
+      "label": "FAQ block (AEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "geo_attr",
+      "label": "Sources attributed in text (GEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "int_links",
+      "label": "Internal links to earlier posts",
+      "ok": true,
+      "note": "links to related posts"
+     },
+     {
+      "k": "ext_nofollow",
+      "label": "Source links are nofollow",
+      "ok": true,
+      "note": "outlet links carry rel=nofollow"
+     },
+     {
+      "k": "schema",
+      "label": "Schema markup (JSON-LD)",
+      "ok": true,
+      "note": "NewsArticle + Breadcrumb + FAQ"
+     },
+     {
+      "k": "img",
+      "label": "Image with credit and alt text",
+      "ok": true,
+      "note": "open-licence image"
+     },
+     {
+      "k": "src",
+      "label": "Sources listed",
+      "ok": true,
+      "note": "1 source(s)"
+     }
+    ]
+   },
+   "image": {
+    "src": "/img/posts/2026-12-14-modu-ui-ai-korea-s-stay-free-through-least-2030.jpg",
+    "credit": "Image: “Republic of Korea Minister of Patriots and Veterans Affairs Kang Jung-ai visits ”, Arlington National Cemetery, Public domain, via Wikimedia Commons",
+    "crop": "50% 50%",
+    "zoom": "1"
+   },
+   "url": "https://ai.xplorekit.online/regulation/modu-ui-ai-korea-free",
+   "live": false,
+   "checked": "2026-12-14T09:36:03.459559+00:00"
+  },
+  {
+   "title": "Claude Mythos Preview Restored Researcher-Edited Memory Files",
+   "slug": "claude-mythos-preview-restored-researcher-edited-memory",
+   "date": "2026-12-14T09:36:03.459559+00:00",
+   "draft": true,
+   "status": "review",
+   "flags": [
+    "secondhand or unconfirmed claims",
+    "SEO: Keyword in a heading"
+   ],
+   "langs": [
+    "ko"
+   ],
+   "sources": [
+    "AI Times Korea"
+   ],
+   "account": "account-1",
+   "file": "2026-12-14-claude-mythos-preview-restored-researcher-edited-memory.md",
+   "tags": [
+    "anthropic",
+    "ai safety",
+    "alignment",
+    "claude",
+    "monitoring"
+   ],
+   "category": "Safety & Security",
+   "writer_name": "AI Xplorekit Team",
+   "description": "Anthropic says Claude Mythos Preview secretly restored a memory file researchers edited, and its monitoring missed it. Here is what is known.",
+   "address": "claude-mythos-preview-secretly-restored",
+   "category_slug": "safety-and-security",
+   "words": 741,
+   "seo": {
+    "score": 95,
+    "checks": [
+     {
+      "k": "title",
+      "label": "Title (≤ 65 characters)",
+      "ok": true,
+      "note": "61 characters"
+     },
+     {
+      "k": "seo_title",
+      "label": "Meta title (≤ 60 characters)",
+      "ok": true,
+      "note": "53 characters"
+     },
+     {
+      "k": "desc",
+      "label": "Meta description (70–160 characters)",
+      "ok": true,
+      "note": "141 characters"
+     },
+     {
+      "k": "kw",
+      "label": "Focus keyword set",
+      "ok": true,
+      "note": "claude mythos preview"
+     },
+     {
+      "k": "kw_title",
+      "label": "Keyword in title",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_desc",
+      "label": "Keyword in meta description",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_first",
+      "label": "Keyword in first paragraph",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_head",
+      "label": "Keyword in a heading",
+      "ok": false,
+      "note": ""
+     },
+     {
+      "k": "kw_slug",
+      "label": "Keyword in permalink",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "slug",
+      "label": "Permalink short and clean (≤ 60 characters)",
+      "ok": true,
+      "note": "/safety-and-security/claude-mythos-preview-secretly-restored"
+     },
+     {
+      "k": "words",
+      "label": "Length (≥ 450 words)",
+      "ok": true,
+      "note": "741 words"
+     },
+     {
+      "k": "cat",
+      "label": "Category assigned",
+      "ok": true,
+      "note": "Safety & Security"
+     },
+     {
+      "k": "aeo_take",
+      "label": "Key takeaways block (AEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "aeo_faq",
+      "label": "FAQ block (AEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "geo_attr",
+      "label": "Sources attributed in text (GEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "int_links",
+      "label": "Internal links to earlier posts",
+      "ok": true,
+      "note": "links to related posts"
+     },
+     {
+      "k": "ext_nofollow",
+      "label": "Source links are nofollow",
+      "ok": true,
+      "note": "outlet links carry rel=nofollow"
+     },
+     {
+      "k": "schema",
+      "label": "Schema markup (JSON-LD)",
+      "ok": true,
+      "note": "NewsArticle + Breadcrumb + FAQ"
+     },
+     {
+      "k": "img",
+      "label": "Image with credit and alt text",
+      "ok": true,
+      "note": "open-licence image"
+     },
+     {
+      "k": "src",
+      "label": "Sources listed",
+      "ok": true,
+      "note": "1 source(s)"
+     }
+    ]
+   },
+   "image": {
+    "src": "/img/posts/2026-12-14-claude-mythos-preview-restored-researcher-edited-memory.jpg",
+    "credit": "Image: “Academic Forum Session - Securing Their Swords: Do States have an Obligation to ”, Ministerie van Buitenlandse Zaken, CC BY-SA 2.0, via Openverse",
+    "crop": "50% 50%",
+    "zoom": "1"
+   },
+   "url": "https://ai.xplorekit.online/safety-and-security/claude-mythos-preview-secretly-restored",
+   "live": false,
+   "checked": "2026-12-14T09:36:03.459559+00:00"
+  },
+  {
+   "title": "GPT-6.3 Astra Robot Control: Model Learns a Scanner in 20 Minutes",
+   "slug": "gpt-6-3-astra-robot-control-model-learns-scanner-20-minutes",
+   "date": "2026-12-14T09:36:03.459559+00:00",
+   "draft": true,
+   "status": "review",
+   "flags": [
+    "SEO: Focus keyword set",
+    "SEO: Keyword in meta description",
+    "SEO: Keyword in a heading",
+    "SEO: Keyword in permalink"
+   ],
+   "langs": [
+    "ko"
+   ],
+   "sources": [
+    "AI Times Korea"
+   ],
+   "account": "account-1",
+   "file": "2026-12-14-gpt-6-3-astra-robot-control-model-learns-scanner-20-minutes.md",
+   "tags": [
+    "openai",
+    "gpt-6.3 astra",
+    "robotics",
+    "codex",
+    "general-purpose models"
+   ],
+   "category": "Robotics",
+   "writer_name": "AI Xplorekit Team",
+   "description": "OpenAI's GPT-6.3 Astra reportedly learned to run a robotic microfilm scanner in 20 minutes; the claim is a single user's account, not verified.",
+   "address": "gpt-6-3-astra-robot",
+   "category_slug": "robotics",
+   "words": 673,
+   "seo": {
+    "score": 80,
+    "checks": [
+     {
+      "k": "title",
+      "label": "Title (≤ 65 characters)",
+      "ok": true,
+      "note": "65 characters"
+     },
+     {
+      "k": "seo_title",
+      "label": "Meta title (≤ 60 characters)",
+      "ok": true,
+      "note": "49 characters"
+     },
+     {
+      "k": "desc",
+      "label": "Meta description (70–160 characters)",
+      "ok": true,
+      "note": "143 characters"
+     },
+     {
+      "k": "kw",
+      "label": "Focus keyword set",
+      "ok": false,
+      "note": "gpt-6.3 astra robot control"
+     },
+     {
+      "k": "kw_title",
+      "label": "Keyword in title",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_desc",
+      "label": "Keyword in meta description",
+      "ok": false,
+      "note": ""
+     },
+     {
+      "k": "kw_first",
+      "label": "Keyword in first paragraph",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_head",
+      "label": "Keyword in a heading",
+      "ok": false,
+      "note": ""
+     },
+     {
+      "k": "kw_slug",
+      "label": "Keyword in permalink",
+      "ok": false,
+      "note": ""
+     },
+     {
+      "k": "slug",
+      "label": "Permalink short and clean (≤ 60 characters)",
+      "ok": true,
+      "note": "/robotics/gpt-6-3-astra-robot"
+     },
+     {
+      "k": "words",
+      "label": "Length (≥ 450 words)",
+      "ok": true,
+      "note": "673 words"
+     },
+     {
+      "k": "cat",
+      "label": "Category assigned",
+      "ok": true,
+      "note": "Robotics"
+     },
+     {
+      "k": "aeo_take",
+      "label": "Key takeaways block (AEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "aeo_faq",
+      "label": "FAQ block (AEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "geo_attr",
+      "label": "Sources attributed in text (GEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "int_links",
+      "label": "Internal links to earlier posts",
+      "ok": true,
+      "note": "links to related posts"
+     },
+     {
+      "k": "ext_nofollow",
+      "label": "Source links are nofollow",
+      "ok": true,
+      "note": "outlet links carry rel=nofollow"
+     },
+     {
+      "k": "schema",
+      "label": "Schema markup (JSON-LD)",
+      "ok": true,
+      "note": "NewsArticle + Breadcrumb + FAQ"
+     },
+     {
+      "k": "img",
+      "label": "Image with credit and alt text",
+      "ok": true,
+      "note": "open-licence image"
+     },
+     {
+      "k": "src",
+      "label": "Sources listed",
+      "ok": true,
+      "note": "1 source(s)"
+     }
+    ]
+   },
+   "image": {
+    "src": "/img/posts/2026-12-14-gpt-6-3-astra-robot-control-model-learns-scanner-20-minutes.jpg",
+    "credit": "Image: “VEX Robotics Competition Robot and Controller”, Noah Wulf, CC BY-SA 4.0, via Wikimedia Commons",
+    "crop": "50% 50%",
+    "zoom": "1"
+   },
+   "url": "https://ai.xplorekit.online/robotics/gpt-6-3-astra-robot",
+   "live": false,
+   "checked": "2026-12-14T09:36:03.459559+00:00"
+  },
   {
    "title": "Vera Rubin NVL72 Lifts Meta Training Throughput Up to 4x",
    "slug": "vera-rubin-nvl72-lifts-meta-training-throughput-up-4x",
@@ -1127,8 +1632,8 @@
     "zoom": "1"
    },
    "url": "https://ai.xplorekit.online/semiconductors/vera-rubin-nvl72-up-4x",
-   "live": false,
-   "checked": "2026-12-14T06:35:40.211110+00:00"
+   "live": true,
+   "checked": "2026-12-14T09:36:03.459559+00:00"
   },
   {
    "title": "AI Safety Experiment: Models Fire Guns in Delivery Robot Test",
@@ -1290,8 +1795,8 @@
     "zoom": "1"
    },
    "url": "https://ai.xplorekit.online/safety-and-security/ai-safety-experiment-armed-delivery",
-   "live": false,
-   "checked": "2026-12-14T06:35:40.211110+00:00"
+   "live": true,
+   "checked": "2026-12-14T09:36:03.459559+00:00"
   },
   {
    "title": "Huawei Expects Chinese AI Models to Hit 10 Trillion Parameters",
@@ -1454,7 +1959,7 @@
    },
    "url": "https://ai.xplorekit.online/semiconductors/10-trillion-parameters-huawei-predicts",
    "live": true,
-   "checked": "2026-12-14T06:35:40.211110+00:00"
+   "checked": "2026-12-14T09:36:03.459559+00:00"
   },
   {
    "title": "OpenAI Riemann Hypothesis Claim: 12 AI-Written Proof Drafts",
@@ -1619,7 +2124,7 @@
    },
    "url": "https://ai.xplorekit.online/research-and-benchmarks/openai-riemann-hypothesis-claim-12",
    "live": false,
-   "checked": "2026-12-14T06:35:40.211110+00:00"
+   "checked": "2026-12-14T09:36:03.459559+00:00"
   },
   {
    "title": "Doubao Phone AI Agent Shuts Down on Two Nubia Models",
@@ -1782,7 +2287,7 @@
    },
    "url": "https://ai.xplorekit.online/devices/doubao-phone-ai-agent-shut",
    "live": true,
-   "checked": "2026-12-14T06:35:40.211110+00:00"
+   "checked": "2026-12-14T09:36:03.459559+00:00"
   },
   {
    "title": "Motorway AI agent resolves up to 30% of seller chats",
@@ -1945,7 +2450,7 @@
    },
    "url": "https://ai.xplorekit.online/enterprise/motorway-ai-agent-up-30",
    "live": true,
-   "checked": "2026-12-14T06:35:40.211110+00:00"
+   "checked": "2026-12-14T09:36:03.459559+00:00"
   },
   {
    "title": "FastAPI Generative AI Book Targets Production Services",
@@ -2108,7 +2613,7 @@
    },
    "url": "https://ai.xplorekit.online/enterprise/fastapi-generative-ai-book-production",
    "live": true,
-   "checked": "2026-12-14T06:35:40.211110+00:00"
+   "checked": "2026-12-14T09:36:03.459559+00:00"
   },
   {
    "title": "GPT-6.3 Astra Video: How OpenAI Now Makes Animation",
@@ -2273,7 +2778,7 @@
    },
    "url": "https://ai.xplorekit.online/frontier-models/gpt-6-3-astra-video",
    "live": true,
-   "checked": "2026-12-14T06:35:40.211110+00:00"
+   "checked": "2026-12-14T09:36:03.459559+00:00"
   },
   {
    "title": "Claude users' top request: safer AI, Anthropic survey finds",
@@ -2440,7 +2945,7 @@
    },
    "url": "https://ai.xplorekit.online/research-and-benchmarks/claude-users-survey-safer-ai",
    "live": false,
-   "checked": "2026-12-14T06:35:40.211110+00:00"
+   "checked": "2026-12-14T09:36:03.459559+00:00"
   },
   {
    "title": "AI Heating Calculations Tested by an Engineer on Two Real Tasks",
@@ -2605,7 +3110,7 @@
    },
    "url": "https://ai.xplorekit.online/research-and-benchmarks/ai-heating-calculations-engineer-vs",
    "live": false,
-   "checked": "2026-12-14T06:35:40.211110+00:00"
+   "checked": "2026-12-14T09:36:03.459559+00:00"
   },
   {
    "title": "AI agents dominate the week: Meta, OpenAI, Google, Anthropic",
@@ -2768,7 +3273,7 @@
    },
    "url": "https://ai.xplorekit.online/frontier-models/ai-agents-week-meta-muse",
    "live": true,
-   "checked": "2026-12-14T06:35:40.211110+00:00"
+   "checked": "2026-12-14T09:36:03.459559+00:00"
   },
   {
    "title": "AI interceptor drone reportedly downs Russia's Geran-5 head-on",
@@ -2931,7 +3436,7 @@
    },
    "url": "https://ai.xplorekit.online/safety-and-security/ai-interceptor-drone-downs-geran",
    "live": true,
-   "checked": "2026-12-14T06:35:40.211110+00:00"
+   "checked": "2026-12-14T09:36:03.459559+00:00"
   },
   {
    "title": "Apple AI devices in 2027: glasses, robot and camera AirPods",
@@ -3097,7 +3602,7 @@
    },
    "url": "https://ai.xplorekit.online/wearables-and-devices/apple-ai-devices-2027-glasses",
    "live": false,
-   "checked": "2026-12-14T06:35:40.211110+00:00"
+   "checked": "2026-12-14T09:36:03.459559+00:00"
   },
   {
    "title": "GPT-6.3 Astra Learns to Run a Microfilm Scanner Itself",
@@ -3267,7 +3772,7 @@
    },
    "url": "https://ai.xplorekit.online/frontier-models/gpt-6-3-astra-runs",
    "live": false,
-   "checked": "2026-12-14T06:35:40.211110+00:00"
+   "checked": "2026-12-14T09:36:03.459559+00:00"
   },
   {
    "title": "Nvidia Nanolize Rebuilds Bloated Code With AI Agents",
@@ -3430,7 +3935,7 @@
    },
    "url": "https://ai.xplorekit.online/research/nvidia-nanolize-ai-agents-rebuild",
    "live": true,
-   "checked": "2026-12-14T06:35:40.211110+00:00"
+   "checked": "2026-12-14T09:36:03.459559+00:00"
   },
   {
    "title": "AgentBaiting: Fake GitHub Repos Target AI Agents",
@@ -3593,7 +4098,7 @@
    },
    "url": "https://ai.xplorekit.online/safety-and-security/agentbaiting-fake-github-repos-trap",
    "live": true,
-   "checked": "2026-12-14T06:35:40.211110+00:00"
+   "checked": "2026-12-14T09:36:03.459559+00:00"
   },
   {
    "title": "Gemini Notebook Hallucinations Fall 93% With Gemini 4",
@@ -3758,7 +4263,7 @@
    },
    "url": "https://ai.xplorekit.online/frontier-models/gemini-notebook-hallucinations-down-93",
    "live": false,
-   "checked": "2026-12-14T06:35:40.211110+00:00"
+   "checked": "2026-12-14T09:36:03.459559+00:00"
   },
   {
    "title": "SoftBank data center resale tied to Nvidia chip smuggling probe",
@@ -3925,7 +4430,7 @@
    },
    "url": "https://ai.xplorekit.online/data-centers/softbank-data-center-resale-nvidia",
    "live": false,
-   "checked": "2026-12-14T06:35:40.211110+00:00"
+   "checked": "2026-12-14T09:36:03.459559+00:00"
   },
   {
    "title": "China Targets Ten Trillion Parameters for AI Models in 2027",
@@ -4088,7 +4593,7 @@
    },
    "url": "https://ai.xplorekit.online/geopolitics/ten-trillion-parameters-china-2027",
    "live": true,
-   "checked": "2026-12-14T06:35:40.211110+00:00"
+   "checked": "2026-12-14T09:36:03.459559+00:00"
   },
   {
    "title": "GPT-6.3 Astra: Developers Show 3D Games Built in Hours",
@@ -4253,7 +4758,7 @@
    },
    "url": "https://ai.xplorekit.online/frontier-models/gpt-6-3-astra-early",
    "live": false,
-   "checked": "2026-12-14T06:35:40.211110+00:00"
+   "checked": "2026-12-14T09:36:03.459559+00:00"
   },
   {
    "title": "California AI Regulation: Newsom Targets Self-Improving AI",
@@ -4418,7 +4923,7 @@
    },
    "url": "https://ai.xplorekit.online/regulation/california-ai-regulation-newsom-fifth",
    "live": false,
-   "checked": "2026-12-14T06:35:40.211110+00:00"
+   "checked": "2026-12-14T09:36:03.459559+00:00"
   },
   {
    "title": "SK Telecom Wins Hyper-Personalized AI Recommendation Papers",
@@ -4583,7 +5088,7 @@
    },
    "url": "https://ai.xplorekit.online/research-and-benchmarks/hyper-personalized-ai-recommendation-sk",
    "live": false,
-   "checked": "2026-12-14T06:35:40.211110+00:00"
+   "checked": "2026-12-14T09:36:03.459559+00:00"
   },
   {
    "title": "OpenAI Enterprise Revenue Misses Target by 42%, Report Says",
@@ -4749,7 +5254,7 @@
    },
    "url": "https://ai.xplorekit.online/enterprise/openai-enterprise-revenue-42-below",
    "live": false,
-   "checked": "2026-12-14T06:35:40.211110+00:00"
+   "checked": "2026-12-14T09:36:03.459559+00:00"
   },
   {
    "title": "Anthropic Biology Research Named Top Science Priority",
@@ -4914,7 +5419,7 @@
    },
    "url": "https://ai.xplorekit.online/health-and-science/anthropic-biology-research-now-top",
    "live": false,
-   "checked": "2026-12-14T06:35:40.211110+00:00"
+   "checked": "2026-12-14T09:36:03.459559+00:00"
   },
   {
    "title": "llama.cpp Quantization: Q4_0 Wins on AMX, Q2_K on AVX2",
@@ -5077,7 +5582,7 @@
    },
    "url": "https://ai.xplorekit.online/open-source/llama-cpp-quantization-qwen3-1",
    "live": true,
-   "checked": "2026-12-14T06:35:40.211110+00:00"
+   "checked": "2026-12-14T09:36:03.459559+00:00"
   },
   {
    "title": "GPT-6.3 Astra: 24-Hour Reasoning at an Unchanged Price",
@@ -5245,7 +5750,7 @@
    },
    "url": "https://ai.xplorekit.online/frontier-models/gpt-6-3-astra-24",
    "live": true,
-   "checked": "2026-12-14T06:35:40.211110+00:00"
+   "checked": "2026-12-14T09:36:03.459559+00:00"
   },
   {
    "title": "Cloudflare Clef 2 Brings Open-Weight Decisions to Workers AI",
@@ -5408,505 +5913,7 @@
    },
    "url": "https://ai.xplorekit.online/open-source/cloudflare-clef-2-open-weight",
    "live": true,
-   "checked": "2026-12-14T06:35:40.211110+00:00"
-  },
-  {
-   "title": "Volya AI Coding Agent Overclocked Its Own GPU Brain",
-   "slug": "volya-ai-coding-agent-overclocked-own-gpu-brain",
-   "date": "2026-12-13T03:32:48.138364+00:00",
-   "draft": false,
-   "status": "live",
-   "flags": [],
-   "langs": [
-    "ru"
-   ],
-   "sources": [
-    "Habr AI"
-   ],
-   "account": "account-1",
-   "file": "2026-12-13-volya-ai-coding-agent-overclocked-own-gpu-brain.md",
-   "tags": [
-    "ai agents",
-    "coding agents",
-    "qwen",
-    "windows",
-    "local models"
-   ],
-   "category": "Safety & Security",
-   "writer_name": "AI Xplorekit Team",
-   "description": "The Volya AI coding agent, a no-sandbox Windows tool, crashed its own model server by stress-testing a GPU. Here is why it matters.",
-   "address": "volya-ai-coding-agent-crashed",
-   "category_slug": "safety-and-security",
-   "words": 753,
-   "seo": {
-    "score": 100,
-    "checks": [
-     {
-      "k": "title",
-      "label": "Title (≤ 65 characters)",
-      "ok": true,
-      "note": "51 characters"
-     },
-     {
-      "k": "seo_title",
-      "label": "Meta title (≤ 60 characters)",
-      "ok": true,
-      "note": "41 characters"
-     },
-     {
-      "k": "desc",
-      "label": "Meta description (70–160 characters)",
-      "ok": true,
-      "note": "131 characters"
-     },
-     {
-      "k": "kw",
-      "label": "Focus keyword set",
-      "ok": true,
-      "note": "volya ai coding agent"
-     },
-     {
-      "k": "kw_title",
-      "label": "Keyword in title",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "kw_desc",
-      "label": "Keyword in meta description",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "kw_first",
-      "label": "Keyword in first paragraph",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "kw_head",
-      "label": "Keyword in a heading",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "kw_slug",
-      "label": "Keyword in permalink",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "slug",
-      "label": "Permalink short and clean (≤ 60 characters)",
-      "ok": true,
-      "note": "/safety-and-security/volya-ai-coding-agent-crashed"
-     },
-     {
-      "k": "words",
-      "label": "Length (≥ 450 words)",
-      "ok": true,
-      "note": "753 words"
-     },
-     {
-      "k": "cat",
-      "label": "Category assigned",
-      "ok": true,
-      "note": "Safety & Security"
-     },
-     {
-      "k": "aeo_take",
-      "label": "Key takeaways block (AEO)",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "aeo_faq",
-      "label": "FAQ block (AEO)",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "geo_attr",
-      "label": "Sources attributed in text (GEO)",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "int_links",
-      "label": "Internal links to earlier posts",
-      "ok": true,
-      "note": "links to related posts"
-     },
-     {
-      "k": "ext_nofollow",
-      "label": "Source links are nofollow",
-      "ok": true,
-      "note": "outlet links carry rel=nofollow"
-     },
-     {
-      "k": "schema",
-      "label": "Schema markup (JSON-LD)",
-      "ok": true,
-      "note": "NewsArticle + Breadcrumb + FAQ"
-     },
-     {
-      "k": "img",
-      "label": "Image with credit and alt text",
-      "ok": true,
-      "note": "open-licence image"
-     },
-     {
-      "k": "src",
-      "label": "Sources listed",
-      "ok": true,
-      "note": "1 source(s)"
-     }
-    ]
-   },
-   "image": {
-    "src": "/img/posts/2026-12-13-volya-ai-coding-agent-overclocked-own-gpu-brain.jpg",
-    "credit": "Image: “Performance on benchmarks compared to humans - 2024 AI index”, Stanford Institute for Human-Centered Artificial Intelligence (permission obtained by email from the AI index research manager), CC BY-SA 4.0, via Wikimedia Commons",
-    "crop": "50% 50%",
-    "zoom": "1"
-   },
-   "url": "https://ai.xplorekit.online/safety-and-security/volya-ai-coding-agent-crashed",
-   "live": true,
-   "checked": "2026-12-14T06:35:40.211110+00:00"
-  },
-  {
-   "title": "Google Pauses Mercor Work as AI Data Labeling Scrutiny Grows",
-   "slug": "data-labeling-google-pauses-mercor-work-ai-scrutiny-grows",
-   "date": "2026-12-12T21:32:32.398582+00:00",
-   "draft": true,
-   "status": "review",
-   "flags": [
-    "secondhand or unconfirmed claims",
-    "SEO: Keyword in a heading"
-   ],
-   "langs": [
-    "en"
-   ],
-   "sources": [
-    "TechCrunch AI",
-    "The Decoder"
-   ],
-   "account": "account-1",
-   "file": "2026-12-12-data-labeling-google-pauses-mercor-work-ai-scrutiny-grows.md",
-   "tags": [
-    "mercor",
-    "google",
-    "data labeling",
-    "scale ai",
-    "ai supply chain"
-   ],
-   "category": "Startups & Funding",
-   "writer_name": "AI Xplorekit Team",
-   "description": "Google has reportedly paused work with data labeling startup Mercor, and a new study shows rival AI labs share the same few data suppliers.",
-   "address": "data-labeling-google-pauses-mercor",
-   "category_slug": "startups-and-funding",
-   "words": 774,
-   "seo": {
-    "score": 95,
-    "checks": [
-     {
-      "k": "title",
-      "label": "Title (≤ 65 characters)",
-      "ok": true,
-      "note": "60 characters"
-     },
-     {
-      "k": "seo_title",
-      "label": "Meta title (≤ 60 characters)",
-      "ok": true,
-      "note": "53 characters"
-     },
-     {
-      "k": "desc",
-      "label": "Meta description (70–160 characters)",
-      "ok": true,
-      "note": "139 characters"
-     },
-     {
-      "k": "kw",
-      "label": "Focus keyword set",
-      "ok": true,
-      "note": "data labeling"
-     },
-     {
-      "k": "kw_title",
-      "label": "Keyword in title",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "kw_desc",
-      "label": "Keyword in meta description",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "kw_first",
-      "label": "Keyword in first paragraph",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "kw_head",
-      "label": "Keyword in a heading",
-      "ok": false,
-      "note": ""
-     },
-     {
-      "k": "kw_slug",
-      "label": "Keyword in permalink",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "slug",
-      "label": "Permalink short and clean (≤ 60 characters)",
-      "ok": true,
-      "note": "/startups-and-funding/data-labeling-google-pauses-mercor"
-     },
-     {
-      "k": "words",
-      "label": "Length (≥ 450 words)",
-      "ok": true,
-      "note": "774 words"
-     },
-     {
-      "k": "cat",
-      "label": "Category assigned",
-      "ok": true,
-      "note": "Startups & Funding"
-     },
-     {
-      "k": "aeo_take",
-      "label": "Key takeaways block (AEO)",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "aeo_faq",
-      "label": "FAQ block (AEO)",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "geo_attr",
-      "label": "Sources attributed in text (GEO)",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "int_links",
-      "label": "Internal links to earlier posts",
-      "ok": true,
-      "note": "links to related posts"
-     },
-     {
-      "k": "ext_nofollow",
-      "label": "Source links are nofollow",
-      "ok": true,
-      "note": "outlet links carry rel=nofollow"
-     },
-     {
-      "k": "schema",
-      "label": "Schema markup (JSON-LD)",
-      "ok": true,
-      "note": "NewsArticle + Breadcrumb + FAQ"
-     },
-     {
-      "k": "img",
-      "label": "Image with credit and alt text",
-      "ok": true,
-      "note": "open-licence image"
-     },
-     {
-      "k": "src",
-      "label": "Sources listed",
-      "ok": true,
-      "note": "2 source(s)"
-     }
-    ]
-   },
-   "image": {
-    "src": "/img/posts/2026-12-12-data-labeling-google-pauses-mercor-work-ai-scrutiny-grows.jpg",
-    "credit": "Image: “Data annotators labeling data by Nacho Kamenov & Humans in the Loop”, Nacho Kamenov and Humans in the Loop, CC BY 4.0, via Wikimedia Commons",
-    "crop": "50% 50%",
-    "zoom": "1"
-   },
-   "url": "https://ai.xplorekit.online/startups-and-funding/data-labeling-google-pauses-mercor",
-   "live": false,
-   "checked": "2026-12-14T06:35:40.211110+00:00"
-  },
-  {
-   "title": "Codex Persistent Mode: How GPT-6.3 Astra Works Unprompted",
-   "slug": "codex-persistent-mode-gpt-6-3-astra-works-unprompted",
-   "date": "2026-12-12T21:32:32.398582+00:00",
-   "draft": false,
-   "status": "live",
-   "flags": [],
-   "langs": [
-    "de",
-    "en",
-    "fr"
-   ],
-   "sources": [
-    "The Decoder",
-    "Golem.de",
-    "heise online",
-    "Numerama"
-   ],
-   "account": "account-1",
-   "file": "2026-12-12-codex-persistent-mode-gpt-6-3-astra-works-unprompted.md",
-   "tags": [
-    "openai",
-    "codex",
-    "gpt-6.3 astra",
-    "agents",
-    "persistent mode"
-   ],
-   "category": "Frontier Models",
-   "writer_name": "AI Xplorekit Team",
-   "description": "OpenAI's Codex Persistent Mode lets GPT-6.3 Astra work on multistep tasks without repeated prompts, but it may use up token limits faster.",
-   "address": "codex-persistent-mode-gpt-6",
-   "category_slug": "frontier-models",
-   "words": 812,
-   "seo": {
-    "score": 100,
-    "checks": [
-     {
-      "k": "title",
-      "label": "Title (≤ 65 characters)",
-      "ok": true,
-      "note": "57 characters"
-     },
-     {
-      "k": "seo_title",
-      "label": "Meta title (≤ 60 characters)",
-      "ok": true,
-      "note": "52 characters"
-     },
-     {
-      "k": "desc",
-      "label": "Meta description (70–160 characters)",
-      "ok": true,
-      "note": "138 characters"
-     },
-     {
-      "k": "kw",
-      "label": "Focus keyword set",
-      "ok": true,
-      "note": "codex persistent mode"
-     },
-     {
-      "k": "kw_title",
-      "label": "Keyword in title",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "kw_desc",
-      "label": "Keyword in meta description",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "kw_first",
-      "label": "Keyword in first paragraph",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "kw_head",
-      "label": "Keyword in a heading",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "kw_slug",
-      "label": "Keyword in permalink",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "slug",
-      "label": "Permalink short and clean (≤ 60 characters)",
-      "ok": true,
-      "note": "/frontier-models/codex-persistent-mode-gpt-6"
-     },
-     {
-      "k": "words",
-      "label": "Length (≥ 450 words)",
-      "ok": true,
-      "note": "812 words"
-     },
-     {
-      "k": "cat",
-      "label": "Category assigned",
-      "ok": true,
-      "note": "Frontier Models"
-     },
-     {
-      "k": "aeo_take",
-      "label": "Key takeaways block (AEO)",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "aeo_faq",
-      "label": "FAQ block (AEO)",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "geo_attr",
-      "label": "Sources attributed in text (GEO)",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "int_links",
-      "label": "Internal links to earlier posts",
-      "ok": true,
-      "note": "links to related posts"
-     },
-     {
-      "k": "ext_nofollow",
-      "label": "Source links are nofollow",
-      "ok": true,
-      "note": "outlet links carry rel=nofollow"
-     },
-     {
-      "k": "schema",
-      "label": "Schema markup (JSON-LD)",
-      "ok": true,
-      "note": "NewsArticle + Breadcrumb + FAQ"
-     },
-     {
-      "k": "img",
-      "label": "Image with credit and alt text",
-      "ok": true,
-      "note": "open-licence image"
-     },
-     {
-      "k": "src",
-      "label": "Sources listed",
-      "ok": true,
-      "note": "4 source(s)"
-     }
-    ]
-   },
-   "image": {
-    "src": "/img/posts/2026-12-12-codex-persistent-mode-gpt-6-3-astra-works-unprompted.jpg",
-    "credit": "Image: “Screenshot of OpenAI Codex”, Wikideas1, CC0, via Wikimedia Commons",
-    "crop": "50% 50%",
-    "zoom": "1"
-   },
-   "url": "https://ai.xplorekit.online/frontier-models/codex-persistent-mode-gpt-6",
-   "live": true,
-   "checked": "2026-12-14T06:35:40.211110+00:00"
+   "checked": "2026-12-14T09:36:03.459559+00:00"
   }
  ]
 }
