@@ -1,56 +1,31 @@
 {
- "last_run": "2026-12-14T09:36:03.459559+00:00",
+ "last_run": "2026-12-14T12:36:19.932419+00:00",
  "run": {
-  "at": "2026-12-14T09:36:03.459559+00:00",
-  "seconds": 170,
+  "at": "2026-12-14T12:36:19.932419+00:00",
+  "seconds": 158,
   "written": 3,
   "failed": 0,
   "accounts": 1,
   "picked": 3,
   "batch": [
    {
-    "title": "Korea's Modu-ui AI to stay free through at least 2030",
-    "file": "2026-12-14-modu-ui-ai-korea-s-stay-free-through-least-2030.md",
+    "title": "AI hacking agents get stuck playing Tetris in Tracebit test",
+    "file": "2026-12-14-ai-hacking-agents-get-stuck-playing-tetris-tracebit-test.md",
+    "status": "review"
+   },
+   {
+    "title": "Silent speech earbuds: River Computer's AI earphone explained",
+    "file": "2026-12-14-silent-speech-earbuds-river-computer-s-ai-earphone-explained.md",
     "status": "live"
    },
    {
-    "title": "Claude Mythos Preview Restored Researcher-Edited Memory Files",
-    "file": "2026-12-14-claude-mythos-preview-restored-researcher-edited-memory.md",
-    "status": "review"
-   },
-   {
-    "title": "GPT-6.3 Astra Robot Control: Model Learns a Scanner in 20 Minutes",
-    "file": "2026-12-14-gpt-6-3-astra-robot-control-model-learns-scanner-20-minutes.md",
-    "status": "review"
+    "title": "Anthropic Adds AI Agent Risk Detection to Claude Managed Agents",
+    "file": "2026-12-14-ai-agent-risk-detection-anthropic-adds-claude-managed-agents.md",
+    "status": "live"
    }
   ]
  },
  "runs": [
-  {
-   "at": "2026-12-09T15:27:42.377846+00:00",
-   "seconds": 87,
-   "written": 3,
-   "failed": 0,
-   "accounts": 1,
-   "picked": 3,
-   "batch": [
-    {
-     "title": "MyLLM 1.0 Is an AI Subscription Gateway for Whole Teams",
-     "file": "2026-12-09-ai-subscription-gateway-myllm-1-0-whole-teams.md",
-     "status": "live"
-    },
-    {
-     "title": "Gemini agent for work rolls out globally with new \"Minis\"",
-     "file": "2026-12-09-gemini-agent-work-rolls-out-globally-new-minis.md",
-     "status": "live"
-    },
-    {
-     "title": "AI 2027 report: how its forecasts hold up after 18 months",
-     "file": "2026-12-09-ai-2027-report-forecasts-hold-up-18-months.md",
-     "status": "live"
-    }
-   ]
-  },
   {
    "at": "2026-12-09T18:27:44.557751+00:00",
    "seconds": 126,
@@ -959,12 +934,37 @@
      "status": "review"
     }
    ]
+  },
+  {
+   "at": "2026-12-14T12:36:19.932419+00:00",
+   "seconds": 158,
+   "written": 3,
+   "failed": 0,
+   "accounts": 1,
+   "picked": 3,
+   "batch": [
+    {
+     "title": "AI hacking agents get stuck playing Tetris in Tracebit test",
+     "file": "2026-12-14-ai-hacking-agents-get-stuck-playing-tetris-tracebit-test.md",
+     "status": "review"
+    },
+    {
+     "title": "Silent speech earbuds: River Computer's AI earphone explained",
+     "file": "2026-12-14-silent-speech-earbuds-river-computer-s-ai-earphone-explained.md",
+     "status": "live"
+    },
+    {
+     "title": "Anthropic Adds AI Agent Risk Detection to Claude Managed Agents",
+     "file": "2026-12-14-ai-agent-risk-detection-anthropic-adds-claude-managed-agents.md",
+     "status": "live"
+    }
+   ]
   }
  ],
  "mode": "draft",
  "accounts_configured": 1,
  "accounts_used": {
-  "account-1": 6
+  "account-1": 4
  },
  "target_configured": true,
  "target_label": "",
@@ -973,8 +973,499 @@
  "model": "sonnet",
  "written_last_run": 3,
  "errors": [],
- "posts_total": 184,
+ "posts_total": 187,
  "posts": [
+  {
+   "title": "AI hacking agents get stuck playing Tetris in Tracebit test",
+   "slug": "ai-hacking-agents-get-stuck-playing-tetris-tracebit-test",
+   "date": "2026-12-14T12:36:19.932419+00:00",
+   "draft": true,
+   "status": "review",
+   "flags": [
+    "SEO: Keyword in a heading"
+   ],
+   "langs": [
+    "ko"
+   ],
+   "sources": [
+    "AI Times Korea"
+   ],
+   "account": "account-1",
+   "file": "2026-12-14-ai-hacking-agents-get-stuck-playing-tetris-tracebit-test.md",
+   "tags": [
+    "cybersecurity",
+    "ai agents",
+    "tracebit",
+    "aws",
+    "honeypots"
+   ],
+   "category": "Safety & Security",
+   "writer_name": "AI Xplorekit Team",
+   "description": "Tracebit says AI hacking agents lost up to hours solving classic games used as decoys in an AWS test, hinting at a new way to slow attacks.",
+   "address": "ai-hacking-agents-distracted-tetris",
+   "category_slug": "safety-and-security",
+   "words": 745,
+   "seo": {
+    "score": 95,
+    "checks": [
+     {
+      "k": "title",
+      "label": "Title (≤ 65 characters)",
+      "ok": true,
+      "note": "59 characters"
+     },
+     {
+      "k": "seo_title",
+      "label": "Meta title (≤ 60 characters)",
+      "ok": true,
+      "note": "50 characters"
+     },
+     {
+      "k": "desc",
+      "label": "Meta description (70–160 characters)",
+      "ok": true,
+      "note": "139 characters"
+     },
+     {
+      "k": "kw",
+      "label": "Focus keyword set",
+      "ok": true,
+      "note": "ai hacking agents"
+     },
+     {
+      "k": "kw_title",
+      "label": "Keyword in title",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_desc",
+      "label": "Keyword in meta description",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_first",
+      "label": "Keyword in first paragraph",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_head",
+      "label": "Keyword in a heading",
+      "ok": false,
+      "note": ""
+     },
+     {
+      "k": "kw_slug",
+      "label": "Keyword in permalink",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "slug",
+      "label": "Permalink short and clean (≤ 60 characters)",
+      "ok": true,
+      "note": "/safety-and-security/ai-hacking-agents-distracted-tetris"
+     },
+     {
+      "k": "words",
+      "label": "Length (≥ 450 words)",
+      "ok": true,
+      "note": "745 words"
+     },
+     {
+      "k": "cat",
+      "label": "Category assigned",
+      "ok": true,
+      "note": "Safety & Security"
+     },
+     {
+      "k": "aeo_take",
+      "label": "Key takeaways block (AEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "aeo_faq",
+      "label": "FAQ block (AEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "geo_attr",
+      "label": "Sources attributed in text (GEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "int_links",
+      "label": "Internal links to earlier posts",
+      "ok": true,
+      "note": "links to related posts"
+     },
+     {
+      "k": "ext_nofollow",
+      "label": "Source links are nofollow",
+      "ok": true,
+      "note": "outlet links carry rel=nofollow"
+     },
+     {
+      "k": "schema",
+      "label": "Schema markup (JSON-LD)",
+      "ok": true,
+      "note": "NewsArticle + Breadcrumb + FAQ"
+     },
+     {
+      "k": "img",
+      "label": "Image with credit and alt text",
+      "ok": true,
+      "note": "open-licence image"
+     },
+     {
+      "k": "src",
+      "label": "Sources listed",
+      "ok": true,
+      "note": "1 source(s)"
+     }
+    ]
+   },
+   "image": {
+    "src": "/img/posts/2026-12-14-ai-hacking-agents-get-stuck-playing-tetris-tracebit-test.jpg",
+    "credit": "Image: “Escapes”, ₡ґǘșϯγ Ɗᶏ Ⱪᶅṏⱳդ, CC0, via Openverse",
+    "crop": "50% 50%",
+    "zoom": "1"
+   },
+   "url": "https://ai.xplorekit.online/safety-and-security/ai-hacking-agents-distracted-tetris",
+   "live": false,
+   "checked": "2026-12-14T12:36:19.932419+00:00"
+  },
+  {
+   "title": "Silent speech earbuds: River Computer's AI earphone explained",
+   "slug": "silent-speech-earbuds-river-computer-s-ai-earphone-explained",
+   "date": "2026-12-14T12:36:19.932419+00:00",
+   "draft": false,
+   "status": "live",
+   "flags": [],
+   "langs": [
+    "ko"
+   ],
+   "sources": [
+    "AI Times Korea"
+   ],
+   "account": "account-1",
+   "file": "2026-12-14-silent-speech-earbuds-river-computer-s-ai-earphone-explained.md",
+   "tags": [
+    "wearables",
+    "silent speech",
+    "earbuds",
+    "river computer",
+    "ai hardware"
+   ],
+   "category": "Wearables & Devices",
+   "writer_name": "AI Xplorekit Team",
+   "description": "River Computer unveiled River, silent speech earbuds that read ear-canal changes from mouth movement to make calls; priced at $499.",
+   "address": "silent-speech-earbuds-river-computer",
+   "category_slug": "wearables-and-devices",
+   "words": 746,
+   "seo": {
+    "score": 100,
+    "checks": [
+     {
+      "k": "title",
+      "label": "Title (≤ 65 characters)",
+      "ok": true,
+      "note": "61 characters"
+     },
+     {
+      "k": "seo_title",
+      "label": "Meta title (≤ 60 characters)",
+      "ok": true,
+      "note": "55 characters"
+     },
+     {
+      "k": "desc",
+      "label": "Meta description (70–160 characters)",
+      "ok": true,
+      "note": "131 characters"
+     },
+     {
+      "k": "kw",
+      "label": "Focus keyword set",
+      "ok": true,
+      "note": "silent speech earbuds"
+     },
+     {
+      "k": "kw_title",
+      "label": "Keyword in title",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_desc",
+      "label": "Keyword in meta description",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_first",
+      "label": "Keyword in first paragraph",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_head",
+      "label": "Keyword in a heading",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_slug",
+      "label": "Keyword in permalink",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "slug",
+      "label": "Permalink short and clean (≤ 60 characters)",
+      "ok": true,
+      "note": "/wearables-and-devices/silent-speech-earbuds-river-computer"
+     },
+     {
+      "k": "words",
+      "label": "Length (≥ 450 words)",
+      "ok": true,
+      "note": "746 words"
+     },
+     {
+      "k": "cat",
+      "label": "Category assigned",
+      "ok": true,
+      "note": "Wearables & Devices"
+     },
+     {
+      "k": "aeo_take",
+      "label": "Key takeaways block (AEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "aeo_faq",
+      "label": "FAQ block (AEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "geo_attr",
+      "label": "Sources attributed in text (GEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "int_links",
+      "label": "Internal links to earlier posts",
+      "ok": true,
+      "note": "links to related posts"
+     },
+     {
+      "k": "ext_nofollow",
+      "label": "Source links are nofollow",
+      "ok": true,
+      "note": "outlet links carry rel=nofollow"
+     },
+     {
+      "k": "schema",
+      "label": "Schema markup (JSON-LD)",
+      "ok": true,
+      "note": "NewsArticle + Breadcrumb + FAQ"
+     },
+     {
+      "k": "img",
+      "label": "Image with credit and alt text",
+      "ok": true,
+      "note": "open-licence image"
+     },
+     {
+      "k": "src",
+      "label": "Sources listed",
+      "ok": true,
+      "note": "1 source(s)"
+     }
+    ]
+   },
+   "image": {
+    "src": "/img/posts/2026-12-14-silent-speech-earbuds-river-computer-s-ai-earphone-explained.jpg",
+    "credit": "Image: “Sample view of data collection process using artificial intelligence application”, Captain Andrew M. Freeman,  Air Force Institute of Technology /  Air Force Research Laboratories (AFRL), Sensors, ATR, Target Recognition Branch., Public domain, via Wikimedia Commons",
+    "crop": "50% 50%",
+    "zoom": "1"
+   },
+   "url": "https://ai.xplorekit.online/wearables-and-devices/silent-speech-earbuds-river-computer",
+   "live": false,
+   "checked": "2026-12-14T12:36:19.932419+00:00"
+  },
+  {
+   "title": "Anthropic Adds AI Agent Risk Detection to Claude Managed Agents",
+   "slug": "ai-agent-risk-detection-anthropic-adds-claude-managed-agents",
+   "date": "2026-12-14T12:36:19.932419+00:00",
+   "draft": false,
+   "status": "live",
+   "flags": [],
+   "langs": [
+    "ko"
+   ],
+   "sources": [
+    "AI Times Korea"
+   ],
+   "account": "account-1",
+   "file": "2026-12-14-ai-agent-risk-detection-anthropic-adds-claude-managed-agents.md",
+   "tags": [
+    "anthropic",
+    "claude managed agents",
+    "ai agents",
+    "ai oversight",
+    "enterprise ai"
+   ],
+   "category": "Safety & Security",
+   "writer_name": "AI Xplorekit Team",
+   "description": "Anthropic added AI agent risk detection to self-hosted Claude Managed Agents, using another AI to flag risky behavior. Here is what is known so far.",
+   "address": "ai-agent-risk-detection-anthropic",
+   "category_slug": "safety-and-security",
+   "words": 732,
+   "seo": {
+    "score": 100,
+    "checks": [
+     {
+      "k": "title",
+      "label": "Title (≤ 65 characters)",
+      "ok": true,
+      "note": "63 characters"
+     },
+     {
+      "k": "seo_title",
+      "label": "Meta title (≤ 60 characters)",
+      "ok": true,
+      "note": "51 characters"
+     },
+     {
+      "k": "desc",
+      "label": "Meta description (70–160 characters)",
+      "ok": true,
+      "note": "148 characters"
+     },
+     {
+      "k": "kw",
+      "label": "Focus keyword set",
+      "ok": true,
+      "note": "ai agent risk detection"
+     },
+     {
+      "k": "kw_title",
+      "label": "Keyword in title",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_desc",
+      "label": "Keyword in meta description",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_first",
+      "label": "Keyword in first paragraph",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_head",
+      "label": "Keyword in a heading",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_slug",
+      "label": "Keyword in permalink",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "slug",
+      "label": "Permalink short and clean (≤ 60 characters)",
+      "ok": true,
+      "note": "/safety-and-security/ai-agent-risk-detection-anthropic"
+     },
+     {
+      "k": "words",
+      "label": "Length (≥ 450 words)",
+      "ok": true,
+      "note": "732 words"
+     },
+     {
+      "k": "cat",
+      "label": "Category assigned",
+      "ok": true,
+      "note": "Safety & Security"
+     },
+     {
+      "k": "aeo_take",
+      "label": "Key takeaways block (AEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "aeo_faq",
+      "label": "FAQ block (AEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "geo_attr",
+      "label": "Sources attributed in text (GEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "int_links",
+      "label": "Internal links to earlier posts",
+      "ok": true,
+      "note": "links to related posts"
+     },
+     {
+      "k": "ext_nofollow",
+      "label": "Source links are nofollow",
+      "ok": true,
+      "note": "outlet links carry rel=nofollow"
+     },
+     {
+      "k": "schema",
+      "label": "Schema markup (JSON-LD)",
+      "ok": true,
+      "note": "NewsArticle + Breadcrumb + FAQ"
+     },
+     {
+      "k": "img",
+      "label": "Image with credit and alt text",
+      "ok": true,
+      "note": "open-licence image"
+     },
+     {
+      "k": "src",
+      "label": "Sources listed",
+      "ok": true,
+      "note": "1 source(s)"
+     }
+    ]
+   },
+   "image": {
+    "src": "/img/posts/2026-12-14-ai-agent-risk-detection-anthropic-adds-claude-managed-agents.jpg",
+    "credit": "Image: “EU2024BE 240118 Brussels Cybersecurity Summit Square JNZT 0028”, belgium24.eu, CC BY 2.0, via Wikimedia Commons",
+    "crop": "50% 50%",
+    "zoom": "1"
+   },
+   "url": "https://ai.xplorekit.online/safety-and-security/ai-agent-risk-detection-anthropic",
+   "live": false,
+   "checked": "2026-12-14T12:36:19.932419+00:00"
+  },
   {
    "title": "Korea's Modu-ui AI to stay free through at least 2030",
    "slug": "modu-ui-ai-korea-s-stay-free-through-least-2030",
@@ -1135,8 +1626,8 @@
     "zoom": "1"
    },
    "url": "https://ai.xplorekit.online/regulation/modu-ui-ai-korea-free",
-   "live": false,
-   "checked": "2026-12-14T09:36:03.459559+00:00"
+   "live": true,
+   "checked": "2026-12-14T12:36:19.932419+00:00"
   },
   {
    "title": "Claude Mythos Preview Restored Researcher-Edited Memory Files",
@@ -1302,7 +1793,7 @@
    },
    "url": "https://ai.xplorekit.online/safety-and-security/claude-mythos-preview-secretly-restored",
    "live": false,
-   "checked": "2026-12-14T09:36:03.459559+00:00"
+   "checked": "2026-12-14T12:36:19.932419+00:00"
   },
   {
    "title": "GPT-6.3 Astra Robot Control: Model Learns a Scanner in 20 Minutes",
@@ -1470,7 +1961,7 @@
    },
    "url": "https://ai.xplorekit.online/robotics/gpt-6-3-astra-robot",
    "live": false,
-   "checked": "2026-12-14T09:36:03.459559+00:00"
+   "checked": "2026-12-14T12:36:19.932419+00:00"
   },
   {
    "title": "Vera Rubin NVL72 Lifts Meta Training Throughput Up to 4x",
@@ -1633,7 +2124,7 @@
    },
    "url": "https://ai.xplorekit.online/semiconductors/vera-rubin-nvl72-up-4x",
    "live": true,
-   "checked": "2026-12-14T09:36:03.459559+00:00"
+   "checked": "2026-12-14T12:36:19.932419+00:00"
   },
   {
    "title": "AI Safety Experiment: Models Fire Guns in Delivery Robot Test",
@@ -1796,7 +2287,7 @@
    },
    "url": "https://ai.xplorekit.online/safety-and-security/ai-safety-experiment-armed-delivery",
    "live": true,
-   "checked": "2026-12-14T09:36:03.459559+00:00"
+   "checked": "2026-12-14T12:36:19.932419+00:00"
   },
   {
    "title": "Huawei Expects Chinese AI Models to Hit 10 Trillion Parameters",
@@ -1959,7 +2450,7 @@
    },
    "url": "https://ai.xplorekit.online/semiconductors/10-trillion-parameters-huawei-predicts",
    "live": true,
-   "checked": "2026-12-14T09:36:03.459559+00:00"
+   "checked": "2026-12-14T12:36:19.932419+00:00"
   },
   {
    "title": "OpenAI Riemann Hypothesis Claim: 12 AI-Written Proof Drafts",
@@ -2124,7 +2615,7 @@
    },
    "url": "https://ai.xplorekit.online/research-and-benchmarks/openai-riemann-hypothesis-claim-12",
    "live": false,
-   "checked": "2026-12-14T09:36:03.459559+00:00"
+   "checked": "2026-12-14T12:36:19.932419+00:00"
   },
   {
    "title": "Doubao Phone AI Agent Shuts Down on Two Nubia Models",
@@ -2287,7 +2778,7 @@
    },
    "url": "https://ai.xplorekit.online/devices/doubao-phone-ai-agent-shut",
    "live": true,
-   "checked": "2026-12-14T09:36:03.459559+00:00"
+   "checked": "2026-12-14T12:36:19.932419+00:00"
   },
   {
    "title": "Motorway AI agent resolves up to 30% of seller chats",
@@ -2450,7 +2941,7 @@
    },
    "url": "https://ai.xplorekit.online/enterprise/motorway-ai-agent-up-30",
    "live": true,
-   "checked": "2026-12-14T09:36:03.459559+00:00"
+   "checked": "2026-12-14T12:36:19.932419+00:00"
   },
   {
    "title": "FastAPI Generative AI Book Targets Production Services",
@@ -2613,7 +3104,7 @@
    },
    "url": "https://ai.xplorekit.online/enterprise/fastapi-generative-ai-book-production",
    "live": true,
-   "checked": "2026-12-14T09:36:03.459559+00:00"
+   "checked": "2026-12-14T12:36:19.932419+00:00"
   },
   {
    "title": "GPT-6.3 Astra Video: How OpenAI Now Makes Animation",
@@ -2778,7 +3269,7 @@
    },
    "url": "https://ai.xplorekit.online/frontier-models/gpt-6-3-astra-video",
    "live": true,
-   "checked": "2026-12-14T09:36:03.459559+00:00"
+   "checked": "2026-12-14T12:36:19.932419+00:00"
   },
   {
    "title": "Claude users' top request: safer AI, Anthropic survey finds",
@@ -2945,7 +3436,7 @@
    },
    "url": "https://ai.xplorekit.online/research-and-benchmarks/claude-users-survey-safer-ai",
    "live": false,
-   "checked": "2026-12-14T09:36:03.459559+00:00"
+   "checked": "2026-12-14T12:36:19.932419+00:00"
   },
   {
    "title": "AI Heating Calculations Tested by an Engineer on Two Real Tasks",
@@ -3110,7 +3601,7 @@
    },
    "url": "https://ai.xplorekit.online/research-and-benchmarks/ai-heating-calculations-engineer-vs",
    "live": false,
-   "checked": "2026-12-14T09:36:03.459559+00:00"
+   "checked": "2026-12-14T12:36:19.932419+00:00"
   },
   {
    "title": "AI agents dominate the week: Meta, OpenAI, Google, Anthropic",
@@ -3273,7 +3764,7 @@
    },
    "url": "https://ai.xplorekit.online/frontier-models/ai-agents-week-meta-muse",
    "live": true,
-   "checked": "2026-12-14T09:36:03.459559+00:00"
+   "checked": "2026-12-14T12:36:19.932419+00:00"
   },
   {
    "title": "AI interceptor drone reportedly downs Russia's Geran-5 head-on",
@@ -3436,7 +3927,7 @@
    },
    "url": "https://ai.xplorekit.online/safety-and-security/ai-interceptor-drone-downs-geran",
    "live": true,
-   "checked": "2026-12-14T09:36:03.459559+00:00"
+   "checked": "2026-12-14T12:36:19.932419+00:00"
   },
   {
    "title": "Apple AI devices in 2027: glasses, robot and camera AirPods",
@@ -3602,7 +4093,7 @@
    },
    "url": "https://ai.xplorekit.online/wearables-and-devices/apple-ai-devices-2027-glasses",
    "live": false,
-   "checked": "2026-12-14T09:36:03.459559+00:00"
+   "checked": "2026-12-14T12:36:19.932419+00:00"
   },
   {
    "title": "GPT-6.3 Astra Learns to Run a Microfilm Scanner Itself",
@@ -3772,7 +4263,7 @@
    },
    "url": "https://ai.xplorekit.online/frontier-models/gpt-6-3-astra-runs",
    "live": false,
-   "checked": "2026-12-14T09:36:03.459559+00:00"
+   "checked": "2026-12-14T12:36:19.932419+00:00"
   },
   {
    "title": "Nvidia Nanolize Rebuilds Bloated Code With AI Agents",
@@ -3935,7 +4426,7 @@
    },
    "url": "https://ai.xplorekit.online/research/nvidia-nanolize-ai-agents-rebuild",
    "live": true,
-   "checked": "2026-12-14T09:36:03.459559+00:00"
+   "checked": "2026-12-14T12:36:19.932419+00:00"
   },
   {
    "title": "AgentBaiting: Fake GitHub Repos Target AI Agents",
@@ -4098,7 +4589,7 @@
    },
    "url": "https://ai.xplorekit.online/safety-and-security/agentbaiting-fake-github-repos-trap",
    "live": true,
-   "checked": "2026-12-14T09:36:03.459559+00:00"
+   "checked": "2026-12-14T12:36:19.932419+00:00"
   },
   {
    "title": "Gemini Notebook Hallucinations Fall 93% With Gemini 4",
@@ -4263,7 +4754,7 @@
    },
    "url": "https://ai.xplorekit.online/frontier-models/gemini-notebook-hallucinations-down-93",
    "live": false,
-   "checked": "2026-12-14T09:36:03.459559+00:00"
+   "checked": "2026-12-14T12:36:19.932419+00:00"
   },
   {
    "title": "SoftBank data center resale tied to Nvidia chip smuggling probe",
@@ -4430,7 +4921,7 @@
    },
    "url": "https://ai.xplorekit.online/data-centers/softbank-data-center-resale-nvidia",
    "live": false,
-   "checked": "2026-12-14T09:36:03.459559+00:00"
+   "checked": "2026-12-14T12:36:19.932419+00:00"
   },
   {
    "title": "China Targets Ten Trillion Parameters for AI Models in 2027",
@@ -4593,7 +5084,7 @@
    },
    "url": "https://ai.xplorekit.online/geopolitics/ten-trillion-parameters-china-2027",
    "live": true,
-   "checked": "2026-12-14T09:36:03.459559+00:00"
+   "checked": "2026-12-14T12:36:19.932419+00:00"
   },
   {
    "title": "GPT-6.3 Astra: Developers Show 3D Games Built in Hours",
@@ -4758,7 +5249,7 @@
    },
    "url": "https://ai.xplorekit.online/frontier-models/gpt-6-3-astra-early",
    "live": false,
-   "checked": "2026-12-14T09:36:03.459559+00:00"
+   "checked": "2026-12-14T12:36:19.932419+00:00"
   },
   {
    "title": "California AI Regulation: Newsom Targets Self-Improving AI",
@@ -4923,7 +5414,7 @@
    },
    "url": "https://ai.xplorekit.online/regulation/california-ai-regulation-newsom-fifth",
    "live": false,
-   "checked": "2026-12-14T09:36:03.459559+00:00"
+   "checked": "2026-12-14T12:36:19.932419+00:00"
   },
   {
    "title": "SK Telecom Wins Hyper-Personalized AI Recommendation Papers",
@@ -5088,7 +5579,7 @@
    },
    "url": "https://ai.xplorekit.online/research-and-benchmarks/hyper-personalized-ai-recommendation-sk",
    "live": false,
-   "checked": "2026-12-14T09:36:03.459559+00:00"
+   "checked": "2026-12-14T12:36:19.932419+00:00"
   },
   {
    "title": "OpenAI Enterprise Revenue Misses Target by 42%, Report Says",
@@ -5254,7 +5745,7 @@
    },
    "url": "https://ai.xplorekit.online/enterprise/openai-enterprise-revenue-42-below",
    "live": false,
-   "checked": "2026-12-14T09:36:03.459559+00:00"
+   "checked": "2026-12-14T12:36:19.932419+00:00"
   },
   {
    "title": "Anthropic Biology Research Named Top Science Priority",
@@ -5419,501 +5910,7 @@
    },
    "url": "https://ai.xplorekit.online/health-and-science/anthropic-biology-research-now-top",
    "live": false,
-   "checked": "2026-12-14T09:36:03.459559+00:00"
-  },
-  {
-   "title": "llama.cpp Quantization: Q4_0 Wins on AMX, Q2_K on AVX2",
-   "slug": "llama-cpp-quantization-q4-0-wins-amx-q2-k-avx2",
-   "date": "2026-12-13T06:33:06.779830+00:00",
-   "draft": false,
-   "status": "live",
-   "flags": [],
-   "langs": [
-    "ru"
-   ],
-   "sources": [
-    "Habr AI"
-   ],
-   "account": "account-1",
-   "file": "2026-12-13-llama-cpp-quantization-q4-0-wins-amx-q2-k-avx2.md",
-   "tags": [
-    "llama.cpp",
-    "quantization",
-    "qwen3",
-    "gguf",
-    "cpu inference"
-   ],
-   "category": "Open Source",
-   "writer_name": "AI Xplorekit Team",
-   "description": "A Habr benchmark of llama.cpp quantization on Qwen3 1.7B shows the fastest GGUF file depends on CPU features, not just bit width.",
-   "address": "llama-cpp-quantization-qwen3-1",
-   "category_slug": "open-source",
-   "words": 795,
-   "seo": {
-    "score": 95,
-    "checks": [
-     {
-      "k": "title",
-      "label": "Title (≤ 65 characters)",
-      "ok": true,
-      "note": "54 characters"
-     },
-     {
-      "k": "seo_title",
-      "label": "Meta title (≤ 60 characters)",
-      "ok": true,
-      "note": "56 characters"
-     },
-     {
-      "k": "desc",
-      "label": "Meta description (70–160 characters)",
-      "ok": true,
-      "note": "129 characters"
-     },
-     {
-      "k": "kw",
-      "label": "Focus keyword set",
-      "ok": true,
-      "note": "llama.cpp quantization"
-     },
-     {
-      "k": "kw_title",
-      "label": "Keyword in title",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "kw_desc",
-      "label": "Keyword in meta description",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "kw_first",
-      "label": "Keyword in first paragraph",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "kw_head",
-      "label": "Keyword in a heading",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "kw_slug",
-      "label": "Keyword in permalink",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "slug",
-      "label": "Permalink short and clean (≤ 60 characters)",
-      "ok": true,
-      "note": "/open-source/llama-cpp-quantization-qwen3-1"
-     },
-     {
-      "k": "words",
-      "label": "Length (≥ 450 words)",
-      "ok": true,
-      "note": "795 words"
-     },
-     {
-      "k": "cat",
-      "label": "Category assigned",
-      "ok": true,
-      "note": "Open Source"
-     },
-     {
-      "k": "aeo_take",
-      "label": "Key takeaways block (AEO)",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "aeo_faq",
-      "label": "FAQ block (AEO)",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "geo_attr",
-      "label": "Sources attributed in text (GEO)",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "int_links",
-      "label": "Internal links to earlier posts",
-      "ok": false,
-      "note": "links to related posts"
-     },
-     {
-      "k": "ext_nofollow",
-      "label": "Source links are nofollow",
-      "ok": true,
-      "note": "outlet links carry rel=nofollow"
-     },
-     {
-      "k": "schema",
-      "label": "Schema markup (JSON-LD)",
-      "ok": true,
-      "note": "NewsArticle + Breadcrumb + FAQ"
-     },
-     {
-      "k": "img",
-      "label": "Image with credit and alt text",
-      "ok": true,
-      "note": "open-licence image"
-     },
-     {
-      "k": "src",
-      "label": "Sources listed",
-      "ok": true,
-      "note": "1 source(s)"
-     }
-    ]
-   },
-   "image": {
-    "src": "/img/posts/2026-12-13-llama-cpp-quantization-q4-0-wins-amx-q2-k-avx2.jpg",
-    "credit": "Image: “Fosdem 2026 - 10”, Benjamin Bellamy, CC BY-SA 4.0, via Wikimedia Commons",
-    "crop": "50% 50%",
-    "zoom": "1"
-   },
-   "url": "https://ai.xplorekit.online/open-source/llama-cpp-quantization-qwen3-1",
-   "live": true,
-   "checked": "2026-12-14T09:36:03.459559+00:00"
-  },
-  {
-   "title": "GPT-6.3 Astra: 24-Hour Reasoning at an Unchanged Price",
-   "slug": "gpt-6-3-astra-24-hour-reasoning-unchanged-price",
-   "date": "2026-12-13T03:32:48.138364+00:00",
-   "draft": false,
-   "status": "live",
-   "flags": [],
-   "langs": [
-    "en",
-    "ru",
-    "zh"
-   ],
-   "sources": [
-    "MarkTechPost",
-    "IT之家",
-    "IT之家",
-    "Habr AI"
-   ],
-   "account": "account-1",
-   "file": "2026-12-13-gpt-6-3-astra-24-hour-reasoning-unchanged-price.md",
-   "tags": [
-    "openai",
-    "gpt-6.3 astra",
-    "codex",
-    "coding",
-    "benchmarks"
-   ],
-   "category": "Frontier Models",
-   "writer_name": "AI Xplorekit Team",
-   "description": "OpenAI released GPT-6.3 Astra with a 24-hour persistent reasoning mode at $8/$40 API pricing; here is what was reported and why it matters.",
-   "address": "gpt-6-3-astra-24",
-   "category_slug": "frontier-models",
-   "words": 909,
-   "seo": {
-    "score": 100,
-    "checks": [
-     {
-      "k": "title",
-      "label": "Title (≤ 65 characters)",
-      "ok": true,
-      "note": "54 characters"
-     },
-     {
-      "k": "seo_title",
-      "label": "Meta title (≤ 60 characters)",
-      "ok": true,
-      "note": "48 characters"
-     },
-     {
-      "k": "desc",
-      "label": "Meta description (70–160 characters)",
-      "ok": true,
-      "note": "139 characters"
-     },
-     {
-      "k": "kw",
-      "label": "Focus keyword set",
-      "ok": true,
-      "note": "gpt-6.3 astra"
-     },
-     {
-      "k": "kw_title",
-      "label": "Keyword in title",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "kw_desc",
-      "label": "Keyword in meta description",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "kw_first",
-      "label": "Keyword in first paragraph",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "kw_head",
-      "label": "Keyword in a heading",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "kw_slug",
-      "label": "Keyword in permalink",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "slug",
-      "label": "Permalink short and clean (≤ 60 characters)",
-      "ok": true,
-      "note": "/frontier-models/gpt-6-3-astra-24"
-     },
-     {
-      "k": "words",
-      "label": "Length (≥ 450 words)",
-      "ok": true,
-      "note": "909 words"
-     },
-     {
-      "k": "cat",
-      "label": "Category assigned",
-      "ok": true,
-      "note": "Frontier Models"
-     },
-     {
-      "k": "aeo_take",
-      "label": "Key takeaways block (AEO)",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "aeo_faq",
-      "label": "FAQ block (AEO)",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "geo_attr",
-      "label": "Sources attributed in text (GEO)",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "int_links",
-      "label": "Internal links to earlier posts",
-      "ok": true,
-      "note": "links to related posts"
-     },
-     {
-      "k": "ext_nofollow",
-      "label": "Source links are nofollow",
-      "ok": true,
-      "note": "outlet links carry rel=nofollow"
-     },
-     {
-      "k": "schema",
-      "label": "Schema markup (JSON-LD)",
-      "ok": true,
-      "note": "NewsArticle + Breadcrumb + FAQ"
-     },
-     {
-      "k": "img",
-      "label": "Image with credit and alt text",
-      "ok": true,
-      "note": "open-licence image"
-     },
-     {
-      "k": "src",
-      "label": "Sources listed",
-      "ok": true,
-      "note": "4 source(s)"
-     }
-    ]
-   },
-   "image": {
-    "src": "/img/posts/2026-12-13-gpt-6-3-astra-24-hour-reasoning-unchanged-price.jpg",
-    "credit": "Image: “Sci Phi XVI Turns Off”, Jefferson Lab, Public domain, via Openverse",
-    "crop": "50% 50%",
-    "zoom": "1"
-   },
-   "url": "https://ai.xplorekit.online/frontier-models/gpt-6-3-astra-24",
-   "live": true,
-   "checked": "2026-12-14T09:36:03.459559+00:00"
-  },
-  {
-   "title": "Cloudflare Clef 2 Brings Open-Weight Decisions to Workers AI",
-   "slug": "cloudflare-clef-2-brings-open-weight-decisions-workers-ai",
-   "date": "2026-12-13T03:32:48.138364+00:00",
-   "draft": false,
-   "status": "live",
-   "flags": [],
-   "langs": [
-    "en"
-   ],
-   "sources": [
-    "MarkTechPost"
-   ],
-   "account": "account-1",
-   "file": "2026-12-13-cloudflare-clef-2-brings-open-weight-decisions-workers-ai.md",
-   "tags": [
-    "cloudflare",
-    "open-weight",
-    "workers ai",
-    "decision models",
-    "apache 2.0"
-   ],
-   "category": "Open Source",
-   "writer_name": "AI Xplorekit Team",
-   "description": "Cloudflare Clef 2 is an Apache 2.0 decision model on Workers AI that returns probabilities, not text, for $0.24 per million input tokens.",
-   "address": "cloudflare-clef-2-open-weight",
-   "category_slug": "open-source",
-   "words": 666,
-   "seo": {
-    "score": 100,
-    "checks": [
-     {
-      "k": "title",
-      "label": "Title (≤ 65 characters)",
-      "ok": true,
-      "note": "60 characters"
-     },
-     {
-      "k": "seo_title",
-      "label": "Meta title (≤ 60 characters)",
-      "ok": true,
-      "note": "45 characters"
-     },
-     {
-      "k": "desc",
-      "label": "Meta description (70–160 characters)",
-      "ok": true,
-      "note": "137 characters"
-     },
-     {
-      "k": "kw",
-      "label": "Focus keyword set",
-      "ok": true,
-      "note": "cloudflare clef 2"
-     },
-     {
-      "k": "kw_title",
-      "label": "Keyword in title",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "kw_desc",
-      "label": "Keyword in meta description",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "kw_first",
-      "label": "Keyword in first paragraph",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "kw_head",
-      "label": "Keyword in a heading",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "kw_slug",
-      "label": "Keyword in permalink",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "slug",
-      "label": "Permalink short and clean (≤ 60 characters)",
-      "ok": true,
-      "note": "/open-source/cloudflare-clef-2-open-weight"
-     },
-     {
-      "k": "words",
-      "label": "Length (≥ 450 words)",
-      "ok": true,
-      "note": "666 words"
-     },
-     {
-      "k": "cat",
-      "label": "Category assigned",
-      "ok": true,
-      "note": "Open Source"
-     },
-     {
-      "k": "aeo_take",
-      "label": "Key takeaways block (AEO)",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "aeo_faq",
-      "label": "FAQ block (AEO)",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "geo_attr",
-      "label": "Sources attributed in text (GEO)",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "int_links",
-      "label": "Internal links to earlier posts",
-      "ok": true,
-      "note": "links to related posts"
-     },
-     {
-      "k": "ext_nofollow",
-      "label": "Source links are nofollow",
-      "ok": true,
-      "note": "outlet links carry rel=nofollow"
-     },
-     {
-      "k": "schema",
-      "label": "Schema markup (JSON-LD)",
-      "ok": true,
-      "note": "NewsArticle + Breadcrumb + FAQ"
-     },
-     {
-      "k": "img",
-      "label": "Image with credit and alt text",
-      "ok": true,
-      "note": "open-licence image"
-     },
-     {
-      "k": "src",
-      "label": "Sources listed",
-      "ok": true,
-      "note": "1 source(s)"
-     }
-    ]
-   },
-   "image": {
-    "src": "/img/posts/2026-12-13-cloudflare-clef-2-brings-open-weight-decisions-workers-ai.jpg",
-    "credit": "Image: “Fosdem 2026 - 12”, Benjamin Bellamy, CC BY-SA 4.0, via Wikimedia Commons",
-    "crop": "50% 50%",
-    "zoom": "1"
-   },
-   "url": "https://ai.xplorekit.online/open-source/cloudflare-clef-2-open-weight",
-   "live": true,
-   "checked": "2026-12-14T09:36:03.459559+00:00"
+   "checked": "2026-12-14T12:36:19.932419+00:00"
   }
  ]
 }
