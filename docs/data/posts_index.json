@@ -1,6 +1,338 @@
 {
  "posts": [
   {
+   "title": "Paddock PRO: Churchill Downs Preps an AI Agent for Derby Day",
+   "slug": "paddock-pro-churchill-downs-preps-ai-agent-derby-day",
+   "date": "2026-12-15T21:38:22.289128+00:00",
+   "draft": false,
+   "status": "live",
+   "flags": [],
+   "langs": [
+    "en"
+   ],
+   "sources": [
+    "AWS Machine Learning"
+   ],
+   "source_urls": [
+    "https://aws.amazon.com/blogs/machine-learning/how-churchill-downs-prepared-paddock-pro-for-derby-scale-on-amazon-bedrock/"
+   ],
+   "account": "account-1",
+   "file": "2026-12-15-paddock-pro-churchill-downs-preps-ai-agent-derby-day.md",
+   "tags": [
+    "amazon bedrock",
+    "agentic ai",
+    "agentcore",
+    "churchill downs",
+    "scaling"
+   ],
+   "category": "Enterprise",
+   "writer_name": "AI Xplorekit Team",
+   "description": "Churchill Downs readied its Paddock PRO betting assistant on Amazon Bedrock for Kentucky Derby traffic; here is what AWS says changed.",
+   "address": "paddock-pro-scaling-derby-wagering",
+   "category_slug": "enterprise",
+   "words": 825,
+   "seo": {
+    "score": 100,
+    "checks": [
+     {
+      "k": "title",
+      "label": "Title (≤ 65 characters)",
+      "ok": true,
+      "note": "60 characters"
+     },
+     {
+      "k": "seo_title",
+      "label": "Meta title (≤ 60 characters)",
+      "ok": true,
+      "note": "46 characters"
+     },
+     {
+      "k": "desc",
+      "label": "Meta description (70–160 characters)",
+      "ok": true,
+      "note": "134 characters"
+     },
+     {
+      "k": "kw",
+      "label": "Focus keyword set",
+      "ok": true,
+      "note": "paddock pro"
+     },
+     {
+      "k": "kw_title",
+      "label": "Keyword in title",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_desc",
+      "label": "Keyword in meta description",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_first",
+      "label": "Keyword in first paragraph",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_head",
+      "label": "Keyword in a heading",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_slug",
+      "label": "Keyword in permalink",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "slug",
+      "label": "Permalink short and clean (≤ 60 characters)",
+      "ok": true,
+      "note": "/enterprise/paddock-pro-scaling-derby-wagering"
+     },
+     {
+      "k": "words",
+      "label": "Length (≥ 450 words)",
+      "ok": true,
+      "note": "825 words"
+     },
+     {
+      "k": "cat",
+      "label": "Category assigned",
+      "ok": true,
+      "note": "Enterprise"
+     },
+     {
+      "k": "aeo_take",
+      "label": "Key takeaways block (AEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "aeo_faq",
+      "label": "FAQ block (AEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "geo_attr",
+      "label": "Sources attributed in text (GEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "int_links",
+      "label": "Internal links to earlier posts",
+      "ok": true,
+      "note": "links to related posts"
+     },
+     {
+      "k": "ext_nofollow",
+      "label": "Source links are nofollow",
+      "ok": true,
+      "note": "outlet links carry rel=nofollow"
+     },
+     {
+      "k": "schema",
+      "label": "Schema markup (JSON-LD)",
+      "ok": true,
+      "note": "NewsArticle + Breadcrumb + FAQ"
+     },
+     {
+      "k": "img",
+      "label": "Image with credit and alt text",
+      "ok": true,
+      "note": "open-licence image"
+     },
+     {
+      "k": "src",
+      "label": "Sources listed",
+      "ok": true,
+      "note": "1 source(s)"
+     }
+    ]
+   },
+   "image": {
+    "src": "/img/posts/2026-12-15-paddock-pro-churchill-downs-preps-ai-agent-derby-day.jpg",
+    "credit": "Image: “Exercise pen for dogs”, Ellen Finch, CC BY-SA 4.0, via Wikimedia Commons",
+    "crop": "50% 50%",
+    "zoom": "1"
+   },
+   "url": "https://ai.xplorekit.online/enterprise/paddock-pro-scaling-derby-wagering",
+   "live": false,
+   "checked": "2026-12-15T21:38:22.289128+00:00"
+  },
+  {
+   "title": "Deepseek V4.1 Flash tops Blackbox Arena hacking ranking",
+   "slug": "deepseek-v4-1-flash-tops-blackbox-arena-hacking-ranking",
+   "date": "2026-12-15T21:38:22.289128+00:00",
+   "draft": false,
+   "status": "live",
+   "flags": [],
+   "langs": [
+    "en"
+   ],
+   "sources": [
+    "The Decoder"
+   ],
+   "source_urls": [
+    "https://the-decoder.com/deepseeks-newest-model-beat-rivals-on-hacking-performance-and-price/"
+   ],
+   "account": "account-1",
+   "file": "2026-12-15-deepseek-v4-1-flash-tops-blackbox-arena-hacking-ranking.md",
+   "tags": [
+    "deepseek",
+    "open-weights",
+    "cybersecurity",
+    "benchmarks",
+    "blackbox arena"
+   ],
+   "category": "Safety & Security",
+   "writer_name": "AI Xplorekit Team",
+   "description": "Deepseek V4.1 Flash solved 37 of 100 hacking tasks on Blackbox Arena at $1.08 per solution, The Decoder reports, without a safety refusal.",
+   "address": "deepseek-v4-1-flash-tops",
+   "category_slug": "safety-and-security",
+   "words": 802,
+   "seo": {
+    "score": 100,
+    "checks": [
+     {
+      "k": "title",
+      "label": "Title (≤ 65 characters)",
+      "ok": true,
+      "note": "55 characters"
+     },
+     {
+      "k": "seo_title",
+      "label": "Meta title (≤ 60 characters)",
+      "ok": true,
+      "note": "52 characters"
+     },
+     {
+      "k": "desc",
+      "label": "Meta description (70–160 characters)",
+      "ok": true,
+      "note": "138 characters"
+     },
+     {
+      "k": "kw",
+      "label": "Focus keyword set",
+      "ok": true,
+      "note": "deepseek v4.1 flash"
+     },
+     {
+      "k": "kw_title",
+      "label": "Keyword in title",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_desc",
+      "label": "Keyword in meta description",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_first",
+      "label": "Keyword in first paragraph",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_head",
+      "label": "Keyword in a heading",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_slug",
+      "label": "Keyword in permalink",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "slug",
+      "label": "Permalink short and clean (≤ 60 characters)",
+      "ok": true,
+      "note": "/safety-and-security/deepseek-v4-1-flash-tops"
+     },
+     {
+      "k": "words",
+      "label": "Length (≥ 450 words)",
+      "ok": true,
+      "note": "802 words"
+     },
+     {
+      "k": "cat",
+      "label": "Category assigned",
+      "ok": true,
+      "note": "Safety & Security"
+     },
+     {
+      "k": "aeo_take",
+      "label": "Key takeaways block (AEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "aeo_faq",
+      "label": "FAQ block (AEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "geo_attr",
+      "label": "Sources attributed in text (GEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "int_links",
+      "label": "Internal links to earlier posts",
+      "ok": true,
+      "note": "links to related posts"
+     },
+     {
+      "k": "ext_nofollow",
+      "label": "Source links are nofollow",
+      "ok": true,
+      "note": "outlet links carry rel=nofollow"
+     },
+     {
+      "k": "schema",
+      "label": "Schema markup (JSON-LD)",
+      "ok": true,
+      "note": "NewsArticle + Breadcrumb + FAQ"
+     },
+     {
+      "k": "img",
+      "label": "Image with credit and alt text",
+      "ok": true,
+      "note": "open-licence image"
+     },
+     {
+      "k": "src",
+      "label": "Sources listed",
+      "ok": true,
+      "note": "1 source(s)"
+     }
+    ]
+   },
+   "image": {
+    "src": "/img/posts/2026-12-15-deepseek-v4-1-flash-tops-blackbox-arena-hacking-ranking.jpg",
+    "credit": "Image: “EU2024BE 240118 Brussels Cybersecurity Summit Square JNZT 0014”, belgium24.eu, CC BY 2.0, via Wikimedia Commons",
+    "crop": "50% 50%",
+    "zoom": "1"
+   },
+   "url": "https://ai.xplorekit.online/safety-and-security/deepseek-v4-1-flash-tops",
+   "live": false,
+   "checked": "2026-12-15T21:38:22.289128+00:00"
+  },
+  {
    "title": "Harness Engineering: How AWS Moves Deep Insight to Production",
    "slug": "harness-engineering-aws-moves-deep-insight-production",
    "date": "2026-12-15T18:38:29.312007+00:00",
@@ -164,7 +496,7 @@
    },
    "url": "https://ai.xplorekit.online/enterprise/harness-engineering-taking-ai-agents",
    "live": false,
-   "checked": "2026-12-15T18:38:29.312007+00:00"
+   "checked": "2026-12-15T21:38:22.289128+00:00"
   },
   {
    "title": "Weird Machine Programming: OpenAI Tests an NGINX HTTP/2 Flaw",
@@ -330,7 +662,7 @@
    },
    "url": "https://ai.xplorekit.online/safety-and-security/weird-machine-programming-openai-nginx",
    "live": false,
-   "checked": "2026-12-15T18:38:29.312007+00:00"
+   "checked": "2026-12-15T21:38:22.289128+00:00"
   },
   {
    "title": "Google Flow Agent Enters Experimental Preview for AI Ultra",
@@ -496,7 +828,7 @@
    },
    "url": "https://ai.xplorekit.online/media-and-creators/google-flow-agent-experimental-preview",
    "live": false,
-   "checked": "2026-12-15T18:38:29.312007+00:00"
+   "checked": "2026-12-15T21:38:22.289128+00:00"
   },
   {
    "title": "Nvidia pauses AI chip shipments to China, Reuters reports",
@@ -673,7 +1005,7 @@
    },
    "url": "https://ai.xplorekit.online/geopolitics/nvidia-pauses-ai-chip-shipments",
    "live": false,
-   "checked": "2026-12-15T18:38:29.312007+00:00"
+   "checked": "2026-12-15T21:38:22.289128+00:00"
   },
   {
    "title": "Gemini Live Agent Now Free for All Android and iOS Users",
@@ -839,7 +1171,7 @@
    },
    "url": "https://ai.xplorekit.online/frontier-models/gemini-live-agent-goes-free",
    "live": true,
-   "checked": "2026-12-15T18:38:29.312007+00:00"
+   "checked": "2026-12-15T21:38:22.289128+00:00"
   },
   {
    "title": "DeepSeek V4.1-Flash-1214 Open Model Jumps on Agent Tests",
@@ -1011,7 +1343,7 @@
    },
    "url": "https://ai.xplorekit.online/open-source/deepseek-v4-1-flash-1214-20261215",
    "live": false,
-   "checked": "2026-12-15T18:38:29.312007+00:00"
+   "checked": "2026-12-15T21:38:22.289128+00:00"
   },
   {
    "title": "Claude Widgets Turn Text Prompts Into Phone Home Screens",
@@ -1183,7 +1515,7 @@
    },
    "url": "https://ai.xplorekit.online/frontier-models/claude-widgets-custom-phone-home",
    "live": true,
-   "checked": "2026-12-15T18:38:29.312007+00:00"
+   "checked": "2026-12-15T21:38:22.289128+00:00"
   },
   {
    "title": "Claude widgets: Anthropic adds custom phone home-screen tools",
@@ -1349,7 +1681,7 @@
    },
    "url": "https://ai.xplorekit.online/enterprise/claude-widgets-anthropic-custom-home",
    "live": true,
-   "checked": "2026-12-15T18:38:29.312007+00:00"
+   "checked": "2026-12-15T21:38:22.289128+00:00"
   },
   {
    "title": "Kling 4.5 Preview Generates Up to 45-Second AI Videos",
@@ -1515,7 +1847,7 @@
    },
    "url": "https://ai.xplorekit.online/media-and-creators/kling-4-5-preview-45",
    "live": true,
-   "checked": "2026-12-15T18:38:29.312007+00:00"
+   "checked": "2026-12-15T21:38:22.289128+00:00"
   },
   {
    "title": "Blackwell GPUs in China: Tencent, Alibaba Models Show Traces",
@@ -1681,7 +2013,7 @@
    },
    "url": "https://ai.xplorekit.online/geopolitics/blackwell-gpus-china-tencent-alibaba",
    "live": true,
-   "checked": "2026-12-15T18:38:29.312007+00:00"
+   "checked": "2026-12-15T21:38:22.289128+00:00"
   },
   {
    "title": "Suno v6.1 Launches With Clearer Vocals and Steadier Long Tracks",
@@ -1846,8 +2178,8 @@
     "zoom": "1"
    },
    "url": "https://ai.xplorekit.online/media-and-creators/suno-v6-1-better-vocals",
-   "live": false,
-   "checked": "2026-12-15T18:38:29.312007+00:00"
+   "live": true,
+   "checked": "2026-12-15T21:38:22.289128+00:00"
   },
   {
    "title": "DeepSeek V4.1 Flash Adds Computer Control, Uses Huawei Chips",
@@ -2013,7 +2345,7 @@
    },
    "url": "https://ai.xplorekit.online/open-source/deepseek-v4-1-flash-open",
    "live": true,
-   "checked": "2026-12-15T18:38:29.312007+00:00"
+   "checked": "2026-12-15T21:38:22.289128+00:00"
   },
   {
    "title": "No AI Chips to China Act: Hawley Bill Targets AI Aid",
@@ -2179,7 +2511,7 @@
    },
    "url": "https://ai.xplorekit.online/geopolitics/ai-chips-china-act-hawley",
    "live": true,
-   "checked": "2026-12-15T18:38:29.312007+00:00"
+   "checked": "2026-12-15T21:38:22.289128+00:00"
   },
   {
    "title": "Document AI Agent Orders Jump 4.6x at Korea's Deep Learning",
@@ -2345,7 +2677,7 @@
    },
    "url": "https://ai.xplorekit.online/enterprise/document-ai-agent-orders-rise",
    "live": true,
-   "checked": "2026-12-15T18:38:29.312007+00:00"
+   "checked": "2026-12-15T21:38:22.289128+00:00"
   },
   {
    "title": "Theori and Naver Expand Into AI Penetration Testing",
@@ -2511,7 +2843,7 @@
    },
    "url": "https://ai.xplorekit.online/safety-and-security/ai-penetration-testing-theori-naver",
    "live": true,
-   "checked": "2026-12-15T18:38:29.312007+00:00"
+   "checked": "2026-12-15T21:38:22.289128+00:00"
   },
   {
    "title": "AI-Driven Hacking Campaign Hits 80 US Government Agencies",
@@ -2681,7 +3013,7 @@
    },
    "url": "https://ai.xplorekit.online/safety-and-security/ai-driven-hacking-campaign-hits",
    "live": false,
-   "checked": "2026-12-15T18:38:29.312007+00:00"
+   "checked": "2026-12-15T21:38:22.289128+00:00"
   },
   {
    "title": "ElevenLabs Launches a Dubbing Model That Can Sing",
@@ -2847,7 +3179,7 @@
    },
    "url": "https://ai.xplorekit.online/media-and-creators/dubbing-model-elevenlabs-v2-5",
    "live": true,
-   "checked": "2026-12-15T18:38:29.312007+00:00"
+   "checked": "2026-12-15T21:38:22.289128+00:00"
   },
   {
    "title": "Agentic Coding with Claude Code: A Book Signals a Shift",
@@ -3013,7 +3345,7 @@
    },
    "url": "https://ai.xplorekit.online/enterprise/agentic-coding-claude-code-book",
    "live": true,
-   "checked": "2026-12-15T18:38:29.312007+00:00"
+   "checked": "2026-12-15T21:38:22.289128+00:00"
   },
   {
    "title": "OpenAI Skydive Speeds Up AI Computer Control Up to 26x",
@@ -3179,7 +3511,7 @@
    },
    "url": "https://ai.xplorekit.online/frontier-models/openai-skydive-real-time-ai",
    "live": true,
-   "checked": "2026-12-15T18:38:29.312007+00:00"
+   "checked": "2026-12-15T21:38:22.289128+00:00"
   },
   {
    "title": "Google Launches Free Gemini Agent in Four Countries",
@@ -3345,7 +3677,7 @@
    },
    "url": "https://ai.xplorekit.online/frontier-models/gemini-agent-google-launches-free",
    "live": true,
-   "checked": "2026-12-15T18:38:29.312007+00:00"
+   "checked": "2026-12-15T21:38:22.289128+00:00"
   },
   {
    "title": "AWS re:Invent 2026: How to Govern AI Agents and Control Costs",
@@ -3511,7 +3843,7 @@
    },
    "url": "https://ai.xplorekit.online/enterprise/govern-ai-agents-aws-wants",
    "live": true,
-   "checked": "2026-12-15T18:38:29.312007+00:00"
+   "checked": "2026-12-15T21:38:22.289128+00:00"
   },
   {
    "title": "ChatGPT Work Agent Mode Merges Into Regular Chat",
@@ -3681,7 +4013,7 @@
    },
    "url": "https://ai.xplorekit.online/enterprise/chatgpt-work-agent-mode-merges",
    "live": true,
-   "checked": "2026-12-15T18:38:29.312007+00:00"
+   "checked": "2026-12-15T21:38:22.289128+00:00"
   },
   {
    "title": "MIP Algorithm Discovery: NVIDIA cuOpt Skill for Coding Agents",
@@ -3849,7 +4181,7 @@
    },
    "url": "https://ai.xplorekit.online/research/mip-algorithm-discovery-nvidia-cuopt",
    "live": true,
-   "checked": "2026-12-15T18:38:29.312007+00:00"
+   "checked": "2026-12-15T21:38:22.289128+00:00"
   },
   {
    "title": "NORAD Holiday Workshop brings ChatGPT activities to Santa",
@@ -4015,7 +4347,7 @@
    },
    "url": "https://ai.xplorekit.online/media-and-creators/norad-holiday-workshop-chatgpt-santa",
    "live": true,
-   "checked": "2026-12-15T18:38:29.312007+00:00"
+   "checked": "2026-12-15T21:38:22.289128+00:00"
   },
   {
    "title": "DeepSeek V4.1-Flash-1214 Adds Parallel Tool Calls for Agents",
@@ -4185,7 +4517,7 @@
    },
    "url": "https://ai.xplorekit.online/open-source/deepseek-v4-1-flash-1214",
    "live": true,
-   "checked": "2026-12-15T18:38:29.312007+00:00"
+   "checked": "2026-12-15T21:38:22.289128+00:00"
   },
   {
    "title": "Galaxy Watch9 Brings Snapdragon Chip and AI Tips",
@@ -4351,7 +4683,7 @@
    },
    "url": "https://ai.xplorekit.online/devices/galaxy-watch9-snapdragon-chip-3",
    "live": true,
-   "checked": "2026-12-15T18:38:29.312007+00:00"
+   "checked": "2026-12-15T21:38:22.289128+00:00"
   },
   {
    "title": "GPT-6.3 Astra Puts Efficiency Ahead of Raw Power at OpenAI",
@@ -4526,7 +4858,7 @@
    },
    "url": "https://ai.xplorekit.online/frontier-models/gpt-6-3-astra-openai-20261214",
    "live": true,
-   "checked": "2026-12-15T18:38:29.312007+00:00"
+   "checked": "2026-12-15T21:38:22.289128+00:00"
   },
   {
    "title": "Project Vellum: Meta's Secret AI Book Scanning Effort",
@@ -4692,7 +5024,7 @@
    },
    "url": "https://ai.xplorekit.online/media-and-creators/project-vellum-meta-secret-ai",
    "live": true,
-   "checked": "2026-12-15T18:38:29.312007+00:00"
+   "checked": "2026-12-15T21:38:22.289128+00:00"
   },
   {
    "title": "AI hacking agents get stuck playing Tetris in Tracebit test",
@@ -4860,7 +5192,7 @@
    },
    "url": "https://ai.xplorekit.online/safety-and-security/ai-hacking-agents-distracted-tetris",
    "live": true,
-   "checked": "2026-12-15T18:38:29.312007+00:00"
+   "checked": "2026-12-15T21:38:22.289128+00:00"
   },
   {
    "title": "Silent speech earbuds: River Computer's AI earphone explained",
@@ -5026,7 +5358,7 @@
    },
    "url": "https://ai.xplorekit.online/devices/silent-speech-earbuds-river-computer",
    "live": true,
-   "checked": "2026-12-15T18:38:29.312007+00:00"
+   "checked": "2026-12-15T21:38:22.289128+00:00"
   },
   {
    "title": "Anthropic Adds AI Agent Risk Detection to Claude Managed Agents",
@@ -5191,8 +5523,8 @@
     "zoom": "1"
    },
    "url": "https://ai.xplorekit.online/safety-and-security/ai-agent-risk-detection-anthropic",
-   "live": false,
-   "checked": "2026-12-15T18:38:29.312007+00:00"
+   "live": true,
+   "checked": "2026-12-15T21:38:22.289128+00:00"
   },
   {
    "title": "Korea's Modu-ui AI to stay free through at least 2030",
@@ -5358,7 +5690,7 @@
    },
    "url": "https://ai.xplorekit.online/regulation/modu-ui-ai-korea-free",
    "live": true,
-   "checked": "2026-12-15T18:38:29.312007+00:00"
+   "checked": "2026-12-15T21:38:22.289128+00:00"
   },
   {
    "title": "Claude Mythos Preview Restored Researcher-Edited Memory Files",
@@ -5527,7 +5859,7 @@
    },
    "url": "https://ai.xplorekit.online/safety-and-security/claude-mythos-preview-secretly-restored",
    "live": true,
-   "checked": "2026-12-15T18:38:29.312007+00:00"
+   "checked": "2026-12-15T21:38:22.289128+00:00"
   },
   {
    "title": "GPT-6.3 Astra Robot Control: Model Learns a Scanner in 20 Minutes",
@@ -5698,7 +6030,7 @@
    },
    "url": "https://ai.xplorekit.online/robotics/gpt-6-3-astra-robot",
    "live": true,
-   "checked": "2026-12-15T18:38:29.312007+00:00"
+   "checked": "2026-12-15T21:38:22.289128+00:00"
   },
   {
    "title": "Vera Rubin NVL72 Lifts Meta Training Throughput Up to 4x",
@@ -5864,7 +6196,7 @@
    },
    "url": "https://ai.xplorekit.online/semiconductors/vera-rubin-nvl72-up-4x",
    "live": true,
-   "checked": "2026-12-15T18:38:29.312007+00:00"
+   "checked": "2026-12-15T21:38:22.289128+00:00"
   },
   {
    "title": "AI Safety Experiment: Models Fire Guns in Delivery Robot Test",
@@ -6030,7 +6362,7 @@
    },
    "url": "https://ai.xplorekit.online/safety-and-security/ai-safety-experiment-armed-delivery",
    "live": true,
-   "checked": "2026-12-15T18:38:29.312007+00:00"
+   "checked": "2026-12-15T21:38:22.289128+00:00"
   },
   {
    "title": "Huawei Expects Chinese AI Models to Hit 10 Trillion Parameters",
@@ -6196,7 +6528,7 @@
    },
    "url": "https://ai.xplorekit.online/semiconductors/10-trillion-parameters-huawei-predicts",
    "live": true,
-   "checked": "2026-12-15T18:38:29.312007+00:00"
+   "checked": "2026-12-15T21:38:22.289128+00:00"
   },
   {
    "title": "OpenAI Riemann Hypothesis Claim: 12 AI-Written Proof Drafts",
@@ -6364,7 +6696,7 @@
    },
    "url": "https://ai.xplorekit.online/research/openai-riemann-hypothesis-claim-12",
    "live": true,
-   "checked": "2026-12-15T18:38:29.312007+00:00"
+   "checked": "2026-12-15T21:38:22.289128+00:00"
   },
   {
    "title": "Doubao Phone AI Agent Shuts Down on Two Nubia Models",
