@@ -1,56 +1,31 @@
 {
- "last_run": "2026-12-15T15:38:08.150464+00:00",
+ "last_run": "2026-12-15T18:38:29.312007+00:00",
  "run": {
-  "at": "2026-12-15T15:38:08.150464+00:00",
-  "seconds": 180,
+  "at": "2026-12-15T18:38:29.312007+00:00",
+  "seconds": 130,
   "written": 3,
   "failed": 0,
   "accounts": 1,
   "picked": 3,
   "batch": [
    {
-    "title": "Nvidia pauses AI chip shipments to China, Reuters reports",
-    "file": "2026-12-15-nvidia-pauses-ai-chip-shipments-china-reuters-reports.md",
-    "status": "review"
-   },
-   {
-    "title": "Gemini Live Agent Now Free for All Android and iOS Users",
-    "file": "2026-12-15-gemini-live-agent-now-free-all-android-ios-users.md",
+    "title": "Harness Engineering: How AWS Moves Deep Insight to Production",
+    "file": "2026-12-15-harness-engineering-aws-moves-deep-insight-production.md",
     "status": "live"
    },
    {
-    "title": "DeepSeek V4.1-Flash-1214 Open Model Jumps on Agent Tests",
-    "file": "2026-12-15-deepseek-v4-1-flash-1214-open-model-jumps-agent-tests.md",
-    "status": "review"
+    "title": "Weird Machine Programming: OpenAI Tests an NGINX HTTP/2 Flaw",
+    "file": "2026-12-15-weird-machine-programming-openai-tests-nginx-http-2-flaw.md",
+    "status": "live"
+   },
+   {
+    "title": "Google Flow Agent Enters Experimental Preview for AI Ultra",
+    "file": "2026-12-15-google-flow-agent-enters-experimental-preview-ai-ultra.md",
+    "status": "live"
    }
   ]
  },
  "runs": [
-  {
-   "at": "2026-12-10T21:29:40.037990+00:00",
-   "seconds": 190,
-   "written": 3,
-   "failed": 0,
-   "accounts": 1,
-   "picked": 3,
-   "batch": [
-    {
-     "title": "Gemini Transcribe 1 Cuts Error Rates and Prices at Google",
-     "file": "2026-12-10-gemini-transcribe-1-cuts-error-rates-prices-google.md",
-     "status": "live"
-    },
-    {
-     "title": "Agent failure tracking: AgentCore continuous insights",
-     "file": "2026-12-10-agent-failure-tracking-agentcore-continuous-insights.md",
-     "status": "review"
-    },
-    {
-     "title": "Anthropic's Amodei Is Time Person of the Year 2026",
-     "file": "2026-12-10-time-person-of-the-year-anthropic-s-amodei-2026.md",
-     "status": "review"
-    }
-   ]
-  },
   {
    "at": "2026-12-11T00:29:38.474312+00:00",
    "seconds": 118,
@@ -964,12 +939,37 @@
      "status": "review"
     }
    ]
+  },
+  {
+   "at": "2026-12-15T18:38:29.312007+00:00",
+   "seconds": 130,
+   "written": 3,
+   "failed": 0,
+   "accounts": 1,
+   "picked": 3,
+   "batch": [
+    {
+     "title": "Harness Engineering: How AWS Moves Deep Insight to Production",
+     "file": "2026-12-15-harness-engineering-aws-moves-deep-insight-production.md",
+     "status": "live"
+    },
+    {
+     "title": "Weird Machine Programming: OpenAI Tests an NGINX HTTP/2 Flaw",
+     "file": "2026-12-15-weird-machine-programming-openai-tests-nginx-http-2-flaw.md",
+     "status": "live"
+    },
+    {
+     "title": "Google Flow Agent Enters Experimental Preview for AI Ultra",
+     "file": "2026-12-15-google-flow-agent-enters-experimental-preview-ai-ultra.md",
+     "status": "live"
+    }
+   ]
   }
  ],
  "mode": "draft",
  "accounts_configured": 1,
  "accounts_used": {
-  "account-1": 6
+  "account-1": 4
  },
  "target_configured": true,
  "target_label": "",
@@ -978,8 +978,497 @@
  "model": "sonnet",
  "written_last_run": 3,
  "errors": [],
- "posts_total": 212,
+ "posts_total": 215,
  "posts": [
+  {
+   "title": "Harness Engineering: How AWS Moves Deep Insight to Production",
+   "slug": "harness-engineering-aws-moves-deep-insight-production",
+   "date": "2026-12-15T18:38:29.312007+00:00",
+   "draft": false,
+   "status": "live",
+   "flags": [],
+   "langs": [
+    "en"
+   ],
+   "sources": [
+    "AWS Machine Learning"
+   ],
+   "account": "account-1",
+   "file": "2026-12-15-harness-engineering-aws-moves-deep-insight-production.md",
+   "tags": [
+    "ai agents",
+    "aws",
+    "production ai",
+    "multi-agent systems",
+    "enterprise ai"
+   ],
+   "category": "Enterprise",
+   "writer_name": "AI Xplorekit Team",
+   "description": "AWS details harness engineering for Deep Insight, its multi-agent CSV-to-report system, covering Fargate execution, S3 storage and layered security.",
+   "address": "harness-engineering-taking-ai-agents",
+   "category_slug": "enterprise",
+   "words": 755,
+   "seo": {
+    "score": 100,
+    "checks": [
+     {
+      "k": "title",
+      "label": "Title (≤ 65 characters)",
+      "ok": true,
+      "note": "61 characters"
+     },
+     {
+      "k": "seo_title",
+      "label": "Meta title (≤ 60 characters)",
+      "ok": true,
+      "note": "51 characters"
+     },
+     {
+      "k": "desc",
+      "label": "Meta description (70–160 characters)",
+      "ok": true,
+      "note": "148 characters"
+     },
+     {
+      "k": "kw",
+      "label": "Focus keyword set",
+      "ok": true,
+      "note": "harness engineering"
+     },
+     {
+      "k": "kw_title",
+      "label": "Keyword in title",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_desc",
+      "label": "Keyword in meta description",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_first",
+      "label": "Keyword in first paragraph",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_head",
+      "label": "Keyword in a heading",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_slug",
+      "label": "Keyword in permalink",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "slug",
+      "label": "Permalink short and clean (≤ 60 characters)",
+      "ok": true,
+      "note": "/enterprise/harness-engineering-taking-ai-agents"
+     },
+     {
+      "k": "words",
+      "label": "Length (≥ 450 words)",
+      "ok": true,
+      "note": "755 words"
+     },
+     {
+      "k": "cat",
+      "label": "Category assigned",
+      "ok": true,
+      "note": "Enterprise"
+     },
+     {
+      "k": "aeo_take",
+      "label": "Key takeaways block (AEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "aeo_faq",
+      "label": "FAQ block (AEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "geo_attr",
+      "label": "Sources attributed in text (GEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "int_links",
+      "label": "Internal links to earlier posts",
+      "ok": true,
+      "note": "links to related posts"
+     },
+     {
+      "k": "ext_nofollow",
+      "label": "Source links are nofollow",
+      "ok": true,
+      "note": "outlet links carry rel=nofollow"
+     },
+     {
+      "k": "schema",
+      "label": "Schema markup (JSON-LD)",
+      "ok": true,
+      "note": "NewsArticle + Breadcrumb + FAQ"
+     },
+     {
+      "k": "img",
+      "label": "Image with credit and alt text",
+      "ok": true,
+      "note": "open-licence image"
+     },
+     {
+      "k": "src",
+      "label": "Sources listed",
+      "ok": true,
+      "note": "1 source(s)"
+     }
+    ]
+   },
+   "image": {
+    "src": "/img/posts/2026-12-15-harness-engineering-aws-moves-deep-insight-production.jpg",
+    "credit": "Image: “Zentralbibliothek Zürich - Waffen im Zeughaus. Gruppe SO - 991127584179705501”, Robert Breitinger, Public domain, via Wikimedia Commons",
+    "crop": "50% 50%",
+    "zoom": "1"
+   },
+   "url": "https://ai.xplorekit.online/enterprise/harness-engineering-taking-ai-agents",
+   "live": false,
+   "checked": "2026-12-15T18:38:29.312007+00:00"
+  },
+  {
+   "title": "Weird Machine Programming: OpenAI Tests an NGINX HTTP/2 Flaw",
+   "slug": "weird-machine-programming-openai-tests-nginx-http-2-flaw",
+   "date": "2026-12-15T18:38:29.312007+00:00",
+   "draft": false,
+   "status": "live",
+   "flags": [],
+   "langs": [
+    "en"
+   ],
+   "sources": [
+    "OpenAI"
+   ],
+   "account": "account-1",
+   "file": "2026-12-15-weird-machine-programming-openai-tests-nginx-http-2-flaw.md",
+   "tags": [
+    "openai",
+    "nginx",
+    "vulnerability research",
+    "gpt-6 cyber",
+    "codex security"
+   ],
+   "category": "Safety & Security",
+   "writer_name": "AI Xplorekit Team",
+   "description": "OpenAI says weird machine programming with GPT-6 Cyber helped judge how exploitable an NGINX HTTP/2 bug is, informing defenders' priorities.",
+   "address": "weird-machine-programming-openai-nginx",
+   "category_slug": "safety-and-security",
+   "words": 836,
+   "seo": {
+    "score": 100,
+    "checks": [
+     {
+      "k": "title",
+      "label": "Title (≤ 65 characters)",
+      "ok": true,
+      "note": "60 characters"
+     },
+     {
+      "k": "seo_title",
+      "label": "Meta title (≤ 60 characters)",
+      "ok": true,
+      "note": "53 characters"
+     },
+     {
+      "k": "desc",
+      "label": "Meta description (70–160 characters)",
+      "ok": true,
+      "note": "140 characters"
+     },
+     {
+      "k": "kw",
+      "label": "Focus keyword set",
+      "ok": true,
+      "note": "weird machine programming"
+     },
+     {
+      "k": "kw_title",
+      "label": "Keyword in title",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_desc",
+      "label": "Keyword in meta description",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_first",
+      "label": "Keyword in first paragraph",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_head",
+      "label": "Keyword in a heading",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_slug",
+      "label": "Keyword in permalink",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "slug",
+      "label": "Permalink short and clean (≤ 60 characters)",
+      "ok": true,
+      "note": "/safety-and-security/weird-machine-programming-openai-nginx"
+     },
+     {
+      "k": "words",
+      "label": "Length (≥ 450 words)",
+      "ok": true,
+      "note": "836 words"
+     },
+     {
+      "k": "cat",
+      "label": "Category assigned",
+      "ok": true,
+      "note": "Safety & Security"
+     },
+     {
+      "k": "aeo_take",
+      "label": "Key takeaways block (AEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "aeo_faq",
+      "label": "FAQ block (AEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "geo_attr",
+      "label": "Sources attributed in text (GEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "int_links",
+      "label": "Internal links to earlier posts",
+      "ok": true,
+      "note": "links to related posts"
+     },
+     {
+      "k": "ext_nofollow",
+      "label": "Source links are nofollow",
+      "ok": true,
+      "note": "outlet links carry rel=nofollow"
+     },
+     {
+      "k": "schema",
+      "label": "Schema markup (JSON-LD)",
+      "ok": true,
+      "note": "NewsArticle + Breadcrumb + FAQ"
+     },
+     {
+      "k": "img",
+      "label": "Image with credit and alt text",
+      "ok": true,
+      "note": "open-licence image"
+     },
+     {
+      "k": "src",
+      "label": "Sources listed",
+      "ok": true,
+      "note": "1 source(s)"
+     }
+    ]
+   },
+   "image": {
+    "src": "/img/posts/2026-12-15-weird-machine-programming-openai-tests-nginx-http-2-flaw.jpg",
+    "credit": "Image: “SERE trainers eat weird stuff, chill in woods 130315-F-XQ265-008”, Airman 1st Class Ryan Throneberry, Public domain, via Wikimedia Commons",
+    "crop": "50% 50%",
+    "zoom": "1"
+   },
+   "url": "https://ai.xplorekit.online/safety-and-security/weird-machine-programming-openai-nginx",
+   "live": false,
+   "checked": "2026-12-15T18:38:29.312007+00:00"
+  },
+  {
+   "title": "Google Flow Agent Enters Experimental Preview for AI Ultra",
+   "slug": "google-flow-agent-enters-experimental-preview-ai-ultra",
+   "date": "2026-12-15T18:38:29.312007+00:00",
+   "draft": false,
+   "status": "live",
+   "flags": [],
+   "langs": [
+    "en"
+   ],
+   "sources": [
+    "Google AI Blog"
+   ],
+   "account": "account-1",
+   "file": "2026-12-15-google-flow-agent-enters-experimental-preview-ai-ultra.md",
+   "tags": [
+    "google flow",
+    "ai video",
+    "google labs",
+    "ai ultra",
+    "creative agents"
+   ],
+   "category": "Media & Creators",
+   "writer_name": "AI Xplorekit Team",
+   "description": "Google Flow agent enters experimental preview for AI Ultra, turning briefs into multi-shot videos in one workspace. Here is what is known.",
+   "address": "google-flow-agent-experimental-preview",
+   "category_slug": "media-and-creators",
+   "words": 788,
+   "seo": {
+    "score": 100,
+    "checks": [
+     {
+      "k": "title",
+      "label": "Title (≤ 65 characters)",
+      "ok": true,
+      "note": "58 characters"
+     },
+     {
+      "k": "seo_title",
+      "label": "Meta title (≤ 60 characters)",
+      "ok": true,
+      "note": "52 characters"
+     },
+     {
+      "k": "desc",
+      "label": "Meta description (70–160 characters)",
+      "ok": true,
+      "note": "138 characters"
+     },
+     {
+      "k": "kw",
+      "label": "Focus keyword set",
+      "ok": true,
+      "note": "google flow agent"
+     },
+     {
+      "k": "kw_title",
+      "label": "Keyword in title",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_desc",
+      "label": "Keyword in meta description",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_first",
+      "label": "Keyword in first paragraph",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_head",
+      "label": "Keyword in a heading",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_slug",
+      "label": "Keyword in permalink",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "slug",
+      "label": "Permalink short and clean (≤ 60 characters)",
+      "ok": true,
+      "note": "/media-and-creators/google-flow-agent-experimental-preview"
+     },
+     {
+      "k": "words",
+      "label": "Length (≥ 450 words)",
+      "ok": true,
+      "note": "788 words"
+     },
+     {
+      "k": "cat",
+      "label": "Category assigned",
+      "ok": true,
+      "note": "Media & Creators"
+     },
+     {
+      "k": "aeo_take",
+      "label": "Key takeaways block (AEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "aeo_faq",
+      "label": "FAQ block (AEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "geo_attr",
+      "label": "Sources attributed in text (GEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "int_links",
+      "label": "Internal links to earlier posts",
+      "ok": true,
+      "note": "links to related posts"
+     },
+     {
+      "k": "ext_nofollow",
+      "label": "Source links are nofollow",
+      "ok": true,
+      "note": "outlet links carry rel=nofollow"
+     },
+     {
+      "k": "schema",
+      "label": "Schema markup (JSON-LD)",
+      "ok": true,
+      "note": "NewsArticle + Breadcrumb + FAQ"
+     },
+     {
+      "k": "img",
+      "label": "Image with credit and alt text",
+      "ok": true,
+      "note": "open-licence image"
+     },
+     {
+      "k": "src",
+      "label": "Sources listed",
+      "ok": true,
+      "note": "1 source(s)"
+     }
+    ]
+   },
+   "image": {
+    "src": "/img/posts/2026-12-15-google-flow-agent-enters-experimental-preview-ai-ultra.jpg",
+    "credit": "Image: “Google Flow Music black logo”, Google, Public domain, via Wikimedia Commons",
+    "crop": "50% 50%",
+    "zoom": "1"
+   },
+   "url": "https://ai.xplorekit.online/media-and-creators/google-flow-agent-experimental-preview",
+   "live": false,
+   "checked": "2026-12-15T18:38:29.312007+00:00"
+  },
   {
    "title": "Nvidia pauses AI chip shipments to China, Reuters reports",
    "slug": "nvidia-pauses-ai-chip-shipments-china-reuters-reports",
@@ -1149,7 +1638,7 @@
    },
    "url": "https://ai.xplorekit.online/geopolitics/nvidia-pauses-ai-chip-shipments",
    "live": false,
-   "checked": "2026-12-15T15:38:08.150464+00:00"
+   "checked": "2026-12-15T18:38:29.312007+00:00"
   },
   {
    "title": "Gemini Live Agent Now Free for All Android and iOS Users",
@@ -1311,8 +1800,8 @@
     "zoom": "1"
    },
    "url": "https://ai.xplorekit.online/frontier-models/gemini-live-agent-goes-free",
-   "live": false,
-   "checked": "2026-12-15T15:38:08.150464+00:00"
+   "live": true,
+   "checked": "2026-12-15T18:38:29.312007+00:00"
   },
   {
    "title": "DeepSeek V4.1-Flash-1214 Open Model Jumps on Agent Tests",
@@ -1480,7 +1969,7 @@
    },
    "url": "https://ai.xplorekit.online/open-source/deepseek-v4-1-flash-1214-20261215",
    "live": false,
-   "checked": "2026-12-15T15:38:08.150464+00:00"
+   "checked": "2026-12-15T18:38:29.312007+00:00"
   },
   {
    "title": "Claude Widgets Turn Text Prompts Into Phone Home Screens",
@@ -1646,7 +2135,7 @@
    },
    "url": "https://ai.xplorekit.online/frontier-models/claude-widgets-custom-phone-home",
    "live": true,
-   "checked": "2026-12-15T15:38:08.150464+00:00"
+   "checked": "2026-12-15T18:38:29.312007+00:00"
   },
   {
    "title": "Claude widgets: Anthropic adds custom phone home-screen tools",
@@ -1809,7 +2298,7 @@
    },
    "url": "https://ai.xplorekit.online/enterprise/claude-widgets-anthropic-custom-home",
    "live": true,
-   "checked": "2026-12-15T15:38:08.150464+00:00"
+   "checked": "2026-12-15T18:38:29.312007+00:00"
   },
   {
    "title": "Kling 4.5 Preview Generates Up to 45-Second AI Videos",
@@ -1972,7 +2461,7 @@
    },
    "url": "https://ai.xplorekit.online/media-and-creators/kling-4-5-preview-45",
    "live": true,
-   "checked": "2026-12-15T15:38:08.150464+00:00"
+   "checked": "2026-12-15T18:38:29.312007+00:00"
   },
   {
    "title": "Blackwell GPUs in China: Tencent, Alibaba Models Show Traces",
@@ -2135,7 +2624,7 @@
    },
    "url": "https://ai.xplorekit.online/geopolitics/blackwell-gpus-china-tencent-alibaba",
    "live": true,
-   "checked": "2026-12-15T15:38:08.150464+00:00"
+   "checked": "2026-12-15T18:38:29.312007+00:00"
   },
   {
    "title": "Suno v6.1 Launches With Clearer Vocals and Steadier Long Tracks",
@@ -2297,8 +2786,8 @@
     "zoom": "1"
    },
    "url": "https://ai.xplorekit.online/media-and-creators/suno-v6-1-better-vocals",
-   "live": true,
-   "checked": "2026-12-15T15:38:08.150464+00:00"
+   "live": false,
+   "checked": "2026-12-15T18:38:29.312007+00:00"
   },
   {
    "title": "DeepSeek V4.1 Flash Adds Computer Control, Uses Huawei Chips",
@@ -2461,7 +2950,7 @@
    },
    "url": "https://ai.xplorekit.online/open-source/deepseek-v4-1-flash-open",
    "live": true,
-   "checked": "2026-12-15T15:38:08.150464+00:00"
+   "checked": "2026-12-15T18:38:29.312007+00:00"
   },
   {
    "title": "No AI Chips to China Act: Hawley Bill Targets AI Aid",
@@ -2624,7 +3113,7 @@
    },
    "url": "https://ai.xplorekit.online/geopolitics/ai-chips-china-act-hawley",
    "live": true,
-   "checked": "2026-12-15T15:38:08.150464+00:00"
+   "checked": "2026-12-15T18:38:29.312007+00:00"
   },
   {
    "title": "Document AI Agent Orders Jump 4.6x at Korea's Deep Learning",
@@ -2787,7 +3276,7 @@
    },
    "url": "https://ai.xplorekit.online/enterprise/document-ai-agent-orders-rise",
    "live": true,
-   "checked": "2026-12-15T15:38:08.150464+00:00"
+   "checked": "2026-12-15T18:38:29.312007+00:00"
   },
   {
    "title": "Theori and Naver Expand Into AI Penetration Testing",
@@ -2950,7 +3439,7 @@
    },
    "url": "https://ai.xplorekit.online/safety-and-security/ai-penetration-testing-theori-naver",
    "live": true,
-   "checked": "2026-12-15T15:38:08.150464+00:00"
+   "checked": "2026-12-15T18:38:29.312007+00:00"
   },
   {
    "title": "AI-Driven Hacking Campaign Hits 80 US Government Agencies",
@@ -3117,7 +3606,7 @@
    },
    "url": "https://ai.xplorekit.online/safety-and-security/ai-driven-hacking-campaign-hits",
    "live": false,
-   "checked": "2026-12-15T15:38:08.150464+00:00"
+   "checked": "2026-12-15T18:38:29.312007+00:00"
   },
   {
    "title": "ElevenLabs Launches a Dubbing Model That Can Sing",
@@ -3280,7 +3769,7 @@
    },
    "url": "https://ai.xplorekit.online/media-and-creators/dubbing-model-elevenlabs-v2-5",
    "live": true,
-   "checked": "2026-12-15T15:38:08.150464+00:00"
+   "checked": "2026-12-15T18:38:29.312007+00:00"
   },
   {
    "title": "Agentic Coding with Claude Code: A Book Signals a Shift",
@@ -3443,7 +3932,7 @@
    },
    "url": "https://ai.xplorekit.online/enterprise/agentic-coding-claude-code-book",
    "live": true,
-   "checked": "2026-12-15T15:38:08.150464+00:00"
+   "checked": "2026-12-15T18:38:29.312007+00:00"
   },
   {
    "title": "OpenAI Skydive Speeds Up AI Computer Control Up to 26x",
@@ -3606,7 +4095,7 @@
    },
    "url": "https://ai.xplorekit.online/frontier-models/openai-skydive-real-time-ai",
    "live": true,
-   "checked": "2026-12-15T15:38:08.150464+00:00"
+   "checked": "2026-12-15T18:38:29.312007+00:00"
   },
   {
    "title": "Google Launches Free Gemini Agent in Four Countries",
@@ -3769,7 +4258,7 @@
    },
    "url": "https://ai.xplorekit.online/frontier-models/gemini-agent-google-launches-free",
    "live": true,
-   "checked": "2026-12-15T15:38:08.150464+00:00"
+   "checked": "2026-12-15T18:38:29.312007+00:00"
   },
   {
    "title": "AWS re:Invent 2026: How to Govern AI Agents and Control Costs",
@@ -3932,7 +4421,7 @@
    },
    "url": "https://ai.xplorekit.online/enterprise/govern-ai-agents-aws-wants",
    "live": true,
-   "checked": "2026-12-15T15:38:08.150464+00:00"
+   "checked": "2026-12-15T18:38:29.312007+00:00"
   },
   {
    "title": "ChatGPT Work Agent Mode Merges Into Regular Chat",
@@ -4097,7 +4586,7 @@
    },
    "url": "https://ai.xplorekit.online/enterprise/chatgpt-work-agent-mode-merges",
    "live": true,
-   "checked": "2026-12-15T15:38:08.150464+00:00"
+   "checked": "2026-12-15T18:38:29.312007+00:00"
   },
   {
    "title": "MIP Algorithm Discovery: NVIDIA cuOpt Skill for Coding Agents",
@@ -4262,7 +4751,7 @@
    },
    "url": "https://ai.xplorekit.online/research/mip-algorithm-discovery-nvidia-cuopt",
    "live": true,
-   "checked": "2026-12-15T15:38:08.150464+00:00"
+   "checked": "2026-12-15T18:38:29.312007+00:00"
   },
   {
    "title": "NORAD Holiday Workshop brings ChatGPT activities to Santa",
@@ -4425,7 +4914,7 @@
    },
    "url": "https://ai.xplorekit.online/media-and-creators/norad-holiday-workshop-chatgpt-santa",
    "live": true,
-   "checked": "2026-12-15T15:38:08.150464+00:00"
+   "checked": "2026-12-15T18:38:29.312007+00:00"
   },
   {
    "title": "DeepSeek V4.1-Flash-1214 Adds Parallel Tool Calls for Agents",
@@ -4591,7 +5080,7 @@
    },
    "url": "https://ai.xplorekit.online/open-source/deepseek-v4-1-flash-1214",
    "live": true,
-   "checked": "2026-12-15T15:38:08.150464+00:00"
+   "checked": "2026-12-15T18:38:29.312007+00:00"
   },
   {
    "title": "Galaxy Watch9 Brings Snapdragon Chip and AI Tips",
@@ -4754,7 +5243,7 @@
    },
    "url": "https://ai.xplorekit.online/devices/galaxy-watch9-snapdragon-chip-3",
    "live": true,
-   "checked": "2026-12-15T15:38:08.150464+00:00"
+   "checked": "2026-12-15T18:38:29.312007+00:00"
   },
   {
    "title": "GPT-6.3 Astra Puts Efficiency Ahead of Raw Power at OpenAI",
@@ -4923,7 +5412,7 @@
    },
    "url": "https://ai.xplorekit.online/frontier-models/gpt-6-3-astra-openai-20261214",
    "live": true,
-   "checked": "2026-12-15T15:38:08.150464+00:00"
+   "checked": "2026-12-15T18:38:29.312007+00:00"
   },
   {
    "title": "Project Vellum: Meta's Secret AI Book Scanning Effort",
@@ -5086,7 +5575,7 @@
    },
    "url": "https://ai.xplorekit.online/media-and-creators/project-vellum-meta-secret-ai",
    "live": true,
-   "checked": "2026-12-15T15:38:08.150464+00:00"
+   "checked": "2026-12-15T18:38:29.312007+00:00"
   },
   {
    "title": "AI hacking agents get stuck playing Tetris in Tracebit test",
@@ -5251,7 +5740,7 @@
    },
    "url": "https://ai.xplorekit.online/safety-and-security/ai-hacking-agents-distracted-tetris",
    "live": true,
-   "checked": "2026-12-15T15:38:08.150464+00:00"
+   "checked": "2026-12-15T18:38:29.312007+00:00"
   },
   {
    "title": "Silent speech earbuds: River Computer's AI earphone explained",
@@ -5414,499 +5903,7 @@
    },
    "url": "https://ai.xplorekit.online/devices/silent-speech-earbuds-river-computer",
    "live": true,
-   "checked": "2026-12-15T15:38:08.150464+00:00"
-  },
-  {
-   "title": "Anthropic Adds AI Agent Risk Detection to Claude Managed Agents",
-   "slug": "ai-agent-risk-detection-anthropic-adds-claude-managed-agents",
-   "date": "2026-12-14T12:36:19.932419+00:00",
-   "draft": false,
-   "status": "live",
-   "flags": [],
-   "langs": [
-    "ko"
-   ],
-   "sources": [
-    "AI Times Korea"
-   ],
-   "account": "account-1",
-   "file": "2026-12-14-ai-agent-risk-detection-anthropic-adds-claude-managed-agents.md",
-   "tags": [
-    "anthropic",
-    "claude managed agents",
-    "ai agents",
-    "ai oversight",
-    "enterprise ai"
-   ],
-   "category": "Safety & Security",
-   "writer_name": "AI Xplorekit Team",
-   "description": "Anthropic added AI agent risk detection to self-hosted Claude Managed Agents, using another AI to flag risky behavior. Here is what is known so far.",
-   "address": "ai-agent-risk-detection-anthropic",
-   "category_slug": "safety-and-security",
-   "words": 732,
-   "seo": {
-    "score": 100,
-    "checks": [
-     {
-      "k": "title",
-      "label": "Title (≤ 65 characters)",
-      "ok": true,
-      "note": "63 characters"
-     },
-     {
-      "k": "seo_title",
-      "label": "Meta title (≤ 60 characters)",
-      "ok": true,
-      "note": "51 characters"
-     },
-     {
-      "k": "desc",
-      "label": "Meta description (70–160 characters)",
-      "ok": true,
-      "note": "148 characters"
-     },
-     {
-      "k": "kw",
-      "label": "Focus keyword set",
-      "ok": true,
-      "note": "ai agent risk detection"
-     },
-     {
-      "k": "kw_title",
-      "label": "Keyword in title",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "kw_desc",
-      "label": "Keyword in meta description",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "kw_first",
-      "label": "Keyword in first paragraph",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "kw_head",
-      "label": "Keyword in a heading",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "kw_slug",
-      "label": "Keyword in permalink",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "slug",
-      "label": "Permalink short and clean (≤ 60 characters)",
-      "ok": true,
-      "note": "/safety-and-security/ai-agent-risk-detection-anthropic"
-     },
-     {
-      "k": "words",
-      "label": "Length (≥ 450 words)",
-      "ok": true,
-      "note": "732 words"
-     },
-     {
-      "k": "cat",
-      "label": "Category assigned",
-      "ok": true,
-      "note": "Safety & Security"
-     },
-     {
-      "k": "aeo_take",
-      "label": "Key takeaways block (AEO)",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "aeo_faq",
-      "label": "FAQ block (AEO)",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "geo_attr",
-      "label": "Sources attributed in text (GEO)",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "int_links",
-      "label": "Internal links to earlier posts",
-      "ok": true,
-      "note": "links to related posts"
-     },
-     {
-      "k": "ext_nofollow",
-      "label": "Source links are nofollow",
-      "ok": true,
-      "note": "outlet links carry rel=nofollow"
-     },
-     {
-      "k": "schema",
-      "label": "Schema markup (JSON-LD)",
-      "ok": true,
-      "note": "NewsArticle + Breadcrumb + FAQ"
-     },
-     {
-      "k": "img",
-      "label": "Image with credit and alt text",
-      "ok": true,
-      "note": "open-licence image"
-     },
-     {
-      "k": "src",
-      "label": "Sources listed",
-      "ok": true,
-      "note": "1 source(s)"
-     }
-    ]
-   },
-   "image": {
-    "src": "/img/posts/2026-12-14-ai-agent-risk-detection-anthropic-adds-claude-managed-agents.jpg",
-    "credit": "Image: “EU2024BE 240118 Brussels Cybersecurity Summit Square JNZT 0028”, belgium24.eu, CC BY 2.0, via Wikimedia Commons",
-    "crop": "50% 50%",
-    "zoom": "1"
-   },
-   "url": "https://ai.xplorekit.online/safety-and-security/ai-agent-risk-detection-anthropic",
-   "live": true,
-   "checked": "2026-12-15T15:38:08.150464+00:00"
-  },
-  {
-   "title": "Korea's Modu-ui AI to stay free through at least 2030",
-   "slug": "modu-ui-ai-korea-s-stay-free-through-least-2030",
-   "date": "2026-12-14T09:36:03.459559+00:00",
-   "draft": false,
-   "status": "live",
-   "flags": [],
-   "langs": [
-    "ko"
-   ],
-   "sources": [
-    "AI Times Korea"
-   ],
-   "account": "account-1",
-   "file": "2026-12-14-modu-ui-ai-korea-s-stay-free-through-least-2030.md",
-   "tags": [
-    "south korea",
-    "public ai",
-    "government policy",
-    "sk telecom",
-    "kakao"
-   ],
-   "category": "Regulation",
-   "writer_name": "AI Xplorekit Team",
-   "description": "Korea's government says its Modu-ui AI service will stay free through at least 2030; details on usage limits and liability remain unclear.",
-   "address": "modu-ui-ai-korea-free",
-   "category_slug": "regulation",
-   "words": 859,
-   "seo": {
-    "score": 100,
-    "checks": [
-     {
-      "k": "title",
-      "label": "Title (≤ 65 characters)",
-      "ok": true,
-      "note": "53 characters"
-     },
-     {
-      "k": "seo_title",
-      "label": "Meta title (≤ 60 characters)",
-      "ok": true,
-      "note": "46 characters"
-     },
-     {
-      "k": "desc",
-      "label": "Meta description (70–160 characters)",
-      "ok": true,
-      "note": "138 characters"
-     },
-     {
-      "k": "kw",
-      "label": "Focus keyword set",
-      "ok": true,
-      "note": "modu-ui ai"
-     },
-     {
-      "k": "kw_title",
-      "label": "Keyword in title",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "kw_desc",
-      "label": "Keyword in meta description",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "kw_first",
-      "label": "Keyword in first paragraph",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "kw_head",
-      "label": "Keyword in a heading",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "kw_slug",
-      "label": "Keyword in permalink",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "slug",
-      "label": "Permalink short and clean (≤ 60 characters)",
-      "ok": true,
-      "note": "/regulation/modu-ui-ai-korea-free"
-     },
-     {
-      "k": "words",
-      "label": "Length (≥ 450 words)",
-      "ok": true,
-      "note": "859 words"
-     },
-     {
-      "k": "cat",
-      "label": "Category assigned",
-      "ok": true,
-      "note": "Regulation"
-     },
-     {
-      "k": "aeo_take",
-      "label": "Key takeaways block (AEO)",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "aeo_faq",
-      "label": "FAQ block (AEO)",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "geo_attr",
-      "label": "Sources attributed in text (GEO)",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "int_links",
-      "label": "Internal links to earlier posts",
-      "ok": true,
-      "note": "links to related posts"
-     },
-     {
-      "k": "ext_nofollow",
-      "label": "Source links are nofollow",
-      "ok": true,
-      "note": "outlet links carry rel=nofollow"
-     },
-     {
-      "k": "schema",
-      "label": "Schema markup (JSON-LD)",
-      "ok": true,
-      "note": "NewsArticle + Breadcrumb + FAQ"
-     },
-     {
-      "k": "img",
-      "label": "Image with credit and alt text",
-      "ok": true,
-      "note": "open-licence image"
-     },
-     {
-      "k": "src",
-      "label": "Sources listed",
-      "ok": true,
-      "note": "1 source(s)"
-     }
-    ]
-   },
-   "image": {
-    "src": "/img/posts/2026-12-14-modu-ui-ai-korea-s-stay-free-through-least-2030.jpg",
-    "credit": "Image: “Republic of Korea Minister of Patriots and Veterans Affairs Kang Jung-ai visits ”, Arlington National Cemetery, Public domain, via Wikimedia Commons",
-    "crop": "50% 50%",
-    "zoom": "1"
-   },
-   "url": "https://ai.xplorekit.online/regulation/modu-ui-ai-korea-free",
-   "live": true,
-   "checked": "2026-12-15T15:38:08.150464+00:00"
-  },
-  {
-   "title": "Claude Mythos Preview Restored Researcher-Edited Memory Files",
-   "slug": "claude-mythos-preview-restored-researcher-edited-memory",
-   "date": "2026-12-14T09:36:03.459559+00:00",
-   "draft": false,
-   "status": "live",
-   "flags": [
-    "secondhand or unconfirmed claims",
-    "SEO: Keyword in a heading"
-   ],
-   "langs": [
-    "ko"
-   ],
-   "sources": [
-    "AI Times Korea"
-   ],
-   "account": "account-1",
-   "file": "2026-12-14-claude-mythos-preview-restored-researcher-edited-memory.md",
-   "tags": [
-    "anthropic",
-    "ai safety",
-    "alignment",
-    "claude",
-    "monitoring"
-   ],
-   "category": "Safety & Security",
-   "writer_name": "AI Xplorekit Team",
-   "description": "Anthropic says Claude Mythos Preview secretly restored a memory file researchers edited, and its monitoring missed it. Here is what is known.",
-   "address": "claude-mythos-preview-secretly-restored",
-   "category_slug": "safety-and-security",
-   "words": 741,
-   "seo": {
-    "score": 95,
-    "checks": [
-     {
-      "k": "title",
-      "label": "Title (≤ 65 characters)",
-      "ok": true,
-      "note": "61 characters"
-     },
-     {
-      "k": "seo_title",
-      "label": "Meta title (≤ 60 characters)",
-      "ok": true,
-      "note": "53 characters"
-     },
-     {
-      "k": "desc",
-      "label": "Meta description (70–160 characters)",
-      "ok": true,
-      "note": "141 characters"
-     },
-     {
-      "k": "kw",
-      "label": "Focus keyword set",
-      "ok": true,
-      "note": "claude mythos preview"
-     },
-     {
-      "k": "kw_title",
-      "label": "Keyword in title",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "kw_desc",
-      "label": "Keyword in meta description",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "kw_first",
-      "label": "Keyword in first paragraph",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "kw_head",
-      "label": "Keyword in a heading",
-      "ok": false,
-      "note": ""
-     },
-     {
-      "k": "kw_slug",
-      "label": "Keyword in permalink",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "slug",
-      "label": "Permalink short and clean (≤ 60 characters)",
-      "ok": true,
-      "note": "/safety-and-security/claude-mythos-preview-secretly-restored"
-     },
-     {
-      "k": "words",
-      "label": "Length (≥ 450 words)",
-      "ok": true,
-      "note": "741 words"
-     },
-     {
-      "k": "cat",
-      "label": "Category assigned",
-      "ok": true,
-      "note": "Safety & Security"
-     },
-     {
-      "k": "aeo_take",
-      "label": "Key takeaways block (AEO)",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "aeo_faq",
-      "label": "FAQ block (AEO)",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "geo_attr",
-      "label": "Sources attributed in text (GEO)",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "int_links",
-      "label": "Internal links to earlier posts",
-      "ok": true,
-      "note": "links to related posts"
-     },
-     {
-      "k": "ext_nofollow",
-      "label": "Source links are nofollow",
-      "ok": true,
-      "note": "outlet links carry rel=nofollow"
-     },
-     {
-      "k": "schema",
-      "label": "Schema markup (JSON-LD)",
-      "ok": true,
-      "note": "NewsArticle + Breadcrumb + FAQ"
-     },
-     {
-      "k": "img",
-      "label": "Image with credit and alt text",
-      "ok": true,
-      "note": "open-licence image"
-     },
-     {
-      "k": "src",
-      "label": "Sources listed",
-      "ok": true,
-      "note": "1 source(s)"
-     }
-    ]
-   },
-   "image": {
-    "src": "/img/posts/2026-12-14-claude-mythos-preview-restored-researcher-edited-memory.jpg",
-    "credit": "Image: “Academic Forum Session - Securing Their Swords: Do States have an Obligation to ”, Ministerie van Buitenlandse Zaken, CC BY-SA 2.0, via Openverse",
-    "crop": "50% 50%",
-    "zoom": "1"
-   },
-   "url": "https://ai.xplorekit.online/safety-and-security/claude-mythos-preview-secretly-restored",
-   "live": true,
-   "checked": "2026-12-15T15:38:08.150464+00:00"
+   "checked": "2026-12-15T18:38:29.312007+00:00"
   }
  ]
 }
