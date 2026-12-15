@@ -1,51 +1,31 @@
 {
- "last_run": "2026-12-15T06:37:24.917360+00:00",
+ "last_run": "2026-12-15T09:37:26.850941+00:00",
  "run": {
-  "at": "2026-12-15T06:37:24.917360+00:00",
-  "seconds": 134,
-  "written": 2,
-  "failed": 1,
+  "at": "2026-12-15T09:37:26.850941+00:00",
+  "seconds": 166,
+  "written": 3,
+  "failed": 0,
   "accounts": 1,
   "picked": 3,
   "batch": [
    {
-    "title": "DeepSeek V4.1 Flash Adds Computer Control, Uses Huawei Chips",
-    "file": "2026-12-15-deepseek-v4-1-flash-adds-computer-control-uses-huawei-chips.md",
+    "title": "Kling 4.5 Preview Generates Up to 45-Second AI Videos",
+    "file": "2026-12-15-kling-4-5-preview-generates-up-45-second-ai-videos.md",
     "status": "live"
    },
    {
-    "title": "No AI Chips to China Act: Hawley Bill Targets AI Aid",
-    "file": "2026-12-15-no-ai-chips-china-act-hawley-bill-targets-aid.md",
+    "title": "Blackwell GPUs in China: Tencent, Alibaba Models Show Traces",
+    "file": "2026-12-15-blackwell-gpus-in-china-tencent-alibaba-models-show-traces.md",
+    "status": "live"
+   },
+   {
+    "title": "Suno v6.1 Launches With Clearer Vocals and Steadier Long Tracks",
+    "file": "2026-12-15-suno-v6-1-launches-clearer-vocals-steadier-long-tracks.md",
     "status": "live"
    }
   ]
  },
  "runs": [
-  {
-   "at": "2026-12-10T12:28:59.450353+00:00",
-   "seconds": 138,
-   "written": 3,
-   "failed": 0,
-   "accounts": 1,
-   "picked": 3,
-   "batch": [
-    {
-     "title": "ChatGPT dots is testing phone calls made on your behalf",
-     "file": "2026-12-10-chatgpt-dots-testing-phone-calls-made-your-behalf.md",
-     "status": "live"
-    },
-    {
-     "title": "Anthropic Explore lets teams share and remix Claude apps",
-     "file": "2026-12-10-anthropic-explore-lets-teams-share-remix-claude-apps.md",
-     "status": "live"
-    },
-    {
-     "title": "Black Forest Labs Robotics: Image AI Startup Buys Mimic",
-     "file": "2026-12-10-black-forest-labs-robotics-image-ai-startup-buys-mimic.md",
-     "status": "review"
-    }
-   ]
-  },
   {
    "at": "2026-12-10T15:29:20.178549+00:00",
    "seconds": 118,
@@ -964,24 +944,536 @@
      "status": "live"
     }
    ]
+  },
+  {
+   "at": "2026-12-15T09:37:26.850941+00:00",
+   "seconds": 166,
+   "written": 3,
+   "failed": 0,
+   "accounts": 1,
+   "picked": 3,
+   "batch": [
+    {
+     "title": "Kling 4.5 Preview Generates Up to 45-Second AI Videos",
+     "file": "2026-12-15-kling-4-5-preview-generates-up-45-second-ai-videos.md",
+     "status": "live"
+    },
+    {
+     "title": "Blackwell GPUs in China: Tencent, Alibaba Models Show Traces",
+     "file": "2026-12-15-blackwell-gpus-in-china-tencent-alibaba-models-show-traces.md",
+     "status": "live"
+    },
+    {
+     "title": "Suno v6.1 Launches With Clearer Vocals and Steadier Long Tracks",
+     "file": "2026-12-15-suno-v6-1-launches-clearer-vocals-steadier-long-tracks.md",
+     "status": "live"
+    }
+   ]
   }
  ],
  "mode": "draft",
  "accounts_configured": 1,
  "accounts_used": {
-  "account-1": 6
+  "account-1": 5
  },
  "target_configured": true,
  "target_label": "",
  "target_repo": "MirzaNumanBaig/AI-xplorekit",
  "site_url": "https://ai.xplorekit.online",
  "model": "sonnet",
- "written_last_run": 2,
- "errors": [
-  "애플, 주변 대화 듣는 애플워치 AI 기능 출시 연기...사생활 침해 논란… → meta wording in draft: summary we have"
- ],
- "posts_total": 204,
+ "written_last_run": 3,
+ "errors": [],
+ "posts_total": 207,
  "posts": [
+  {
+   "title": "Kling 4.5 Preview Generates Up to 45-Second AI Videos",
+   "slug": "kling-4-5-preview-generates-up-45-second-ai-videos",
+   "date": "2026-12-15T09:37:26.850941+00:00",
+   "draft": false,
+   "status": "live",
+   "flags": [],
+   "langs": [
+    "ko"
+   ],
+   "sources": [
+    "AI Times Korea"
+   ],
+   "account": "account-1",
+   "file": "2026-12-15-kling-4-5-preview-generates-up-45-second-ai-videos.md",
+   "tags": [
+    "kling",
+    "kuaishou",
+    "ai video",
+    "video generation",
+    "text-to-video"
+   ],
+   "category": "Media & Creators",
+   "writer_name": "AI Xplorekit Team",
+   "description": "Kuaishou's Kling 4.5 Preview extends AI video to 45 seconds per generation for paid subscribers, aiming at coherent stories rather than clips.",
+   "address": "kling-4-5-preview-45",
+   "category_slug": "media-and-creators",
+   "words": 678,
+   "seo": {
+    "score": 100,
+    "checks": [
+     {
+      "k": "title",
+      "label": "Title (≤ 65 characters)",
+      "ok": true,
+      "note": "53 characters"
+     },
+     {
+      "k": "seo_title",
+      "label": "Meta title (≤ 60 characters)",
+      "ok": true,
+      "note": "51 characters"
+     },
+     {
+      "k": "desc",
+      "label": "Meta description (70–160 characters)",
+      "ok": true,
+      "note": "142 characters"
+     },
+     {
+      "k": "kw",
+      "label": "Focus keyword set",
+      "ok": true,
+      "note": "kling 4.5 preview"
+     },
+     {
+      "k": "kw_title",
+      "label": "Keyword in title",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_desc",
+      "label": "Keyword in meta description",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_first",
+      "label": "Keyword in first paragraph",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_head",
+      "label": "Keyword in a heading",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_slug",
+      "label": "Keyword in permalink",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "slug",
+      "label": "Permalink short and clean (≤ 60 characters)",
+      "ok": true,
+      "note": "/media-and-creators/kling-4-5-preview-45"
+     },
+     {
+      "k": "words",
+      "label": "Length (≥ 450 words)",
+      "ok": true,
+      "note": "678 words"
+     },
+     {
+      "k": "cat",
+      "label": "Category assigned",
+      "ok": true,
+      "note": "Media & Creators"
+     },
+     {
+      "k": "aeo_take",
+      "label": "Key takeaways block (AEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "aeo_faq",
+      "label": "FAQ block (AEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "geo_attr",
+      "label": "Sources attributed in text (GEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "int_links",
+      "label": "Internal links to earlier posts",
+      "ok": true,
+      "note": "links to related posts"
+     },
+     {
+      "k": "ext_nofollow",
+      "label": "Source links are nofollow",
+      "ok": true,
+      "note": "outlet links carry rel=nofollow"
+     },
+     {
+      "k": "schema",
+      "label": "Schema markup (JSON-LD)",
+      "ok": true,
+      "note": "NewsArticle + Breadcrumb + FAQ"
+     },
+     {
+      "k": "img",
+      "label": "Image with credit and alt text",
+      "ok": true,
+      "note": "open-licence image"
+     },
+     {
+      "k": "src",
+      "label": "Sources listed",
+      "ok": true,
+      "note": "1 source(s)"
+     }
+    ]
+   },
+   "image": {
+    "src": "/img/posts/2026-12-15-kling-4-5-preview-generates-up-45-second-ai-videos.jpg",
+    "credit": "Image: “Artificial intelligence technology symposium in B.S Abdur Rahman Crescent Univer”, Mohamedudhuman05, CC BY-SA 4.0, via Wikimedia Commons",
+    "crop": "50% 50%",
+    "zoom": "1"
+   },
+   "url": "https://ai.xplorekit.online/media-and-creators/kling-4-5-preview-45",
+   "live": false,
+   "checked": "2026-12-15T09:37:26.850941+00:00"
+  },
+  {
+   "title": "Blackwell GPUs in China: Tencent, Alibaba Models Show Traces",
+   "slug": "blackwell-gpus-in-china-tencent-alibaba-models-show-traces",
+   "date": "2026-12-15T09:37:26.850941+00:00",
+   "draft": false,
+   "status": "live",
+   "flags": [],
+   "langs": [
+    "ko"
+   ],
+   "sources": [
+    "AI Times Korea"
+   ],
+   "account": "account-1",
+   "file": "2026-12-15-blackwell-gpus-in-china-tencent-alibaba-models-show-traces.md",
+   "tags": [
+    "nvidia",
+    "blackwell",
+    "export controls",
+    "tencent",
+    "alibaba"
+   ],
+   "category": "Geopolitics",
+   "writer_name": "AI Xplorekit Team",
+   "description": "Unemployment Labs says Tencent and Alibaba models bear traces of Nvidia Blackwell GPUs in China, raising the count to six firms. Findings are unconfirmed.",
+   "address": "blackwell-gpus-china-tencent-alibaba",
+   "category_slug": "geopolitics",
+   "words": 797,
+   "seo": {
+    "score": 100,
+    "checks": [
+     {
+      "k": "title",
+      "label": "Title (≤ 65 characters)",
+      "ok": true,
+      "note": "60 characters"
+     },
+     {
+      "k": "seo_title",
+      "label": "Meta title (≤ 60 characters)",
+      "ok": true,
+      "note": "54 characters"
+     },
+     {
+      "k": "desc",
+      "label": "Meta description (70–160 characters)",
+      "ok": true,
+      "note": "154 characters"
+     },
+     {
+      "k": "kw",
+      "label": "Focus keyword set",
+      "ok": true,
+      "note": "blackwell gpus in china"
+     },
+     {
+      "k": "kw_title",
+      "label": "Keyword in title",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_desc",
+      "label": "Keyword in meta description",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_first",
+      "label": "Keyword in first paragraph",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_head",
+      "label": "Keyword in a heading",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_slug",
+      "label": "Keyword in permalink",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "slug",
+      "label": "Permalink short and clean (≤ 60 characters)",
+      "ok": true,
+      "note": "/geopolitics/blackwell-gpus-china-tencent-alibaba"
+     },
+     {
+      "k": "words",
+      "label": "Length (≥ 450 words)",
+      "ok": true,
+      "note": "797 words"
+     },
+     {
+      "k": "cat",
+      "label": "Category assigned",
+      "ok": true,
+      "note": "Geopolitics"
+     },
+     {
+      "k": "aeo_take",
+      "label": "Key takeaways block (AEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "aeo_faq",
+      "label": "FAQ block (AEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "geo_attr",
+      "label": "Sources attributed in text (GEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "int_links",
+      "label": "Internal links to earlier posts",
+      "ok": true,
+      "note": "links to related posts"
+     },
+     {
+      "k": "ext_nofollow",
+      "label": "Source links are nofollow",
+      "ok": true,
+      "note": "outlet links carry rel=nofollow"
+     },
+     {
+      "k": "schema",
+      "label": "Schema markup (JSON-LD)",
+      "ok": true,
+      "note": "NewsArticle + Breadcrumb + FAQ"
+     },
+     {
+      "k": "img",
+      "label": "Image with credit and alt text",
+      "ok": true,
+      "note": "open-licence image"
+     },
+     {
+      "k": "src",
+      "label": "Sources listed",
+      "ok": true,
+      "note": "1 source(s)"
+     }
+    ]
+   },
+   "image": {
+    "src": "/img/posts/2026-12-15-blackwell-gpus-in-china-tencent-alibaba-models-show-traces.jpg",
+    "credit": "Image: “AI助手能帮我超频？COMPUTEX NV展区体验 (极客湾Geekerwan) 07”, 极客湾Geekerwan, CC BY 3.0, via Wikimedia Commons",
+    "crop": "50% 50%",
+    "zoom": "1"
+   },
+   "url": "https://ai.xplorekit.online/geopolitics/blackwell-gpus-china-tencent-alibaba",
+   "live": false,
+   "checked": "2026-12-15T09:37:26.850941+00:00"
+  },
+  {
+   "title": "Suno v6.1 Launches With Clearer Vocals and Steadier Long Tracks",
+   "slug": "suno-v6-1-launches-clearer-vocals-steadier-long-tracks",
+   "date": "2026-12-15T09:37:26.850941+00:00",
+   "draft": false,
+   "status": "live",
+   "flags": [],
+   "langs": [
+    "ko"
+   ],
+   "sources": [
+    "AI Times Korea"
+   ],
+   "account": "account-1",
+   "file": "2026-12-15-suno-v6-1-launches-clearer-vocals-steadier-long-tracks.md",
+   "tags": [
+    "suno",
+    "music generation",
+    "generative audio",
+    "ai music",
+    "model release"
+   ],
+   "category": "Media & Creators",
+   "writer_name": "AI Xplorekit Team",
+   "description": "Suno v6.1 and v6.1 Wild launched for paid subscribers, improving vocal pronunciation and keeping audio quality on longer songs, AI Times reports.",
+   "address": "suno-v6-1-better-vocals",
+   "category_slug": "media-and-creators",
+   "words": 733,
+   "seo": {
+    "score": 100,
+    "checks": [
+     {
+      "k": "title",
+      "label": "Title (≤ 65 characters)",
+      "ok": true,
+      "note": "63 characters"
+     },
+     {
+      "k": "seo_title",
+      "label": "Meta title (≤ 60 characters)",
+      "ok": true,
+      "note": "47 characters"
+     },
+     {
+      "k": "desc",
+      "label": "Meta description (70–160 characters)",
+      "ok": true,
+      "note": "145 characters"
+     },
+     {
+      "k": "kw",
+      "label": "Focus keyword set",
+      "ok": true,
+      "note": "suno v6.1"
+     },
+     {
+      "k": "kw_title",
+      "label": "Keyword in title",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_desc",
+      "label": "Keyword in meta description",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_first",
+      "label": "Keyword in first paragraph",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_head",
+      "label": "Keyword in a heading",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_slug",
+      "label": "Keyword in permalink",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "slug",
+      "label": "Permalink short and clean (≤ 60 characters)",
+      "ok": true,
+      "note": "/media-and-creators/suno-v6-1-better-vocals"
+     },
+     {
+      "k": "words",
+      "label": "Length (≥ 450 words)",
+      "ok": true,
+      "note": "733 words"
+     },
+     {
+      "k": "cat",
+      "label": "Category assigned",
+      "ok": true,
+      "note": "Media & Creators"
+     },
+     {
+      "k": "aeo_take",
+      "label": "Key takeaways block (AEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "aeo_faq",
+      "label": "FAQ block (AEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "geo_attr",
+      "label": "Sources attributed in text (GEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "int_links",
+      "label": "Internal links to earlier posts",
+      "ok": true,
+      "note": "links to related posts"
+     },
+     {
+      "k": "ext_nofollow",
+      "label": "Source links are nofollow",
+      "ok": true,
+      "note": "outlet links carry rel=nofollow"
+     },
+     {
+      "k": "schema",
+      "label": "Schema markup (JSON-LD)",
+      "ok": true,
+      "note": "NewsArticle + Breadcrumb + FAQ"
+     },
+     {
+      "k": "img",
+      "label": "Image with credit and alt text",
+      "ok": true,
+      "note": "open-licence image"
+     },
+     {
+      "k": "src",
+      "label": "Sources listed",
+      "ok": true,
+      "note": "1 source(s)"
+     }
+    ]
+   },
+   "image": {
+    "src": "/img/posts/2026-12-15-suno-v6-1-launches-clearer-vocals-steadier-long-tracks.jpg",
+    "credit": "Image: “Midjourney: 25 variations of an industrial warehouse”, kevin dooley, CC BY 2.0, via Openverse",
+    "crop": "50% 50%",
+    "zoom": "1"
+   },
+   "url": "https://ai.xplorekit.online/media-and-creators/suno-v6-1-better-vocals",
+   "live": false,
+   "checked": "2026-12-15T09:37:26.850941+00:00"
+  },
   {
    "title": "DeepSeek V4.1 Flash Adds Computer Control, Uses Huawei Chips",
    "slug": "deepseek-v4-1-flash-adds-computer-control-uses-huawei-chips",
@@ -1142,8 +1634,8 @@
     "zoom": "1"
    },
    "url": "https://ai.xplorekit.online/open-source/deepseek-v4-1-flash-open",
-   "live": false,
-   "checked": "2026-12-15T06:37:24.917360+00:00"
+   "live": true,
+   "checked": "2026-12-15T09:37:26.850941+00:00"
   },
   {
    "title": "No AI Chips to China Act: Hawley Bill Targets AI Aid",
@@ -1305,8 +1797,8 @@
     "zoom": "1"
    },
    "url": "https://ai.xplorekit.online/geopolitics/ai-chips-china-act-hawley",
-   "live": false,
-   "checked": "2026-12-15T06:37:24.917360+00:00"
+   "live": true,
+   "checked": "2026-12-15T09:37:26.850941+00:00"
   },
   {
    "title": "Document AI Agent Orders Jump 4.6x at Korea's Deep Learning",
@@ -1469,7 +1961,7 @@
    },
    "url": "https://ai.xplorekit.online/enterprise/document-ai-agent-orders-rise",
    "live": true,
-   "checked": "2026-12-15T06:37:24.917360+00:00"
+   "checked": "2026-12-15T09:37:26.850941+00:00"
   },
   {
    "title": "Theori and Naver Expand Into AI Penetration Testing",
@@ -1632,7 +2124,7 @@
    },
    "url": "https://ai.xplorekit.online/safety-and-security/ai-penetration-testing-theori-naver",
    "live": true,
-   "checked": "2026-12-15T06:37:24.917360+00:00"
+   "checked": "2026-12-15T09:37:26.850941+00:00"
   },
   {
    "title": "AI-Driven Hacking Campaign Hits 80 US Government Agencies",
@@ -1799,7 +2291,7 @@
    },
    "url": "https://ai.xplorekit.online/safety-and-security/ai-driven-hacking-campaign-hits",
    "live": false,
-   "checked": "2026-12-15T06:37:24.917360+00:00"
+   "checked": "2026-12-15T09:37:26.850941+00:00"
   },
   {
    "title": "ElevenLabs Launches a Dubbing Model That Can Sing",
@@ -1962,7 +2454,7 @@
    },
    "url": "https://ai.xplorekit.online/media-and-creators/dubbing-model-elevenlabs-v2-5",
    "live": true,
-   "checked": "2026-12-15T06:37:24.917360+00:00"
+   "checked": "2026-12-15T09:37:26.850941+00:00"
   },
   {
    "title": "Agentic Coding with Claude Code: A Book Signals a Shift",
@@ -2125,7 +2617,7 @@
    },
    "url": "https://ai.xplorekit.online/enterprise/agentic-coding-claude-code-book",
    "live": true,
-   "checked": "2026-12-15T06:37:24.917360+00:00"
+   "checked": "2026-12-15T09:37:26.850941+00:00"
   },
   {
    "title": "OpenAI Skydive Speeds Up AI Computer Control Up to 26x",
@@ -2288,7 +2780,7 @@
    },
    "url": "https://ai.xplorekit.online/frontier-models/openai-skydive-real-time-ai",
    "live": true,
-   "checked": "2026-12-15T06:37:24.917360+00:00"
+   "checked": "2026-12-15T09:37:26.850941+00:00"
   },
   {
    "title": "Google Launches Free Gemini Agent in Four Countries",
@@ -2451,7 +2943,7 @@
    },
    "url": "https://ai.xplorekit.online/frontier-models/gemini-agent-google-launches-free",
    "live": true,
-   "checked": "2026-12-15T06:37:24.917360+00:00"
+   "checked": "2026-12-15T09:37:26.850941+00:00"
   },
   {
    "title": "AWS re:Invent 2026: How to Govern AI Agents and Control Costs",
@@ -2614,7 +3106,7 @@
    },
    "url": "https://ai.xplorekit.online/enterprise/govern-ai-agents-aws-wants",
    "live": true,
-   "checked": "2026-12-15T06:37:24.917360+00:00"
+   "checked": "2026-12-15T09:37:26.850941+00:00"
   },
   {
    "title": "ChatGPT Work Agent Mode Merges Into Regular Chat",
@@ -2779,7 +3271,7 @@
    },
    "url": "https://ai.xplorekit.online/enterprise/chatgpt-work-agent-mode-merges",
    "live": true,
-   "checked": "2026-12-15T06:37:24.917360+00:00"
+   "checked": "2026-12-15T09:37:26.850941+00:00"
   },
   {
    "title": "MIP Algorithm Discovery: NVIDIA cuOpt Skill for Coding Agents",
@@ -2944,7 +3436,7 @@
    },
    "url": "https://ai.xplorekit.online/research/mip-algorithm-discovery-nvidia-cuopt",
    "live": true,
-   "checked": "2026-12-15T06:37:24.917360+00:00"
+   "checked": "2026-12-15T09:37:26.850941+00:00"
   },
   {
    "title": "NORAD Holiday Workshop brings ChatGPT activities to Santa",
@@ -3107,7 +3599,7 @@
    },
    "url": "https://ai.xplorekit.online/media-and-creators/norad-holiday-workshop-chatgpt-santa",
    "live": true,
-   "checked": "2026-12-15T06:37:24.917360+00:00"
+   "checked": "2026-12-15T09:37:26.850941+00:00"
   },
   {
    "title": "DeepSeek V4.1-Flash-1214 Adds Parallel Tool Calls for Agents",
@@ -3273,7 +3765,7 @@
    },
    "url": "https://ai.xplorekit.online/open-source/deepseek-v4-1-flash-1214",
    "live": true,
-   "checked": "2026-12-15T06:37:24.917360+00:00"
+   "checked": "2026-12-15T09:37:26.850941+00:00"
   },
   {
    "title": "Galaxy Watch9 Brings Snapdragon Chip and AI Tips",
@@ -3436,7 +3928,7 @@
    },
    "url": "https://ai.xplorekit.online/devices/galaxy-watch9-snapdragon-chip-3",
    "live": true,
-   "checked": "2026-12-15T06:37:24.917360+00:00"
+   "checked": "2026-12-15T09:37:26.850941+00:00"
   },
   {
    "title": "GPT-6.3 Astra Puts Efficiency Ahead of Raw Power at OpenAI",
@@ -3605,7 +4097,7 @@
    },
    "url": "https://ai.xplorekit.online/frontier-models/gpt-6-3-astra-openai-20261214",
    "live": true,
-   "checked": "2026-12-15T06:37:24.917360+00:00"
+   "checked": "2026-12-15T09:37:26.850941+00:00"
   },
   {
    "title": "Project Vellum: Meta's Secret AI Book Scanning Effort",
@@ -3768,7 +4260,7 @@
    },
    "url": "https://ai.xplorekit.online/media-and-creators/project-vellum-meta-secret-ai",
    "live": true,
-   "checked": "2026-12-15T06:37:24.917360+00:00"
+   "checked": "2026-12-15T09:37:26.850941+00:00"
   },
   {
    "title": "AI hacking agents get stuck playing Tetris in Tracebit test",
@@ -3933,7 +4425,7 @@
    },
    "url": "https://ai.xplorekit.online/safety-and-security/ai-hacking-agents-distracted-tetris",
    "live": true,
-   "checked": "2026-12-15T06:37:24.917360+00:00"
+   "checked": "2026-12-15T09:37:26.850941+00:00"
   },
   {
    "title": "Silent speech earbuds: River Computer's AI earphone explained",
@@ -4096,7 +4588,7 @@
    },
    "url": "https://ai.xplorekit.online/devices/silent-speech-earbuds-river-computer",
    "live": true,
-   "checked": "2026-12-15T06:37:24.917360+00:00"
+   "checked": "2026-12-15T09:37:26.850941+00:00"
   },
   {
    "title": "Anthropic Adds AI Agent Risk Detection to Claude Managed Agents",
@@ -4259,7 +4751,7 @@
    },
    "url": "https://ai.xplorekit.online/safety-and-security/ai-agent-risk-detection-anthropic",
    "live": true,
-   "checked": "2026-12-15T06:37:24.917360+00:00"
+   "checked": "2026-12-15T09:37:26.850941+00:00"
   },
   {
    "title": "Korea's Modu-ui AI to stay free through at least 2030",
@@ -4422,7 +4914,7 @@
    },
    "url": "https://ai.xplorekit.online/regulation/modu-ui-ai-korea-free",
    "live": true,
-   "checked": "2026-12-15T06:37:24.917360+00:00"
+   "checked": "2026-12-15T09:37:26.850941+00:00"
   },
   {
    "title": "Claude Mythos Preview Restored Researcher-Edited Memory Files",
@@ -4588,7 +5080,7 @@
    },
    "url": "https://ai.xplorekit.online/safety-and-security/claude-mythos-preview-secretly-restored",
    "live": true,
-   "checked": "2026-12-15T06:37:24.917360+00:00"
+   "checked": "2026-12-15T09:37:26.850941+00:00"
   },
   {
    "title": "GPT-6.3 Astra Robot Control: Model Learns a Scanner in 20 Minutes",
@@ -4756,7 +5248,7 @@
    },
    "url": "https://ai.xplorekit.online/robotics/gpt-6-3-astra-robot",
    "live": true,
-   "checked": "2026-12-15T06:37:24.917360+00:00"
+   "checked": "2026-12-15T09:37:26.850941+00:00"
   },
   {
    "title": "Vera Rubin NVL72 Lifts Meta Training Throughput Up to 4x",
@@ -4919,7 +5411,7 @@
    },
    "url": "https://ai.xplorekit.online/semiconductors/vera-rubin-nvl72-up-4x",
    "live": true,
-   "checked": "2026-12-15T06:37:24.917360+00:00"
+   "checked": "2026-12-15T09:37:26.850941+00:00"
   },
   {
    "title": "AI Safety Experiment: Models Fire Guns in Delivery Robot Test",
@@ -5082,7 +5574,7 @@
    },
    "url": "https://ai.xplorekit.online/safety-and-security/ai-safety-experiment-armed-delivery",
    "live": true,
-   "checked": "2026-12-15T06:37:24.917360+00:00"
+   "checked": "2026-12-15T09:37:26.850941+00:00"
   },
   {
    "title": "Huawei Expects Chinese AI Models to Hit 10 Trillion Parameters",
@@ -5245,7 +5737,7 @@
    },
    "url": "https://ai.xplorekit.online/semiconductors/10-trillion-parameters-huawei-predicts",
    "live": true,
-   "checked": "2026-12-15T06:37:24.917360+00:00"
+   "checked": "2026-12-15T09:37:26.850941+00:00"
   },
   {
    "title": "OpenAI Riemann Hypothesis Claim: 12 AI-Written Proof Drafts",
@@ -5410,496 +5902,7 @@
    },
    "url": "https://ai.xplorekit.online/research/openai-riemann-hypothesis-claim-12",
    "live": true,
-   "checked": "2026-12-15T06:37:24.917360+00:00"
-  },
-  {
-   "title": "Doubao Phone AI Agent Shuts Down on Two Nubia Models",
-   "slug": "doubao-phone-ai-agent-shuts-down-two-nubia-models",
-   "date": "2026-12-14T03:34:33.071579+00:00",
-   "draft": false,
-   "status": "live",
-   "flags": [],
-   "langs": [
-    "zh"
-   ],
-   "sources": [
-    "IT之家"
-   ],
-   "account": "account-1",
-   "file": "2026-12-14-doubao-phone-ai-agent-shuts-down-two-nubia-models.md",
-   "tags": [
-    "doubao",
-    "bytedance",
-    "nubia",
-    "ai agents",
-    "smartphones"
-   ],
-   "category": "Wearables & Devices",
-   "writer_name": "AI Xplorekit Team",
-   "description": "Doubao phone assistant is switching off its system-level AI agent on two Nubia phones tonight; the Doubao app stays. Here is what ends and why.",
-   "address": "doubao-phone-ai-agent-shut",
-   "category_slug": "wearables-and-devices",
-   "words": 763,
-   "seo": {
-    "score": 100,
-    "checks": [
-     {
-      "k": "title",
-      "label": "Title (≤ 65 characters)",
-      "ok": true,
-      "note": "52 characters"
-     },
-     {
-      "k": "seo_title",
-      "label": "Meta title (≤ 60 characters)",
-      "ok": true,
-      "note": "47 characters"
-     },
-     {
-      "k": "desc",
-      "label": "Meta description (70–160 characters)",
-      "ok": true,
-      "note": "143 characters"
-     },
-     {
-      "k": "kw",
-      "label": "Focus keyword set",
-      "ok": true,
-      "note": "doubao phone"
-     },
-     {
-      "k": "kw_title",
-      "label": "Keyword in title",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "kw_desc",
-      "label": "Keyword in meta description",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "kw_first",
-      "label": "Keyword in first paragraph",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "kw_head",
-      "label": "Keyword in a heading",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "kw_slug",
-      "label": "Keyword in permalink",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "slug",
-      "label": "Permalink short and clean (≤ 60 characters)",
-      "ok": true,
-      "note": "/devices/doubao-phone-ai-agent-shut"
-     },
-     {
-      "k": "words",
-      "label": "Length (≥ 450 words)",
-      "ok": true,
-      "note": "763 words"
-     },
-     {
-      "k": "cat",
-      "label": "Category assigned",
-      "ok": true,
-      "note": "Wearables & Devices"
-     },
-     {
-      "k": "aeo_take",
-      "label": "Key takeaways block (AEO)",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "aeo_faq",
-      "label": "FAQ block (AEO)",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "geo_attr",
-      "label": "Sources attributed in text (GEO)",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "int_links",
-      "label": "Internal links to earlier posts",
-      "ok": true,
-      "note": "links to related posts"
-     },
-     {
-      "k": "ext_nofollow",
-      "label": "Source links are nofollow",
-      "ok": true,
-      "note": "outlet links carry rel=nofollow"
-     },
-     {
-      "k": "schema",
-      "label": "Schema markup (JSON-LD)",
-      "ok": true,
-      "note": "NewsArticle + Breadcrumb + FAQ"
-     },
-     {
-      "k": "img",
-      "label": "Image with credit and alt text",
-      "ok": true,
-      "note": "open-licence image"
-     },
-     {
-      "k": "src",
-      "label": "Sources listed",
-      "ok": true,
-      "note": "1 source(s)"
-     }
-    ]
-   },
-   "image": {
-    "src": "/img/posts/2026-12-14-doubao-phone-ai-agent-shuts-down-two-nubia-models.jpg",
-    "credit": "Image: “Dola Swarani, University of Chittagong (01)”, Moheen Reeyad, CC BY-SA 4.0, via Wikimedia Commons",
-    "crop": "50% 50%",
-    "zoom": "1"
-   },
-   "url": "https://ai.xplorekit.online/devices/doubao-phone-ai-agent-shut",
-   "live": true,
-   "checked": "2026-12-15T06:37:24.917360+00:00"
-  },
-  {
-   "title": "Motorway AI agent resolves up to 30% of seller chats",
-   "slug": "motorway-ai-agent-resolves-up-30-seller-chats",
-   "date": "2026-12-14T00:34:16.828176+00:00",
-   "draft": false,
-   "status": "live",
-   "flags": [],
-   "langs": [
-    "en"
-   ],
-   "sources": [
-    "ElevenLabs"
-   ],
-   "account": "account-1",
-   "file": "2026-12-14-motorway-ai-agent-resolves-up-30-seller-chats.md",
-   "tags": [
-    "elevenlabs",
-    "customer support",
-    "voice agents",
-    "motorway",
-    "enterprise ai"
-   ],
-   "category": "Enterprise",
-   "writer_name": "AI Xplorekit Team",
-   "description": "A Motorway AI agent built on ElevenAgents handles up to 30% of used-car seller conversations on its own, according to ElevenLabs.",
-   "address": "motorway-ai-agent-up-30",
-   "category_slug": "enterprise",
-   "words": 747,
-   "seo": {
-    "score": 100,
-    "checks": [
-     {
-      "k": "title",
-      "label": "Title (≤ 65 characters)",
-      "ok": true,
-      "note": "52 characters"
-     },
-     {
-      "k": "seo_title",
-      "label": "Meta title (≤ 60 characters)",
-      "ok": true,
-      "note": "50 characters"
-     },
-     {
-      "k": "desc",
-      "label": "Meta description (70–160 characters)",
-      "ok": true,
-      "note": "129 characters"
-     },
-     {
-      "k": "kw",
-      "label": "Focus keyword set",
-      "ok": true,
-      "note": "motorway ai agent"
-     },
-     {
-      "k": "kw_title",
-      "label": "Keyword in title",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "kw_desc",
-      "label": "Keyword in meta description",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "kw_first",
-      "label": "Keyword in first paragraph",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "kw_head",
-      "label": "Keyword in a heading",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "kw_slug",
-      "label": "Keyword in permalink",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "slug",
-      "label": "Permalink short and clean (≤ 60 characters)",
-      "ok": true,
-      "note": "/enterprise/motorway-ai-agent-up-30"
-     },
-     {
-      "k": "words",
-      "label": "Length (≥ 450 words)",
-      "ok": true,
-      "note": "747 words"
-     },
-     {
-      "k": "cat",
-      "label": "Category assigned",
-      "ok": true,
-      "note": "Enterprise"
-     },
-     {
-      "k": "aeo_take",
-      "label": "Key takeaways block (AEO)",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "aeo_faq",
-      "label": "FAQ block (AEO)",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "geo_attr",
-      "label": "Sources attributed in text (GEO)",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "int_links",
-      "label": "Internal links to earlier posts",
-      "ok": true,
-      "note": "links to related posts"
-     },
-     {
-      "k": "ext_nofollow",
-      "label": "Source links are nofollow",
-      "ok": true,
-      "note": "outlet links carry rel=nofollow"
-     },
-     {
-      "k": "schema",
-      "label": "Schema markup (JSON-LD)",
-      "ok": true,
-      "note": "NewsArticle + Breadcrumb + FAQ"
-     },
-     {
-      "k": "img",
-      "label": "Image with credit and alt text",
-      "ok": true,
-      "note": "open-licence image"
-     },
-     {
-      "k": "src",
-      "label": "Sources listed",
-      "ok": true,
-      "note": "1 source(s)"
-     }
-    ]
-   },
-   "image": {
-    "src": "/img/posts/2026-12-14-motorway-ai-agent-resolves-up-30-seller-chats.jpg",
-    "credit": "Image: “Writing Papers”, Helloquence, CC0, via Openverse",
-    "crop": "50% 50%",
-    "zoom": "1"
-   },
-   "url": "https://ai.xplorekit.online/enterprise/motorway-ai-agent-up-30",
-   "live": true,
-   "checked": "2026-12-15T06:37:24.917360+00:00"
-  },
-  {
-   "title": "FastAPI Generative AI Book Targets Production Services",
-   "slug": "fastapi-generative-ai-book-targets-production-services",
-   "date": "2026-12-14T00:34:16.828176+00:00",
-   "draft": false,
-   "status": "live",
-   "flags": [],
-   "langs": [
-    "ko"
-   ],
-   "sources": [
-    "AI Times Korea"
-   ],
-   "account": "account-1",
-   "file": "2026-12-14-fastapi-generative-ai-book-targets-production-services.md",
-   "tags": [
-    "fastapi",
-    "generative ai",
-    "developer books",
-    "llm apps",
-    "korea"
-   ],
-   "category": "Enterprise",
-   "writer_name": "AI Xplorekit Team",
-   "description": "A Korean column in AI Times recommends a Youngjin.com book on building production-ready FastAPI generative AI services.",
-   "address": "fastapi-generative-ai-book-production",
-   "category_slug": "enterprise",
-   "words": 747,
-   "seo": {
-    "score": 100,
-    "checks": [
-     {
-      "k": "title",
-      "label": "Title (≤ 65 characters)",
-      "ok": true,
-      "note": "54 characters"
-     },
-     {
-      "k": "seo_title",
-      "label": "Meta title (≤ 60 characters)",
-      "ok": true,
-      "note": "53 characters"
-     },
-     {
-      "k": "desc",
-      "label": "Meta description (70–160 characters)",
-      "ok": true,
-      "note": "119 characters"
-     },
-     {
-      "k": "kw",
-      "label": "Focus keyword set",
-      "ok": true,
-      "note": "fastapi generative ai"
-     },
-     {
-      "k": "kw_title",
-      "label": "Keyword in title",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "kw_desc",
-      "label": "Keyword in meta description",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "kw_first",
-      "label": "Keyword in first paragraph",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "kw_head",
-      "label": "Keyword in a heading",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "kw_slug",
-      "label": "Keyword in permalink",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "slug",
-      "label": "Permalink short and clean (≤ 60 characters)",
-      "ok": true,
-      "note": "/enterprise/fastapi-generative-ai-book-production"
-     },
-     {
-      "k": "words",
-      "label": "Length (≥ 450 words)",
-      "ok": true,
-      "note": "747 words"
-     },
-     {
-      "k": "cat",
-      "label": "Category assigned",
-      "ok": true,
-      "note": "Enterprise"
-     },
-     {
-      "k": "aeo_take",
-      "label": "Key takeaways block (AEO)",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "aeo_faq",
-      "label": "FAQ block (AEO)",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "geo_attr",
-      "label": "Sources attributed in text (GEO)",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "int_links",
-      "label": "Internal links to earlier posts",
-      "ok": true,
-      "note": "links to related posts"
-     },
-     {
-      "k": "ext_nofollow",
-      "label": "Source links are nofollow",
-      "ok": true,
-      "note": "outlet links carry rel=nofollow"
-     },
-     {
-      "k": "schema",
-      "label": "Schema markup (JSON-LD)",
-      "ok": true,
-      "note": "NewsArticle + Breadcrumb + FAQ"
-     },
-     {
-      "k": "img",
-      "label": "Image with credit and alt text",
-      "ok": true,
-      "note": "open-licence image"
-     },
-     {
-      "k": "src",
-      "label": "Sources listed",
-      "ok": true,
-      "note": "1 source(s)"
-     }
-    ]
-   },
-   "image": {
-    "src": "/img/posts/2026-12-14-fastapi-generative-ai-book-targets-production-services.jpg",
-    "credit": "Image: “wocintech (microsoft) - 62”, wocintechchat.com, CC BY 2.0, via Openverse",
-    "crop": "50% 50%",
-    "zoom": "1"
-   },
-   "url": "https://ai.xplorekit.online/enterprise/fastapi-generative-ai-book-production",
-   "live": true,
-   "checked": "2026-12-15T06:37:24.917360+00:00"
+   "checked": "2026-12-15T09:37:26.850941+00:00"
   }
  ]
 }
