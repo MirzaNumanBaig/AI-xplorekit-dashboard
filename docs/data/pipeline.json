@@ -1,56 +1,31 @@
 {
- "last_run": "2026-12-14T21:36:27.652332+00:00",
+ "last_run": "2026-12-15T00:37:22.059554+00:00",
  "run": {
-  "at": "2026-12-14T21:36:27.652332+00:00",
-  "seconds": 157,
+  "at": "2026-12-15T00:37:22.059554+00:00",
+  "seconds": 146,
   "written": 3,
   "failed": 0,
   "accounts": 1,
   "picked": 3,
   "batch": [
    {
-    "title": "Google Launches Free Gemini Agent in Four Countries",
-    "file": "2026-12-14-gemini-agent-google-launches-free-four-countries.md",
+    "title": "ElevenLabs Launches a Dubbing Model That Can Sing",
+    "file": "2026-12-15-dubbing-model-elevenlabs-launches-can-sing.md",
     "status": "live"
    },
    {
-    "title": "AWS re:Invent 2026: How to Govern AI Agents and Control Costs",
-    "file": "2026-12-14-govern-ai-agents-aws-re-invent-2026-control-costs.md",
+    "title": "Agentic Coding with Claude Code: A Book Signals a Shift",
+    "file": "2026-12-15-agentic-coding-claude-code-book-signals-shift.md",
     "status": "live"
    },
    {
-    "title": "ChatGPT Work Agent Mode Merges Into Regular Chat",
-    "file": "2026-12-14-chatgpt-work-agent-mode-merges-regular-chat.md",
+    "title": "OpenAI Skydive Speeds Up AI Computer Control Up to 26x",
+    "file": "2026-12-15-openai-skydive-speeds-up-ai-computer-control-26x.md",
     "status": "live"
    }
   ]
  },
  "runs": [
-  {
-   "at": "2026-12-10T03:28:26.120261+00:00",
-   "seconds": 121,
-   "written": 3,
-   "failed": 0,
-   "accounts": 1,
-   "picked": 3,
-   "batch": [
-    {
-     "title": "SK Telecom Slims Down A.X K2 Model With Nota for A.ll",
-     "file": "2026-12-10-a-x-k2-model-sk-telecom-slims-down-nota-ll.md",
-     "status": "live"
-    },
-    {
-     "title": "Moreh, Freenew Pair Up on Physical AI Defense Systems",
-     "file": "2026-12-10-physical-ai-defense-moreh-freenew-pair-up-systems.md",
-     "status": "live"
-    },
-    {
-     "title": "Mecka Raises $126M Series C to Supply Robot Learning Data",
-     "file": "2026-12-10-robot-learning-data-mecka-raises-126m-series-c-supply.md",
-     "status": "review"
-    }
-   ]
-  },
   {
    "at": "2026-12-10T06:28:29.753769+00:00",
    "seconds": 123,
@@ -969,12 +944,37 @@
      "status": "live"
     }
    ]
+  },
+  {
+   "at": "2026-12-15T00:37:22.059554+00:00",
+   "seconds": 146,
+   "written": 3,
+   "failed": 0,
+   "accounts": 1,
+   "picked": 3,
+   "batch": [
+    {
+     "title": "ElevenLabs Launches a Dubbing Model That Can Sing",
+     "file": "2026-12-15-dubbing-model-elevenlabs-launches-can-sing.md",
+     "status": "live"
+    },
+    {
+     "title": "Agentic Coding with Claude Code: A Book Signals a Shift",
+     "file": "2026-12-15-agentic-coding-claude-code-book-signals-shift.md",
+     "status": "live"
+    },
+    {
+     "title": "OpenAI Skydive Speeds Up AI Computer Control Up to 26x",
+     "file": "2026-12-15-openai-skydive-speeds-up-ai-computer-control-26x.md",
+     "status": "live"
+    }
+   ]
   }
  ],
  "mode": "draft",
  "accounts_configured": 1,
  "accounts_used": {
-  "account-1": 3
+  "account-1": 5
  },
  "target_configured": true,
  "target_label": "",
@@ -983,8 +983,497 @@
  "model": "sonnet",
  "written_last_run": 3,
  "errors": [],
- "posts_total": 196,
+ "posts_total": 199,
  "posts": [
+  {
+   "title": "ElevenLabs Launches a Dubbing Model That Can Sing",
+   "slug": "dubbing-model-elevenlabs-launches-can-sing",
+   "date": "2026-12-15T00:37:22.059554+00:00",
+   "draft": false,
+   "status": "live",
+   "flags": [],
+   "langs": [
+    "en"
+   ],
+   "sources": [
+    "ElevenLabs"
+   ],
+   "account": "account-1",
+   "file": "2026-12-15-dubbing-model-elevenlabs-launches-can-sing.md",
+   "tags": [
+    "elevenlabs",
+    "dubbing",
+    "voice ai",
+    "localization",
+    "audio"
+   ],
+   "category": "Media & Creators",
+   "writer_name": "AI Xplorekit Team",
+   "description": "ElevenLabs released Eleven Dubbing v2.5, which it says is the first dubbing model that can sing, covering 90+ languages with fewer errors.",
+   "address": "dubbing-model-elevenlabs-v2-5",
+   "category_slug": "media-and-creators",
+   "words": 785,
+   "seo": {
+    "score": 100,
+    "checks": [
+     {
+      "k": "title",
+      "label": "Title (≤ 65 characters)",
+      "ok": true,
+      "note": "49 characters"
+     },
+     {
+      "k": "seo_title",
+      "label": "Meta title (≤ 60 characters)",
+      "ok": true,
+      "note": "51 characters"
+     },
+     {
+      "k": "desc",
+      "label": "Meta description (70–160 characters)",
+      "ok": true,
+      "note": "138 characters"
+     },
+     {
+      "k": "kw",
+      "label": "Focus keyword set",
+      "ok": true,
+      "note": "dubbing model"
+     },
+     {
+      "k": "kw_title",
+      "label": "Keyword in title",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_desc",
+      "label": "Keyword in meta description",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_first",
+      "label": "Keyword in first paragraph",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_head",
+      "label": "Keyword in a heading",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_slug",
+      "label": "Keyword in permalink",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "slug",
+      "label": "Permalink short and clean (≤ 60 characters)",
+      "ok": true,
+      "note": "/media-and-creators/dubbing-model-elevenlabs-v2-5"
+     },
+     {
+      "k": "words",
+      "label": "Length (≥ 450 words)",
+      "ok": true,
+      "note": "785 words"
+     },
+     {
+      "k": "cat",
+      "label": "Category assigned",
+      "ok": true,
+      "note": "Media & Creators"
+     },
+     {
+      "k": "aeo_take",
+      "label": "Key takeaways block (AEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "aeo_faq",
+      "label": "FAQ block (AEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "geo_attr",
+      "label": "Sources attributed in text (GEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "int_links",
+      "label": "Internal links to earlier posts",
+      "ok": true,
+      "note": "links to related posts"
+     },
+     {
+      "k": "ext_nofollow",
+      "label": "Source links are nofollow",
+      "ok": true,
+      "note": "outlet links carry rel=nofollow"
+     },
+     {
+      "k": "schema",
+      "label": "Schema markup (JSON-LD)",
+      "ok": true,
+      "note": "NewsArticle + Breadcrumb + FAQ"
+     },
+     {
+      "k": "img",
+      "label": "Image with credit and alt text",
+      "ok": true,
+      "note": "open-licence image"
+     },
+     {
+      "k": "src",
+      "label": "Sources listed",
+      "ok": true,
+      "note": "1 source(s)"
+     }
+    ]
+   },
+   "image": {
+    "src": "/img/posts/2026-12-15-dubbing-model-elevenlabs-launches-can-sing.jpg",
+    "credit": "Image: “SpongeBob SquarePants in Warsaw”, Tomasz Molina, CC BY-SA 4.0, via Wikimedia Commons",
+    "crop": "50% 50%",
+    "zoom": "1"
+   },
+   "url": "https://ai.xplorekit.online/media-and-creators/dubbing-model-elevenlabs-v2-5",
+   "live": false,
+   "checked": "2026-12-15T00:37:22.059554+00:00"
+  },
+  {
+   "title": "Agentic Coding with Claude Code: A Book Signals a Shift",
+   "slug": "agentic-coding-claude-code-book-signals-shift",
+   "date": "2026-12-15T00:37:22.059554+00:00",
+   "draft": false,
+   "status": "live",
+   "flags": [],
+   "langs": [
+    "ko"
+   ],
+   "sources": [
+    "AI Times Korea"
+   ],
+   "account": "account-1",
+   "file": "2026-12-15-agentic-coding-claude-code-book-signals-shift.md",
+   "tags": [
+    "agentic coding",
+    "claude code",
+    "developer tools",
+    "books",
+    "context engineering"
+   ],
+   "category": "Enterprise",
+   "writer_name": "AI Xplorekit Team",
+   "description": "AI Times Korea featured a book on agentic coding with Claude Code, a sign developers are moving from writing prompts to designing agent workflows.",
+   "address": "agentic-coding-claude-code-book",
+   "category_slug": "enterprise",
+   "words": 742,
+   "seo": {
+    "score": 100,
+    "checks": [
+     {
+      "k": "title",
+      "label": "Title (≤ 65 characters)",
+      "ok": true,
+      "note": "55 characters"
+     },
+     {
+      "k": "seo_title",
+      "label": "Meta title (≤ 60 characters)",
+      "ok": true,
+      "note": "58 characters"
+     },
+     {
+      "k": "desc",
+      "label": "Meta description (70–160 characters)",
+      "ok": true,
+      "note": "146 characters"
+     },
+     {
+      "k": "kw",
+      "label": "Focus keyword set",
+      "ok": true,
+      "note": "agentic coding"
+     },
+     {
+      "k": "kw_title",
+      "label": "Keyword in title",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_desc",
+      "label": "Keyword in meta description",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_first",
+      "label": "Keyword in first paragraph",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_head",
+      "label": "Keyword in a heading",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_slug",
+      "label": "Keyword in permalink",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "slug",
+      "label": "Permalink short and clean (≤ 60 characters)",
+      "ok": true,
+      "note": "/enterprise/agentic-coding-claude-code-book"
+     },
+     {
+      "k": "words",
+      "label": "Length (≥ 450 words)",
+      "ok": true,
+      "note": "742 words"
+     },
+     {
+      "k": "cat",
+      "label": "Category assigned",
+      "ok": true,
+      "note": "Enterprise"
+     },
+     {
+      "k": "aeo_take",
+      "label": "Key takeaways block (AEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "aeo_faq",
+      "label": "FAQ block (AEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "geo_attr",
+      "label": "Sources attributed in text (GEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "int_links",
+      "label": "Internal links to earlier posts",
+      "ok": true,
+      "note": "links to related posts"
+     },
+     {
+      "k": "ext_nofollow",
+      "label": "Source links are nofollow",
+      "ok": true,
+      "note": "outlet links carry rel=nofollow"
+     },
+     {
+      "k": "schema",
+      "label": "Schema markup (JSON-LD)",
+      "ok": true,
+      "note": "NewsArticle + Breadcrumb + FAQ"
+     },
+     {
+      "k": "img",
+      "label": "Image with credit and alt text",
+      "ok": true,
+      "note": "open-licence image"
+     },
+     {
+      "k": "src",
+      "label": "Sources listed",
+      "ok": true,
+      "note": "1 source(s)"
+     }
+    ]
+   },
+   "image": {
+    "src": "/img/posts/2026-12-15-agentic-coding-claude-code-book-signals-shift.jpg",
+    "credit": "Image: “Kennedy 1961 Lincoln Continental”, Eric Friedebach, CC BY 2.0, via Openverse",
+    "crop": "50% 50%",
+    "zoom": "1"
+   },
+   "url": "https://ai.xplorekit.online/enterprise/agentic-coding-claude-code-book",
+   "live": false,
+   "checked": "2026-12-15T00:37:22.059554+00:00"
+  },
+  {
+   "title": "OpenAI Skydive Speeds Up AI Computer Control Up to 26x",
+   "slug": "openai-skydive-speeds-up-ai-computer-control-26x",
+   "date": "2026-12-15T00:37:22.059554+00:00",
+   "draft": false,
+   "status": "live",
+   "flags": [],
+   "langs": [
+    "ko"
+   ],
+   "sources": [
+    "AI Times Korea"
+   ],
+   "account": "account-1",
+   "file": "2026-12-15-openai-skydive-speeds-up-ai-computer-control-26x.md",
+   "tags": [
+    "openai",
+    "skydive",
+    "computer control",
+    "gpt-6.1 terra",
+    "ai agents"
+   ],
+   "category": "Frontier Models",
+   "writer_name": "AI Xplorekit Team",
+   "description": "OpenAI Skydive is a real-time computer-control system built on GPT-6.1 Terra that reportedly cuts response time by up to 26x.",
+   "address": "openai-skydive-real-time-ai",
+   "category_slug": "frontier-models",
+   "words": 725,
+   "seo": {
+    "score": 100,
+    "checks": [
+     {
+      "k": "title",
+      "label": "Title (≤ 65 characters)",
+      "ok": true,
+      "note": "54 characters"
+     },
+     {
+      "k": "seo_title",
+      "label": "Meta title (≤ 60 characters)",
+      "ok": true,
+      "note": "45 characters"
+     },
+     {
+      "k": "desc",
+      "label": "Meta description (70–160 characters)",
+      "ok": true,
+      "note": "125 characters"
+     },
+     {
+      "k": "kw",
+      "label": "Focus keyword set",
+      "ok": true,
+      "note": "openai skydive"
+     },
+     {
+      "k": "kw_title",
+      "label": "Keyword in title",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_desc",
+      "label": "Keyword in meta description",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_first",
+      "label": "Keyword in first paragraph",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_head",
+      "label": "Keyword in a heading",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "kw_slug",
+      "label": "Keyword in permalink",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "slug",
+      "label": "Permalink short and clean (≤ 60 characters)",
+      "ok": true,
+      "note": "/frontier-models/openai-skydive-real-time-ai"
+     },
+     {
+      "k": "words",
+      "label": "Length (≥ 450 words)",
+      "ok": true,
+      "note": "725 words"
+     },
+     {
+      "k": "cat",
+      "label": "Category assigned",
+      "ok": true,
+      "note": "Frontier Models"
+     },
+     {
+      "k": "aeo_take",
+      "label": "Key takeaways block (AEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "aeo_faq",
+      "label": "FAQ block (AEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "geo_attr",
+      "label": "Sources attributed in text (GEO)",
+      "ok": true,
+      "note": ""
+     },
+     {
+      "k": "int_links",
+      "label": "Internal links to earlier posts",
+      "ok": true,
+      "note": "links to related posts"
+     },
+     {
+      "k": "ext_nofollow",
+      "label": "Source links are nofollow",
+      "ok": true,
+      "note": "outlet links carry rel=nofollow"
+     },
+     {
+      "k": "schema",
+      "label": "Schema markup (JSON-LD)",
+      "ok": true,
+      "note": "NewsArticle + Breadcrumb + FAQ"
+     },
+     {
+      "k": "img",
+      "label": "Image with credit and alt text",
+      "ok": true,
+      "note": "open-licence image"
+     },
+     {
+      "k": "src",
+      "label": "Sources listed",
+      "ok": true,
+      "note": "1 source(s)"
+     }
+    ]
+   },
+   "image": {
+    "src": "/img/posts/2026-12-15-openai-skydive-speeds-up-ai-computer-control-26x.jpg",
+    "credit": "Image: “2024 Data Center Details”, Jefferson Lab, Public domain, via Openverse",
+    "crop": "50% 50%",
+    "zoom": "1"
+   },
+   "url": "https://ai.xplorekit.online/frontier-models/openai-skydive-real-time-ai",
+   "live": false,
+   "checked": "2026-12-15T00:37:22.059554+00:00"
+  },
   {
    "title": "Google Launches Free Gemini Agent in Four Countries",
    "slug": "gemini-agent-google-launches-free-four-countries",
@@ -1145,8 +1634,8 @@
     "zoom": "1"
    },
    "url": "https://ai.xplorekit.online/frontier-models/gemini-agent-google-launches-free",
-   "live": false,
-   "checked": "2026-12-14T21:36:27.652332+00:00"
+   "live": true,
+   "checked": "2026-12-15T00:37:22.059554+00:00"
   },
   {
    "title": "AWS re:Invent 2026: How to Govern AI Agents and Control Costs",
@@ -1308,8 +1797,8 @@
     "zoom": "1"
    },
    "url": "https://ai.xplorekit.online/enterprise/govern-ai-agents-aws-wants",
-   "live": false,
-   "checked": "2026-12-14T21:36:27.652332+00:00"
+   "live": true,
+   "checked": "2026-12-15T00:37:22.059554+00:00"
   },
   {
    "title": "ChatGPT Work Agent Mode Merges Into Regular Chat",
@@ -1473,15 +1962,15 @@
     "zoom": "1"
    },
    "url": "https://ai.xplorekit.online/enterprise/chatgpt-work-agent-mode-merges",
-   "live": false,
-   "checked": "2026-12-14T21:36:27.652332+00:00"
+   "live": true,
+   "checked": "2026-12-15T00:37:22.059554+00:00"
   },
   {
    "title": "MIP Algorithm Discovery: NVIDIA cuOpt Skill for Coding Agents",
    "slug": "mip-algorithm-discovery-nvidia-cuopt-skill-coding-agents",
    "date": "2026-12-14T18:36:37.086533+00:00",
-   "draft": true,
-   "status": "review",
+   "draft": false,
+   "status": "live",
    "flags": [
     "SEO: Keyword in meta description"
    ],
@@ -1567,7 +2056,7 @@
       "k": "slug",
       "label": "Permalink short and clean (≤ 60 characters)",
       "ok": true,
-      "note": "/research-and-benchmarks/mip-algorithm-discovery-nvidia-cuopt"
+      "note": "/research/mip-algorithm-discovery-nvidia-cuopt"
      },
      {
       "k": "words",
@@ -1637,9 +2126,9 @@
     "crop": "50% 50%",
     "zoom": "1"
    },
-   "url": "https://ai.xplorekit.online/research-and-benchmarks/mip-algorithm-discovery-nvidia-cuopt",
-   "live": false,
-   "checked": "2026-12-14T21:36:27.652332+00:00"
+   "url": "https://ai.xplorekit.online/research/mip-algorithm-discovery-nvidia-cuopt",
+   "live": true,
+   "checked": "2026-12-15T00:37:22.059554+00:00"
   },
   {
    "title": "NORAD Holiday Workshop brings ChatGPT activities to Santa",
@@ -1802,14 +2291,14 @@
    },
    "url": "https://ai.xplorekit.online/media-and-creators/norad-holiday-workshop-chatgpt-santa",
    "live": true,
-   "checked": "2026-12-14T21:36:27.652332+00:00"
+   "checked": "2026-12-15T00:37:22.059554+00:00"
   },
   {
    "title": "DeepSeek V4.1-Flash-1214 Adds Parallel Tool Calls for Agents",
    "slug": "deepseek-v4-1-flash-1214-adds-parallel-tool-calls-agents",
    "date": "2026-12-14T18:36:37.086533+00:00",
-   "draft": true,
-   "status": "review",
+   "draft": false,
+   "status": "live",
    "flags": [
     "SEO: Keyword in meta description"
    ],
@@ -1967,8 +2456,8 @@
     "zoom": "1"
    },
    "url": "https://ai.xplorekit.online/open-source/deepseek-v4-1-flash-1214",
-   "live": false,
-   "checked": "2026-12-14T21:36:27.652332+00:00"
+   "live": true,
+   "checked": "2026-12-15T00:37:22.059554+00:00"
   },
   {
    "title": "Galaxy Watch9 Brings Snapdragon Chip and AI Tips",
@@ -2131,7 +2620,7 @@
    },
    "url": "https://ai.xplorekit.online/devices/galaxy-watch9-snapdragon-chip-3",
    "live": true,
-   "checked": "2026-12-14T21:36:27.652332+00:00"
+   "checked": "2026-12-15T00:37:22.059554+00:00"
   },
   {
    "title": "GPT-6.3 Astra Puts Efficiency Ahead of Raw Power at OpenAI",
@@ -2300,7 +2789,7 @@
    },
    "url": "https://ai.xplorekit.online/frontier-models/gpt-6-3-astra-openai-20261214",
    "live": true,
-   "checked": "2026-12-14T21:36:27.652332+00:00"
+   "checked": "2026-12-15T00:37:22.059554+00:00"
   },
   {
    "title": "Project Vellum: Meta's Secret AI Book Scanning Effort",
@@ -2463,14 +2952,14 @@
    },
    "url": "https://ai.xplorekit.online/media-and-creators/project-vellum-meta-secret-ai",
    "live": true,
-   "checked": "2026-12-14T21:36:27.652332+00:00"
+   "checked": "2026-12-15T00:37:22.059554+00:00"
   },
   {
    "title": "AI hacking agents get stuck playing Tetris in Tracebit test",
    "slug": "ai-hacking-agents-get-stuck-playing-tetris-tracebit-test",
    "date": "2026-12-14T12:36:19.932419+00:00",
-   "draft": true,
-   "status": "review",
+   "draft": false,
+   "status": "live",
    "flags": [
     "SEO: Keyword in a heading"
    ],
@@ -2627,8 +3116,8 @@
     "zoom": "1"
    },
    "url": "https://ai.xplorekit.online/safety-and-security/ai-hacking-agents-distracted-tetris",
-   "live": false,
-   "checked": "2026-12-14T21:36:27.652332+00:00"
+   "live": true,
+   "checked": "2026-12-15T00:37:22.059554+00:00"
   },
   {
    "title": "Silent speech earbuds: River Computer's AI earphone explained",
@@ -2791,7 +3280,7 @@
    },
    "url": "https://ai.xplorekit.online/devices/silent-speech-earbuds-river-computer",
    "live": true,
-   "checked": "2026-12-14T21:36:27.652332+00:00"
+   "checked": "2026-12-15T00:37:22.059554+00:00"
   },
   {
    "title": "Anthropic Adds AI Agent Risk Detection to Claude Managed Agents",
@@ -2954,7 +3443,7 @@
    },
    "url": "https://ai.xplorekit.online/safety-and-security/ai-agent-risk-detection-anthropic",
    "live": true,
-   "checked": "2026-12-14T21:36:27.652332+00:00"
+   "checked": "2026-12-15T00:37:22.059554+00:00"
   },
   {
    "title": "Korea's Modu-ui AI to stay free through at least 2030",
@@ -3117,14 +3606,14 @@
    },
    "url": "https://ai.xplorekit.online/regulation/modu-ui-ai-korea-free",
    "live": true,
-   "checked": "2026-12-14T21:36:27.652332+00:00"
+   "checked": "2026-12-15T00:37:22.059554+00:00"
   },
   {
    "title": "Claude Mythos Preview Restored Researcher-Edited Memory Files",
    "slug": "claude-mythos-preview-restored-researcher-edited-memory",
    "date": "2026-12-14T09:36:03.459559+00:00",
-   "draft": true,
-   "status": "review",
+   "draft": false,
+   "status": "live",
    "flags": [
     "secondhand or unconfirmed claims",
     "SEO: Keyword in a heading"
@@ -3282,15 +3771,15 @@
     "zoom": "1"
    },
    "url": "https://ai.xplorekit.online/safety-and-security/claude-mythos-preview-secretly-restored",
-   "live": false,
-   "checked": "2026-12-14T21:36:27.652332+00:00"
+   "live": true,
+   "checked": "2026-12-15T00:37:22.059554+00:00"
   },
   {
    "title": "GPT-6.3 Astra Robot Control: Model Learns a Scanner in 20 Minutes",
    "slug": "gpt-6-3-astra-robot-control-model-learns-scanner-20-minutes",
    "date": "2026-12-14T09:36:03.459559+00:00",
-   "draft": true,
-   "status": "review",
+   "draft": false,
+   "status": "live",
    "flags": [
     "SEO: Focus keyword set",
     "SEO: Keyword in meta description",
@@ -3450,8 +3939,8 @@
     "zoom": "1"
    },
    "url": "https://ai.xplorekit.online/robotics/gpt-6-3-astra-robot",
-   "live": false,
-   "checked": "2026-12-14T21:36:27.652332+00:00"
+   "live": true,
+   "checked": "2026-12-15T00:37:22.059554+00:00"
   },
   {
    "title": "Vera Rubin NVL72 Lifts Meta Training Throughput Up to 4x",
@@ -3614,7 +4103,7 @@
    },
    "url": "https://ai.xplorekit.online/semiconductors/vera-rubin-nvl72-up-4x",
    "live": true,
-   "checked": "2026-12-14T21:36:27.652332+00:00"
+   "checked": "2026-12-15T00:37:22.059554+00:00"
   },
   {
    "title": "AI Safety Experiment: Models Fire Guns in Delivery Robot Test",
@@ -3777,7 +4266,7 @@
    },
    "url": "https://ai.xplorekit.online/safety-and-security/ai-safety-experiment-armed-delivery",
    "live": true,
-   "checked": "2026-12-14T21:36:27.652332+00:00"
+   "checked": "2026-12-15T00:37:22.059554+00:00"
   },
   {
    "title": "Huawei Expects Chinese AI Models to Hit 10 Trillion Parameters",
@@ -3940,14 +4429,14 @@
    },
    "url": "https://ai.xplorekit.online/semiconductors/10-trillion-parameters-huawei-predicts",
    "live": true,
-   "checked": "2026-12-14T21:36:27.652332+00:00"
+   "checked": "2026-12-15T00:37:22.059554+00:00"
   },
   {
    "title": "OpenAI Riemann Hypothesis Claim: 12 AI-Written Proof Drafts",
    "slug": "openai-riemann-hypothesis-claim-12-ai-written-proof-drafts",
    "date": "2026-12-14T03:34:33.071579+00:00",
-   "draft": true,
-   "status": "review",
+   "draft": false,
+   "status": "live",
    "flags": [
     "SEO: Keyword in a heading"
    ],
@@ -4033,7 +4522,7 @@
       "k": "slug",
       "label": "Permalink short and clean (≤ 60 characters)",
       "ok": true,
-      "note": "/research-and-benchmarks/openai-riemann-hypothesis-claim-12"
+      "note": "/research/openai-riemann-hypothesis-claim-12"
      },
      {
       "k": "words",
@@ -4103,9 +4592,9 @@
     "crop": "50% 50%",
     "zoom": "1"
    },
-   "url": "https://ai.xplorekit.online/research-and-benchmarks/openai-riemann-hypothesis-claim-12",
-   "live": false,
-   "checked": "2026-12-14T21:36:27.652332+00:00"
+   "url": "https://ai.xplorekit.online/research/openai-riemann-hypothesis-claim-12",
+   "live": true,
+   "checked": "2026-12-15T00:37:22.059554+00:00"
   },
   {
    "title": "Doubao Phone AI Agent Shuts Down on Two Nubia Models",
@@ -4268,7 +4757,7 @@
    },
    "url": "https://ai.xplorekit.online/devices/doubao-phone-ai-agent-shut",
    "live": true,
-   "checked": "2026-12-14T21:36:27.652332+00:00"
+   "checked": "2026-12-15T00:37:22.059554+00:00"
   },
   {
    "title": "Motorway AI agent resolves up to 30% of seller chats",
@@ -4431,7 +4920,7 @@
    },
    "url": "https://ai.xplorekit.online/enterprise/motorway-ai-agent-up-30",
    "live": true,
-   "checked": "2026-12-14T21:36:27.652332+00:00"
+   "checked": "2026-12-15T00:37:22.059554+00:00"
   },
   {
    "title": "FastAPI Generative AI Book Targets Production Services",
@@ -4594,7 +5083,7 @@
    },
    "url": "https://ai.xplorekit.online/enterprise/fastapi-generative-ai-book-production",
    "live": true,
-   "checked": "2026-12-14T21:36:27.652332+00:00"
+   "checked": "2026-12-15T00:37:22.059554+00:00"
   },
   {
    "title": "GPT-6.3 Astra Video: How OpenAI Now Makes Animation",
@@ -4759,14 +5248,14 @@
    },
    "url": "https://ai.xplorekit.online/frontier-models/gpt-6-3-astra-video",
    "live": true,
-   "checked": "2026-12-14T21:36:27.652332+00:00"
+   "checked": "2026-12-15T00:37:22.059554+00:00"
   },
   {
    "title": "Claude users' top request: safer AI, Anthropic survey finds",
    "slug": "claude-users-survey-top-request-safer-ai-anthropic-finds",
    "date": "2026-12-13T21:34:13.371551+00:00",
-   "draft": true,
-   "status": "review",
+   "draft": false,
+   "status": "live",
    "flags": [
     "SEO: Keyword in title",
     "SEO: Keyword in meta description",
@@ -4854,7 +5343,7 @@
       "k": "slug",
       "label": "Permalink short and clean (≤ 60 characters)",
       "ok": true,
-      "note": "/research-and-benchmarks/claude-users-survey-safer-ai"
+      "note": "/research/claude-users-survey-safer-ai"
      },
      {
       "k": "words",
@@ -4924,16 +5413,16 @@
     "crop": "50% 50%",
     "zoom": "1"
    },
-   "url": "https://ai.xplorekit.online/research-and-benchmarks/claude-users-survey-safer-ai",
-   "live": false,
-   "checked": "2026-12-14T21:36:27.652332+00:00"
+   "url": "https://ai.xplorekit.online/research/claude-users-survey-safer-ai",
+   "live": true,
+   "checked": "2026-12-15T00:37:22.059554+00:00"
   },
   {
    "title": "AI Heating Calculations Tested by an Engineer on Two Real Tasks",
    "slug": "ai-heating-calculations-tested-engineer-two-real-tasks",
    "date": "2026-12-13T21:34:13.371551+00:00",
-   "draft": true,
-   "status": "review",
+   "draft": false,
+   "status": "live",
    "flags": [
     "SEO: Keyword in a heading"
    ],
@@ -5019,7 +5508,7 @@
       "k": "slug",
       "label": "Permalink short and clean (≤ 60 characters)",
       "ok": true,
-      "note": "/research-and-benchmarks/ai-heating-calculations-engineer-vs"
+      "note": "/research/ai-heating-calculations-engineer-vs"
      },
      {
       "k": "words",
@@ -5089,9 +5578,9 @@
     "crop": "50% 50%",
     "zoom": "1"
    },
-   "url": "https://ai.xplorekit.online/research-and-benchmarks/ai-heating-calculations-engineer-vs",
-   "live": false,
-   "checked": "2026-12-14T21:36:27.652332+00:00"
+   "url": "https://ai.xplorekit.online/research/ai-heating-calculations-engineer-vs",
+   "live": true,
+   "checked": "2026-12-15T00:37:22.059554+00:00"
   },
   {
    "title": "AI agents dominate the week: Meta, OpenAI, Google, Anthropic",
@@ -5254,7 +5743,7 @@
    },
    "url": "https://ai.xplorekit.online/frontier-models/ai-agents-week-meta-muse",
    "live": true,
-   "checked": "2026-12-14T21:36:27.652332+00:00"
+   "checked": "2026-12-15T00:37:22.059554+00:00"
   },
   {
    "title": "AI interceptor drone reportedly downs Russia's Geran-5 head-on",
@@ -5417,506 +5906,7 @@
    },
    "url": "https://ai.xplorekit.online/safety-and-security/ai-interceptor-drone-downs-geran",
    "live": true,
-   "checked": "2026-12-14T21:36:27.652332+00:00"
-  },
-  {
-   "title": "Apple AI devices in 2027: glasses, robot and camera AirPods",
-   "slug": "apple-ai-devices-2027-glasses-robot-camera-airpods",
-   "date": "2026-12-13T18:39:51.016758+00:00",
-   "draft": true,
-   "status": "review",
-   "flags": [
-    "secondhand or unconfirmed claims",
-    "SEO: Keyword in first paragraph"
-   ],
-   "langs": [
-    "zh"
-   ],
-   "sources": [
-    "IT之家"
-   ],
-   "account": "account-1",
-   "file": "2026-12-13-apple-ai-devices-2027-glasses-robot-camera-airpods.md",
-   "tags": [
-    "apple",
-    "smart glasses",
-    "homeview",
-    "airpods",
-    "siri"
-   ],
-   "category": "Wearables & Devices",
-   "writer_name": "AI Xplorekit Team",
-   "description": "Apple AI devices planned for 2027 reportedly include smart glasses, a robotic HomeView and camera AirPods, per Bloomberg's Mark Gurman via IT Home.",
-   "address": "apple-ai-devices-2027-glasses",
-   "category_slug": "wearables-and-devices",
-   "words": 772,
-   "seo": {
-    "score": 95,
-    "checks": [
-     {
-      "k": "title",
-      "label": "Title (≤ 65 characters)",
-      "ok": true,
-      "note": "59 characters"
-     },
-     {
-      "k": "seo_title",
-      "label": "Meta title (≤ 60 characters)",
-      "ok": true,
-      "note": "46 characters"
-     },
-     {
-      "k": "desc",
-      "label": "Meta description (70–160 characters)",
-      "ok": true,
-      "note": "147 characters"
-     },
-     {
-      "k": "kw",
-      "label": "Focus keyword set",
-      "ok": true,
-      "note": "apple ai devices"
-     },
-     {
-      "k": "kw_title",
-      "label": "Keyword in title",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "kw_desc",
-      "label": "Keyword in meta description",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "kw_first",
-      "label": "Keyword in first paragraph",
-      "ok": false,
-      "note": ""
-     },
-     {
-      "k": "kw_head",
-      "label": "Keyword in a heading",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "kw_slug",
-      "label": "Keyword in permalink",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "slug",
-      "label": "Permalink short and clean (≤ 60 characters)",
-      "ok": true,
-      "note": "/wearables-and-devices/apple-ai-devices-2027-glasses"
-     },
-     {
-      "k": "words",
-      "label": "Length (≥ 450 words)",
-      "ok": true,
-      "note": "772 words"
-     },
-     {
-      "k": "cat",
-      "label": "Category assigned",
-      "ok": true,
-      "note": "Wearables & Devices"
-     },
-     {
-      "k": "aeo_take",
-      "label": "Key takeaways block (AEO)",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "aeo_faq",
-      "label": "FAQ block (AEO)",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "geo_attr",
-      "label": "Sources attributed in text (GEO)",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "int_links",
-      "label": "Internal links to earlier posts",
-      "ok": true,
-      "note": "links to related posts"
-     },
-     {
-      "k": "ext_nofollow",
-      "label": "Source links are nofollow",
-      "ok": true,
-      "note": "outlet links carry rel=nofollow"
-     },
-     {
-      "k": "schema",
-      "label": "Schema markup (JSON-LD)",
-      "ok": true,
-      "note": "NewsArticle + Breadcrumb + FAQ"
-     },
-     {
-      "k": "img",
-      "label": "Image with credit and alt text",
-      "ok": true,
-      "note": "open-licence image"
-     },
-     {
-      "k": "src",
-      "label": "Sources listed",
-      "ok": true,
-      "note": "1 source(s)"
-     }
-    ]
-   },
-   "image": {
-    "src": "/img/posts/2026-12-13-apple-ai-devices-2027-glasses-robot-camera-airpods.jpg",
-    "credit": "Image: “Nativ Robinzon”, Arielinson, CC BY-SA 4.0, via Wikimedia Commons",
-    "crop": "50% 50%",
-    "zoom": "1"
-   },
-   "url": "https://ai.xplorekit.online/wearables-and-devices/apple-ai-devices-2027-glasses",
-   "live": false,
-   "checked": "2026-12-14T21:36:27.652332+00:00"
-  },
-  {
-   "title": "GPT-6.3 Astra Learns to Run a Microfilm Scanner Itself",
-   "slug": "gpt-6-3-astra-learns-run-microfilm-scanner-itself",
-   "date": "2026-12-13T15:34:10.129081+00:00",
-   "draft": true,
-   "status": "review",
-   "flags": [
-    "secondhand or unconfirmed claims"
-   ],
-   "langs": [
-    "en",
-    "ja",
-    "zh"
-   ],
-   "sources": [
-    "The Decoder",
-    "IT之家",
-    "GIGAZINE",
-    "Android Authority"
-   ],
-   "account": "account-1",
-   "file": "2026-12-13-gpt-6-3-astra-learns-run-microfilm-scanner-itself.md",
-   "tags": [
-    "openai",
-    "gpt-6.3 astra",
-    "computer use",
-    "archives",
-    "agents"
-   ],
-   "category": "Frontier Models",
-   "writer_name": "AI Xplorekit Team",
-   "description": "OpenAI's GPT-6.3 Astra reportedly learned to operate a robotic microfilm scanner in 20 minutes, at about 50 cents per reel, per a historian's test.",
-   "address": "gpt-6-3-astra-runs",
-   "category_slug": "frontier-models",
-   "words": 843,
-   "seo": {
-    "score": 100,
-    "checks": [
-     {
-      "k": "title",
-      "label": "Title (≤ 65 characters)",
-      "ok": true,
-      "note": "54 characters"
-     },
-     {
-      "k": "seo_title",
-      "label": "Meta title (≤ 60 characters)",
-      "ok": true,
-      "note": "52 characters"
-     },
-     {
-      "k": "desc",
-      "label": "Meta description (70–160 characters)",
-      "ok": true,
-      "note": "147 characters"
-     },
-     {
-      "k": "kw",
-      "label": "Focus keyword set",
-      "ok": true,
-      "note": "gpt-6.3 astra"
-     },
-     {
-      "k": "kw_title",
-      "label": "Keyword in title",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "kw_desc",
-      "label": "Keyword in meta description",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "kw_first",
-      "label": "Keyword in first paragraph",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "kw_head",
-      "label": "Keyword in a heading",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "kw_slug",
-      "label": "Keyword in permalink",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "slug",
-      "label": "Permalink short and clean (≤ 60 characters)",
-      "ok": true,
-      "note": "/frontier-models/gpt-6-3-astra-runs"
-     },
-     {
-      "k": "words",
-      "label": "Length (≥ 450 words)",
-      "ok": true,
-      "note": "843 words"
-     },
-     {
-      "k": "cat",
-      "label": "Category assigned",
-      "ok": true,
-      "note": "Frontier Models"
-     },
-     {
-      "k": "aeo_take",
-      "label": "Key takeaways block (AEO)",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "aeo_faq",
-      "label": "FAQ block (AEO)",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "geo_attr",
-      "label": "Sources attributed in text (GEO)",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "int_links",
-      "label": "Internal links to earlier posts",
-      "ok": true,
-      "note": "links to related posts"
-     },
-     {
-      "k": "ext_nofollow",
-      "label": "Source links are nofollow",
-      "ok": true,
-      "note": "outlet links carry rel=nofollow"
-     },
-     {
-      "k": "schema",
-      "label": "Schema markup (JSON-LD)",
-      "ok": true,
-      "note": "NewsArticle + Breadcrumb + FAQ"
-     },
-     {
-      "k": "img",
-      "label": "Image with credit and alt text",
-      "ok": true,
-      "note": "open-licence image"
-     },
-     {
-      "k": "src",
-      "label": "Sources listed",
-      "ok": true,
-      "note": "4 source(s)"
-     }
-    ]
-   },
-   "image": {
-    "src": "/img/posts/2026-12-13-gpt-6-3-astra-learns-run-microfilm-scanner-itself.jpg",
-    "credit": "Image: “2024 Open House”, Jefferson Lab, Public domain, via Openverse",
-    "crop": "50% 50%",
-    "zoom": "1"
-   },
-   "url": "https://ai.xplorekit.online/frontier-models/gpt-6-3-astra-runs",
-   "live": false,
-   "checked": "2026-12-14T21:36:27.652332+00:00"
-  },
-  {
-   "title": "Nvidia Nanolize Rebuilds Bloated Code With AI Agents",
-   "slug": "nvidia-nanolize-rebuilds-bloated-code-ai-agents",
-   "date": "2026-12-13T15:34:10.129081+00:00",
-   "draft": false,
-   "status": "live",
-   "flags": [],
-   "langs": [
-    "en"
-   ],
-   "sources": [
-    "The Decoder"
-   ],
-   "account": "account-1",
-   "file": "2026-12-13-nvidia-nanolize-rebuilds-bloated-code-ai-agents.md",
-   "tags": [
-    "nvidia",
-    "coding agents",
-    "nvidia research",
-    "open source",
-    "software engineering"
-   ],
-   "category": "Research & Benchmarks",
-   "writer_name": "AI Xplorekit Team",
-   "description": "Nvidia Nanolize uses AI agents to rewrite open-source projects with 45-59% less code, per The Decoder. Here is how it works and why it matters.",
-   "address": "nvidia-nanolize-ai-agents-rebuild",
-   "category_slug": "research-and-benchmarks",
-   "words": 759,
-   "seo": {
-    "score": 100,
-    "checks": [
-     {
-      "k": "title",
-      "label": "Title (≤ 65 characters)",
-      "ok": true,
-      "note": "52 characters"
-     },
-     {
-      "k": "seo_title",
-      "label": "Meta title (≤ 60 characters)",
-      "ok": true,
-      "note": "52 characters"
-     },
-     {
-      "k": "desc",
-      "label": "Meta description (70–160 characters)",
-      "ok": true,
-      "note": "143 characters"
-     },
-     {
-      "k": "kw",
-      "label": "Focus keyword set",
-      "ok": true,
-      "note": "nvidia nanolize"
-     },
-     {
-      "k": "kw_title",
-      "label": "Keyword in title",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "kw_desc",
-      "label": "Keyword in meta description",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "kw_first",
-      "label": "Keyword in first paragraph",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "kw_head",
-      "label": "Keyword in a heading",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "kw_slug",
-      "label": "Keyword in permalink",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "slug",
-      "label": "Permalink short and clean (≤ 60 characters)",
-      "ok": true,
-      "note": "/research/nvidia-nanolize-ai-agents-rebuild"
-     },
-     {
-      "k": "words",
-      "label": "Length (≥ 450 words)",
-      "ok": true,
-      "note": "759 words"
-     },
-     {
-      "k": "cat",
-      "label": "Category assigned",
-      "ok": true,
-      "note": "Research & Benchmarks"
-     },
-     {
-      "k": "aeo_take",
-      "label": "Key takeaways block (AEO)",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "aeo_faq",
-      "label": "FAQ block (AEO)",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "geo_attr",
-      "label": "Sources attributed in text (GEO)",
-      "ok": true,
-      "note": ""
-     },
-     {
-      "k": "int_links",
-      "label": "Internal links to earlier posts",
-      "ok": true,
-      "note": "links to related posts"
-     },
-     {
-      "k": "ext_nofollow",
-      "label": "Source links are nofollow",
-      "ok": true,
-      "note": "outlet links carry rel=nofollow"
-     },
-     {
-      "k": "schema",
-      "label": "Schema markup (JSON-LD)",
-      "ok": true,
-      "note": "NewsArticle + Breadcrumb + FAQ"
-     },
-     {
-      "k": "img",
-      "label": "Image with credit and alt text",
-      "ok": true,
-      "note": "open-licence image"
-     },
-     {
-      "k": "src",
-      "label": "Sources listed",
-      "ok": true,
-      "note": "1 source(s)"
-     }
-    ]
-   },
-   "image": {
-    "src": "/img/posts/2026-12-13-nvidia-nanolize-rebuilds-bloated-code-ai-agents.jpg",
-    "credit": "Image: “Northrop Grumman CRS-18 Cygnus Processing”, NASA Goddard Photo and Video, CC BY 2.0, via Openverse",
-    "crop": "50% 50%",
-    "zoom": "1"
-   },
-   "url": "https://ai.xplorekit.online/research/nvidia-nanolize-ai-agents-rebuild",
-   "live": true,
-   "checked": "2026-12-14T21:36:27.652332+00:00"
+   "checked": "2026-12-15T00:37:22.059554+00:00"
   }
  ]
 }
