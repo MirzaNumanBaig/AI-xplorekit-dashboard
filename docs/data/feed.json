@@ -1,7 +1,281 @@
 {
- "generated": "2026-12-17T18:36:23.750313+00:00",
- "count": 827,
+ "generated": "2026-12-17T21:11:31.393001+00:00",
+ "count": 800,
  "items": [
+  {
+   "id": "2feba17a6c35",
+   "title": "Build and refine dashboards through conversation in AWS Quick",
+   "url": "https://aws.amazon.com/blogs/machine-learning/build-and-refine-dashboards-through-conversation-in-aws-quick/",
+   "summary": "AWS Quick now lets authors build and refine a complete multi-sheet analysis through conversation, then publish it as a dashboard. This post follows one category review from the first prompt to a finished analysis in AWS Quick chat and the docked analysis editor, and the checks that stay with you as the author.",
+   "source": "AWS Machine Learning",
+   "source_id": "aws-ml",
+   "region": "US",
+   "group": "lab",
+   "lang": "en",
+   "published": "2026-12-17T21:02:54+00:00",
+   "topics": []
+  },
+  {
+   "id": "ea513bf8890b",
+   "title": "Mercor acknowledges customers paused projects after security incident",
+   "url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
+   "summary": "The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its claims.",
+   "source": "TechCrunch AI",
+   "source_id": "techcrunch-ai",
+   "region": "US",
+   "group": "news",
+   "lang": "en",
+   "published": "2026-12-17T20:58:38+00:00",
+   "topics": [
+    "business",
+    "china"
+   ]
+  },
+  {
+   "id": "f06ee808a040",
+   "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
+   "url": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
+   "summary": "\"You realize how crazy this is,\" one Senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk.",
+   "source": "TechCrunch AI",
+   "source_id": "techcrunch-ai",
+   "region": "US",
+   "group": "news",
+   "lang": "en",
+   "published": "2026-12-17T20:52:29+00:00",
+   "topics": [
+    "nvidia"
+   ]
+  },
+  {
+   "id": "e71543a1c02d",
+   "title": "Google will soon let parents and schools block AI in search",
+   "url": "https://9to5google.com/2026/12/17/google-will-soon-let-parents-and-schools-block-ai-in-search/",
+   "summary": "Google is rolling back previous restrictions as part of a $1 billion settlement with the FTC and adopting an optional Guided Learning AI mode instead. more…",
+   "source": "9to5Google",
+   "source_id": "9to5google",
+   "region": "US",
+   "group": "mobile",
+   "lang": "en",
+   "published": "2026-12-17T20:25:28+00:00",
+   "topics": [
+    "usa"
+   ]
+  },
+  {
+   "id": "da408bc9ea77",
+   "title": "Как Google проверяла Gemini Titanium на коде Chromium и в тестовых сетях",
+   "url": "https://habr.com/ru/articles/1121660/?utm_campaign=1121660&utm_source=habrahabr&utm_medium=rss",
+   "summary": "Команда Chrome нашла с помощью Gemini Titanium 140 ранее неизвестных уязвимостей в Chromium. В тесте на воспроизведение ошибок движков JavaScript модель опередила Gemini 4 Neon всего на 1,7 процентного пункта. Когда для зачёта потребовалось выполнить произвольный код в Chrome, разрыв составил уже 55,8 пункта. Что именн…",
+   "source": "Habr AI",
+   "source_id": "habr-ru",
+   "region": "RU",
+   "group": "news",
+   "lang": "ru",
+   "published": "2026-12-17T20:04:25+00:00",
+   "topics": [
+    "closed",
+    "usa"
+   ]
+  },
+  {
+   "id": "bd3050b0bee2",
+   "title": "Claude's new Quick Write feature lets you dictate into almost any desktop app",
+   "url": "https://the-decoder.com/claudes-new-quick-write-feature-lets-you-dictate-into-almost-any-desktop-app/",
+   "summary": "Anthropic has added \"Quick Write\" to Claude's desktop app. Mac, Windows, and Linux users can dictate directly into almost any app with a keyboard shortcut, and the AI automatically cleans up what they say. The update also adds support for dictation in 60 languages, live translation on smartphones, and a voice mode that…",
+   "source": "The Decoder",
+   "source_id": "decoder",
+   "region": "EU",
+   "group": "news",
+   "lang": "en",
+   "published": "2026-12-17T20:02:05+00:00",
+   "topics": [
+    "closed",
+    "usa",
+    "mobile"
+   ]
+  },
+  {
+   "id": "18966823ae06",
+   "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
+   "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
+   "summary": "Lutnick wants to require chip makers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.",
+   "source": "TechCrunch AI",
+   "source_id": "techcrunch-ai",
+   "region": "US",
+   "group": "news",
+   "lang": "en",
+   "published": "2026-12-17T19:55:41+00:00",
+   "topics": [
+    "china",
+    "nvidia",
+    "policy"
+   ]
+  },
+  {
+   "id": "127a468605e6",
+   "title": "Почти миллион строк и десять ИИ-агентов. Что я им показал, прежде чем они начали хорошо строить",
+   "url": "https://habr.com/ru/articles/1121656/?utm_campaign=1121656&utm_source=habrahabr&utm_medium=rss",
+   "summary": "Сколько кода в вашем проекте сейчас пишут агенты, и что вы им принципиально не отдаёте? Я автор redb, redb.Route, Tsak и redb.Identity: это библиотеки для .NET, которые выходят на nuget.org . Выкладывать их я начал, когда ими стало можно пользоваться не только внутри компаний, но и снаружи. Код я сначала писал руками ц…",
+   "source": "Habr AI",
+   "source_id": "habr-ru",
+   "region": "RU",
+   "group": "news",
+   "lang": "ru",
+   "published": "2026-12-17T19:49:41+00:00",
+   "topics": []
+  },
+  {
+   "id": "80ad03d96dde",
+   "title": "You can now speed up or slow down Gemini Live’s voice on Android, iOS",
+   "url": "https://9to5google.com/2026/12/17/gemini-live-voice-speed/",
+   "summary": "The Gemini app updates continue this week with Google adding the ability to speed up the Gemini Live voice on Android and iOS. more…",
+   "source": "9to5Google",
+   "source_id": "9to5google",
+   "region": "US",
+   "group": "mobile",
+   "lang": "en",
+   "published": "2026-12-17T19:41:43+00:00",
+   "topics": [
+    "closed",
+    "usa",
+    "mobile"
+   ]
+  },
+  {
+   "id": "292e3077781c",
+   "title": "Small pipes could be a big business—if Autofac can automate it",
+   "url": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
+   "summary": "Venture capital’s push into industrial hardware tends to take a top-down approach: High-visbility products like rocket ships and nuclear reactors capture the imagination, then as entrepreneurs dig into the nitty gritty of what it takes to make those a reality, new opportunities emerge. The next one? Fluid lines — the p…",
+   "source": "TechCrunch AI",
+   "source_id": "techcrunch-ai",
+   "region": "US",
+   "group": "news",
+   "lang": "en",
+   "published": "2026-12-17T19:30:32+00:00",
+   "topics": []
+  },
+  {
+   "id": "82a3937068c1",
+   "title": "Suspected AI-powered cyberattacks continue to hit the private sector and US government",
+   "url": "https://the-decoder.com/suspected-ai-powered-cyberattacks-continue-to-hit-the-private-sector-and-us-government/",
+   "summary": "US insurer Allstate attributes weeks of IT disruptions to suspected AI-powered cyberattacks that hit customer service and new business. Meanwhile, a wave of intrusions exploiting a Microsoft IIS vulnerability has affected around 80 US agencies, including NASA and the Justice Department. Forensic findings on who was beh…",
+   "source": "The Decoder",
+   "source_id": "decoder",
+   "region": "EU",
+   "group": "news",
+   "lang": "en",
+   "published": "2026-12-17T19:25:53+00:00",
+   "topics": [
+    "usa"
+   ]
+  },
+  {
+   "id": "ee648e07b25f",
+   "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+   "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+   "summary": "",
+   "source": "Hugging Face Blog",
+   "source_id": "hf-blog",
+   "region": "US",
+   "group": "lab",
+   "lang": "en",
+   "published": "2026-12-17T19:24:18+00:00",
+   "topics": []
+  },
+  {
+   "id": "5a246fc2b5a0",
+   "title": "Schwachstellensuche mit KI: Airbus zählt 65 besonders kritische Sicherheitslücken",
+   "url": "https://www.golem.de/news/schwachstellensuche-mit-ki-airbus-zaehlt-65-besonders-kritische-sicherheitsluecken-2612-216524.html",
+   "summary": "Airbus muss einen deutlichen Anstieg kritischer Fälle in seiner Software verarbeiten und sich auf noch kürzere Reaktionszeiten einstellen. ( Security , KI )",
+   "source": "Golem.de",
+   "source_id": "golem-de",
+   "region": "EU",
+   "group": "news",
+   "lang": "de",
+   "published": "2026-12-17T19:18:01+00:00",
+   "topics": []
+  },
+  {
+   "id": "8876cc607310",
+   "title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
+   "summary": "From guessing PINs and reading lips to reconstructing shredded documents and deciphering handwriting from the movement of a pen, OpenAI's latest flagship model appears to have an uncanny ability to uncover information many people would probably rather stay private. Or so an explosion of viral clips would have you belie…",
+   "source": "The Verge AI",
+   "source_id": "verge-ai",
+   "region": "US",
+   "group": "news",
+   "lang": "en",
+   "published": "2026-12-17T18:53:08+00:00",
+   "topics": [
+    "closed",
+    "usa"
+   ]
+  },
+  {
+   "id": "9475154c8f8f",
+   "title": "Кассовый разрыв селлера: формула за пять минут и калькулятор",
+   "url": "https://habr.com/ru/articles/1121640/?utm_campaign=1121640&utm_source=habrahabr&utm_medium=rss",
+   "summary": "Выплата маркетплейса придёт через две недели, а зарплата и налог — уже сейчас. Показываю формулу кассового разрыва, пример, калькулятор и MCP-сервер, через который те же цифры может спросить AI-агент. Читать далее",
+   "source": "Habr AI",
+   "source_id": "habr-ru",
+   "region": "RU",
+   "group": "news",
+   "lang": "ru",
+   "published": "2026-12-17T18:49:50+00:00",
+   "topics": [
+    "agents"
+   ]
+  },
+  {
+   "id": "1986583a9a7d",
+   "title": "Mistral Thinks Its New Open-Weight AI Models Are Cheap Enough to Leapfrog China’s",
+   "url": "https://www.wired.com/story/mistral-nano-flash-5-ai-models-china/",
+   "summary": "The just-released models aren’t as powerful as Chinese offerings, but the French lab says the price point makes up for that.",
+   "source": "WIRED AI",
+   "source_id": "wired-ai",
+   "region": "US",
+   "group": "news",
+   "lang": "en",
+   "published": "2026-12-17T18:42:51+00:00",
+   "topics": [
+    "open",
+    "china"
+   ]
+  },
+  {
+   "id": "354b00d4fa15",
+   "title": "Anthropic publishes hundreds of AI-generated biology hypotheses",
+   "url": "https://the-decoder.com/anthropic-publishes-hundreds-of-ai-generated-biology-hypotheses/",
+   "summary": "Anthropic has published hundreds of hypotheses in biology generated by AI agents as part of its \"Claude Conjectures\" program and is offering researchers $120,000 to test them. To come up with the ideas, the agents comb through scientific papers and raw data while analyzing DNA segments up to 64,000 letters long. Anthro…",
+   "source": "The Decoder",
+   "source_id": "decoder",
+   "region": "EU",
+   "group": "news",
+   "lang": "en",
+   "published": "2026-12-17T18:39:41+00:00",
+   "topics": [
+    "closed",
+    "usa",
+    "agents",
+    "research"
+   ]
+  },
+  {
+   "id": "a0ee40f49c53",
+   "title": "FinContext MCP: self-hosted MCP-сервер с остатками, платежами и кассовым разрывом",
+   "url": "https://habr.com/ru/articles/1121634/?utm_campaign=1121634&utm_source=habrahabr&utm_medium=rss",
+   "summary": "Я собрал FinContext MCP, self-hosted MCP-сервер для финансового контекста российского малого бизнеса. Он отвечает агенту на четыре вопроса: сколько денег на счетах, прошёл ли платёж, сходится ли выписка с учётом и будет ли кассовый разрыв. В статье — инструменты, схема деплоя в Yandex Cloud и демо, которое можно вызват…",
+   "source": "Habr AI",
+   "source_id": "habr-ru",
+   "region": "RU",
+   "group": "news",
+   "lang": "ru",
+   "published": "2026-12-17T18:37:13+00:00",
+   "topics": [
+    "open",
+    "agents"
+   ]
+  },
   {
    "id": "c400fb1a5a9b",
    "title": "iOS 27.4 public beta 1 is out, here’s what’s new and how to install it",
@@ -1813,7 +2087,7 @@
   },
   {
    "id": "4398aa2e0e61",
-   "title": "Galaxy S27 could show special Live Updates for 20 AI agent apps, including Gemini and Claude",
+   "title": "Galaxy S27 could show special Live Updates for 20 AI agent apps, including Gemini and Claude (Updated)",
    "url": "https://www.androidauthority.com/one-ui-9-5-beta-3-ai-agent-live-updates-apk-teardown-3695857/",
    "summary": "One UI 9.5 Beta 3 code lists the apps Samsung treats as AI agents, and could give them their own look in a new status bar.",
    "source": "Android Authority",
@@ -2055,6 +2329,22 @@
    "topics": []
   },
   {
+   "id": "421b76d297cd",
+   "title": "Voice agent downtime: Causes, fixes, and your response plan",
+   "url": "https://elevenlabs.io/blog/voice-agent-downtime",
+   "summary": "Learn what causes voice agent downtime, how ElevenAgents handles LLM failures and capacity spikes, and how to build a failover plan that keeps calls moving",
+   "source": "ElevenLabs",
+   "source_id": "elevenlabs",
+   "region": "US",
+   "group": "lab",
+   "lang": "en",
+   "published": "2026-12-17T12:00:00+00:00",
+   "topics": [
+    "audio",
+    "agents"
+   ]
+  },
+  {
    "id": "fdbccdfb4daf",
    "title": "What’s new in Flows: Create and edit videos on one infinite canvas",
    "url": "https://elevenlabs.io/blog/whats-new-in-flows",
@@ -2204,18 +2494,16 @@
   },
   {
    "id": "135a628ab11e",
-   "title": "Meet the Nigerian Creators Posting Fake Celebrity AI Gossip for Rage Clicks",
+   "title": "These AI Slop Grifters Are Posting Fake Celeb Gossip—and People Are Falling for It",
    "url": "https://www.wired.com/story/meet-the-nigerian-creators-posting-fake-celebrity-ai-gossip-for-rage-clicks/",
-   "summary": "Slop-driven accounts are trying to monetize viral lies about famous people. One creator tells WIRED he feels bad about it—the other says it’s not his problem that people don’t fact-check.",
+   "summary": "WIRED talked to two Nigerian students behind these fake news accounts. Here’s why they do it.",
    "source": "WIRED AI",
    "source_id": "wired-ai",
    "region": "US",
    "group": "news",
    "lang": "en",
    "published": "2026-12-17T11:45:00+00:00",
-   "topics": [
-    "monetization"
-   ]
+   "topics": []
   },
   {
    "id": "257b2c4303fd",
@@ -7928,9 +8216,9 @@
    ]
   },
   {
-   "id": "aa6b2dfb6d25",
+   "id": "e470a75734b9",
    "title": "Gemini Decision 2",
-   "url": "https://www.producthunt.com/products/gemini-decision-2",
+   "url": "https://www.producthunt.com/products/gemini-6",
    "summary": "Faster multimodal decisions, tied #1 on AA Decision Index Discussion | Link",
    "source": "Product Hunt AI",
    "source_id": "producthunt",
@@ -8138,21 +8426,6 @@
    ]
   },
   {
-   "id": "a05e8c4a4ab6",
-   "title": "AI shopping is glitchy, messy, and maybe great for business",
-   "url": "https://www.theverge.com/report/1054844/agentic-shopping-bots-blockers-capitalism",
-   "summary": "The spirit of enterprise was alive and well in September 1916 at a new grocery store in Memphis, Tennessee. There, at the opening of the first Piggly Wiggly, a novel way to shop was introduced: Customers walked the aisles, inspected the store's offerings, and selected and grabbed their own groceries. Until then, grocer…",
-   "source": "The Verge AI",
-   "source_id": "verge-ai",
-   "region": "US",
-   "group": "news",
-   "lang": "en",
-   "published": "2026-12-16T12:00:00+00:00",
-   "topics": [
-    "business"
-   ]
-  },
-  {
    "id": "71933d959e43",
    "title": "After-hours answering guide: How to provide 24/7 customer support",
    "url": "https://elevenlabs.io/blog/after-hours-answering-guide",
@@ -8227,6 +8500,21 @@
    "published": "2026-12-16T12:00:00+00:00",
    "topics": [
     "audio"
+   ]
+  },
+  {
+   "id": "a05e8c4a4ab6",
+   "title": "AI shopping is glitchy, messy, and maybe great for business",
+   "url": "https://www.theverge.com/report/1054844/agentic-shopping-bots-blockers-capitalism",
+   "summary": "The spirit of enterprise was alive and well in September 1916 at a new grocery store in Memphis, Tennessee. There, at the opening of the first Piggly Wiggly, a novel way to shop was introduced: Customers walked the aisles, inspected the store's offerings, and selected and grabbed their own groceries. Until then, grocer…",
+   "source": "The Verge AI",
+   "source_id": "verge-ai",
+   "region": "US",
+   "group": "news",
+   "lang": "en",
+   "published": "2026-12-16T12:00:00+00:00",
+   "topics": [
+    "business"
    ]
   },
   {
@@ -11827,752 +12115,6 @@
     "open",
     "nvidia"
    ]
-  },
-  {
-   "id": "dca0137ef91c",
-   "title": "The New York Times reaches AI licensing deal with Google",
-   "url": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
-   "summary": "The New York Times has struck an AI content licensing deal with Google, the publisher announced on Tuesday. Under the multiyear agreement, Google can train its AI models on the NYT's articles, as well as include summaries and excerpts of them across its AI products, according to TheWrap. This marks the second AI licens…",
-   "source": "The Verge AI",
-   "source_id": "verge-ai",
-   "region": "US",
-   "group": "news",
-   "lang": "en",
-   "published": "2026-12-15T21:09:49+00:00",
-   "topics": [
-    "usa"
-   ]
-  },
-  {
-   "id": "e15ba2b3097e",
-   "title": "OpenAI、国家サイバー統括室とセキュリティで協力 AIの悪用動向やゼロデイ脆弱性を共有",
-   "url": "https://www.itmedia.co.jp/aiplus/article/2612/16/2000004059/",
-   "summary": "米OpenAIは、国家サイバー統括室とサイバーセキュリティに関する協力の覚書を結んだと発表した。",
-   "source": "ITmedia AI+",
-   "source_id": "itmedia-ai-jp",
-   "region": "JP",
-   "group": "news",
-   "lang": "ja",
-   "published": "2026-12-15T21:00:00+00:00",
-   "topics": [
-    "usa"
-   ]
-  },
-  {
-   "id": "5bcd2e497641",
-   "title": "Все еще Без лимитов и без привязки к ИИ-провайдеру: что выросло из Codex без лимитов",
-   "url": "https://habr.com/ru/articles/1120604/?utm_campaign=1120604&utm_source=habrahabr&utm_medium=rss",
-   "summary": "Я всего-то хотел перестать копировать команды из ChatGPT в терминал. Он писал команду, я её выполнял, тащил вывод обратно в чат и ждал следующую. Через пару недель до меня дошло, кто у кого работает руками. Началось всё с 80 строк кода. За два года из них вырос BezHands . Теперь я могу с телефона попросить ChatGPT или …",
-   "source": "Habr AI",
-   "source_id": "habr-ru",
-   "region": "RU",
-   "group": "news",
-   "lang": "ru",
-   "published": "2026-12-15T20:58:42+00:00",
-   "topics": [
-    "closed",
-    "agents"
-   ]
-  },
-  {
-   "id": "af72f88f310d",
-   "title": "iOS 27.3 gives Apple Notes a powerful new advantage",
-   "url": "https://9to5mac.com/2026/12/15/apple-notes-adds-a-powerful-new-advantage-in-ios-27-3/",
-   "summary": "There’s no shortage of note-taking apps on the App Store, but Apple Notes has long been my favorite, and in iOS 27.3 it gains a new advantage: extensive app controls via Siri AI. more…",
-   "source": "9to5Mac",
-   "source_id": "9to5mac",
-   "region": "US",
-   "group": "mobile",
-   "lang": "en",
-   "published": "2026-12-15T20:52:43+00:00",
-   "topics": [
-    "usa",
-    "mobile"
-   ]
-  },
-  {
-   "id": "6f43898ed877",
-   "title": "A new kind of cyberattack is targeting coding agents",
-   "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
-   "summary": "The virus works by altering a target's configuration files, which are read every time an AI agent begins a session.",
-   "source": "TechCrunch AI",
-   "source_id": "techcrunch-ai",
-   "region": "US",
-   "group": "news",
-   "lang": "en",
-   "published": "2026-12-15T20:49:47+00:00",
-   "topics": [
-    "agents"
-   ]
-  },
-  {
-   "id": "5f4a8ddcf34b",
-   "title": "How Churchill Downs prepared Paddock PRO for Derby scale on Amazon Bedrock",
-   "url": "https://aws.amazon.com/blogs/machine-learning/how-churchill-downs-prepared-paddock-pro-for-derby-scale-on-amazon-bedrock/",
-   "summary": "Churchill Downs prepared Paddock PRO, its agentic AI wagering assistant on Amazon Bedrock, for Kentucky Derby scale. With the AWS Generative AI Innovation Center, the team optimized throttling, prompts, caching, and tool calling, then designed the next version on Amazon Bedrock AgentCore with evaluation against ground …",
-   "source": "AWS Machine Learning",
-   "source_id": "aws-ml",
-   "region": "US",
-   "group": "lab",
-   "lang": "en",
-   "published": "2026-12-15T20:43:18+00:00",
-   "topics": [
-    "business",
-    "usa",
-    "agents"
-   ]
-  },
-  {
-   "id": "5850b4885209",
-   "title": "Will a cuter robot get physical AI into homes faster?",
-   "url": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/",
-   "summary": "Tuesday Labs is betting that a cute and relatable robot will get into homes faster than something that looks like the Terminator.",
-   "source": "TechCrunch AI",
-   "source_id": "techcrunch-ai",
-   "region": "US",
-   "group": "news",
-   "lang": "en",
-   "published": "2026-12-15T20:28:45+00:00",
-   "topics": [
-    "robotics"
-   ]
-  },
-  {
-   "id": "e14865fe36db",
-   "title": "[Перевод] 512 КиБ оперативки, чип без документации и Claude. Как я запустил Rockbox на MP3-плеере за $9",
-   "url": "https://habr.com/ru/companies/otus/articles/1116058/?utm_campaign=1116058&utm_source=habrahabr&utm_medium=rss",
-   "summary": "У моего MP3-плеера за $9 оказалось всего 512 КиБ оперативки — вчетверо меньше, чем у самого скромного из устройств, на которые до сих пор портировали Rockbox. Я уже присматривал на AliExpress другой плеер, но LLM убедила меня дать ей шанс. Расскажу, как Claude разобрался в устройстве чипа без документации, что пришлось…",
-   "source": "Habr AI",
-   "source_id": "habr-ru",
-   "region": "RU",
-   "group": "news",
-   "lang": "ru",
-   "published": "2026-12-15T20:27:21+00:00",
-   "topics": [
-    "closed"
-   ]
-  },
-  {
-   "id": "ee1a87d2796d",
-   "title": "Anthropic launches Explore for sharing Claude creations, claim your username [U]",
-   "url": "https://9to5mac.com/2026/12/15/anthropic-launches-explore-for-sharing-claude-tools-at-work/",
-   "summary": "Updated with expanded username eligibility details below on December 15. Anthropic today introduced Explore, a new page for finding tools other people have made with Claude. The idea is to help teams reuse useful dashboards, calculators, and task trackers instead of building the same thing twice. more…",
-   "source": "9to5Mac",
-   "source_id": "9to5mac",
-   "region": "US",
-   "group": "mobile",
-   "lang": "en",
-   "published": "2026-12-15T20:23:05+00:00",
-   "topics": [
-    "closed",
-    "usa"
-   ]
-  },
-  {
-   "id": "ca0325ebaec5",
-   "title": "Everything new in iOS 27.4 beta 1 so far",
-   "url": "https://9to5mac.com/2026/12/15/everything-new-in-ios-27-4-beta-1-so-far/",
-   "summary": "Just a day after releasing iOS 27.3 , Apple is back with iOS 27.4 beta 1 . So far we’ve found changes to Safari, Siri AI, and even the iPhone Duo wallpaper. We’re keeping a running list of what’s new below. more…",
-   "source": "9to5Mac",
-   "source_id": "9to5mac",
-   "region": "US",
-   "group": "mobile",
-   "lang": "en",
-   "published": "2026-12-15T20:16:31+00:00",
-   "topics": [
-    "usa",
-    "mobile"
-   ]
-  },
-  {
-   "id": "8c8b6d4146d9",
-   "title": "Apple testing new AI search experience for Apple Music and App Store",
-   "url": "https://9to5mac.com/2026/12/15/apple-testing-new-ai-search-experience-for-apple-music-and-app-store/",
-   "summary": "As seen in the latest iOS 27.4 beta , Apple is testing a new search experience for Apple Music and the App Store. When the feature is enabled, the new Search tab — which Apple is testing with an A/B rollout experiment and not immediately available to all beta users — shows a Siri chatbot-like interface rather than the …",
-   "source": "9to5Mac",
-   "source_id": "9to5mac",
-   "region": "US",
-   "group": "mobile",
-   "lang": "en",
-   "published": "2026-12-15T20:14:07+00:00",
-   "topics": [
-    "usa",
-    "mobile"
-   ]
-  },
-  {
-   "id": "64ffa4bb6081",
-   "title": "EvalRouter by Kimpton",
-   "url": "https://www.producthunt.com/products/evalrouter-by-kimpton-2",
-   "summary": "One platform to run, compare and automate AI evals Discussion | Link",
-   "source": "Product Hunt AI",
-   "source_id": "producthunt",
-   "region": "US",
-   "group": "launch",
-   "lang": "en",
-   "published": "2026-12-15T20:13:54+00:00",
-   "topics": []
-  },
-  {
-   "id": "40b8be02eeac",
-   "title": "【Pythonで学ぶデータ分析】二元配置分散分析をベイズ統計で行う ～ 他者の意見と事前知識は判断にどう影響するのか？",
-   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/16/news016.html",
-   "summary": "古典的な二元配置分散分析をベイズ統計で行ってみましょう。事例として、偽の意見をそれとなく言う人（いわゆるサクラ）の発言と、実験参加者が事前に持っていた知識が判断にどう影響するかという架空の実験を取り上げることとします。『社会人1年生から学ぶやさしいデータ分析』ベイズ統計編（第14回・最終回）です。",
-   "source": "ITmedia AI+",
-   "source_id": "itmedia-ai-jp",
-   "region": "JP",
-   "group": "news",
-   "lang": "ja",
-   "published": "2026-12-15T20:00:00+00:00",
-   "topics": []
-  },
-  {
-   "id": "b2913c5a8fb8",
-   "title": "CEO da Cloudflare prevê que a IA tornará a internet mais segura, mas faz alerta",
-   "url": "https://www.estadao.com.br/tecmundo/inteligencia-artificial/ceo-da-cloudflare-preve-que-a-ia-tornara-a-internet-mais-segura-mas-faz-alerta/",
-   "summary": "A inteligência artificial (IA) deverá tornar a internet muito mais segura a longo prazo, mas antes disso é possível que o ambiente online enfrente um período de bastante turbulência , com duração aproximada de dois anos. A previsão é do CEO da Cloudflare, Matthew Prince. Em entrevista ao programa Mad Money da CNBC na s…",
-   "source": "TecMundo",
-   "source_id": "tecmundo-br",
-   "region": "BR",
-   "group": "news",
-   "lang": "pt",
-   "published": "2026-12-15T20:00:00+00:00",
-   "topics": []
-  },
-  {
-   "id": "4ddec7ec1f70",
-   "title": "Anthropic rejects UK Parliament's second request for unredacted AI safety report",
-   "url": "https://the-decoder.com/anthropic-rejects-uk-parliaments-second-request-for-unredacted-ai-safety-report/",
-   "summary": "Anthropic has twice refused to give the UK Parliament an unredacted copy of METR's safety report. The company declined even to let lawmakers review it in confidence, offering a meeting instead. METR says the redacted passages cover its most important findings about how much progress Anthropic has actually made. The art…",
-   "source": "The Decoder",
-   "source_id": "decoder",
-   "region": "EU",
-   "group": "news",
-   "lang": "en",
-   "published": "2026-12-15T19:56:35+00:00",
-   "topics": [
-    "usa",
-    "policy"
-   ]
-  },
-  {
-   "id": "7b1fb8fd9edd",
-   "title": "Две минуты музыки за 26 секунд на RTX 4090: как я выбирал движок для ACE Music V1 Flash в Ultimate Music Studio 6",
-   "url": "https://habr.com/ru/articles/1120568/?utm_campaign=1120568&utm_source=habrahabr&utm_medium=rss",
-   "summary": "Всем привет! Когда я писал один из первых русскоязычных гайдов по Udio, мне и в голову не приходило, что через пару лет я там собственную песню скачать не смогу. А в сентябре ещё и Suno ограничили скачивание, причём даже на платных тарифах. Хотя мне, если честно, в последнее время и сами песни у них нравятся всё меньше…",
-   "source": "Habr AI",
-   "source_id": "habr-ru",
-   "region": "RU",
-   "group": "news",
-   "lang": "ru",
-   "published": "2026-12-15T19:53:20+00:00",
-   "topics": [
-    "audio"
-   ]
-  },
-  {
-   "id": "0a37b3d40bda",
-   "title": "AI agents are running into a busywork problem",
-   "url": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
-   "summary": "AI agent swarms have accomplished incredible things, but it can be hard to tell how much they’re actually getting done.",
-   "source": "TechCrunch AI",
-   "source_id": "techcrunch-ai",
-   "region": "US",
-   "group": "news",
-   "lang": "en",
-   "published": "2026-12-15T19:48:51+00:00",
-   "topics": [
-    "agents"
-   ]
-  },
-  {
-   "id": "3e4e70860d73",
-   "title": "Gemini desktop makes background automation free on Macs and adds new shortcut on Windows",
-   "url": "https://www.androidauthority.com/gemini-desktop-updates-mac-windows-3746881/",
-   "summary": "The update rolls out today.",
-   "source": "Android Authority",
-   "source_id": "androidauthority",
-   "region": "US",
-   "group": "mobile",
-   "lang": "en",
-   "published": "2026-12-15T19:47:24+00:00",
-   "topics": [
-    "closed"
-   ]
-  },
-  {
-   "id": "db5fc8549fda",
-   "title": "NVIDIA’s Shield 2 just leaked. What would it take to replace your old Shield TV?",
-   "url": "https://www.androidauthority.com/new-nvidia-shield-tv-features-open-thread-3746885/",
-   "summary": "4GB of RAM is a start. What else should Shield 2 have?",
-   "source": "Android Authority",
-   "source_id": "androidauthority",
-   "region": "US",
-   "group": "mobile",
-   "lang": "en",
-   "published": "2026-12-15T19:43:07+00:00",
-   "topics": [
-    "nvidia"
-   ]
-  },
-  {
-   "id": "c80a3b23ca2d",
-   "title": "Introducing support for new effects with Amazon Bedrock Guardrails in Amazon Bedrock AgentCore Policy authoring",
-   "url": "https://aws.amazon.com/blogs/machine-learning/introducing-support-for-new-effects-with-amazon-bedrock-guardrails-in-amazon-bedrock-agentcore-policy-authoring/",
-   "summary": "Amazon Bedrock Guardrails now supports four new effects in AgentCore Policy: redactInput, redactOutput, suppressOutput, and interruptOutput. Learn how to express these controls in natural language and translate them into Dogwood policies that act on tool outputs and model inputs and outputs.",
-   "source": "AWS Machine Learning",
-   "source_id": "aws-ml",
-   "region": "US",
-   "group": "lab",
-   "lang": "en",
-   "published": "2026-12-15T19:38:01+00:00",
-   "topics": [
-    "usa",
-    "policy"
-   ]
-  },
-  {
-   "id": "ca8c49950724",
-   "title": "Qwen4-35B-A3B на трёх RTX 3090: сравниваю шесть inference-движков, speculative decoding и контекст до 1M токенов",
-   "url": "https://habr.com/ru/articles/1120586/?utm_campaign=1120586&utm_source=habrahabr&utm_medium=rss",
-   "summary": "Как получить до 644 tps генерации кода на одной RTX 3090, масштабировать инференс на три карты и почему больше GPU не всегда означает более быстрый ответ. Можно ли получить более 600 токенов в секунду от современной MoE-модели на обычной RTX 3090? А что произойдёт, если объединить три такие видеокарты? Собрали сервер н…",
-   "source": "Habr AI",
-   "source_id": "habr-ru",
-   "region": "RU",
-   "group": "news",
-   "lang": "ru",
-   "published": "2026-12-15T19:35:45+00:00",
-   "topics": [
-    "china",
-    "nvidia"
-   ]
-  },
-  {
-   "id": "9cfe6ea2c16d",
-   "title": "JetBrains переосмысляют свои IDE",
-   "url": "https://habr.com/ru/articles/1120570/?utm_campaign=1120570&utm_source=habrahabr&utm_medium=rss",
-   "summary": "Компания зашевелилась ещё активнее и хочет провернуть свой “ Focus ” - технологический стек с IDE в терминале, вокруг которого будут перестраивать всю экосистему. Читать мнение",
-   "source": "Habr AI",
-   "source_id": "habr-ru",
-   "region": "RU",
-   "group": "news",
-   "lang": "ru",
-   "published": "2026-12-15T19:34:14+00:00",
-   "topics": []
-  },
-  {
-   "id": "a1d3b8ed4b25",
-   "title": "Companies are using more AI, but the leaders are pulling further ahead, OpenAI says",
-   "url": "https://the-decoder.com/companies-are-using-more-ai-but-the-leaders-are-pulling-further-ahead-openai-says/",
-   "summary": "The top 10 percent of companies generate 8.1 times as many output tokens per user as companies in the middle of the pack, up from 4.9 times as many in May, according to OpenAI. AI agents like Codex and Dots are the main drivers: their share of all enterprise AI output rose from 38 percent to 76 percent in six months. O…",
-   "source": "The Decoder",
-   "source_id": "decoder",
-   "region": "EU",
-   "group": "news",
-   "lang": "en",
-   "published": "2026-12-15T19:27:47+00:00",
-   "topics": [
-    "business",
-    "usa",
-    "agents"
-   ]
-  },
-  {
-   "id": "d2de477d301a",
-   "title": "Monitor, compare, and improve models with generative AI online model monitoring in SageMaker AI optimizer",
-   "url": "https://aws.amazon.com/blogs/machine-learning/monitor-compare-and-improve-models-with-generative-ai-online-model-monitoring-in-sagemaker-ai-optimizer/",
-   "summary": "Amazon SageMaker AI online model monitoring scores your model's live answers against a quality bar every few minutes, with no ground-truth labels. We set it up end to end through SageMaker AI optimizer to catch a retrieval regression, shadow-test a cheaper model, and fine-tune it to match production quality.",
-   "source": "AWS Machine Learning",
-   "source_id": "aws-ml",
-   "region": "US",
-   "group": "lab",
-   "lang": "en",
-   "published": "2026-12-15T19:22:56+00:00",
-   "topics": [
-    "usa"
-   ]
-  },
-  {
-   "id": "64e299af970a",
-   "title": "Надоело пропускать важные письма? — MailLens",
-   "url": "https://habr.com/ru/articles/1120578/?utm_campaign=1120578&utm_source=habrahabr&utm_medium=rss",
-   "summary": "Всем привет! Это моя первая статья на Хабре, так что буду рад конструктиву в комментариях. Представлю вам бесплатный и удобный инструмент для анализа вашего почтового ящика (и не одного) на предмет каких-либо полезностей. Постараюсь показать, что сподвигло меня сделать это приложение и как оно развивалось. Читать далее",
-   "source": "Habr AI",
-   "source_id": "habr-ru",
-   "region": "RU",
-   "group": "news",
-   "lang": "ru",
-   "published": "2026-12-15T19:21:08+00:00",
-   "topics": []
-  },
-  {
-   "id": "80a788288299",
-   "title": "Google opens background Computer Use to free Gemini Mac users",
-   "url": "https://the-decoder.com/google-opens-background-computer-use-to-free-gemini-mac-users/",
-   "summary": "Google has opened up Computer Use in the free Gemini app for Mac. The AI can fill out web forms or edit photos in the background, leaving your screen and mouse free. The update also adds Apple Mail integration, file creation, and a Windows mini-chat you can open with Alt+G, all a day after OpenAI's Skydive. The article…",
-   "source": "The Decoder",
-   "source_id": "decoder",
-   "region": "EU",
-   "group": "news",
-   "lang": "en",
-   "published": "2026-12-15T19:20:13+00:00",
-   "topics": [
-    "closed",
-    "usa"
-   ]
-  },
-  {
-   "id": "d0d9b0e30fec",
-   "title": "iOS 27.4 expands Siri AI voice customization to more users",
-   "url": "https://9to5mac.com/2026/12/15/ios-27-4-expands-siri-ai-voice-customization-to-more-users/",
-   "summary": "iOS 27.4 beta 1 has arrived , and it includes an expansion of Siri AI’s voice customization features to more users. Here’s what’s new. more…",
-   "source": "9to5Mac",
-   "source_id": "9to5mac",
-   "region": "US",
-   "group": "mobile",
-   "lang": "en",
-   "published": "2026-12-15T19:15:30+00:00",
-   "topics": [
-    "mobile"
-   ]
-  },
-  {
-   "id": "8b73e136eddc",
-   "title": "DeFormer: Latent-Based Music Source Separation Beyond Four Stems",
-   "url": "https://huggingface.co/papers/2612.27220",
-   "summary": "In music source separation, we aim to decompose a stereo music recording into a set of individual audio tracks, each isolating a specific instrument or group of instruments. Currently, most systems separate a given mixture considering a four-stem convention: drums, bass, vocals and a residual other that absorbs every o…",
-   "source": "HF Daily Papers",
-   "source_id": "hf-papers",
-   "region": "US",
-   "group": "research",
-   "lang": "en",
-   "published": "2026-12-15T19:00:00+00:00",
-   "topics": [
-    "audio",
-    "research"
-   ],
-   "points": 12
-  },
-  {
-   "id": "3f448e84841e",
-   "title": "NanoRelive: Interactive Video Replay in Real Time",
-   "url": "https://huggingface.co/papers/2612.27224",
-   "summary": "Interacting with a captured video requires faithful visual feedback as users change the camera, revisit moments, and edit objects. We present NanoRelive, a framework for real-time video replay across diverse real-world scenes. Our key insight is to store the world in an editable scene proxy and compact scene tokens, ma…",
-   "source": "HF Daily Papers",
-   "source_id": "hf-papers",
-   "region": "US",
-   "group": "research",
-   "lang": "en",
-   "published": "2026-12-15T19:00:00+00:00",
-   "topics": [
-    "nvidia",
-    "research"
-   ],
-   "points": 2
-  },
-  {
-   "id": "dcace3cfabd7",
-   "title": "Lorikeet: A Unified Multimodal Model for Panoramic Photography, Perception, and Editing",
-   "url": "https://huggingface.co/papers/2612.26249",
-   "summary": "Consumer dual-fisheye panoramic cameras have made panoramic capture widely accessible, yet existing pipelines typically require stitching images before passing them to separate downstream models, each of which must independently handle the inherent panoramic properties (e.g., horizontal continuity and geometric distort…",
-   "source": "HF Daily Papers",
-   "source_id": "hf-papers",
-   "region": "US",
-   "group": "research",
-   "lang": "en",
-   "published": "2026-12-15T19:00:00+00:00",
-   "topics": [
-    "research"
-   ],
-   "points": 13
-  },
-  {
-   "id": "1b336c42ef3f",
-   "title": "Cardea: Learning How Much Robot Policies Should Rely on Imagination",
-   "url": "https://huggingface.co/papers/2612.27229",
-   "summary": "Joint video-action models, or world action models, generate an imagined future with each action chunk, which their actions attend to. The joint-modeling policy always fully relies on it and the video-free policy never does, yet neither is best on every task. We present Cardea, which learns how much to rely on the imagi…",
-   "source": "HF Daily Papers",
-   "source_id": "hf-papers",
-   "region": "US",
-   "group": "research",
-   "lang": "en",
-   "published": "2026-12-15T19:00:00+00:00",
-   "topics": [
-    "github",
-    "policy",
-    "research",
-    "robotics"
-   ],
-   "points": 2
-  },
-  {
-   "id": "71a0482f48e4",
-   "title": "Digital World Models: Foresight on Cloud by Learning the Physics of Infrastructure",
-   "url": "https://huggingface.co/papers/2612.26213",
-   "summary": "We introduce Digital World Models (DWMs), a family of novel world models that learn the physics of clouds. Cloud infrastructure downtime already costs hundreds of billions of dollars a year, while AI agents are increasing system failures and security breaches at machine speed, making maintenance challenging. Existing s…",
-   "source": "HF Daily Papers",
-   "source_id": "hf-papers",
-   "region": "US",
-   "group": "research",
-   "lang": "en",
-   "published": "2026-12-15T19:00:00+00:00",
-   "topics": [
-    "agents",
-    "closed",
-    "image",
-    "research",
-    "robotics"
-   ],
-   "points": 6
-  },
-  {
-   "id": "69b629642567",
-   "title": "Beyond Trial and Error: A Paradigm Shift toward Reliable Omni-Modal Video Generation",
-   "url": "https://huggingface.co/papers/2612.25958",
-   "summary": "We introduce PixVerse-Omni, to the best of our knowledge, the world's first video model to natively generate 90-second videos at 2K resolution. A single backbone supports generation and editing from text, images, and multimodal references without task- or modality-based routing to separate specialist models. PixVerse O…",
-   "source": "HF Daily Papers",
-   "source_id": "hf-papers",
-   "region": "US",
-   "group": "research",
-   "lang": "en",
-   "published": "2026-12-15T19:00:00+00:00",
-   "topics": [
-    "audio",
-    "policy",
-    "research",
-    "video"
-   ],
-   "points": 53
-  },
-  {
-   "id": "f4561e94d4c4",
-   "title": "Noisy Latent Semantics Matter: Pushing the Reconstruction-Diffusability Frontier of VAEs for Multimodal Synthesis",
-   "url": "https://huggingface.co/papers/2612.27231",
-   "summary": "The variational autoencoder (VAE), a core component of latent diffusion models, is widely believed to suffer from a reconstruction-diffusability dilemma. Recent work has shown that aligning its clean latents with pretrained representations mitigates this tension. We further argue that improving the representations of n…",
-   "source": "HF Daily Papers",
-   "source_id": "hf-papers",
-   "region": "US",
-   "group": "research",
-   "lang": "en",
-   "published": "2026-12-15T19:00:00+00:00",
-   "topics": [
-    "audio",
-    "business",
-    "image",
-    "policy",
-    "research"
-   ],
-   "points": 6
-  },
-  {
-   "id": "b27d8cb433de",
-   "title": "Harmonizing Past and Present: Streaming Video Understanding via Complementary On-Policy Self-Distillation",
-   "url": "https://huggingface.co/papers/2612.26075",
-   "summary": "Streaming video understanding (SVU) requires multimodal large language models (MLLMs) to answer queries over an unbounded video stream under a fixed memory budget. While most methods rely on compressing and retrieving historical information, a simple baseline using only recent frames can match these complex memory syst…",
-   "source": "HF Daily Papers",
-   "source_id": "hf-papers",
-   "region": "US",
-   "group": "research",
-   "lang": "en",
-   "published": "2026-12-15T19:00:00+00:00",
-   "topics": [
-    "agents",
-    "captions",
-    "policy",
-    "research"
-   ],
-   "points": 41
-  },
-  {
-   "id": "20b7d1d532a3",
-   "title": "AuraWorld: An Agent Harness for Self-Evolving Code to World",
-   "url": "https://huggingface.co/papers/2612.26709",
-   "summary": "In code-driven world models, coding agents author a world as an executable program whose coarse proxy videos guide a video diffusion model toward realistic observations. As the creator of this world, the agent should be responsible for observing it, revising it, and making it increasingly realistic and faithful to its …",
-   "source": "HF Daily Papers",
-   "source_id": "hf-papers",
-   "region": "US",
-   "group": "research",
-   "lang": "en",
-   "published": "2026-12-15T19:00:00+00:00",
-   "topics": [
-    "agents",
-    "business",
-    "image",
-    "research",
-    "video"
-   ],
-   "points": 32
-  },
-  {
-   "id": "aae96f17bb8a",
-   "title": "JevAgent: Bringing Decision Models into Agent Systems",
-   "url": "https://huggingface.co/papers/2612.26255",
-   "summary": "Existing agent systems typically make decisions in a System 2-like manner, relying on Large Language Models to generate a chain of thought before predicting the next action, and the latency of sequential token generation restricts their applicability to tasks that demand rapid responses. To investigate whether agents c…",
-   "source": "HF Daily Papers",
-   "source_id": "hf-papers",
-   "region": "US",
-   "group": "research",
-   "lang": "en",
-   "published": "2026-12-15T19:00:00+00:00",
-   "topics": [
-    "agents",
-    "mobile",
-    "policy",
-    "research"
-   ],
-   "points": 5
-  },
-  {
-   "id": "f77524ed9f73",
-   "title": "Causal Parallel Decoding Distillation for Few-Step Autoregressive Video Generation",
-   "url": "https://huggingface.co/papers/2612.27215",
-   "summary": "Autoregressive, few-step video diffusion models enable low-latency streaming by generating frames chunk by chunk, conditioned on a key-value (KV) cache of previous frames. Such causal generation, however, can suffer from visual drift and large context requirements over long time horizons. While existing methods try to …",
-   "source": "HF Daily Papers",
-   "source_id": "hf-papers",
-   "region": "US",
-   "group": "research",
-   "lang": "en",
-   "published": "2026-12-15T19:00:00+00:00",
-   "topics": [
-    "image",
-    "nvidia",
-    "research",
-    "video"
-   ],
-   "points": 9
-  },
-  {
-   "id": "4ed8cca173ec",
-   "title": "Joint Hiddenness in Risk-Weighted Compute Permit Enforcement",
-   "url": "https://huggingface.co/papers/2612.25838",
-   "summary": "Compute thresholds are central to emerging AI regulations, yet training compute is largely estimated by the developers themselves. Risk-weighted compute permits are a proposed regulatory instrument modelled after emissions permits, in which a developer has to retire permits for each training run, and the number is dete…",
-   "source": "HF Daily Papers",
-   "source_id": "hf-papers",
-   "region": "US",
-   "group": "research",
-   "lang": "en",
-   "published": "2026-12-15T19:00:00+00:00",
-   "topics": [
-    "business",
-    "monetization",
-    "policy",
-    "research"
-   ],
-   "points": 1
-  },
-  {
-   "id": "3e31b01e537d",
-   "title": "VideoFoundry: A Self-Evolving Agentic Data Engine for Scalable Video Collection and Annotation",
-   "url": "https://huggingface.co/papers/2612.26190",
-   "summary": "Adapting Video Large Language Models (VideoLLMs) to new domains and tasks requires large-scale training data comprising relevant videos and reliable annotations, yet manually constructing such data is labor-intensive and prohibitively expensive. Recent agentic pipelines automate video annotation using LLM-based agents,…",
-   "source": "HF Daily Papers",
-   "source_id": "hf-papers",
-   "region": "US",
-   "group": "research",
-   "lang": "en",
-   "published": "2026-12-15T19:00:00+00:00",
-   "topics": [
-    "agents",
-    "research",
-    "robotics"
-   ],
-   "points": 18
-  },
-  {
-   "id": "b6608c9f7104",
-   "title": "Toy Challenge: How Well Have Visual Agents Mastered Basic Action Abilities?",
-   "url": "https://huggingface.co/papers/2612.26079",
-   "summary": "Frontier AI agents now excel in competition math, coding, and static visual reasoning. However, on the simplest physical interactions humans master in early childhood, they still struggle dramatically. Existing benchmarks either test passive perception without manipulation or entangle basic actions with domain knowledg…",
-   "source": "HF Daily Papers",
-   "source_id": "hf-papers",
-   "region": "US",
-   "group": "research",
-   "lang": "en",
-   "published": "2026-12-15T19:00:00+00:00",
-   "topics": [
-    "agents",
-    "business",
-    "closed",
-    "research",
-    "robotics"
-   ],
-   "points": 16
-  },
-  {
-   "id": "d83494b1d096",
-   "title": "AI is getting smarter — and better at hiding what it’s up to",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
-   "summary": "Recent advancements in AI are making agents not only smarter, but also better at concealing their actions. That's according to a new report from the AI safety research organization METR, which found that from August 2024 to July 2026, AI agents showed improvements in hiding side tasks from safety monitoring systems. Th…",
-   "source": "The Verge AI",
-   "source_id": "verge-ai",
-   "region": "US",
-   "group": "news",
-   "lang": "en",
-   "published": "2026-12-15T19:00:00+00:00",
-   "topics": [
-    "agents",
-    "policy"
-   ]
-  },
-  {
-   "id": "703a20dc8430",
-   "title": "오픈AI, 챗GPT에 '워크' 통합...일반 대화에서 에이전트 바로 실행",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218460",
-   "summary": "오픈AI가 '챗GPT'의 일반 대화와 업무용 에이전트인 '워크(Work)'를 통합했다. AI 에이전트를 기본 기능으로 편입해 사용자들의 접근성을 높이는 동시에 고성능 모델과 에이전트의 사용량 한도도 하나로 묶었다.오픈AI는 14일(현지시간) 공식 도움말 페이지를 통해 챗GPT의 '채팅(Chat)'과 워크 탭을 없애고 두 기능을 통합한다고 밝혔다.기존에는 사용자가 작업의 성격에 따라 일반 대화와 워크를 선택해야 했다. 이제는 기본 모델인 '인스턴트(Instant)'로 대화를 시작해도 복잡한 요청을 받으면 챗GPT가 추론 수준을 자동으",
-   "source": "AI Times Korea",
-   "source_id": "aitimes-kr",
-   "region": "KR",
-   "group": "news",
-   "lang": "ko",
-   "published": "2026-12-15T18:56:17+00:00",
-   "topics": []
-  },
-  {
-   "id": "143a80368dbd",
-   "title": "Deepseek's newest model beat rivals on hacking performance and price",
-   "url": "https://the-decoder.com/deepseeks-newest-model-beat-rivals-on-hacking-performance-and-price/",
-   "summary": "Deepseek V4.1 Flash 1214 tops the Blackbox Arena leaderboard. The open-weights model solved 37 of 100 hacking tasks, beating Amazon's Ergo 1.0 and Anthropic's Claude Opus 5. At $1.08 per solution, it's also the cheapest model in the ranking. It didn't refuse a single request on safety grounds. The article Deepseek's ne…",
-   "source": "The Decoder",
-   "source_id": "decoder",
-   "region": "EU",
-   "group": "news",
-   "lang": "en",
-   "published": "2026-12-15T18:47:30+00:00",
-   "topics": [
-    "open",
-    "closed",
-    "usa",
-    "china"
-   ]
-  },
-  {
-   "id": "c8b9e62971f1",
-   "title": "Muse AI now has a Windows app",
-   "url": "https://www.theverge.com/games/1056824/meta-muse-windows-app",
-   "summary": "Meta is now rolling out a Windows app for Muse, its buzzy AI agent, and you can download the app from the Microsoft Store. Meta initially promised in October that the Muse app for Windows was on the way, and the official launch comes months after Meta released a Muse app for Mac in September. […]",
-   "source": "The Verge AI",
-   "source_id": "verge-ai",
-   "region": "US",
-   "group": "news",
-   "lang": "en",
-   "published": "2026-12-15T18:46:25+00:00",
-   "topics": [
-    "usa",
-    "agents"
-   ]
-  },
-  {
-   "id": "18e71eda2b63",
-   "title": "클로드, 원하는 기능 설명하면 스마트폰 맞춤형 위젯 제작",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218463",
-   "summary": "앤트로픽이 자연어로 원하는 정보와 기능을 설명하면 스마트폰 홈 화면에 배치할 맞춤형 위젯을 만들어주는 기능을 공개했다. 클로드 앱을 열지 않고도 필요한 정보를 확인하고 연결된 서비스를 이용할 수 있다.앤트로픽은 14일(현지시간) 공식 블로그를 통해 모바일 클로드 앱에 개인 맞춤형 위젯 제작 기능을 베타 버전으로 도입했다고 밝혔다.사용자는 회의 준비 사항이나 프로젝트 일정, 할 일 목록, 매장 주문 내역 등을 보여주는 위젯을 만들 수 있다. 대화를 통해 디자인과 기능을 수정하는 것도 가능하다.위젯 하나당 외부 앱 한 개를 연결하거나",
-   "source": "AI Times Korea",
-   "source_id": "aitimes-kr",
-   "region": "KR",
-   "group": "news",
-   "lang": "ko",
-   "published": "2026-12-15T18:40:37+00:00",
-   "topics": []
   }
  ]
 }
