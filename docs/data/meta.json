@@ -1,20 +1,20 @@
 {
- "generated": "2026-12-18T09:37:41.275980+00:00",
- "items_total": 837,
- "items_week": 837,
- "items_24h": 418,
+ "generated": "2026-12-18T12:38:04.560536+00:00",
+ "items_total": 846,
+ "items_week": 846,
+ "items_24h": 413,
  "topics": {
   "video": {
    "label": "Video generation",
-   "week": 20
+   "week": 19
   },
   "image": {
    "label": "Image generation",
-   "week": 11
+   "week": 12
   },
   "audio": {
    "label": "Audio / voice / music",
-   "week": 32
+   "week": 29
   },
   "captions": {
    "label": "Captions & dubbing",
@@ -26,51 +26,51 @@
   },
   "open": {
    "label": "Open / offline models",
-   "week": 41
+   "week": 39
   },
   "closed": {
    "label": "Hosted / API models",
-   "week": 178
+   "week": 175
   },
   "business": {
    "label": "AI & business",
-   "week": 42
+   "week": 47
   },
   "monetization": {
    "label": "Monetization",
-   "week": 8
+   "week": 9
   },
   "usa": {
    "label": "USA",
-   "week": 204
+   "week": 198
   },
   "china": {
    "label": "China",
-   "week": 236
+   "week": 223
   },
   "nvidia": {
    "label": "NVIDIA & chips",
-   "week": 112
+   "week": 107
   },
   "mobile": {
    "label": "AI in mobile",
-   "week": 42
+   "week": 41
   },
   "agents": {
    "label": "Agents & coding",
-   "week": 127
+   "week": 140
   },
   "robotics": {
    "label": "Robotics",
-   "week": 34
+   "week": 37
   },
   "policy": {
    "label": "Policy & safety",
-   "week": 28
+   "week": 30
   },
   "research": {
    "label": "Research",
-   "week": 61
+   "week": 86
   },
   "github": {
    "label": "GitHub / OSS",
@@ -78,33 +78,33 @@
   }
  },
  "regions": {
-  "KR": 108,
-  "EU": 112,
-  "CN": 209,
-  "RU": 120,
-  "US": 235,
+  "KR": 101,
+  "RU": 132,
+  "EU": 108,
+  "CN": 197,
+  "US": 256,
   "JP": 50,
-  "BR": 3
+  "BR": 2
  },
  "groups": {
-  "news": 451,
-  "china": 209,
+  "news": 452,
+  "china": 197,
   "mobile": 38,
   "insight": 8,
   "launch": 37,
-  "lab": 41,
-  "business": 3,
-  "research": 50
+  "lab": 35,
+  "research": 77,
+  "business": 2
  },
  "languages": {
-  "ko": 108,
-  "fr": 16,
-  "zh": 193,
-  "ru": 120,
-  "en": 278,
-  "de": 69,
+  "ko": 101,
+  "ru": 132,
+  "de": 68,
+  "zh": 183,
+  "en": 295,
   "ja": 50,
-  "pt": 3
+  "fr": 15,
+  "pt": 2
  },
  "feed_languages": {
   "en": 32,
@@ -118,28 +118,43 @@
  },
  "rising_terms": [
   {
-   "term": "google",
-   "count": 43,
+   "term": "gemini",
+   "count": 42,
    "lift": 0.1
   },
   {
-   "term": "gemini",
+   "term": "google",
    "count": 41,
    "lift": 0.1
   },
   {
    "term": "openai",
-   "count": 39,
+   "count": 38,
    "lift": 0.1
   },
   {
    "term": "anthropic",
-   "count": 30,
+   "count": 28,
+   "lift": 0.1
+  },
+  {
+   "term": "agent",
+   "count": 25,
    "lift": 0.1
   },
   {
    "term": "claude",
-   "count": 26,
+   "count": 24,
+   "lift": 0.1
+  },
+  {
+   "term": "agents",
+   "count": 23,
+   "lift": 0.1
+  },
+  {
+   "term": "models",
+   "count": 22,
    "lift": 0.1
   },
   {
@@ -148,97 +163,52 @@
    "lift": 0.1
   },
   {
-   "term": "meta",
-   "count": 21,
-   "lift": 0.1
+   "term": "astra",
+   "count": 16,
+   "lift": 0.0
   },
   {
-   "term": "agent",
-   "count": 21,
-   "lift": 0.1
-  },
-  {
-   "term": "votre",
+   "term": "gpt astra",
    "count": 3,
    "lift": 0.0
   },
   {
-   "term": "superheat",
-   "count": 3,
-   "lift": 0.0
-  },
-  {
-   "term": "agents",
-   "count": 18,
-   "lift": 0.0
-  },
-  {
-   "term": "soll",
+   "term": "token",
    "count": 4,
    "lift": 0.0
   },
   {
-   "term": "videos",
+   "term": "code",
    "count": 3,
    "lift": 0.0
   },
   {
-   "term": "quick",
-   "count": 5,
-   "lift": 0.0
-  },
-  {
-   "term": "write",
-   "count": 3,
-   "lift": 0.0
-  },
-  {
-   "term": "anthropic claude",
+   "term": "coding",
    "count": 4,
    "lift": 0.0
   },
   {
-   "term": "copilot",
-   "count": 3,
+   "term": "gpt-6.3",
+   "count": 12,
    "lift": 0.0
   },
   {
-   "term": "releases",
-   "count": 9,
+   "term": "gpt-6.3 astra",
+   "count": 11,
    "lift": 0.0
   },
   {
-   "term": "models",
-   "count": 19,
-   "lift": 0.0
-  },
-  {
-   "term": "open-weight",
-   "count": 3,
-   "lift": 0.0
-  },
-  {
-   "term": "nano",
-   "count": 6,
-   "lift": 0.0
-  },
-  {
-   "term": "mistral",
-   "count": 8,
-   "lift": 0.0
-  },
-  {
-   "term": "flash",
-   "count": 8,
-   "lift": 0.0
-  },
-  {
-   "term": "preview",
+   "term": "neue",
    "count": 4,
    "lift": 0.0
   },
   {
-   "term": "mistral nano",
+   "term": "us-dollar",
+   "count": 4,
+   "lift": 0.0
+  },
+  {
+   "term": "holiday",
    "count": 3,
    "lift": 0.0
   },
@@ -248,23 +218,53 @@
    "lift": 0.0
   },
   {
-   "term": "smart",
+   "term": "best",
+   "count": 3,
+   "lift": 0.0
+  },
+  {
+   "term": "watch",
+   "count": 3,
+   "lift": 0.0
+  },
+  {
+   "term": "apple",
+   "count": 7,
+   "lift": 0.0
+  },
+  {
+   "term": "chatgpt",
+   "count": 12,
+   "lift": 0.0
+  },
+  {
+   "term": "apple watch",
+   "count": 3,
+   "lift": 0.0
+  },
+  {
+   "term": "rust",
+   "count": 3,
+   "lift": 0.0
+  },
+  {
+   "term": "work",
+   "count": 5,
+   "lift": 0.0
+  },
+  {
+   "term": "codex",
+   "count": 3,
+   "lift": 0.0
+  },
+  {
+   "term": "launch",
    "count": 3,
    "lift": 0.0
   },
   {
    "term": "skydive",
-   "count": 17,
-   "lift": 0.0
-  },
-  {
-   "term": "android",
-   "count": 5,
-   "lift": 0.0
-  },
-  {
-   "term": "gets",
-   "count": 3,
+   "count": 18,
    "lift": 0.0
   }
  ],
@@ -341,12 +341,12 @@
   },
   "Seedream": {
    "group": "Image",
-   "week": 0,
+   "week": 1,
    "prev_week": 0
   },
   "ElevenLabs": {
    "group": "Audio",
-   "week": 6,
+   "week": 2,
    "prev_week": 0
   },
   "Suno": {
@@ -396,22 +396,22 @@
   },
   "ChatGPT": {
    "group": "Chat / LLM",
-   "week": 23,
+   "week": 24,
    "prev_week": 0
   },
   "Gemini": {
    "group": "Chat / LLM",
-   "week": 59,
+   "week": 58,
    "prev_week": 0
   },
   "Claude": {
    "group": "Chat / LLM",
-   "week": 48,
+   "week": 43,
    "prev_week": 0
   },
   "DeepSeek": {
    "group": "Chat / LLM",
-   "week": 13,
+   "week": 11,
    "prev_week": 0
   },
   "Grok": {
@@ -443,33 +443,33 @@
  "top": {
   "video": [
    "2c618a1e4cc7",
+   "d4ac6eafe037",
    "7ea77f44e922",
    "ba094f4497a7",
    "f9ab978dc6e7",
    "0f72a1482c23",
    "1208055beb17",
-   "ae6d0c8d979c",
-   "6548855c1680"
+   "ae6d0c8d979c"
   ],
   "image": [
+   "d4ac6eafe037",
    "3b18477cdaca",
    "c06a553b1f88",
    "0f72a1482c23",
    "1ff0e3d8b982",
    "ae6d0c8d979c",
    "8ef2ffec75ec",
-   "4a4fbb6b381d",
-   "ff4ccf660f45"
+   "4a4fbb6b381d"
   ],
   "audio": [
-   "f41bd8047bb8",
    "5c72a4eb6e79",
+   "f41bd8047bb8",
+   "d4ac6eafe037",
    "92aed0fd2b16",
    "3d7bab5f8441",
-   "d1c707ef4459",
    "716e03a2fbb1",
-   "638fd2f42280",
-   "ba476004dbb5"
+   "d1c707ef4459",
+   "638fd2f42280"
   ],
   "captions": [
    "ebca92d3eca8",
@@ -484,29 +484,29 @@
    "92aed0fd2b16",
    "7c2d97dd444e",
    "19c85195825b",
+   "008b242c8f96",
    "f77e32507de0",
    "716e03a2fbb1",
-   "90854c5a8f83",
-   "5442fae6d23c"
+   "90854c5a8f83"
   ],
   "closed": [
+   "948049b2e89b",
    "4ec8884002f7",
-   "4348943caebb",
+   "a1afbb3a4bfa",
+   "6f606e998331",
+   "e609bb0014eb",
    "8d9e6877c786",
-   "f41bd8047bb8",
-   "da87987c69c3",
-   "92aed0fd2b16",
-   "00234f1c3fe0",
-   "81549222b482"
+   "4348943caebb",
+   "f41bd8047bb8"
   ],
   "business": [
    "78e1c0bab0fe",
    "79b3f54f33d0",
    "7c2d97dd444e",
+   "453336567417",
    "60aa1b7018a6",
    "713c33c74f34",
    "bf4e9cd2fa84",
-   "e4e38903430f",
    "ea513bf8890b"
   ],
   "monetization": [
@@ -520,24 +520,24 @@
    "e06dcba99198"
   ],
   "usa": [
+   "948049b2e89b",
    "4ec8884002f7",
+   "a1afbb3a4bfa",
    "e4eccb19cbc7",
+   "6f606e998331",
+   "e609bb0014eb",
    "8d9e6877c786",
-   "8b72498aca46",
-   "da87987c69c3",
-   "37eb109af064",
-   "d63da6c6055a",
-   "3d7bab5f8441"
+   "8b72498aca46"
   ],
   "china": [
+   "a1afbb3a4bfa",
    "5c72a4eb6e79",
+   "d4ac6eafe037",
    "92aed0fd2b16",
+   "008b242c8f96",
+   "f3b361d6fea6",
    "3d7bab5f8441",
-   "aa254c7e8af2",
-   "4e521a2b55bc",
-   "d1c707ef4459",
-   "8a213298947a",
-   "c884f54370f2"
+   "aa254c7e8af2"
   ],
   "nvidia": [
    "a45e9a46db56",
@@ -545,39 +545,39 @@
    "5c72a4eb6e79",
    "ebca92d3eca8",
    "a7643cb97cd1",
+   "54bebedab5a7",
    "8183889278ed",
-   "19c85195825b",
-   "7a4e05dfe642"
+   "19c85195825b"
   ],
   "mobile": [
+   "948049b2e89b",
    "8d9e6877c786",
    "5c72a4eb6e79",
    "92aed0fd2b16",
    "00234f1c3fe0",
    "d1c707ef4459",
    "90854c5a8f83",
-   "e82ff9d3f7ba",
-   "d70fa4f57224"
+   "e82ff9d3f7ba"
   ],
   "agents": [
+   "948049b2e89b",
    "4ec8884002f7",
+   "a1afbb3a4bfa",
+   "6f606e998331",
+   "e609bb0014eb",
    "5c72a4eb6e79",
    "8b72498aca46",
-   "da87987c69c3",
-   "92aed0fd2b16",
-   "00234f1c3fe0",
-   "81549222b482",
-   "7c2d97dd444e"
+   "04c7272c7745"
   ],
   "robotics": [
+   "d4ac6eafe037",
    "aa254c7e8af2",
    "4e521a2b55bc",
    "7876b5e39788",
-   "2f226acf22d0",
    "7d96c161c899",
+   "2f226acf22d0",
    "297cf0f42eb2",
-   "2e32aaf5e344",
-   "0f72a1482c23"
+   "4574874161ec"
   ],
   "policy": [
    "8b72498aca46",
@@ -593,53 +593,53 @@
    "354b00d4fa15",
    "d88ed2dde01c",
    "02d9c2100768",
-   "99646a61dd68",
-   "ced3bc7080bf",
-   "0f72a1482c23",
-   "ae6d0c8d979c",
-   "6b9d882a63f8"
+   "a22fbbb6614f",
+   "e3ea23577fc7",
+   "1088c33c1c76",
+   "19ad443d1f52",
+   "4574874161ec"
   ],
   "github": [
    "92aed0fd2b16",
    "bbc8e4a3ee58",
    "63ece96d85ea",
    "210160199a8b",
-   "efd0ae573eb2",
+   "f9711df1d459",
+   "f79b9f3447db",
    "b61007b9a3a2",
-   "a0d1e0a073b1",
-   "f9408db2bd72"
+   "a0d1e0a073b1"
   ],
   "_all": [
+   "948049b2e89b",
    "4ec8884002f7",
+   "a1afbb3a4bfa",
    "e4eccb19cbc7",
    "2c618a1e4cc7",
+   "6f606e998331",
+   "e609bb0014eb",
    "a45e9a46db56",
    "78e1c0bab0fe",
    "2d3ae30cfb95",
-   "4348943caebb",
    "8d9e6877c786",
-   "f41bd8047bb8",
-   "79b3f54f33d0",
    "5c72a4eb6e79",
+   "4348943caebb",
+   "f41bd8047bb8",
    "8b72498aca46",
-   "73ae37d0d485",
-   "2812b872e934",
+   "79b3f54f33d0",
    "ebca92d3eca8",
-   "a7643cb97cd1",
-   "015baedf0f64",
+   "04c7272c7745",
+   "d4ac6eafe037",
    "da87987c69c3",
    "92aed0fd2b16",
+   "73ae37d0d485",
+   "a7643cb97cd1",
+   "2812b872e934",
+   "442a7aba963e",
+   "015baedf0f64",
+   "00234f1c3fe0",
    "68d39c64b2d6",
    "3baa442899f6",
-   "00234f1c3fe0",
-   "6ac649aaa0c8",
-   "24dd188d2b3b",
-   "81549222b482",
-   "8183889278ed",
-   "37eb109af064",
-   "64e43c50b526",
-   "fe2ac464dd96",
-   "7c2d97dd444e"
+   "81549222b482"
   ]
  },
  "health": {
@@ -656,7 +656,7 @@
   "v2ex": {
    "name": "V2EX",
    "ok": true,
-   "items": 23
+   "items": 20
   },
   "hn": {
    "name": "Hacker News",
@@ -695,7 +695,7 @@
    "ok": true,
    "items": 20,
    "raw": 20,
-   "ms": 51,
+   "ms": 54,
    "lang": "en",
    "region": "US",
    "group": "news",
@@ -706,7 +706,7 @@
    "ok": true,
    "items": 10,
    "raw": 10,
-   "ms": 59,
+   "ms": 62,
    "lang": "en",
    "region": "US",
    "group": "news",
@@ -717,29 +717,29 @@
    "ok": true,
    "items": 10,
    "raw": 10,
-   "ms": 56,
+   "ms": 61,
    "lang": "en",
    "region": "US",
    "group": "news",
    "url": "https://www.wired.com/feed/tag/ai/latest/rss"
   },
-  "ars": {
-   "name": "Ars Technica",
+  "mit-tr-ai": {
+   "name": "MIT Technology Review",
    "ok": true,
-   "items": 7,
-   "raw": 20,
-   "ms": 69,
+   "items": 10,
+   "raw": 10,
+   "ms": 70,
    "lang": "en",
    "region": "US",
    "group": "news",
-   "url": "https://feeds.arstechnica.com/arstechnica/technology-lab"
+   "url": "https://www.technologyreview.com/topic/artificial-intelligence/feed"
   },
   "importai": {
    "name": "Import AI",
    "ok": true,
    "items": 20,
    "raw": 20,
-   "ms": 81,
+   "ms": 96,
    "lang": "en",
    "region": "US",
    "group": "insight",
@@ -750,7 +750,7 @@
    "ok": true,
    "items": 10,
    "raw": 10,
-   "ms": 90,
+   "ms": 105,
    "lang": "en",
    "region": "US",
    "group": "news",
@@ -761,11 +761,22 @@
    "ok": true,
    "items": 20,
    "raw": 20,
-   "ms": 58,
+   "ms": 69,
    "lang": "en",
    "region": "US",
    "group": "insight",
    "url": "https://lastweekin.ai/feed"
+  },
+  "simonw": {
+   "name": "Simon Willison",
+   "ok": true,
+   "items": 9,
+   "raw": 30,
+   "ms": 85,
+   "lang": "en",
+   "region": "US",
+   "group": "insight",
+   "url": "https://simonwillison.net/atom/everything/"
   },
   "ainews": {
    "name": "AI News",
@@ -777,34 +788,12 @@
    "group": "news",
    "url": "https://www.artificialintelligence-news.com/feed/"
   },
-  "mit-tr-ai": {
-   "name": "MIT Technology Review",
-   "ok": true,
-   "items": 10,
-   "raw": 10,
-   "ms": 125,
-   "lang": "en",
-   "region": "US",
-   "group": "news",
-   "url": "https://www.technologyreview.com/topic/artificial-intelligence/feed"
-  },
-  "simonw": {
-   "name": "Simon Willison",
-   "ok": true,
-   "items": 9,
-   "raw": 30,
-   "ms": 90,
-   "lang": "en",
-   "region": "US",
-   "group": "insight",
-   "url": "https://simonwillison.net/atom/everything/"
-  },
   "bensbites": {
    "name": "Ben's Bites",
    "ok": true,
    "items": 20,
    "raw": 20,
-   "ms": 104,
+   "ms": 109,
    "lang": "en",
    "region": "US",
    "group": "insight",
@@ -815,7 +804,7 @@
    "ok": true,
    "items": 40,
    "raw": 1474,
-   "ms": 164,
+   "ms": 156,
    "lang": "en",
    "region": "US",
    "group": "lab",
@@ -826,106 +815,106 @@
    "ok": true,
    "items": 18,
    "raw": 18,
-   "ms": 168,
+   "ms": 151,
    "lang": "en",
    "region": "US",
    "group": "lab",
    "url": "https://blogs.nvidia.com/feed/"
+  },
+  "ars": {
+   "name": "Ars Technica",
+   "ok": true,
+   "items": 7,
+   "raw": 20,
+   "ms": 296,
+   "lang": "en",
+   "region": "US",
+   "group": "news",
+   "url": "https://feeds.arstechnica.com/arstechnica/technology-lab"
   },
   "aws-ml": {
    "name": "AWS Machine Learning",
    "ok": true,
    "items": 20,
    "raw": 20,
-   "ms": 167,
+   "ms": 150,
    "lang": "en",
    "region": "US",
    "group": "lab",
    "url": "https://aws.amazon.com/blogs/machine-learning/feed/"
-  },
-  "latent": {
-   "name": "Latent Space",
-   "ok": true,
-   "items": 20,
-   "raw": 20,
-   "ms": 291,
-   "lang": "en",
-   "region": "US",
-   "group": "insight",
-   "url": "https://www.latent.space/feed"
   },
   "hf-blog": {
    "name": "Hugging Face Blog",
    "ok": true,
    "items": 40,
    "raw": 944,
-   "ms": 227,
+   "ms": 200,
    "lang": "en",
    "region": "US",
    "group": "lab",
    "url": "https://huggingface.co/blog/feed.xml"
   },
-  "nvidia-dev": {
-   "name": "NVIDIA Developer",
+  "latent": {
+   "name": "Latent Space",
    "ok": true,
-   "items": 35,
-   "raw": 100,
-   "ms": 236,
+   "items": 20,
+   "raw": 20,
+   "ms": 299,
    "lang": "en",
    "region": "US",
-   "group": "lab",
-   "url": "https://developer.nvidia.com/blog/feed"
+   "group": "insight",
+   "url": "https://www.latent.space/feed"
   },
   "google-ai": {
    "name": "Google AI Blog",
    "ok": true,
    "items": 20,
    "raw": 20,
-   "ms": 276,
+   "ms": 247,
    "lang": "en",
    "region": "US",
    "group": "lab",
    "url": "https://blog.google/technology/ai/rss/"
   },
-  "synced": {
-   "name": "Synced Review",
+  "nvidia-dev": {
+   "name": "NVIDIA Developer",
    "ok": true,
-   "items": 10,
-   "raw": 10,
-   "ms": 128,
-   "lang": "en",
-   "region": "CN",
-   "group": "china",
-   "url": "https://syncedreview.com/feed/"
-  },
-  "elevenlabs": {
-   "name": "ElevenLabs",
-   "ok": true,
-   "items": 40,
-   "raw": 50,
-   "ms": 180,
+   "items": 35,
+   "raw": 100,
+   "ms": 264,
    "lang": "en",
    "region": "US",
    "group": "lab",
-   "url": "https://elevenlabs.io/blog/rss.xml"
+   "url": "https://developer.nvidia.com/blog/feed"
   },
   "mistral": {
    "name": "Mistral AI",
    "ok": true,
    "items": 40,
    "raw": 100,
-   "ms": 275,
+   "ms": 226,
    "lang": "en",
    "region": "EU",
    "group": "lab",
    "url": "https://mistral.ai/rss.xml"
   },
+  "elevenlabs": {
+   "name": "ElevenLabs",
+   "ok": true,
+   "items": 40,
+   "raw": 50,
+   "ms": 205,
+   "lang": "en",
+   "region": "US",
+   "group": "lab",
+   "url": "https://elevenlabs.io/blog/rss.xml"
+  },
   "androidauthority": {
    "name": "Android Authority",
    "ok": true,
-   "items": 1,
+   "items": 3,
    "raw": 80,
-   "ms": 68,
+   "ms": 62,
    "lang": "en",
    "region": "US",
    "group": "mobile",
@@ -936,7 +925,7 @@
    "ok": true,
    "items": 12,
    "raw": 100,
-   "ms": 84,
+   "ms": 90,
    "lang": "en",
    "region": "US",
    "group": "mobile",
@@ -947,7 +936,7 @@
    "ok": true,
    "items": 8,
    "raw": 100,
-   "ms": 72,
+   "ms": 74,
    "lang": "en",
    "region": "US",
    "group": "mobile",
@@ -958,73 +947,95 @@
    "ok": true,
    "items": 4,
    "raw": 24,
-   "ms": 87,
+   "ms": 61,
    "lang": "en",
    "region": "EU",
    "group": "business",
    "url": "https://sifted.eu/feed"
   },
-  "producthunt": {
-   "name": "Product Hunt AI",
-   "ok": true,
-   "items": 40,
-   "raw": 50,
-   "ms": 123,
-   "lang": "en",
-   "region": "US",
-   "group": "launch",
-   "url": "https://www.producthunt.com/feed?category=artificial-intelligence"
-  },
-  "decoder": {
-   "name": "The Decoder",
+  "synced": {
+   "name": "Synced Review",
    "ok": true,
    "items": 10,
    "raw": 10,
-   "ms": 735,
-   "lang": "en",
-   "region": "EU",
-   "group": "news",
-   "url": "https://the-decoder.com/feed/"
-  },
-  "scmp-tech": {
-   "name": "SCMP Tech",
-   "ok": true,
-   "items": 26,
-   "raw": 50,
-   "ms": 423,
+   "ms": 420,
    "lang": "en",
    "region": "CN",
    "group": "china",
-   "url": "https://www.scmp.com/rss/36/feed"
+   "url": "https://syncedreview.com/feed/"
   },
   "scmp-china-tech": {
    "name": "SCMP China Tech",
    "ok": true,
    "items": 33,
    "raw": 50,
-   "ms": 613,
+   "ms": 417,
    "lang": "en",
    "region": "CN",
    "group": "china",
    "url": "https://www.scmp.com/rss/320663/feed"
   },
+  "producthunt": {
+   "name": "Product Hunt AI",
+   "ok": true,
+   "items": 40,
+   "raw": 50,
+   "ms": 146,
+   "lang": "en",
+   "region": "US",
+   "group": "launch",
+   "url": "https://www.producthunt.com/feed?category=artificial-intelligence"
+  },
+  "arxiv-ai": {
+   "name": "arXiv cs.AI",
+   "ok": true,
+   "items": 25,
+   "raw": 480,
+   "ms": 189,
+   "lang": "en",
+   "region": "US",
+   "group": "research",
+   "url": "http://export.arxiv.org/rss/cs.AI"
+  },
+  "scmp-tech": {
+   "name": "SCMP Tech",
+   "ok": true,
+   "items": 26,
+   "raw": 50,
+   "ms": 597,
+   "lang": "en",
+   "region": "CN",
+   "group": "china",
+   "url": "https://www.scmp.com/rss/36/feed"
+  },
   "ithome": {
    "name": "IT之家",
    "ok": true,
-   "items": 14,
+   "items": 10,
    "raw": 60,
-   "ms": 786,
+   "ms": 1066,
    "lang": "zh",
    "region": "CN",
    "group": "china",
    "url": "https://www.ithome.com/rss/"
+  },
+  "gsmarena": {
+   "name": "GSMArena",
+   "ok": true,
+   "items": 1,
+   "raw": 20,
+   "ms": 858,
+   "lang": "en",
+   "region": "EU",
+   "group": "mobile",
+   "url": "https://www.gsmarena.com/rss-news-reviews.php3"
   },
   "sspai": {
    "name": "少数派",
    "ok": true,
    "items": 3,
    "raw": 10,
-   "ms": 1002,
+   "ms": 1071,
    "lang": "zh",
    "region": "CN",
    "group": "china",
@@ -1035,51 +1046,40 @@
    "ok": true,
    "items": 7,
    "raw": 20,
-   "ms": 296,
+   "ms": 101,
    "lang": "de",
    "region": "EU",
    "group": "news",
    "url": "https://t3n.de/rss.xml"
-  },
-  "gsmarena": {
-   "name": "GSMArena",
-   "ok": true,
-   "items": 1,
-   "raw": 20,
-   "ms": 1020,
-   "lang": "en",
-   "region": "EU",
-   "group": "mobile",
-   "url": "https://www.gsmarena.com/rss-news-reviews.php3"
-  },
-  "ifanr": {
-   "name": "爱范儿 ifanr",
-   "ok": true,
-   "items": 12,
-   "raw": 20,
-   "ms": 966,
-   "lang": "zh",
-   "region": "CN",
-   "group": "china",
-   "url": "https://www.ifanr.com/feed"
   },
   "numerama-fr": {
    "name": "Numerama",
    "ok": true,
    "items": 4,
    "raw": 15,
-   "ms": 237,
+   "ms": 92,
    "lang": "fr",
    "region": "EU",
    "group": "news",
    "url": "https://www.numerama.com/feed/"
   },
+  "ifanr": {
+   "name": "爱范儿 ifanr",
+   "ok": true,
+   "items": 13,
+   "raw": 20,
+   "ms": 1101,
+   "lang": "zh",
+   "region": "CN",
+   "group": "china",
+   "url": "https://www.ifanr.com/feed"
+  },
   "gigazine-jp": {
    "name": "GIGAZINE",
    "ok": true,
-   "items": 8,
+   "items": 11,
    "raw": 30,
-   "ms": 45,
+   "ms": 48,
    "lang": "ja",
    "region": "JP",
    "group": "news",
@@ -1090,29 +1090,18 @@
    "ok": true,
    "items": 20,
    "raw": 20,
-   "ms": 408,
+   "ms": 440,
    "lang": "ja",
    "region": "JP",
    "group": "news",
    "url": "https://rss.itmedia.co.jp/rss/2.0/aiplus.xml"
   },
-  "qbitai": {
-   "name": "量子位 QbitAI",
-   "ok": true,
-   "items": 10,
-   "raw": 10,
-   "ms": 1793,
-   "lang": "zh",
-   "region": "CN",
-   "group": "china",
-   "url": "https://www.qbitai.com/feed"
-  },
   "heise-de": {
    "name": "heise online",
    "ok": true,
-   "items": 9,
-   "raw": 156,
-   "ms": 1223,
+   "items": 6,
+   "raw": 157,
+   "ms": 1396,
    "lang": "de",
    "region": "EU",
    "group": "news",
@@ -1121,9 +1110,9 @@
   "golem-de": {
    "name": "Golem.de",
    "ok": true,
-   "items": 11,
-   "raw": 37,
-   "ms": 891,
+   "items": 10,
+   "raw": 38,
+   "ms": 919,
    "lang": "de",
    "region": "EU",
    "group": "news",
@@ -1144,40 +1133,51 @@
    "ok": true,
    "items": 12,
    "raw": 20,
-   "ms": 903,
+   "ms": 1273,
    "lang": "fr",
    "region": "EU",
    "group": "news",
    "url": "https://siecledigital.fr/feed/"
-  },
-  "aitimes-kr": {
-   "name": "AI Times Korea",
-   "ok": true,
-   "items": 40,
-   "raw": 50,
-   "ms": 959,
-   "lang": "ko",
-   "region": "KR",
-   "group": "news",
-   "url": "https://www.aitimes.com/rss/allArticle.xml"
   },
   "habr-ru": {
    "name": "Habr AI",
    "ok": true,
    "items": 40,
    "raw": 40,
-   "ms": 1017,
+   "ms": 836,
    "lang": "ru",
    "region": "RU",
    "group": "news",
    "url": "https://habr.com/ru/rss/hubs/artificial_intelligence/articles/?fl=ru"
+  },
+  "aitimes-kr": {
+   "name": "AI Times Korea",
+   "ok": true,
+   "items": 40,
+   "raw": 50,
+   "ms": 1049,
+   "lang": "ko",
+   "region": "KR",
+   "group": "news",
+   "url": "https://www.aitimes.com/rss/allArticle.xml"
+  },
+  "qbitai": {
+   "name": "量子位 QbitAI",
+   "ok": true,
+   "items": 10,
+   "raw": 10,
+   "ms": 2817,
+   "lang": "zh",
+   "region": "CN",
+   "group": "china",
+   "url": "https://www.qbitai.com/feed"
   },
   "leiphone": {
    "name": "雷峰网 Leiphone",
    "ok": true,
    "items": 12,
    "raw": 20,
-   "ms": 3737,
+   "ms": 3155,
    "lang": "zh",
    "region": "CN",
    "group": "china",
@@ -1193,16 +1193,6 @@
    "group": "news",
    "url": "https://venturebeat.com/category/ai/feed/"
   },
-  "arxiv-ai": {
-   "name": "arXiv cs.AI",
-   "ok": false,
-   "error": "HTTP Error 403: Forbidden",
-   "items": 0,
-   "lang": "en",
-   "region": "US",
-   "group": "research",
-   "url": "http://export.arxiv.org/rss/cs.AI"
-  },
   "geekpark": {
    "name": "极客公园 GeekPark",
    "ok": false,
@@ -1212,24 +1202,27 @@
    "region": "CN",
    "group": "china",
    "url": "https://www.geekpark.net/rss"
+  },
+  "decoder": {
+   "name": "The Decoder",
+   "ok": false,
+   "error": "<urlopen error timed out>",
+   "items": 0,
+   "lang": "en",
+   "region": "EU",
+   "group": "news",
+   "url": "https://the-decoder.com/feed/"
   }
  },
  "sources": 48,
  "run": {
-  "at": "2026-12-18T09:42:34.560305+00:00",
-  "seconds": 293,
-  "items": 837,
+  "at": "2026-12-18T12:42:55.128795+00:00",
+  "seconds": 291,
+  "items": 846,
   "sources_ok": 51,
   "sources_total": 57
  },
  "runs": [
-  {
-   "at": "2026-12-13T15:33:06.882028+00:00",
-   "seconds": 287,
-   "items": 337,
-   "sources_ok": 52,
-   "sources_total": 57
-  },
   {
    "at": "2026-12-13T18:33:07.747453+00:00",
    "seconds": 280,
@@ -1500,6 +1493,13 @@
    "at": "2026-12-18T09:42:34.560305+00:00",
    "seconds": 293,
    "items": 837,
+   "sources_ok": 51,
+   "sources_total": 57
+  },
+  {
+   "at": "2026-12-18T12:42:55.128795+00:00",
+   "seconds": 291,
+   "items": 846,
    "sources_ok": 51,
    "sources_total": 57
   }
