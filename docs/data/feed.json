@@ -1,7 +1,124 @@
 {
- "generated": "2026-12-23T18:49:34.124089+00:00",
- "count": 772,
+ "generated": "2026-12-23T21:49:51.989164+00:00",
+ "count": 722,
  "items": [
+  {
+   "id": "1ee1ebed2a19",
+   "title": "[Перевод] Мы хотели добавить ИИ в клиентский чат, а в итоге разработали собственный мессенджер и сократили расходы на 73%",
+   "url": "https://habr.com/ru/articles/1124436/?utm_campaign=1124436&utm_source=habrahabr&utm_medium=rss",
+   "summary": "Привет, Хабр! Представьте, что вы продаёте светотехнику. Клиент пишет вам в чат на сайте с вопросом об освещении для своего проекта. Присылает чертёж в PDF и спецификацию в Excel. Вам нужно что-то уточнить у инженера, задать вопрос поставщику и вернуться к клиенту с коммерческим предложением. Где-то в середине разговор…",
+   "source": "Habr AI",
+   "source_id": "habr-ru",
+   "region": "RU",
+   "group": "news",
+   "lang": "ru",
+   "published": "2026-12-23T21:28:57+00:00",
+   "topics": []
+  },
+  {
+   "id": "20419c04c8cb",
+   "title": "AI-агент написал код, а сервис отвечает 503: как связать Git-дифф, health-check и логи",
+   "url": "https://habr.com/ru/articles/1124440/?utm_campaign=1124440&utm_source=habrahabr&utm_medium=rss",
+   "summary": "Когда AI-агент закончил задачу, зелёный статус контейнера ещё ничего не говорит об успехе деплоя. Разберём воспроизводимую схему диагностики 503: от HTTP-запроса до проверяемой гипотезы, не меняя продакшн вслепую. Читать далее",
+   "source": "Habr AI",
+   "source_id": "habr-ru",
+   "region": "RU",
+   "group": "news",
+   "lang": "ru",
+   "published": "2026-12-23T21:19:00+00:00",
+   "topics": []
+  },
+  {
+   "id": "a1e74513a2d2",
+   "title": "Anthropic's \"shadow company\" of AI agents shows just how weird the future of work could get",
+   "url": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/",
+   "summary": "No Anthropic employee has written their own code in months, says Samuel Marks, the company's head of scalable oversight. Instead, a vast fleet of agents handles most of the work. The agents exchange more messages among themselves each day than Reddit gets in comments, invent their own jargon, and enforce self-made rule…",
+   "source": "The Decoder",
+   "source_id": "decoder",
+   "region": "EU",
+   "group": "news",
+   "lang": "en",
+   "published": "2026-12-23T20:23:10+00:00",
+   "topics": [
+    "usa",
+    "agents"
+   ]
+  },
+  {
+   "id": "169b7e9c9edf",
+   "title": "Офис агентов: как я заставил ИИ-сотрудников сдавать работу с доказательствами",
+   "url": "https://habr.com/ru/articles/1124408/?utm_campaign=1124408&utm_source=habrahabr&utm_medium=rss",
+   "summary": "В прошлой статье я показывал нижний слой своей агентной инфраструктуры: локальный RAG на 72 тысячах чанков в SQLite и MCP-сервер, через который агент ходит за знаниями. Сегодня речь про слой повыше. Кто берёт задачу, кому её отдавать, сколько токенов на это ушло и как убедиться, что работа действительно сделана. Мне 22…",
+   "source": "Habr AI",
+   "source_id": "habr-ru",
+   "region": "RU",
+   "group": "news",
+   "lang": "ru",
+   "published": "2026-12-23T19:33:38+00:00",
+   "topics": [
+    "agents"
+   ]
+  },
+  {
+   "id": "e15dca39f1c8",
+   "title": "Как я проверял свой локальный AI на уязвимости и что нашёл",
+   "url": "https://habr.com/ru/articles/1124402/?utm_campaign=1124402&utm_source=habrahabr&utm_medium=rss",
+   "summary": "После статьи про локальный AI-контур (та, что прошла модерацию 6 ноября) мне в личку написали человек 10. Вопрос один: “А как ты проверяешь, что твой Ollama не утечёт?” Честный ответ: никак не проверял. Просто верил, что “раз на 127.0.0.1 — значит безопасно”. Потом я прочитал OWASP AI Testing Guide (Хакер #321) и понял…",
+   "source": "Habr AI",
+   "source_id": "habr-ru",
+   "region": "RU",
+   "group": "news",
+   "lang": "ru",
+   "published": "2026-12-23T19:09:58+00:00",
+   "topics": [
+    "open"
+   ]
+  },
+  {
+   "id": "02e7db959b85",
+   "title": "Gemini users report a strange voice change when setting alarms",
+   "url": "https://www.androidauthority.com/gemini-voice-alarm-3749812/",
+   "summary": "What is behind this unexpected voice change?",
+   "source": "Android Authority",
+   "source_id": "androidauthority",
+   "region": "US",
+   "group": "mobile",
+   "lang": "en",
+   "published": "2026-12-23T19:04:34+00:00",
+   "topics": [
+    "closed"
+   ]
+  },
+  {
+   "id": "e50e1488e889",
+   "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+   "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+   "summary": "Anthropic, the first publicly-traded AI company is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
+   "source": "TechCrunch AI",
+   "source_id": "techcrunch-ai",
+   "region": "US",
+   "group": "news",
+   "lang": "en",
+   "published": "2026-12-23T18:51:10+00:00",
+   "topics": [
+    "usa",
+    "agents",
+    "research"
+   ]
+  },
+  {
+   "id": "f992d60383cf",
+   "title": "Программисты 1С требуют уменьшить им зарплату",
+   "url": "https://habr.com/ru/articles/1124394/?utm_campaign=1124394&utm_source=habrahabr&utm_medium=rss",
+   "summary": "Меня в интернетах почему-то записали в ИИ-ненавистники.А я ИИ-обожатель. Просто использую по-другому. Я использую ИИ для задач, которые без него не мог решить . Вообще или за разумные время-деньги. Большинство коллег используют ИИ для задач, которые и без него решали. Вот и вся разница ☺️ Думаю, разница подходов объясн…",
+   "source": "Habr AI",
+   "source_id": "habr-ru",
+   "region": "RU",
+   "group": "news",
+   "lang": "ru",
+   "published": "2026-12-23T18:50:41+00:00",
+   "topics": []
+  },
   {
    "id": "1f14bb9fd5e1",
    "title": "How to transcribe long audio and video files with an API",
@@ -36,7 +153,7 @@
   },
   {
    "id": "dd46e2b4030a",
-   "title": "Копилот, но не автопилот: ошибки AI-трансформации бизнеса. Часть 2",
+   "title": "Копилот, но не автопилот: ошибки AI‑трансформации бизнеса. Часть 2",
    "url": "https://habr.com/ru/articles/1124390/?utm_campaign=1124390&utm_source=habrahabr&utm_medium=rss",
    "summary": "Все больше компаний сокращают персонал, передавая его функции искусственному интеллекту. Увольняют в том числе высококлассных (и дорогих) специалистов – носителей внутрикорпоративной экспертизы. На замену им остаются менее опытные (или неопытные вовсе) члены коллектива, снабженные подпиской на ИИ-сервис и новым объемом…",
    "source": "Habr AI",
@@ -1084,6 +1201,19 @@
    "topics": [
     "usa"
    ]
+  },
+  {
+   "id": "c1328cbc08a4",
+   "title": "Можно ли отдать офисную работу ИИ? Проверяем MWS AI Cowork",
+   "url": "https://habr.com/ru/companies/ru_mts/articles/1124238/?utm_campaign=1124238&utm_source=habrahabr&utm_medium=rss",
+   "summary": "«Копилоты наше всё» — такой гимн я бы задал в 2025 году, будь ответственным за формирование ежегодных гимнов. Компании и их усердные работники практически поголовно обросли корпоративными нейросетями: широкого профиля и специализированными, для задач больших, маленьких и доселе беспрецедентных. Нейронки подхватили напи…",
+   "source": "Habr AI",
+   "source_id": "habr-ru",
+   "region": "RU",
+   "group": "news",
+   "lang": "ru",
+   "published": "2026-12-23T13:43:25+00:00",
+   "topics": []
   },
   {
    "id": "1f1658007120",
@@ -10708,965 +10838,6 @@
     "china",
     "nvidia"
    ]
-  },
-  {
-   "id": "f6c8b31ce80c",
-   "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
-   "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
-   "summary": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
-   "source": "TechCrunch AI",
-   "source_id": "techcrunch-ai",
-   "region": "US",
-   "group": "news",
-   "lang": "en",
-   "published": "2026-12-21T21:35:40+00:00",
-   "topics": [
-    "business",
-    "usa"
-   ]
-  },
-  {
-   "id": "219b88f64952",
-   "title": "Calibrate LLM judges with human experts using dataset generation in Amazon Bedrock AgentCore evaluation",
-   "url": "https://aws.amazon.com/blogs/machine-learning/calibrate-llm-judges-with-human-experts-using-dataset-generation-in-amazon-bedrock-agentcore-evaluation/",
-   "summary": "Align an LLM-as-a-judge evaluator with human expert ratings using dataset generation in Amazon Bedrock AgentCore. Build a calibration set from stored sessions, capture SME ground truth and scores, compare candidate judges against that reference, and version the judge and dataset so future agent changes are measured aga…",
-   "source": "AWS Machine Learning",
-   "source_id": "aws-ml",
-   "region": "US",
-   "group": "lab",
-   "lang": "en",
-   "published": "2026-12-21T21:20:55+00:00",
-   "topics": [
-    "business",
-    "usa",
-    "agents"
-   ]
-  },
-  {
-   "id": "e875d90f7ac2",
-   "title": "Tesla V100 overclock",
-   "url": "https://habr.com/ru/articles/1123308/?utm_campaign=1123308&utm_source=habrahabr&utm_medium=rss",
-   "summary": "Если вы следили за моей серией про IBM AC922, то помните обещание, анлок частот V100 будет отдельным постом. Наберитесь терпения, пару минут и обещание выполнено. Утилита лежит здесь, исходники открытые: github.com/DmNep/v100-hbm2-overclock . Читать далее",
-   "source": "Habr AI",
-   "source_id": "habr-ru",
-   "region": "RU",
-   "group": "news",
-   "lang": "ru",
-   "published": "2026-12-21T21:19:25+00:00",
-   "topics": [
-    "github"
-   ]
-  },
-  {
-   "id": "5b4493926cad",
-   "title": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 with improved computer use and spatial reasoning",
-   "url": "https://the-decoder.com/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-with-improved-computer-use-and-spatial-reasoning/",
-   "summary": "Anthropic is rolling out Claude Opus 5.6 and Sonnet 5.6 at the same per-token prices as their predecessors, with Sonnet 5.6 now the default for free users. The new models pull ahead of the competition on agentic coding tasks, and Anthropic says they're better at design, too. According to Artificial Analysis, the cost p…",
-   "source": "The Decoder",
-   "source_id": "decoder",
-   "region": "EU",
-   "group": "news",
-   "lang": "en",
-   "published": "2026-12-21T21:06:47+00:00",
-   "topics": [
-    "closed",
-    "usa",
-    "agents"
-   ]
-  },
-  {
-   "id": "6a172d628672",
-   "title": "Muse Network by Meta",
-   "url": "https://www.producthunt.com/products/muse-by-meta",
-   "summary": "Let your AI agent make plans with your friends' agents Discussion | Link",
-   "source": "Product Hunt AI",
-   "source_id": "producthunt",
-   "region": "US",
-   "group": "launch",
-   "lang": "en",
-   "published": "2026-12-21T21:04:54+00:00",
-   "topics": [
-    "usa",
-    "agents"
-   ]
-  },
-  {
-   "id": "249da4aaf43f",
-   "title": "AnthropicがRustっぽいプログラミング言語「rattle」を開発、Rustの10倍高速なデバッグビルドを目指す",
-   "url": "https://gigazine.net/news/20261222-anthropic-rattle/",
-   "summary": "RattleはAnthropicが開発したプログラミング言語で、Rustに似た構文と依存型システムを持っています。Rustと同様にプログラムの堅牢さをエンドツーエンドで検証可能にしつつ高速なコンパイルを目指しています。 続きを読む...",
-   "source": "GIGAZINE",
-   "source_id": "gigazine-jp",
-   "region": "JP",
-   "group": "news",
-   "lang": "ja",
-   "published": "2026-12-21T21:00:00+00:00",
-   "topics": [
-    "usa"
-   ]
-  },
-  {
-   "id": "02495268cb07",
-   "title": "Проекты постановлений Правительства РФ о больших фундаментальных моделях искусственного интеллекта",
-   "url": "https://habr.com/ru/articles/1123310/?utm_campaign=1123310&utm_source=habrahabr&utm_medium=rss",
-   "summary": "27.11.2026 Минцифры РФ обнародовало несколько проектов нормативных актов о больших фундаментальных моделях искусственного интеллекта (БФМ). Данное событие прошло как-то без особого ажиотажа, хотя оно и понятно: это всего лишь проекты и для технарей там мало что интересно. Основная целевая аудитория – руководители ИИ-пр…",
-   "source": "Habr AI",
-   "source_id": "habr-ru",
-   "region": "RU",
-   "group": "news",
-   "lang": "ru",
-   "published": "2026-12-21T20:52:12+00:00",
-   "topics": []
-  },
-  {
-   "id": "8d669798ce88",
-   "title": "Как я создавал Телеграм бота по закону",
-   "url": "https://habr.com/ru/articles/1112938/?utm_campaign=1112938&utm_source=habrahabr&utm_medium=rss",
-   "summary": "Хотел сделать простого бота: кидаешь голосовое - получаешь текст, а между этим запись в реестре РКН, уведомления о трансграничной передаче ПД, договор поручения с агрегатором, переписку с Cloudflare и Telegram и команду /refund, которая теперь со мной надолго Рассказываю, как делал Телеграм бота по 152-ФЗ без юриста: ч…",
-   "source": "Habr AI",
-   "source_id": "habr-ru",
-   "region": "RU",
-   "group": "news",
-   "lang": "ru",
-   "published": "2026-12-21T20:27:56+00:00",
-   "topics": []
-  },
-  {
-   "id": "14dfe4d565b3",
-   "title": "Meta launches AI agent collaboration with Muse Network, WhatsApp support coming",
-   "url": "https://9to5mac.com/2026/12/21/meta-muse-network-dinner-plans/",
-   "summary": "Meta introduced Muse Network today, letting your personal AI agent talk to a friend’s Muse to find a night you’re both free for dinner. more…",
-   "source": "9to5Mac",
-   "source_id": "9to5mac",
-   "region": "US",
-   "group": "mobile",
-   "lang": "en",
-   "published": "2026-12-21T20:27:18+00:00",
-   "topics": [
-    "usa",
-    "agents"
-   ]
-  },
-  {
-   "id": "fcf6941f73a8",
-   "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
-   "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
-   "summary": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.",
-   "source": "TechCrunch AI",
-   "source_id": "techcrunch-ai",
-   "region": "US",
-   "group": "news",
-   "lang": "en",
-   "published": "2026-12-21T20:14:47+00:00",
-   "topics": [
-    "usa"
-   ]
-  },
-  {
-   "id": "131e40c42287",
-   "title": "Google fixes Gemini privacy flaw that could have exposed your chat titles to anyone watching",
-   "url": "https://www.androidauthority.com/gemini-privacy-flaw-3748893/",
-   "summary": "The Gemini vulnerability revealed chat titles and enabled pseudonymous activity tracking.",
-   "source": "Android Authority",
-   "source_id": "androidauthority",
-   "region": "US",
-   "group": "mobile",
-   "lang": "en",
-   "published": "2026-12-21T20:13:31+00:00",
-   "topics": [
-    "closed",
-    "usa"
-   ]
-  },
-  {
-   "id": "0a923d98fb19",
-   "title": "Anthropic выпустила Claude Opus 5.6 и Sonnet 5.6. На праздники лимиты удвоят",
-   "url": "https://habr.com/ru/companies/bothub/articles/1123300/?utm_campaign=1123300&utm_source=habrahabr&utm_medium=rss",
-   "summary": "Пару часов назад OpenAI показали новую модель GPT-Ada , следом, уже по традиции Anthropic представили две новые модели — Claude Opus 5.6 и Claude Sonnet 5.6 . Обе уже доступны, а цены на API остались такими же, как у предыдущего поколения. Opus 5.6 стала заметно лучше в сложных задачах, работе с визуальной информацией …",
-   "source": "Habr AI",
-   "source_id": "habr-ru",
-   "region": "RU",
-   "group": "news",
-   "lang": "ru",
-   "published": "2026-12-21T20:04:51+00:00",
-   "topics": [
-    "closed",
-    "usa"
-   ]
-  },
-  {
-   "id": "d04be880fd42",
-   "title": "来年もソフトウェア開発を続けますか？ AIで職を離れる人、残って役割を変える人、燃え尽きを訴える人",
-   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/22/news014.html",
-   "summary": "2026年12月、開発者が自身の進路や仕事の疲れについてつづった文章が、国内外で相次いで注目を集めた。職を離れる人、残って役割を変える人、開発を続けながらも疲れを感じている人。こうした3つのパターンと、それぞれに寄せられた数百件の反応を整理し、来年に向けて自分に問い掛けておきたいことをまとめる。",
-   "source": "ITmedia AI+",
-   "source_id": "itmedia-ai-jp",
-   "region": "JP",
-   "group": "news",
-   "lang": "ja",
-   "published": "2026-12-21T20:00:00+00:00",
-   "topics": []
-  },
-  {
-   "id": "5e6dc393f319",
-   "title": "AIが「アイス販売を禁止せよ」と言う理由――相関と因果を混同する『AIの罠』",
-   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/21/news005.html",
-   "summary": "AI技術が普及する現代、AIの出力を“うのみ”にせず適切に使いこなすためには何が必要でしょうか。第1回となる本稿では、「予測（相関）」と「原因（因果）」という2つの視点からAIの仕組みと限界を整理し、AIと向き合うための「数学の地図」の全体像を解説します。",
-   "source": "ITmedia AI+",
-   "source_id": "itmedia-ai-jp",
-   "region": "JP",
-   "group": "news",
-   "lang": "ja",
-   "published": "2026-12-21T20:00:00+00:00",
-   "topics": []
-  },
-  {
-   "id": "49cc78a3ba8a",
-   "title": "Suno Studio 2.1",
-   "url": "https://www.producthunt.com/products/suno",
-   "summary": "More control over video, vocals, and tools. Discussion | Link",
-   "source": "Product Hunt AI",
-   "source_id": "producthunt",
-   "region": "US",
-   "group": "launch",
-   "lang": "en",
-   "published": "2026-12-21T19:59:41+00:00",
-   "topics": [
-    "audio"
-   ]
-  },
-  {
-   "id": "bcead742ffbe",
-   "title": "Anthropic выпустили Opus 5.6 и Sonnet 5.6",
-   "url": "https://habr.com/ru/articles/1123296/?utm_campaign=1123296&utm_source=habrahabr&utm_medium=rss",
-   "summary": "Компания выпустила обе модели в публичный доступ. Opus 5.6 обходит свою же предыдущую топ-тир модель Fable 5.2 и последнюю нашумевшую Astra 6.3 от OpenAI по чартам и бенчмаркам Anthropic. Sonnet 5.6 является звеном пониже и занимает нишу между Opus 5.6 и Fable 5.2, обходя ту же топовую модель Astra 6.3 на многих бенчма…",
-   "source": "Habr AI",
-   "source_id": "habr-ru",
-   "region": "RU",
-   "group": "news",
-   "lang": "ru",
-   "published": "2026-12-21T19:59:07+00:00",
-   "topics": [
-    "usa"
-   ]
-  },
-  {
-   "id": "f26d497f115c",
-   "title": "How Y Combinator Reinvented Itself for AI | Jared Friedman, Y Combinator",
-   "url": "https://latent.space/p/how-y-combinator-reinvented-itself-for-ai-jared-friedman-y-combinator/",
-   "summary": "How YC companies now hit $2M ARR during the batch, and why the next big market is building for agents instead of humans",
-   "source": "Latent Space",
-   "source_id": "latent",
-   "region": "US",
-   "group": "insight",
-   "lang": "en",
-   "published": "2026-12-21T19:58:55+00:00",
-   "topics": [
-    "monetization",
-    "agents"
-   ]
-  },
-  {
-   "id": "fda4325857d0",
-   "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6 on AWS",
-   "url": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-opus-5-6-and-claude-sonnet-5-6-on-aws/",
-   "summary": "Claude Opus 5.6 and Claude Sonnet 5.6 are now available on Amazon Bedrock and Claude Platform on AWS. Learn what's new in each model, how the two work together, and how to start building with them on Amazon Bedrock.",
-   "source": "AWS Machine Learning",
-   "source_id": "aws-ml",
-   "region": "US",
-   "group": "lab",
-   "lang": "en",
-   "published": "2026-12-21T19:58:28+00:00",
-   "topics": [
-    "closed",
-    "usa"
-   ]
-  },
-  {
-   "id": "5017b2b09093",
-   "title": "Apple asks court to pause discovery in OpenAI’s countersuit",
-   "url": "https://9to5mac.com/2026/12/21/apple-asks-court-to-pause-discovery-in-openais-countersuit/",
-   "summary": "In addition to asking the court to dismiss OpenAI’s counterclaims in its own trade secret theft lawsuit, Apple has filed a separate motion asking the court to pause discovery related to those counterclaims. Here are the details. more…",
-   "source": "9to5Mac",
-   "source_id": "9to5mac",
-   "region": "US",
-   "group": "mobile",
-   "lang": "en",
-   "published": "2026-12-21T19:58:25+00:00",
-   "topics": [
-    "usa",
-    "policy"
-   ]
-  },
-  {
-   "id": "da2efb5ee508",
-   "title": "Legacy ETL migration with SnapLogic and Amazon Bedrock AgentCore",
-   "url": "https://aws.amazon.com/blogs/machine-learning/legacy-etl-migration-with-snaplogic-and-amazon-bedrock-agentcore/",
-   "summary": "SnapLogic built SLIM (SnapLogic Intelligent Modernizer), an AI-powered ETL and legacy-migration tool on Amazon Bedrock AgentCore that automates the full five-phase migration lifecycle. Learn how a managed agent runtime let SnapLogic cut migration costs by up to 80% and go from concept to production without building its…",
-   "source": "AWS Machine Learning",
-   "source_id": "aws-ml",
-   "region": "US",
-   "group": "lab",
-   "lang": "en",
-   "published": "2026-12-21T19:48:44+00:00",
-   "topics": [
-    "usa",
-    "agents"
-   ]
-  },
-  {
-   "id": "4d7e717a79c7",
-   "title": "[Перевод] Если большую часть кода пишут ИИ‑агенты, чем теперь занимаются разработчики?",
-   "url": "https://habr.com/ru/companies/otus/articles/1121466/?utm_campaign=1121466&utm_source=habrahabr&utm_medium=rss",
-   "summary": "Когда ИИ-агенты пишут большую часть кода, привычный процесс разработки начинает меняться: ручное ревью становится узким местом, а границы между специализациями постепенно стираются. На примере Gradient Labs расскажем, как инициатива инженеров привела к автоматизации целых этапов разработки, какие риски команда готова н…",
-   "source": "Habr AI",
-   "source_id": "habr-ru",
-   "region": "RU",
-   "group": "news",
-   "lang": "ru",
-   "published": "2026-12-21T19:45:17+00:00",
-   "topics": []
-  },
-  {
-   "id": "99b067fadc8b",
-   "title": "Anthropic upgrades Claude with new Opus 5.6 and Sonnet 5.6 models, details here",
-   "url": "https://9to5mac.com/2026/12/21/claude-opus-5-6-sonnet-5-6/",
-   "summary": "Anthropic has released Claude Opus 5.6 and Claude Sonnet 5.6 today with a focus on coding and design. Sonnet 5.6 is now the default model for free Claude users, and it outscored the previous Opus model on a coding test. more…",
-   "source": "9to5Mac",
-   "source_id": "9to5mac",
-   "region": "US",
-   "group": "mobile",
-   "lang": "en",
-   "published": "2026-12-21T19:43:59+00:00",
-   "topics": [
-    "closed",
-    "usa"
-   ]
-  },
-  {
-   "id": "fe69dc3d43e9",
-   "title": "Für Chipdesign und Game-Entwicklung: OpenAI öffnet KI-Modell GPT-Ada nur für Partner",
-   "url": "https://t3n.de/news/chip-game-openai-gpt-ada-1779641/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
-   "summary": "OpenAI hat mit GPT-Ada ein neues KI-Modell vorgestellt, das seine Stärken vor allem in den Bereichen Chipdesign sowie Game- und Softwareentwicklung entfalten soll. Zugang erhalten aber nur ausgewählte Partner über das neue Voyager-Programm. weiterlesen auf t3n.de",
-   "source": "t3n",
-   "source_id": "t3n-de",
-   "region": "EU",
-   "group": "news",
-   "lang": "de",
-   "published": "2026-12-21T19:30:31+00:00",
-   "topics": [
-    "usa"
-   ]
-  },
-  {
-   "id": "6de10fd07aa2",
-   "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
-   "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
-   "summary": "Pricing will remain the same for both models.",
-   "source": "TechCrunch AI",
-   "source_id": "techcrunch-ai",
-   "region": "US",
-   "group": "news",
-   "lang": "en",
-   "published": "2026-12-21T19:30:00+00:00",
-   "topics": [
-    "monetization",
-    "usa"
-   ]
-  },
-  {
-   "id": "b5ccb67470cf",
-   "title": "KI-Shopping: Stripe testet Provisionen für KI-Agenten",
-   "url": "https://www.heise.de/news/KI-Shopping-Stripe-testet-Provisionen-fuer-KI-Agenten-11568718.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "summary": "Zahlungsdienstleister Stripe erprobt Provisionen für KI-Agenten, die Kunden zum Kauf animieren – ein Modell, auf das auch Meta schielt.",
-   "source": "heise online",
-   "source_id": "heise-de",
-   "region": "EU",
-   "group": "news",
-   "lang": "de",
-   "published": "2026-12-21T19:30:00+00:00",
-   "topics": [
-    "usa"
-   ]
-  },
-  {
-   "id": "7c7708d9b529",
-   "title": "‘Claude cancelado’: pesquisadores pedem boicote após restrições à pesquisa de IA",
-   "url": "https://www.estadao.com.br/tecmundo/inteligencia-artificial/claude-cancelado-pesquisadores-pedem-boicote-apos-restricoes-a-pesquisa-de-ia/",
-   "summary": "Ao longo do final de semana, pedidos de boicote ao Claude, da Anthropic, ganharam repercussão nas redes sociais. Apelidado de “Declaude”, o movimento reúne desenvolvedores e pesquisadores de inteligência artificial contrários às salvaguardas anunciadas pela empresa na última sexta-feira (18) . Os novos mecanismos de se…",
-   "source": "TecMundo",
-   "source_id": "tecmundo-br",
-   "region": "BR",
-   "group": "news",
-   "lang": "pt",
-   "published": "2026-12-21T19:30:00+00:00",
-   "topics": [
-    "closed",
-    "usa"
-   ]
-  },
-  {
-   "id": "4d10f326c27e",
-   "title": "OpenAI and Anthropic reportedly float nine-figure deals for exclusive access to unreleased AI models",
-   "url": "https://the-decoder.com/openai-and-anthropic-reportedly-float-nine-figure-deals-for-exclusive-access-to-unreleased-ai-models/",
-   "summary": "OpenAI and Anthropic are reportedly in talks with select partners about exclusive access to unreleased frontier AI models, with some potential deals worth nine figures, according to Axios. The result could be a two-tier system for access to the most powerful AI. The article OpenAI and Anthropic reportedly float nine-fi…",
-   "source": "The Decoder",
-   "source_id": "decoder",
-   "region": "EU",
-   "group": "news",
-   "lang": "en",
-   "published": "2026-12-21T19:28:37+00:00",
-   "topics": [
-    "usa"
-   ]
-  },
-  {
-   "id": "7b0d00980a43",
-   "title": "Why biologists sense an AI reckoning ahead",
-   "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
-   "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes to autoimmune diseases. It generated them by instructing Cla…",
-   "source": "MIT Technology Review",
-   "source_id": "mit-tr-ai",
-   "region": "US",
-   "group": "news",
-   "lang": "en",
-   "published": "2026-12-21T19:26:41+00:00",
-   "topics": [
-    "usa"
-   ]
-  },
-  {
-   "id": "5e7003c5e584",
-   "title": "LFM3-DFlash2",
-   "url": "https://www.producthunt.com/products/lfm2",
-   "summary": "Run on-device LLMs up to 4.5x faster with draft trees Discussion | Link",
-   "source": "Product Hunt AI",
-   "source_id": "producthunt",
-   "region": "US",
-   "group": "launch",
-   "lang": "en",
-   "published": "2026-12-21T19:09:53+00:00",
-   "topics": [
-    "open"
-   ]
-  },
-  {
-   "id": "c8db85639b9e",
-   "title": "Google Antigravity Mobile",
-   "url": "https://www.producthunt.com/products/google-antigravity",
-   "summary": "Build, monitor and control AI agents from your phone Discussion | Link",
-   "source": "Product Hunt AI",
-   "source_id": "producthunt",
-   "region": "US",
-   "group": "launch",
-   "lang": "en",
-   "published": "2026-12-21T19:08:42+00:00",
-   "topics": [
-    "usa",
-    "agents"
-   ]
-  },
-  {
-   "id": "053528b391eb",
-   "title": "苹果 visionOS 27.3.1 正式版发布",
-   "url": "https://www.ithome.com/1/045/418.htm",
-   "summary": "IT之家 12 月 22 日消息，苹果今日向 Vision Pro 用户推送了 visionOS 27.3.1 更新（内部版本号：24N340），本次更新距离上次发布正式版间隔 7 天。 需要注意的是，因苹果各区域节点服务器配置缓存问题，可能有些地方探测到升级更新的时间略有延迟，一般半小时内，不会太久。 IT之家暂未查询到 visionOS 27.3.1 更新的具体内容，不过多家海外媒体报道称本次更新主要以修复 Bug 为主。 打开 Vision Pro 的「设置」>「通用」>「软件更新」即可。如果暂时没收到提示，可能是各地节点服务器缓存有延迟，一般半小时内就能检测到。 上一版 visionOS 27.3 主要强化了 Siri AI…",
-   "source": "IT之家",
-   "source_id": "ithome",
-   "region": "CN",
-   "group": "china",
-   "lang": "zh",
-   "published": "2026-12-21T19:07:11+00:00",
-   "topics": [
-    "mobile",
-    "china"
-   ]
-  },
-  {
-   "id": "10c2726a2371",
-   "title": "Introducing EFAv5: Nearly a decade of engineering on AWS Nitro",
-   "url": "https://aws.amazon.com/blogs/machine-learning/introducing-efav5-nearly-a-decade-of-engineering-in-the-making/",
-   "summary": "EFAv5 is the fifth generation of the AWS Elastic Fabric Adapter, built on the AWS Nitro System and available on Amazon EC2 P7n UltraServers along with Trn3SR, Trn4, and C9gn instances. It delivers up to a 10x message rate improvement, 4x more throughput, and a step change in latency over EFAv4. We look back at the prin…",
-   "source": "AWS Machine Learning",
-   "source_id": "aws-ml",
-   "region": "US",
-   "group": "lab",
-   "lang": "en",
-   "published": "2026-12-21T19:01:49+00:00",
-   "topics": [
-    "usa"
-   ]
-  },
-  {
-   "id": "fcbdac556a30",
-   "title": "Encoding AI-discovered document linkage rules with Amazon Bedrock and Amazon Redshift",
-   "url": "https://aws.amazon.com/blogs/machine-learning/encoding-ai-discovered-document-linkage-rules-with-amazon-bedrock-and-amazon-redshift/",
-   "summary": "To defend every financial transaction during an audit, businesses must link documents that share no common identifier. This post shows a pattern that uses generative AI once to discover linkage rules from sample document bundles, then runs them as deterministic SQL in Amazon Redshift, keeping each linkage decision trac…",
-   "source": "AWS Machine Learning",
-   "source_id": "aws-ml",
-   "region": "US",
-   "group": "lab",
-   "lang": "en",
-   "published": "2026-12-21T19:00:09+00:00",
-   "topics": [
-    "usa"
-   ]
-  },
-  {
-   "id": "772b4006b69a",
-   "title": "VoxWM: A Self-Evolving Voxel World Model",
-   "url": "https://huggingface.co/papers/2612.37697",
-   "summary": "Interactive world models struggle to combine unbounded spatial persistence, faithful editing, autonomous dynamics, and drift-free observation because existing video and coupled 3D-state pipelines entangle memory, physics, and appearance inside bounded rollouts. We introduce VoxWM (Self-Evolving Voxel World Model), a de…",
-   "source": "HF Daily Papers",
-   "source_id": "hf-papers",
-   "region": "US",
-   "group": "research",
-   "lang": "en",
-   "published": "2026-12-21T19:00:00+00:00",
-   "topics": [
-    "research"
-   ],
-   "points": 4
-  },
-  {
-   "id": "bfc5300854c5",
-   "title": "Count the Books, Not the Words: Scaling Laws for Neural PDE Surrogates in Physics",
-   "url": "https://huggingface.co/papers/2612.25545",
-   "summary": "Language models have well-known scaling laws, popularized as \"Chinchilla-optimal scaling\": grow the model with the data, at about 20 tokens per parameter. We test the rule on ISLA, a transformer for boundary-driven PDEs, trained at 1.3M to 1.05B parameters on 7 to 2,011 simulation cases, AeroZoo's 3D flow problems. Cou…",
-   "source": "HF Daily Papers",
-   "source_id": "hf-papers",
-   "region": "US",
-   "group": "research",
-   "lang": "en",
-   "published": "2026-12-21T19:00:00+00:00",
-   "topics": [
-    "policy",
-    "research"
-   ],
-   "points": 1
-  },
-  {
-   "id": "852d621edf75",
-   "title": "Whole-Body Coordination in Mobile Manipulation: When, How, and to What End?",
-   "url": "https://huggingface.co/papers/2612.37522",
-   "summary": "We focus on whole-body coordination, a central problem in mobile manipulation. Body motion shapes what the hands can reach and exert, while physical interaction constrains how the body can move. For example, a good position for reaching a door handle may leave little room to pull it open, so the robot must start off to…",
-   "source": "HF Daily Papers",
-   "source_id": "hf-papers",
-   "region": "US",
-   "group": "research",
-   "lang": "en",
-   "published": "2026-12-21T19:00:00+00:00",
-   "topics": [
-    "agents",
-    "policy",
-    "research",
-    "robotics"
-   ],
-   "points": 16
-  },
-  {
-   "id": "39eb0b412e6d",
-   "title": "Context, Not Craft: Situational Context Outweighs Prompting Techniques in LLM Decision Support",
-   "url": "https://huggingface.co/papers/2612.36623",
-   "summary": "Can better prompts compensate for missing information when managers consult large language models (LLMs) on decisions? Prompting advice has shifted toward context engineering, yet the relative weight of situational information, prompting techniques and model choice remains unclear for decisions without a single objecti…",
-   "source": "HF Daily Papers",
-   "source_id": "hf-papers",
-   "region": "US",
-   "group": "research",
-   "lang": "en",
-   "published": "2026-12-21T19:00:00+00:00",
-   "topics": [
-    "research"
-   ],
-   "points": 5
-  },
-  {
-   "id": "fcf4cc528f98",
-   "title": "Close encounters: decentralized multi-agent policy learning for contact-rich embodied interaction",
-   "url": "https://huggingface.co/papers/2612.37736",
-   "summary": "Contact-rich interaction is central to physical assistance and close cooperation, yet poses a challenging coordination problem: agents must make intentional contact, avoid interpenetration, and continually adapt to one another while using only partial, egocentric observations. We formulate this problem as a decentraliz…",
-   "source": "HF Daily Papers",
-   "source_id": "hf-papers",
-   "region": "US",
-   "group": "research",
-   "lang": "en",
-   "published": "2026-12-21T19:00:00+00:00",
-   "topics": [
-    "agents",
-    "policy",
-    "research",
-    "robotics"
-   ],
-   "points": 3
-  },
-  {
-   "id": "b73a9ef58a97",
-   "title": "Camsistency: Consistent Multi-Trajectory Video Re-Rendering via Training-Free Attention Routing",
-   "url": "https://huggingface.co/papers/2612.37715",
-   "summary": "Camera-controlled video diffusion models re-render a monocular video of a dynamic scene along a novel camera trajectory. Along multiple trajectories, however, they generate each view independently, and the views are inconsistent in the unobserved regions, those not visible in the input video. Existing approaches either…",
-   "source": "HF Daily Papers",
-   "source_id": "hf-papers",
-   "region": "US",
-   "group": "research",
-   "lang": "en",
-   "published": "2026-12-21T19:00:00+00:00",
-   "topics": [
-    "image",
-    "research"
-   ],
-   "points": 5
-  },
-  {
-   "id": "2aa29e6fc00a",
-   "title": "RUA-Arena: Benchmarking Recursive Self-Improvement for Robot-Use Agents",
-   "url": "https://huggingface.co/papers/2612.37516",
-   "summary": "Robot-Use Agents (RUAs) pair a foundation model with a software harness of code, skills, and memory, enabling iterative self-improvement through physical trial and error. Existing robotics benchmarks mainly compare models under one fixed harness or examine self-improvement within a single system, leaving open how compe…",
-   "source": "HF Daily Papers",
-   "source_id": "hf-papers",
-   "region": "US",
-   "group": "research",
-   "lang": "en",
-   "published": "2026-12-21T19:00:00+00:00",
-   "topics": [
-    "agents",
-    "business",
-    "github",
-    "research",
-    "robotics"
-   ],
-   "points": 9
-  },
-  {
-   "id": "6b7a61c1b132",
-   "title": "MedTrace: Step-Verifiable Data and Reinforcement Learning for Medical Image Reasoning",
-   "url": "https://huggingface.co/papers/2612.36561",
-   "summary": "Reinforcement learning with verifiable rewards (RLVR) has advanced medical vision-language models (Med-VLMs), yet outcome-only supervision leaves intermediate visual reasoning unverified. Reliable diagnosis demands a rigorous clinical trajectory before reaching a conclusion; collapsing this multi-step process into a si…",
-   "source": "HF Daily Papers",
-   "source_id": "hf-papers",
-   "region": "US",
-   "group": "research",
-   "lang": "en",
-   "published": "2026-12-21T19:00:00+00:00",
-   "topics": [
-    "china",
-    "research"
-   ],
-   "points": 6
-  },
-  {
-   "id": "019135cb68ce",
-   "title": "RwR: Reconstructing High-Resolution Features without Reconstruction Loss",
-   "url": "https://huggingface.co/papers/2612.36271",
-   "summary": "Universal feature upsamplers recover high-resolution (HR) features from arbitrary vision foundation models (VFMs), which is done by aggregating low-resolution (LR) features with a predicted kernel. Here, the kernel alone determines how LR features are aggregated, making it a key component in universal feature upsamplin…",
-   "source": "HF Daily Papers",
-   "source_id": "hf-papers",
-   "region": "US",
-   "group": "research",
-   "lang": "en",
-   "published": "2026-12-21T19:00:00+00:00",
-   "topics": [
-    "research"
-   ],
-   "points": 25
-  },
-  {
-   "id": "f37d6efd4d64",
-   "title": "EgoUniVerse: Unified Egocentric World Modeling via Video-Like Embodied Representations",
-   "url": "https://huggingface.co/papers/2612.37754",
-   "summary": "In an egocentric video, the wearer's motion shapes both the camera trajectory and the visual observations, inherently coupling video, camera, and full-body motion. We present EgoUniVerse, a unified egocentric world model that jointly models video, metric head-camera trajectory, and gravity-aligned full-body motion. A s…",
-   "source": "HF Daily Papers",
-   "source_id": "hf-papers",
-   "region": "US",
-   "group": "research",
-   "lang": "en",
-   "published": "2026-12-21T19:00:00+00:00",
-   "topics": [
-    "research",
-    "robotics",
-    "video"
-   ],
-   "points": 4
-  },
-  {
-   "id": "be748f9ee4f4",
-   "title": "VOVR: Effective Vision-Only Video Restoration",
-   "url": "https://huggingface.co/papers/2612.37737",
-   "summary": "Most existing generative video super-resolution (VSR) or video restoration (VR) methods are adapted from text-to-image (T2I) or text-to-video (T2V) diffusion models pretrained on large-scale text-visual data. However, these models often suffer from issues of temporal consistency (e.g., T2I-based methods) or detail synt…",
-   "source": "HF Daily Papers",
-   "source_id": "hf-papers",
-   "region": "US",
-   "group": "research",
-   "lang": "en",
-   "published": "2026-12-21T19:00:00+00:00",
-   "topics": [
-    "github",
-    "image",
-    "research",
-    "video"
-   ],
-   "points": 18
-  },
-  {
-   "id": "33b4d286db51",
-   "title": "Scene-to-Scene Translation in 3D with Video Generative Priors",
-   "url": "https://huggingface.co/papers/2612.36757",
-   "summary": "Scene-to-scene translation seeks to alter a 3D scene's appearance consistently across viewpoints, yet collecting paired multi-view editing data at scale remains a bottleneck. We present S2S3D, a unified framework that pairs an image editor for editing sparse anchor views with a shared video generative prior for multi-v…",
-   "source": "HF Daily Papers",
-   "source_id": "hf-papers",
-   "region": "US",
-   "group": "research",
-   "lang": "en",
-   "published": "2026-12-21T19:00:00+00:00",
-   "topics": [
-    "research",
-    "video"
-   ],
-   "points": 19
-  },
-  {
-   "id": "026d11e53674",
-   "title": "VAgentX: Unifying Video Agent Capabilities and Evaluation",
-   "url": "https://huggingface.co/papers/2612.37373",
-   "summary": "Specialized video agents tell multi-shot stories through structured production workflows, and general-purpose agent harnesses can now load such workflows as reusable skills. Benchmarks that score only the final video cannot tell whether these mechanisms survive the transfer, or what an agent does once generation goes w…",
-   "source": "HF Daily Papers",
-   "source_id": "hf-papers",
-   "region": "US",
-   "group": "research",
-   "lang": "en",
-   "published": "2026-12-21T19:00:00+00:00",
-   "topics": [
-    "agents",
-    "business",
-    "research",
-    "video"
-   ],
-   "points": 2
-  },
-  {
-   "id": "c33c17fd9a80",
-   "title": "Agreement Is Not Alignment: Measuring Shared Divergence in LLM Judge Panels",
-   "url": "https://huggingface.co/papers/2612.36354",
-   "summary": "Panels of LLM judges increasingly evaluate model outputs, and agreement among the judges is often read as evidence that they track human judgment. Across seven benchmarks spanning chatbot preferences, summarization and machine translation, we find that six judges agree more with one another than with humans. However, t…",
-   "source": "HF Daily Papers",
-   "source_id": "hf-papers",
-   "region": "US",
-   "group": "research",
-   "lang": "en",
-   "published": "2026-12-21T19:00:00+00:00",
-   "topics": [
-    "policy",
-    "research"
-   ],
-   "points": 4
-  },
-  {
-   "id": "f0fb9cbbc71d",
-   "title": "Nested-MoE: Learning a Model Family Across Memory Budgets from One Pretrained MoE",
-   "url": "https://huggingface.co/papers/2612.37744",
-   "summary": "Mixture-of-experts (MoE) models activate few experts per token yet keep all routed experts in memory, so one fixed checkpoint cannot serve diverse memory budgets. Training separate checkpoints per tier multiplies storage, whereas width-sliced supernets distort pretrained projections, one-shot pruners break reasoning cl…",
-   "source": "HF Daily Papers",
-   "source_id": "hf-papers",
-   "region": "US",
-   "group": "research",
-   "lang": "en",
-   "published": "2026-12-21T19:00:00+00:00",
-   "topics": [
-    "china",
-    "github",
-    "open",
-    "research"
-   ],
-   "points": 36
-  },
-  {
-   "id": "5536c7abae2d",
-   "title": "WorkX: A Privacy-first and Cost-efficient AI Assistant",
-   "url": "https://huggingface.co/papers/2612.36899",
-   "summary": "As desktop agents become increasingly integrated into everyday workflows, their reliance on cloud inference raises concerns about data privacy and inference costs. Recent advances have enabled on-device models to handle a wide range of desktop tasks. However, complex, long-horizon tasks often require the complementary …",
-   "source": "HF Daily Papers",
-   "source_id": "hf-papers",
-   "region": "US",
-   "group": "research",
-   "lang": "en",
-   "published": "2026-12-21T19:00:00+00:00",
-   "topics": [
-    "agents",
-    "business",
-    "closed",
-    "open",
-    "research"
-   ],
-   "points": 93
-  },
-  {
-   "id": "4e2f01ed7e32",
-   "title": "Mira-Action: Canonical Visual Action Maps for Robotic World Models",
-   "url": "https://huggingface.co/papers/2612.36781",
-   "summary": "Pretrained video diffusion models provide rich priors over motion and interaction, but low-dimensional, embodiment-specific robot commands lack direct alignment with their visual representations. We introduce Mira-Action, a visual action representation that expresses robot motion as sequences of pixel-aligned canonical…",
-   "source": "HF Daily Papers",
-   "source_id": "hf-papers",
-   "region": "US",
-   "group": "research",
-   "lang": "en",
-   "published": "2026-12-21T19:00:00+00:00",
-   "topics": [
-    "image",
-    "mobile",
-    "policy",
-    "research",
-    "robotics"
-   ],
-   "points": 12
-  },
-  {
-   "id": "ec498f97e488",
-   "title": "Knowing That, Knowing How, Not Knowing When: Conditional Knowledge Failures in LLM Reasoning",
-   "url": "https://huggingface.co/papers/2612.28209",
-   "summary": "Language models can know a rule and how to use it, yet struggle to tell when it applies. We test this aspect of conditional knowledge across seven families of reasoning tasks. We pair problems where a familiar rule helps with similar ones where it leads to an error. Models judge whether to use the rule in one prompt an…",
-   "source": "HF Daily Papers",
-   "source_id": "hf-papers",
-   "region": "US",
-   "group": "research",
-   "lang": "en",
-   "published": "2026-12-21T19:00:00+00:00",
-   "topics": [
-    "research"
-   ],
-   "points": 3
-  },
-  {
-   "id": "a20eee0a5843",
-   "title": "Anthropic debuts new models with controversial restrictions on AI research",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
-   "summary": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professional work.\" But the biggest news about the model releases was arguably announced days before: Anthropic is blocking its models from helping with more forms of AI…",
-   "source": "The Verge AI",
-   "source_id": "verge-ai",
-   "region": "US",
-   "group": "news",
-   "lang": "en",
-   "published": "2026-12-21T19:00:00+00:00",
-   "topics": [
-    "closed",
-    "usa"
-   ]
-  },
-  {
-   "id": "9e433a921e44",
-   "title": "AlienLab: Discovering Counterfactual Scientific Laws through Visually Grounded Experimentation",
-   "url": "https://huggingface.co/papers/2612.37602",
-   "summary": "We introduce AlienLab, a benchmark for evaluating whether AI agents can discover new scientific laws through their own experiments. AlienLab consists of 116 ray-traced 3D laboratories built from university-level experiments in physics, chemistry, biology and earth science, with three instances each and 348 in total. Co…",
-   "source": "HF Daily Papers",
-   "source_id": "hf-papers",
-   "region": "US",
-   "group": "research",
-   "lang": "en",
-   "published": "2026-12-21T19:00:00+00:00",
-   "topics": [
-    "agents",
-    "business",
-    "china",
-    "closed",
-    "open",
-    "policy",
-    "research"
-   ],
-   "points": 21
-  },
-  {
-   "id": "9334b4f27a74",
-   "title": "Looping Can Improve LLM Self-Assessment",
-   "url": "https://huggingface.co/papers/2612.36998",
-   "summary": "Accurate self-assessment is essential for trustworthy large language models (LLMs), yet the models tend to be overconfident. While the extra computation involved in explicit reasoning can benefit self-assessment, the generated reasoning content may also interfere with it. Looped LLMs offer a way to increase reasoning c…",
-   "source": "HF Daily Papers",
-   "source_id": "hf-papers",
-   "region": "US",
-   "group": "research",
-   "lang": "en",
-   "published": "2026-12-21T19:00:00+00:00",
-   "topics": [
-    "business",
-    "research"
-   ],
-   "points": 27
-  },
-  {
-   "id": "281a01e99720",
-   "title": "Benchmarking Multi-Teacher On-Policy Distillation for Practical Capability Consolidation",
-   "url": "https://huggingface.co/papers/2612.36522",
-   "summary": "On-policy distillation (OPD) has attracted wide attention in large language model post-training, particularly in industry, where multi-teacher on-policy distillation (MOPD) consolidates domain-specialized teachers into one student. However, academic research lags behind industrial practice. Most OPD studies consider on…",
-   "source": "HF Daily Papers",
-   "source_id": "hf-papers",
-   "region": "US",
-   "group": "research",
-   "lang": "en",
-   "published": "2026-12-21T19:00:00+00:00",
-   "topics": [
-    "agents",
-    "business",
-    "nvidia",
-    "policy",
-    "research"
-   ],
-   "points": 9
-  },
-  {
-   "id": "1d1a2affe057",
-   "title": "Cyber security LLM training and long-context inference at TrendAI",
-   "url": "https://aws.amazon.com/blogs/machine-learning/cyber-security-llm-training-and-long-context-inference-at-trendai/",
-   "summary": "Learn how TrendAI and the AWS Forward Deployed Engineering improved reasoning quality and long-context inference efficiency for a production cyber security LLM, cutting P95 latency in us-east-1 from 214 seconds to 25 seconds while improving detection across every evaluated task.",
-   "source": "AWS Machine Learning",
-   "source_id": "aws-ml",
-   "region": "US",
-   "group": "lab",
-   "lang": "en",
-   "published": "2026-12-21T18:57:41+00:00",
-   "topics": []
-  },
-  {
-   "id": "e3415685a9d6",
-   "title": "OpenAI's GPT-Ada solves a research problem that stumped an expert for years",
-   "url": "https://the-decoder.com/openais-gpt-ada-solves-a-research-problem-that-stumped-an-expert-for-years/",
-   "summary": "OpenAI's GPT-Ada built a poker bot on its own in 48 hours, and OpenAI reasoning researcher Noam Brown says it's the strongest yet for heads-up no-limit hold'em. Along the way, the model solved an optimization problem Brown couldn't crack during his six years as a PhD student. Brown thinks AI models are just beginning t…",
-   "source": "The Decoder",
-   "source_id": "decoder",
-   "region": "EU",
-   "group": "news",
-   "lang": "en",
-   "published": "2026-12-21T18:55:59+00:00",
-   "topics": [
-    "usa"
-   ]
-  },
-  {
-   "id": "b290d394b427",
-   "title": "Open source local AI for text, speech, and LLMs with memory on macOS",
-   "url": "https://aws.amazon.com/blogs/machine-learning/open-source-local-ai-for-text-speech-and-llms-with-memory-on-macos/",
-   "summary": "cross-app-local-ai is an open source native macOS app that brings text generation, speech-to-text, and text-to-speech to any application through a single hotkey. All three AI capabilities can run entirely on-device, with optional Amazon Bedrock cloud inference. A per-app memory system learns your writing preferences ov…",
-   "source": "AWS Machine Learning",
-   "source_id": "aws-ml",
-   "region": "US",
-   "group": "lab",
-   "lang": "en",
-   "published": "2026-12-21T18:55:13+00:00",
-   "topics": [
-    "audio",
-    "captions",
-    "open",
-    "usa"
-   ]
-  },
-  {
-   "id": "c19e77ca907a",
-   "title": "Как приручить LLM‑дракона. Часть 2: из чего складывается корпоративный счет за ИИ и кто сколько тратит",
-   "url": "https://habr.com/ru/companies/hstx/articles/1123272/?utm_campaign=1123272&utm_source=habrahabr&utm_medium=rss",
-   "summary": "Это вторая часть цикла о корпоративном AI-шлюзе. В первой части я разобрал, почему классические балансировщики не рассчитаны на работу с LLM и как устроена архитектура шлюза. Теперь о деньгах: из чего складывается счет компании за ИИ, почему в нем не видно расходов отдельных команд и как понять, кто и сколько тратит. Ч…",
-   "source": "Habr AI",
-   "source_id": "habr-ru",
-   "region": "RU",
-   "group": "news",
-   "lang": "ru",
-   "published": "2026-12-21T18:50:49+00:00",
-   "topics": []
   }
  ]
 }
