@@ -1,7 +1,20 @@
 {
- "generated": "2026-12-25T09:53:28.475642+00:00",
- "count": 612,
+ "generated": "2026-12-25T12:53:44.100656+00:00",
+ "count": 575,
  "items": [
+  {
+   "id": "794e3416a805",
+   "title": "아마존, 600억원 들인 '알트먼 영화' 배급 포기...재시 CEO가 관람 후 논의",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218873",
+   "summary": "아마존이 샘 알트먼 오픈AI CEO를 비판적으로 묘사한 영화에 4500만달러(약 600억원)를 투입하고도 배급을 포기한 것으로 밝혀졌다. 영화 제작 기간 오픈AI와 대규모 투자 및 클라우드 계약을 체결한 가운데, 앤디 재시 아마존 CEO가 직접 영화를 관람한 뒤 배급 포기를 논의한 것으로 알려졌다.월스트리트저널(WSJ)은 23일(현지시간) 아마존이 오픈AI의 창업과 내부 권력 다툼을 소재로 제작한 영화 '아티피셜(Artificial)'의 배급을 지난 6월 포기했다고 보도했다.이에 따르면 아마존 경영진은 당초 세계에서 가장 강력한 기",
+   "source": "AI Times Korea",
+   "source_id": "aitimes-kr",
+   "region": "KR",
+   "group": "news",
+   "lang": "ko",
+   "published": "2026-12-25T19:04:19+00:00",
+   "topics": []
+  },
   {
    "id": "b76440386616",
    "title": "\"JEPA 해결했다\"던 중국 연구자, 가상 데이터만으로 실제 로봇 제어",
@@ -81,6 +94,78 @@
    "topics": []
   },
   {
+   "id": "d186c2d4f7c5",
+   "title": "Гудбай видяха: Нейросеть лишили её главного двигателя, но она продолжила работать",
+   "url": "https://habr.com/ru/companies/studyai/articles/1125156/?utm_campaign=1125156&utm_source=habrahabr&utm_medium=rss",
+   "summary": "Если искать причину чудовищного аппетита БЯМов, то улики почти всегда приведут к одной операции под названием “умножению матриц”. Но расточительный алгоритм можно заменить другим, которому не понадобится мощной и дорогое \"железо\"... Читать далее",
+   "source": "Habr AI",
+   "source_id": "habr-ru",
+   "region": "RU",
+   "group": "news",
+   "lang": "ru",
+   "published": "2026-12-25T12:30:24+00:00",
+   "topics": []
+  },
+  {
+   "id": "a559b15e46e2",
+   "title": "US-China AI rivalry spreads to training data as American suppliers exit market",
+   "url": "https://www.scmp.com/tech/tech-war/article/3379320/us-china-ai-rivalry-spreads-training-data-american-suppliers-exit-market",
+   "summary": "A growing number of American AI data suppliers are pulling out of China under mounting political pressure, as the technological rivalry between Washington and Beijing spreads beyond advanced chips to the human expertise required to train models. US-based artificial intelligence data start-up SourceX told the South Chin…",
+   "source": "SCMP Tech",
+   "source_id": "scmp-tech",
+   "region": "CN",
+   "group": "china",
+   "lang": "en",
+   "published": "2026-12-25T12:30:08+00:00",
+   "topics": [
+    "china",
+    "nvidia"
+   ]
+  },
+  {
+   "id": "545be1e27574",
+   "title": "Open-Weight: Lokale KI-Modelle liegen elf Monate hinter der Cloud zurück",
+   "url": "https://www.golem.de/news/open-weight-lokale-ki-modelle-liegen-elf-monate-hinter-der-cloud-zurueck-2612-216723.html",
+   "summary": "Offene KI-Modelle erreichen die Leistung führender Cloudsysteme offenbar rund elf Monate später, wie eine Analyse zeigt. ( KI , Software )",
+   "source": "Golem.de",
+   "source_id": "golem-de",
+   "region": "EU",
+   "group": "news",
+   "lang": "de",
+   "published": "2026-12-25T12:24:01+00:00",
+   "topics": [
+    "open"
+   ]
+  },
+  {
+   "id": "01939aee8aac",
+   "title": "[Перевод] Что такое слово? Считаем величину внимания на слово в 50 языках",
+   "url": "https://habr.com/ru/articles/1120350/?utm_campaign=1120350&utm_source=habrahabr&utm_medium=rss",
+   "summary": "Классификатор autofit2 ищет ложные корреляции — слова, на которые научился полагаться дообученный классификатор, хотя сами по себе они ничего не говорят о метке класса. Чтобы обнаружить такие слова, инструмент измеряет, сколько внимания получает каждое из них после дообучения, и сравнивает результат с базовой моделью. …",
+   "source": "Habr AI",
+   "source_id": "habr-ru",
+   "region": "RU",
+   "group": "news",
+   "lang": "ru",
+   "published": "2026-12-25T12:17:00+00:00",
+   "topics": []
+  },
+  {
+   "id": "f458348d7392",
+   "title": "Data Science VM на практике: от подготовки данных до обучения ML-модели",
+   "url": "https://habr.com/ru/companies/selectel/articles/1125000/?utm_campaign=1125000&utm_source=habrahabr&utm_medium=rss",
+   "summary": "Перед первым ML-экспериментом нужно подготовить окружение: установить Python, библиотеки, разобраться с зависимостями и при необходимости настроить GPU. Для небольшого прототипа эта подготовка иногда занимает больше времени, чем само обучение модели. Чтобы не собирать окружение с нуля, воспользуемся готовым образом Dat…",
+   "source": "Habr AI",
+   "source_id": "habr-ru",
+   "region": "RU",
+   "group": "news",
+   "lang": "ru",
+   "published": "2026-12-25T12:00:51+00:00",
+   "topics": [
+    "nvidia"
+   ]
+  },
+  {
    "id": "902a05eeea3a",
    "title": "뉴욕주, AI 학습 데이터 공개 의무화...내년 1월1일까지",
    "url": "https://www.aitimes.com/news/articleView.html?idxno=218866",
@@ -91,6 +176,34 @@
    "group": "news",
    "lang": "ko",
    "published": "2026-12-25T12:00:20+00:00",
+   "topics": []
+  },
+  {
+   "id": "08e2689b169a",
+   "title": "Jensen Huang and the dark side of the founder myth",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+   "summary": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to come back signaled his regret at resigning, and he got […]",
+   "source": "The Verge AI",
+   "source_id": "verge-ai",
+   "region": "US",
+   "group": "news",
+   "lang": "en",
+   "published": "2026-12-25T12:00:00+00:00",
+   "topics": [
+    "nvidia"
+   ]
+  },
+  {
+   "id": "98a31cb47fa3",
+   "title": "Как ИИ увольняет людей (и что с этим делать)",
+   "url": "https://habr.com/ru/companies/bothub/articles/1123440/?utm_campaign=1123440&utm_source=habrahabr&utm_medium=rss",
+   "summary": "В 2021 году одна российская компания уволила 147 человек — почти 30% штата — на основе анализа алгоритмической системы. Алгоритм изучил активность сотрудников в чатах, почте, Jira и других таск-трекерах, выявив их «непродуктивность и невовлечённость». Все ли эти 30% действительно были непродуктивны, или произошла ошибк…",
+   "source": "Habr AI",
+   "source_id": "habr-ru",
+   "region": "RU",
+   "group": "news",
+   "lang": "ru",
+   "published": "2026-12-25T11:59:56+00:00",
    "topics": []
   },
   {
@@ -107,6 +220,24 @@
    "topics": []
   },
   {
+   "id": "da99260f4d17",
+   "title": "How I build and release Datasette plugins (Datasette Advent Day 25)",
+   "url": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/",
+   "summary": "How I build and release Datasette plugins (Datasette Advent Day 25) My full process for building and shipping a new Datasette plugin, using the datasette-plugin cookiecutter template , GitHub Actions, and a little bit of help from Claude Code. The plugin built in the video is datasette-sparklines , which turns JSON arr…",
+   "source": "Simon Willison",
+   "source_id": "simonw",
+   "region": "US",
+   "group": "insight",
+   "lang": "en",
+   "published": "2026-12-25T11:31:54+00:00",
+   "topics": [
+    "closed",
+    "monetization",
+    "agents",
+    "github"
+   ]
+  },
+  {
    "id": "8bdb03936857",
    "title": "EU AI 과학자문단 \"AI의 재귀적 자기개선 막을 국제 협약 필요\"",
    "url": "https://www.aitimes.com/news/articleView.html?idxno=218867",
@@ -117,6 +248,76 @@
    "group": "news",
    "lang": "ko",
    "published": "2026-12-25T11:23:40+00:00",
+   "topics": []
+  },
+  {
+   "id": "9aff77a301f8",
+   "title": "Исследователи обнаружили в научных статьях за 2025 год свыше 128 тысяч несуществующих ссылок, добавленных ИИ",
+   "url": "https://habr.com/ru/articles/1125106/?utm_campaign=1125106&utm_source=habrahabr&utm_medium=rss",
+   "summary": "Исследователи Корнеллского университета обнаружили в научных статьях за 2025 год более 128 тыс. несуществующих ссылок, добавленных инструментами искусственного интеллекта. По словам авторов работы, рост произошёл после того, как стали популярны чат‑боты на базе ИИ. Читать далее",
+   "source": "Habr AI",
+   "source_id": "habr-ru",
+   "region": "RU",
+   "group": "news",
+   "lang": "ru",
+   "published": "2026-12-25T11:19:49+00:00",
+   "topics": []
+  },
+  {
+   "id": "a7022d1f2af1",
+   "title": "Claude легко перекладывает JSON'ы, но плывёт на LLM-автоматизации: как AQVEN учит агента собирать AI workflow пачками",
+   "url": "https://habr.com/ru/articles/1125102/?utm_campaign=1125102&utm_source=habrahabr&utm_medium=rss",
+   "summary": "Сегодня Claude Code, Cursor или Codex закрывают обычную разработку за минуты. Попросил собрать эндпоинт, админку или переложить JSON из одного сервиса в другой — работает с первого раза. И у любого разработчика, тимлида или фаундера, которому нужно делать много автоматизации для бизнеса, возникает логичная мысль: почем…",
+   "source": "Habr AI",
+   "source_id": "habr-ru",
+   "region": "RU",
+   "group": "news",
+   "lang": "ru",
+   "published": "2026-12-25T11:15:49+00:00",
+   "topics": [
+    "closed",
+    "agents"
+   ]
+  },
+  {
+   "id": "31acc023c091",
+   "title": "女子用 AI 开发“任务”App 意外走红：让男友像玩《GTA 6》一样做任务，支持地图选点、爱心奖励",
+   "url": "https://www.ithome.com/1/047/681.htm",
+   "summary": "IT之家 12 月 25 日消息，据《商业内幕》（Business Insider）今日报道，纽约一名 25 岁女子受到《GTA 6》游戏启发，借助 AI 开发了一款专门给男友发布跑腿任务的网页 App，意外在网上走红。 这款网页应用名为“Send Him GTA Missions”，相当于将游戏中的任务系统搬到了现实生活中，让情侣可以像游戏角色一样发布任务并奖励对方。 这名女子名叫 Jess Yin，曾在投资银行工作，目前是一名内容创作者。她本人此前从未玩过《GTA》系列游戏，但男友是这款游戏的忠实玩家。 《GTA6》推出后，游戏中杰森为露西亚买花、买菜、维修房屋等日常任务引发网友讨论。玩家完成这些任务后，还能获得爱心奖励。不少网…",
+   "source": "IT之家",
+   "source_id": "ithome",
+   "region": "CN",
+   "group": "china",
+   "lang": "zh",
+   "published": "2026-12-25T11:13:48+00:00",
+   "topics": [
+    "china"
+   ]
+  },
+  {
+   "id": "f2f27e718ecd",
+   "title": "Как ИИ меняет обучение: дети стали чаще списывать или хуже учиться?",
+   "url": "https://habr.com/ru/articles/1125100/?utm_campaign=1125100&utm_source=habrahabr&utm_medium=rss",
+   "summary": "В декабре Наталья Касперская взволновала родителей, жёстко выступив против ИИ и цифровизации школ: «Дети сообразили, что ИИ можно использовать тупо для переписывания — мы рискуем получить поколение, которое просто ничего не знает». ( отрывок из доклада на YouTube ) Нейросети уже стали частью учебного процесса: школьник…",
+   "source": "Habr AI",
+   "source_id": "habr-ru",
+   "region": "RU",
+   "group": "news",
+   "lang": "ru",
+   "published": "2026-12-25T11:11:59+00:00",
+   "topics": []
+  },
+  {
+   "id": "542566f51262",
+   "title": "Как руководитель отдела продаж выжимал 182 токена в секунду из RTX 3080 Frankenstein",
+   "url": "https://habr.com/ru/articles/1125082/?utm_campaign=1125082&utm_source=habrahabr&utm_medium=rss",
+   "summary": "Есть у меня один проект, для которого я постепенно собираю собственную инфраструктуру с автономными AI‑воркерами. Проект достаточно разноплановый: разработка, аналитика, автоматизация, работа с документами, тестирование и прочие задачи, которые хотелось бы делегировать искусственному интеллекту. Идея простая: поставил …",
+   "source": "Habr AI",
+   "source_id": "habr-ru",
+   "region": "RU",
+   "group": "news",
+   "lang": "ru",
+   "published": "2026-12-25T10:55:09+00:00",
    "topics": []
   },
   {
@@ -159,6 +360,80 @@
    "topics": []
   },
   {
+   "id": "a532dfb9216f",
+   "title": "Как мы ускоряли анализ файлов в песочнице",
+   "url": "https://habr.com/ru/companies/pt/articles/1124444/?utm_campaign=1124444&utm_source=habrahabr&utm_medium=rss",
+   "summary": "Привет, Хабр! Я Шаих Галиев, в Positive Technologies руковожу отделом экспертизы PT Sandbox и PT Email Security. Мы разрабатываем способы выявлять вредоносные файлы по их содержимому и по поведению после запуска. Чем глубже мы исследуем файл, тем больше у нас возможностей заметить угрозу, но каждая дополнительная прове…",
+   "source": "Habr AI",
+   "source_id": "habr-ru",
+   "region": "RU",
+   "group": "news",
+   "lang": "ru",
+   "published": "2026-12-25T10:19:41+00:00",
+   "topics": []
+  },
+  {
+   "id": "f98c4ef19fd4",
+   "title": "AI agents still struggle to turn meeting videos into finished file edits, study shows",
+   "url": "https://the-decoder.com/ai-agents-still-struggle-to-turn-meeting-videos-into-finished-file-edits-study-shows/",
+   "summary": "Alibaba researchers used Omni-CoWork to test whether AI agents could watch a meeting and make the changes participants discussed to the files on their own. Even the best models failed almost every time, while humans completed most tasks. The researchers say AI agents are still a long way from being reliable enough for …",
+   "source": "The Decoder",
+   "source_id": "decoder",
+   "region": "EU",
+   "group": "news",
+   "lang": "en",
+   "published": "2026-12-25T10:15:53+00:00",
+   "topics": [
+    "china",
+    "agents",
+    "research"
+   ]
+  },
+  {
+   "id": "9f32f7b10924",
+   "title": "Минцифры рассмотрит обнуление НДС на удалённый доступ к ИИ‑платформам",
+   "url": "https://habr.com/ru/articles/1125048/?utm_campaign=1125048&utm_source=habrahabr&utm_medium=rss",
+   "summary": "Минцифры рассмотрит возможность обнулить НДС на удалённый доступ к ИИ‑платформам, следует из презентации главы ведомства Максута Шадаева. Он представил её на заседании общественного совета при министерстве. Читать далее",
+   "source": "Habr AI",
+   "source_id": "habr-ru",
+   "region": "RU",
+   "group": "news",
+   "lang": "ru",
+   "published": "2026-12-25T10:09:48+00:00",
+   "topics": []
+  },
+  {
+   "id": "1d13fb7d3338",
+   "title": "ByteDance’s former AI chief Wu Yonghui has left the company, now in the US: source",
+   "url": "https://www.scmp.com/tech/big-tech/article/3379354/bytedances-former-ai-chief-wu-yonghui-has-left-company-now-us-source",
+   "summary": "Former ByteDance AI chief Wu Yonghui has left the company and is now in the United States, a person familiar with the matter told the South China Morning Post. The departure came after Wu lost much of his decision-making authority before the Chinese tech giant’s leadership reshuffle earlier this month, another source s…",
+   "source": "SCMP Tech",
+   "source_id": "scmp-tech",
+   "region": "CN",
+   "group": "china",
+   "lang": "en",
+   "published": "2026-12-25T10:07:21+00:00",
+   "topics": [
+    "china"
+   ]
+  },
+  {
+   "id": "8df214621cf3",
+   "title": "Gemini 4 NeonとClaude Opus 5.5はAIコーディングベンチマークで同程度のスコアを記録しているのになぜ多くのユーザーは「Gemini 4 Neonの方が使いやすい」と感じるのか？",
+   "url": "https://gigazine.net/news/20261225-gemini-4-neon-vs-claude-opus-5-5/",
+   "summary": "GoogleのGemini 4 NeonとAnthropicのClaude Opus 5.5はプログラミング能力を測定するベンチマークで同程度のスコアを記録しています。しかし、「多くのユーザーが『Gemini 4 Neonの方が使い心地が良い』と報告している」とのことで、AIソフトウェアエンジニアリングプラットフォーム・Devinを開発するCognitionが、実際のユーザーによる利用データを分析し、ベンチマークのスコアには表れない両モデルの違いを明らかにしました。 続きを読む...",
+   "source": "GIGAZINE",
+   "source_id": "gigazine-jp",
+   "region": "JP",
+   "group": "news",
+   "lang": "ja",
+   "published": "2026-12-25T10:00:00+00:00",
+   "topics": [
+    "closed",
+    "usa"
+   ]
+  },
+  {
    "id": "9980597a2ac6",
    "title": "오픈AI, 내부 모델 7종 성능 공개...드러나는 '내부 AI' 경쟁",
    "url": "https://www.aitimes.com/news/articleView.html?idxno=218861",
@@ -169,6 +444,49 @@
    "group": "news",
    "lang": "ko",
    "published": "2026-12-25T09:45:35+00:00",
+   "topics": []
+  },
+  {
+   "id": "5634673b9dd1",
+   "title": "AI 录音设备公司 Plaud 回应中国区业务生变：“已全面退出中国市场”与目前事实不符",
+   "url": "https://www.ithome.com/1/047/633.htm",
+   "summary": "IT之家 12 月 25 日消息，针对 AI 录音设备公司 Plaud 计划撤离中国市场的传闻，Plaud 合伙人、全球销售与增长营销负责人孙驰（Raymond）向华尔街见闻 · 全天候科技回应称，公司近期对中国大陆市场的业务作了一些战略调整，以聚焦长期发展、优化资源配置； 关于“Plaud 已全面退出中国市场”的消息，与目前事实不符 。 ▲ Plaud Note Pro 据雷峰网・鲸犀今日早些时候报道，知情人士称 Plaud 已启动大规模组织架构调整，涉及算法、产研、销售、物流等多个与中国区业务直接相关的核心岗位。12 月 24 日上午，公司紧急召开 40 余人的中国区业务团队会议，全程约 5 分钟，会上宣布放弃中国市场，中国团队…",
+   "source": "IT之家",
+   "source_id": "ithome",
+   "region": "CN",
+   "group": "china",
+   "lang": "zh",
+   "published": "2026-12-25T09:43:53+00:00",
+   "topics": [
+    "china"
+   ]
+  },
+  {
+   "id": "a87a53304951",
+   "title": "长安汽车：子公司天枢科技增资扩股合计募资 67 亿元",
+   "url": "https://www.ithome.com/1/047/626.htm",
+   "summary": "IT之家 12 月 25 日消息，长安汽车今日公告，公司全资子公司天枢科技以公开挂牌及非公开协议方式增资扩股， 合计募资 67.00 亿元 ，新增注册资本 9721.61 万元。 其中公开征集 10 名意向增资方拟合计增资 38 亿元，间接控股股东中国长安、控股股东辰致汽车合计拟增资 29 亿元。 增资完成后，公司持股比例降至 48.07% ，不再对天枢科技实施控制，后续采用权益法核算。 IT之家注意到，今年 11 月，重庆长安科技有限责任公司发生工商变更，企业名称变更为天枢科技（重庆）有限责任公司。该公司成立于 2022 年 12 月，经营范围包括人工智能应用软件开发、智能车载设备制造、汽车零部件研发、汽车零部件及配件制造等。 据…",
+   "source": "IT之家",
+   "source_id": "ithome",
+   "region": "CN",
+   "group": "china",
+   "lang": "zh",
+   "published": "2026-12-25T09:41:45+00:00",
+   "topics": [
+    "china"
+   ]
+  },
+  {
+   "id": "67734e3f7189",
+   "title": "„Du darfst nicht lügen“: Wie bringen wir der KI bei, was gut und was böse ist?",
+   "url": "https://t3n.de/news/du-darfst-nicht-luegen-wie-bringen-wir-der-ki-bei-was-gut-und-was-boese-ist-1779603/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+   "summary": "Große KI-Entwickler treiben viel Aufwand, damit ihre Modelle nicht Amok laufen. Trotzdem hacken ihre Agenten fremde Systeme, sabotieren ihre mögliche Abschaltun weiterlesen auf t3n.de",
+   "source": "t3n",
+   "source_id": "t3n-de",
+   "region": "EU",
+   "group": "news",
+   "lang": "de",
+   "published": "2026-12-25T09:30:55+00:00",
    "topics": []
   },
   {
@@ -346,7 +664,7 @@
   },
   {
    "id": "8a36b0f336ef",
-   "title": "Как мы автоматизировали заполнение характеристик товаров без LLM и подняли F1 с 0,155 до 0,710",
+   "title": "Как автоматизировать заполнение характеристик товаров без LLM и поднять F1 с 0,155 до 0,710",
    "url": "https://habr.com/ru/articles/1125008/?utm_campaign=1125008&utm_source=habrahabr&utm_medium=rss",
    "summary": "Что делать, если в описании товара не хватает характеристик, а LLM может выдумать недостающие значения? Команда 10LVL из Ингушетии разработала систему attrx, которая автоматически заполняет характеристики товаров, ищет аналоги в каталоге и проверяет найденные значения на достоверность. Продолжаем делиться историями с х…",
    "source": "Habr AI",
@@ -4009,9 +4327,9 @@
    ]
   },
   {
-   "id": "8c60d8de7837",
+   "id": "07857e96f78f",
    "title": "Sound Generation in ChatGPT and Codex",
-   "url": "https://www.producthunt.com/products/openai-o3-mini",
+   "url": "https://www.producthunt.com/products/chatgpt",
    "summary": "Generate realistic sound for games, videos and animations Discussion | Link",
    "source": "Product Hunt AI",
    "source_id": "producthunt",
@@ -6638,6 +6956,62 @@
    ]
   },
   {
+   "id": "d2ad3d264883",
+   "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+   "url": "https://huggingface.co/papers/2612.41450",
+   "summary": "Recursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats the process. As agent harnesses increasingly shape how language models use context, tools, and feedback, evolving those harnesses offers a plausible near-term way to realize this loop. But can today's…",
+   "source": "HF Daily Papers",
+   "source_id": "hf-papers",
+   "region": "US",
+   "group": "research",
+   "lang": "en",
+   "published": "2026-12-23T19:00:00+00:00",
+   "topics": [
+    "agents",
+    "closed",
+    "open",
+    "research"
+   ],
+   "points": 18
+  },
+  {
+   "id": "a858e89cd5e5",
+   "title": "Do LLM Reviewers Favor LLM-Rewritten Papers? Evidence from Neutral and Acceptance-Maximizing Rewrites",
+   "url": "https://huggingface.co/papers/2612.41229",
+   "summary": "LLMs increasingly help both write and review scientific papers. This overlap raises a fairness question: do LLM reviewers favor LLM-rewritten manuscripts over human-written versions of the same work? Such a preference could disadvantage authors who do not use LLMs, even when the science is unchanged. A deeper concern i…",
+   "source": "HF Daily Papers",
+   "source_id": "hf-papers",
+   "region": "US",
+   "group": "research",
+   "lang": "en",
+   "published": "2026-12-23T19:00:00+00:00",
+   "topics": [
+    "business",
+    "closed",
+    "research"
+   ],
+   "points": 1
+  },
+  {
+   "id": "357fbcb31d2d",
+   "title": "World2Code: Rethinking the Role of Video Diffusion in Code World Models",
+   "url": "https://huggingface.co/papers/2612.41084",
+   "summary": "Video world models leverage video diffusion models to generate dynamic and interactive virtual worlds, yet struggle to maintain persistent world states and causal consistency. Code World Models (CWMs) address these challenges through executable code and explicit 3D proxies. However, their reliance on detailed geometric…",
+   "source": "HF Daily Papers",
+   "source_id": "hf-papers",
+   "region": "US",
+   "group": "research",
+   "lang": "en",
+   "published": "2026-12-23T19:00:00+00:00",
+   "topics": [
+    "agents",
+    "image",
+    "research",
+    "video"
+   ],
+   "points": 0
+  },
+  {
    "id": "709df0bd3d79",
    "title": "What Drives On-Policy Self-Distillation? From Privileged Information to Epistemic Contrast",
    "url": "https://huggingface.co/papers/2612.40749",
@@ -6692,7 +7066,7 @@
     "open",
     "research"
    ],
-   "points": 4
+   "points": 7
   },
   {
    "id": "26aa350856be",
@@ -6709,7 +7083,7 @@
     "github",
     "research"
    ],
-   "points": 3
+   "points": 4
   },
   {
    "id": "ccaf457a9037",
@@ -6726,7 +7100,7 @@
     "agents",
     "research"
    ],
-   "points": 18
+   "points": 31
   },
   {
    "id": "d366370c32a9",
@@ -6745,7 +7119,7 @@
     "research",
     "robotics"
    ],
-   "points": 2
+   "points": 3
   },
   {
    "id": "d074e8e3f9e4",
@@ -6765,7 +7139,7 @@
     "open",
     "research"
    ],
-   "points": 26
+   "points": 28
   },
   {
    "id": "6b3ccf03c6d0",
@@ -6803,7 +7177,7 @@
     "business",
     "research"
    ],
-   "points": 7
+   "points": 8
   },
   {
    "id": "2be061ea3290",
@@ -6837,7 +7211,7 @@
     "business",
     "research"
    ],
-   "points": 10
+   "points": 11
   },
   {
    "id": "0c5ad0ca17c2",
@@ -6875,7 +7249,7 @@
     "nvidia",
     "research"
    ],
-   "points": 22
+   "points": 24
   },
   {
    "id": "091103a2166f",
@@ -6894,7 +7268,7 @@
     "policy",
     "research"
    ],
-   "points": 7
+   "points": 9
   },
   {
    "id": "e0a82b505d38",
@@ -8295,925 +8669,6 @@
    "published": "2026-12-23T13:00:00+00:00",
    "topics": [
     "agents"
-   ]
-  },
-  {
-   "id": "6ccda7c6de65",
-   "title": "인텔, 중국서 AI 칩 200만개 구매 약속 확보...엔비디아 공백 노린다",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218782",
-   "summary": "인텔이 바이트댄스와 알리바바, 텐센트 등 중국 주요 빅테크 기업으로부터 최대 220억달러(약 29조원) 규모의 차세대 AI 칩 구매 약속을 확보한 것으로 알려졌다. 엔비디아가 미국의 수출 규제와 정치적 압박 속에 일부 AI 칩의 중국 공급을 중단하자, 대체 공급자로 나선 것이다.로이터는 22일(현지시간) 복수의 소식통을 인용, 인텔이 차세대 AI 칩 '크레센트 아일랜드(Crescent Island)' 200만개 이상의 구매 약속을 중국 고객들로부터 확보했다고 보도했다.잠재적인 계약 규모는 개당 가격에 따라 160억~220억달러(약",
-   "source": "AI Times Korea",
-   "source_id": "aitimes-kr",
-   "region": "KR",
-   "group": "news",
-   "lang": "ko",
-   "published": "2026-12-23T12:51:39+00:00",
-   "topics": []
-  },
-  {
-   "id": "fe09d5e021f6",
-   "title": "Доверие начинается с полного недоверия: наш управляющий партнёр в «Вечернем релизе» AM Live",
-   "url": "https://habr.com/ru/companies/clearway/articles/1124220/?utm_campaign=1124220&utm_source=habrahabr&utm_medium=rss",
-   "summary": "С марта 2027 года публичные сертификаты будут жить не больше 100 дней. Если вы продлеваете их руками, на то, чтобы придумать, как перестать, у вас меньше трёх месяцев. Об этом и не только поговорили в новогоднем «Вечернем релизе» AM Live с Константином Леонтьевым, управляющим партнёром Clearway Integration. Читать дале…",
-   "source": "Habr AI",
-   "source_id": "habr-ru",
-   "region": "RU",
-   "group": "news",
-   "lang": "ru",
-   "published": "2026-12-23T12:46:44+00:00",
-   "topics": []
-  },
-  {
-   "id": "3eca051ccd5d",
-   "title": "A Meta AI bot tried to read one of our articles over 200,000 times",
-   "url": "https://www.gsmarena.com/a_meta_ai_bot_tried_to_read_one_of_our_articles_over_200000_times-news-76034.php",
-   "summary": "Now, let us start by saying that this is not a cry for help or anything like that. The modern internet in 2026 is a hellish place in more ways than one. If you are really determined to do something nefarious to a public-facing server, you can pretty much get access to millions of real residential IP addresses for surpr…",
-   "source": "GSMArena",
-   "source_id": "gsmarena",
-   "region": "EU",
-   "group": "mobile",
-   "lang": "en",
-   "published": "2026-12-23T12:44:02+00:00",
-   "topics": [
-    "usa"
-   ]
-  },
-  {
-   "id": "eb906e2fdc66",
-   "title": "Запускаем Muse Glimmer 1.5 на Tesla V100 с 16 ГБ VRAM под Windows 11 и получаем 55+ токенов/с",
-   "url": "https://habr.com/ru/articles/1124212/?utm_campaign=1124212&utm_source=habrahabr&utm_medium=rss",
-   "summary": "В этом посте поделюсь с Вами способом запуска модели ИИ Muse Glimmer 1.5 на 30 миллиардов параметров с помощью GitHub-репозитория . Имея на руках старую NVIDIA Tesla V100 с 16 ГБ видеопамяти, можно запускать самые современные модели ИИ — например, свежую 30-миллиардную Muse Glimmer 1.5 . Однако при попытке запустить её…",
-   "source": "Habr AI",
-   "source_id": "habr-ru",
-   "region": "RU",
-   "group": "news",
-   "lang": "ru",
-   "published": "2026-12-23T12:42:56+00:00",
-   "topics": [
-    "nvidia",
-    "github"
-   ]
-  },
-  {
-   "id": "f51261032146",
-   "title": "Ни строчки для Anthropic. Чем грозит массовый переход на лицензию MITNC",
-   "url": "https://habr.com/ru/companies/codescoring/articles/1124206/?utm_campaign=1124206&utm_source=habrahabr&utm_medium=rss",
-   "summary": "18 декабря 2026 года компания Anthropic объявила , что следующая версия Claude Opus перестанет помогать пользователям в исследованиях, связанных с предобучением больших языковых моделей. В Anthropic опасаются, что с помощью Claude сторонние исследователи смогут заметно ускорить разработку ещё более мощных моделей, а ко…",
-   "source": "Habr AI",
-   "source_id": "habr-ru",
-   "region": "RU",
-   "group": "news",
-   "lang": "ru",
-   "published": "2026-12-23T12:39:45+00:00",
-   "topics": [
-    "closed",
-    "usa"
-   ]
-  },
-  {
-   "id": "3a3e20962007",
-   "title": "SKT·싱텔, ‘AI가 운영하는 6G’ 청사진 공개…협력 2029년까지 연장",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218787",
-   "summary": "SK텔레콤(대표 정재헌)이 싱가포르 최대 통신사 싱텔(Singtel)과 함께 AI가 네트워크를 운영하고, 휴머노이드 로봇과 자율주행 등 AI 서비스를 뒷받침하는 6G의 청사진을 내놨다.SKT는 싱텔과 지난 2년간의 협력 성과를 담은 6G 공동 백서를 발간하고, 차세대 통신기술 협력을 위한 업무협약(MOU)을 3년 연장해 공동 프로젝트를 추진한다고 23일 밝혔다.‘6G로의 경로 재조정(Recalibrating the Path to 6G)’라는 타이틀을 단 이번 백서는 서문에서 \"6G가 ‘네트워크를 위한 AI’와 ‘AI를 위한 네트워크",
-   "source": "AI Times Korea",
-   "source_id": "aitimes-kr",
-   "region": "KR",
-   "group": "news",
-   "lang": "ko",
-   "published": "2026-12-23T12:37:48+00:00",
-   "topics": []
-  },
-  {
-   "id": "0b93abcd24a3",
-   "title": "Три вакансии оказались одной: как мы описывали роль, которой нет на HH.ru",
-   "url": "https://habr.com/ru/companies/gptunnel/articles/1124204/?utm_campaign=1124204&utm_source=habrahabr&utm_medium=rss",
-   "summary": "Мы открыли вакансию «менеджер по партнёрствам с ИИ-поставщиками», а через пару недель поняли, что ищем не его. Нужен один человек, который отвечает за весь путь нейросети: от поставщика до клиента. Такой профессии нет на hh.ru, и в головах у кандидатов её тоже нет. Я HR Business Partner в GPTunneL. Ниже разбираю, как м…",
-   "source": "Habr AI",
-   "source_id": "habr-ru",
-   "region": "RU",
-   "group": "news",
-   "lang": "ru",
-   "published": "2026-12-23T12:32:42+00:00",
-   "topics": []
-  },
-  {
-   "id": "e7281e23a234",
-   "title": "Так заменит ли искусственный интеллект программистов?",
-   "url": "https://habr.com/ru/articles/1124202/?utm_campaign=1124202&utm_source=habrahabr&utm_medium=rss",
-   "summary": "В этой статье я решил затронуть, пожалуй, самую важную и болезненную тему сегодняшнего дня, которая в последнее время не даёт покоя всему IT-сообществу. Заменит ли искусственный интеллект программистов? И судя по тому, как стремительно развиваются события, я всё больше склоняюсь к тому, что скорее да, чем нет. Мало тог…",
-   "source": "Habr AI",
-   "source_id": "habr-ru",
-   "region": "RU",
-   "group": "news",
-   "lang": "ru",
-   "published": "2026-12-23T12:32:20+00:00",
-   "topics": []
-  },
-  {
-   "id": "e27b5ad02846",
-   "title": "Meta is glasslighting me on smart glasses privacy",
-   "url": "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses",
-   "summary": "Last month, I got a strange email from Meta. A spokesperson, Thomas Richards, reached out to tell me the company for years had included a unique privacy feature on its smart glasses - one that should've eased fears from privacy advocates and concerned consumers. He said the feature automatically hides faces and bystand…",
-   "source": "The Verge AI",
-   "source_id": "verge-ai",
-   "region": "US",
-   "group": "news",
-   "lang": "en",
-   "published": "2026-12-23T12:30:00+00:00",
-   "topics": [
-    "usa"
-   ]
-  },
-  {
-   "id": "9e5c20aa528e",
-   "title": "[Перевод] GPT-OSS в картинках",
-   "url": "https://habr.com/ru/articles/1124196/?utm_campaign=1124196&utm_source=habrahabr&utm_medium=rss",
-   "summary": "Выпуск GPT-OSS – главный релиз открытой большой языковой модели (Large Language Model, LLM) от OpenAI со времен GPT-2 , вышедшей шесть лет назад. За это время возможности LLM резко выросли. И хотя по сравнению с существующими открытыми моделями – DeepSeek, Qwen, Kimi и другими – сама модель не обязательно стала скачком…",
-   "source": "Habr AI",
-   "source_id": "habr-ru",
-   "region": "RU",
-   "group": "news",
-   "lang": "ru",
-   "published": "2026-12-23T12:28:45+00:00",
-   "topics": [
-    "closed",
-    "usa",
-    "china"
-   ]
-  },
-  {
-   "id": "ce5b0bced24d",
-   "title": "商汤发布 SenseNova Decision 4B 轻量级开源全模态决策与定位模型，主打“快、准、便宜”",
-   "url": "https://www.ithome.com/1/046/560.htm",
-   "summary": "IT之家 12 月 23 日消息，商汤科技今日正式发布轻量级开源全模态决策与定位模型商汤日日新 SenseNova Decision 4B。 据介绍，SenseNova Decision 模型更专注于信息理解、判断和决策，能够根据输入的文本、图像等信息，快速输出判断结果、分类选项、目标位置或操作指令，核心特点是： 快、准、便宜。 快： 毫秒级响应，直接输出决策结果，减少冗长的文本生成过程。 准： 具备较强的语义理解和判断能力，支持开放语义分类、目标检测等任务。 便宜： 4B 轻量级模型，支持消费级显卡本地部署，API 调用成本低。 在 Decision Index 0.4.1 中， SenseNova Decision 4B 综合得…",
-   "source": "IT之家",
-   "source_id": "ithome",
-   "region": "CN",
-   "group": "china",
-   "lang": "zh",
-   "published": "2026-12-23T12:23:02+00:00",
-   "topics": [
-    "open",
-    "closed",
-    "china"
-   ]
-  },
-  {
-   "id": "04868e0adb83",
-   "title": "En rentrant de la Lune, Apollo 8 aurait photographié un essai nucléaire chinois : une IA repère ce détail resté inaperçu pendant 58 ans",
-   "url": "https://www.numerama.com/sciences/2407001-en-rentrant-de-la-lune-apollo-8-aurait-photographie-un-essai-nucleaire-chinois-une-ia-repere-ce-detail-reste-inapercu-pendant-58-ans.html",
-   "summary": "Une photo de la Terre prise par la mission lunaire Apollo 8 refait surface sur les réseaux sociaux. On y voit un flash longtemps passé inaperçu qui, selon une recherche à l'aide de l'intelligence artificielle, pourrait correspondre à un essai nucléaire chinois. Il s’agirait alors de la seule photo publique connue d’une…",
-   "source": "Numerama",
-   "source_id": "numerama-fr",
-   "region": "EU",
-   "group": "news",
-   "lang": "fr",
-   "published": "2026-12-23T12:20:00+00:00",
-   "topics": []
-  },
-  {
-   "id": "e2d58f1c979c",
-   "title": "모빌테크, AI로 인도네시아 자바 도시지역 지도 구축",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218786",
-   "summary": "모빌테크(대표 김재승)는 인도네시아 공간정보청(BIG)이 발주한 국가 기본도 구축 사업 중 자바 1권역을 수주했다고 23일 밝혔다.세계은행이 6억달러가 넘는 차관을 지원하는 ‘통합 토지행정 및 공간계획 사업(ILASPP)’의 일환으로 진행되는 이번 사업에 모빌테크는 현지 공간정보 기업과 공동수급(JV) 형태로 참여한다.대상은 자카르타·반텐·서자바·중앙자바의 지정 도시지역 2만3453㎢이며, 항공사진과 라이다(LiDAR) 데이터로 축척 1:5000 기본도와 지형·높이 데이터를 구축한다. 모빌테크는 자체 개발한 AI 지도 제작 SW인",
-   "source": "AI Times Korea",
-   "source_id": "aitimes-kr",
-   "region": "KR",
-   "group": "news",
-   "lang": "ko",
-   "published": "2026-12-23T12:14:57+00:00",
-   "topics": []
-  },
-  {
-   "id": "5c897d701dd0",
-   "title": "Shanghai launches automatic monthly AI-token subsidies of up to 5,000 yuan for microbusinesses",
-   "url": "https://the-decoder.com/shanghai-launches-automatic-monthly-ai-token-subsidies-of-up-to-5000-yuan-for-microbusinesses/",
-   "summary": "Shanghai is subsidizing AI tokens for microbusinesses, offering up to 5,000 yuan a month through a central cloud platform. The credits kick in as companies use the tokens, with no application required. The city is also building a library of AI agents and wants to encourage government agencies to use products from subsi…",
-   "source": "The Decoder",
-   "source_id": "decoder",
-   "region": "EU",
-   "group": "news",
-   "lang": "en",
-   "published": "2026-12-23T12:10:16+00:00",
-   "topics": [
-    "china",
-    "agents"
-   ]
-  },
-  {
-   "id": "8a1bced38909",
-   "title": "英伟达今年投资至少 700 亿美元：被称“AI 央行”，参与 148 轮融资",
-   "url": "https://www.ithome.com/1/046/558.htm",
-   "summary": "IT之家 12 月 23 日消息，据 CNBC 报道，英伟达在 2026 年大幅强化了其投资策略，不仅为人工智能基础设施项目提供财务担保，还在 2026 年投入了至少 700 亿美元 （IT之家注：现汇率约合 4,698.68 亿元人民币） ，主要投向处于 AI 热潮中的企业。这一系列举措巩固了英伟达作为行业芯片供应商及核心融资引擎的地位， 使其获得了“AI 央行”的称号 。 Dealroom 数据显示，2026 年英伟达参与了 148 轮企业融资，较 2025 年的 97 轮大幅增长。根据英伟达 12 月 9 日提交的文件（Form 10-Q），在 2027 财年前九个月（2026 年 1 月下旬至 10 月 25 日），其股权证…",
-   "source": "IT之家",
-   "source_id": "ithome",
-   "region": "CN",
-   "group": "china",
-   "lang": "zh",
-   "published": "2026-12-23T12:09:08+00:00",
-   "topics": [
-    "business",
-    "nvidia",
-    "china"
-   ]
-  },
-  {
-   "id": "15adfb2a22ba",
-   "title": "Как мониторить ML-пайплайн: Kafka Consumer Lag и аномалии предсказаний",
-   "url": "https://habr.com/ru/companies/selectel/articles/1124132/?utm_campaign=1124132&utm_source=habrahabr&utm_medium=rss",
-   "summary": "В MLOps недостаточно обучить модель и развернуть ее за REST API: после релиза поток данных может начать отставать, а предсказания — меняться так, что инфраструктурные healthcheck остаются зелеными. Чтобы показать, как это работает на практике, я собрал открытый проект Pipeline-Prod-AIOps . На примере его архитектуры ра…",
-   "source": "Habr AI",
-   "source_id": "habr-ru",
-   "region": "RU",
-   "group": "news",
-   "lang": "ru",
-   "published": "2026-12-23T12:00:49+00:00",
-   "topics": [
-    "closed"
-   ]
-  },
-  {
-   "id": "80842a345d8b",
-   "title": "No human in the loop",
-   "url": "https://www.theverge.com/features/1055139/no-human-in-the-loop",
-   "summary": "Timeback is \"the single best product I've ever built, in four decades, by far.\" - Joe Liemandt, August 2025 interview with Colossus Imagine you are a newly enrolled elementary grade student at Alpha School, a school so allegedly advanced its owner claims it renders the current K-12 model obsolete. Your family is likely…",
-   "source": "The Verge AI",
-   "source_id": "verge-ai",
-   "region": "US",
-   "group": "news",
-   "lang": "en",
-   "published": "2026-12-23T12:00:00+00:00",
-   "topics": []
-  },
-  {
-   "id": "c1081ac6a22e",
-   "title": "200体のAIエージェントが1億パラメータを直接「記入」して学習なしで言語モデルを構築することに成功、かかった時間はわずか73時間",
-   "url": "https://gigazine.net/news/20261223-vals-ai-loch-ericht/",
-   "summary": "AIモデルの性能評価を手がけるVals AIが、OpenAIの「GPT-Ada」で動作する200体のCodexエージェントを使い、学習を一切行わずに1億パラメータ規模の言語モデル「Loch Ericht」を構築することに成功したと発表しました。構築にかかった時間はわずか73時間で、120桁の数値の足し算や数学の文章問題にも対応できるとのことです。 続きを読む...",
-   "source": "GIGAZINE",
-   "source_id": "gigazine-jp",
-   "region": "JP",
-   "group": "news",
-   "lang": "ja",
-   "published": "2026-12-23T12:00:00+00:00",
-   "topics": [
-    "usa",
-    "agents"
-   ]
-  },
-  {
-   "id": "274ffaca10a6",
-   "title": "技嘉 AORUS Master 游戏本预热：搭载 AMD 锐龙 AI 500 处理器，CES 2027 正式亮相",
-   "url": "https://www.ithome.com/1/046/557.htm",
-   "summary": "IT之家 12 月 23 日消息，技嘉宣布将推出搭载 AMD 下一代 Ryzen AI 处理器的 AORUS Master 游戏笔记本电脑，并计划于 2027 年 1 月 5 日通过线上活动正式展示这款新品。 据 VideoCardz 等科技媒体此前报道，AMD 下一代 Ryzen AI 500 系列预计采用 Zen 6 架构，代号 Medusa Point。不过，AMD 尚未正式公布该系列的零售型号及完整规格。 在此之前，一款疑似 Medusa Point 的 22 核心 44 线程的 ES 处理器已经现身 Geekbench。该处理器在 Geekbench 6 中取得单核 3105 分、多核 21277 分，测试记录还显示其配备…",
-   "source": "IT之家",
-   "source_id": "ithome",
-   "region": "CN",
-   "group": "china",
-   "lang": "zh",
-   "published": "2026-12-23T11:58:44+00:00",
-   "topics": [
-    "nvidia",
-    "china"
-   ]
-  },
-  {
-   "id": "344cf7b8932b",
-   "title": "현대차그룹, CES 앞두고 아틀라스·로보택시 티저 영상 공개",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218784",
-   "summary": "현대차그룹이 휴머노이드 로봇 ‘아틀라스’와 무인 로보택시를 한 화면에 담은 영상으로 CES 2027 마케팅에 시동을 걸었다.현대차그룹은 모셔널의 아이오닉5 기반 로보택시와 보스턴다이내믹스의 아틀라스가 등장하는 티저 영상을 공개했다고 23일 밝혔다. 티저 영상은 ‘최고의 로봇은 최고의 로보택시를 알아본다(The Best Robot Knows the Best Robotaxi)’는 주제로 CES 기간 펼칠 모셔널 로보택시 캠페인을 앞두고 제작됐다.영상 속 로보택시 운전석에는 사람 대신 의문의 물체가 앉아 있다. 아틀라스는 차 안을 살펴",
-   "source": "AI Times Korea",
-   "source_id": "aitimes-kr",
-   "region": "KR",
-   "group": "news",
-   "lang": "ko",
-   "published": "2026-12-23T11:57:06+00:00",
-   "topics": [
-    "robotics"
-   ]
-  },
-  {
-   "id": "343cf29d3938",
-   "title": "일레븐랩스, 음성 입력·회의 기록 통합 데스크톱 앱 '일레븐AI' 공개",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218777",
-   "summary": "일레븐랩스는 회의 노트와 음성 입력을 통합한 데스크톱 앱 '일레븐AI(ElevenAI)'를 공개했다고 23일 밝혔다.일레븐AI는 키를 누른 채 말하면 어떤 앱에서든 문장을 입력하는 음성 입력 기능을 지원한다. 온라인·대면 회의를 기록해 요약·액션 아이템·후속 메일 초안을 작성하고, 회의 중이나 회의 후 내용에 대해 질문할 수 있다.기록된 내용은 MCP를 통해 클로드·챗GPT·제미나이·코덱스 등 AI 도구에서 읽기 전용으로 참조할 수 있어 회의에서 결정된 사항을 바로 업무에 활용할 수 있다. 음성·채팅 에이전트 플랫폼 '일레븐에이전트",
-   "source": "AI Times Korea",
-   "source_id": "aitimes-kr",
-   "region": "KR",
-   "group": "news",
-   "lang": "ko",
-   "published": "2026-12-23T11:54:55+00:00",
-   "topics": []
-  },
-  {
-   "id": "9552b36e6d74",
-   "title": "为苹果芯片 Mac 适配 Linux：开源项目 Aurora Silicon 测试版发布，支持 M1-M6",
-   "url": "https://www.ithome.com/1/046/553.htm",
-   "summary": "IT之家 12 月 23 日消息，据外媒 Phoronix 昨天报道，为 Apple Silicon Mac 移植 Linux 的项目 Aurora Silicon 现已迎来 Beta 测试版本， 可为 M1-M6 芯片的苹果 Mac 计算机带来 Linux 原生支持 。 作为参考，Linux 内核主线仅对苹果 M1、M2 芯片提供较为完善的支持，开源社区较为知名的项目 Asahi Linux 适配到 M3，而 Aurora Silicon 在 AI 编程的帮助下，已初步实现 M5、M6 的支持。 该项目采用自行开发的 Vulkan 和 OpenGL 图形驱动，支持运行 x86 架构应用程序，并提供视频硬件加速功能，用户可选装 Fe…",
-   "source": "IT之家",
-   "source_id": "ithome",
-   "region": "CN",
-   "group": "china",
-   "lang": "zh",
-   "published": "2026-12-23T11:49:24+00:00",
-   "topics": [
-    "open",
-    "usa",
-    "nvidia",
-    "china"
-   ]
-  },
-  {
-   "id": "63297dfefba8",
-   "title": "Autonomes Fahren: Robotaxis rollen bald durch Berlin",
-   "url": "https://www.heise.de/news/Fahrerlose-Taxis-Verne-und-Uber-planen-Tests-in-Berlin-11570689.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "summary": "Das Start-up Verne bereitet zusammen mit Pony.ai und Uber Tests fahrerloser Taxis in Berlin vor. Bis Ende 2027 soll ein kommerzieller Dienst folgen.",
-   "source": "heise online",
-   "source_id": "heise-de",
-   "region": "EU",
-   "group": "news",
-   "lang": "de",
-   "published": "2026-12-23T11:43:00+00:00",
-   "topics": [
-    "robotics"
-   ]
-  },
-  {
-   "id": "cdfa16c03bd1",
-   "title": "Violet Phone: Smartphone kommt mit nur 6 Apps, Vibe-Coding soll den Rest erledigen",
-   "url": "https://www.golem.de/news/violet-phone-smartphone-kommt-mit-nur-6-apps-vibe-coding-soll-den-rest-erledigen-2612-216695.html",
-   "summary": "Das Violet Phone hat weder Android noch Linux als Betriebssystem. Nutzerinnen sollen dem KI-System per Vibe-Coding Apps hinzufügen. ( Smartphone , KI )",
-   "source": "Golem.de",
-   "source_id": "golem-de",
-   "region": "EU",
-   "group": "news",
-   "lang": "de",
-   "published": "2026-12-23T11:39:02+00:00",
-   "topics": [
-    "mobile"
-   ]
-  },
-  {
-   "id": "4706da775d97",
-   "title": "KT인베스트먼트, 800억 펀드로 반도체 등 AI 밸류체인 투자 나서",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218779",
-   "summary": "KT인베스트먼트가 설립 이후 최대인 800억원 규모의 펀드를 결성하고 반도체·디스플레이를 비롯한 AI 밸류체인 전반에 투자를 확대한다.KT그룹의 벤처캐피털인 KT인베스트먼트는 800억원 규모 '케이티과학기술혁신투자조합'을 결성했다고 23일 밝혔다. 2023년 당시 최대 규모로 결성한 645억원의 청년창업펀드를 넘어선 수치다.이 회사는 지난 8월 '2026년 과학기술혁신펀드' 출자사업에서 반도체·디스플레이 분야 위탁운용사(GP)로 선정됐다. 이번 투자조합에는 신한자산운용이 운용하는 과학기술혁신펀드가 앵커 출자자로 참여했고, KT·KT",
-   "source": "AI Times Korea",
-   "source_id": "aitimes-kr",
-   "region": "KR",
-   "group": "news",
-   "lang": "ko",
-   "published": "2026-12-23T11:36:42+00:00",
-   "topics": []
-  },
-  {
-   "id": "9c228742089b",
-   "title": "Experimental Parkinson’s therapy built with Alibaba AI model cleared for US clinical trials",
-   "url": "https://www.scmp.com/tech/tech-trends/article/3379154/experimental-parkinsons-therapy-built-alibaba-ai-model-cleared-us-clinical-trials",
-   "summary": "An experimental Parkinson’s disease therapy co-developed by researchers at Hangzhou-based West Lake University and Alibaba Group Holding’s Damo Academy has won US Food and Drug Administration (FDA) approval for first-in-human clinical trials. The drug, named ALC01, was developed using Qiyuan, a virtual stem cell artifi…",
-   "source": "SCMP Tech",
-   "source_id": "scmp-tech",
-   "region": "CN",
-   "group": "china",
-   "lang": "en",
-   "published": "2026-12-23T11:36:14+00:00",
-   "topics": [
-    "china",
-    "research"
-   ]
-  },
-  {
-   "id": "e3a2c3a11cac",
-   "title": "LGU+, 차량용 AI 에이전트 '익시 드라이빙' 출시",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218773",
-   "summary": "LG유플러스(대표 홍범식)는 차량용 AI 에이전트 '익시 드라이빙(ixi Driving)'을 출시했다고 23일 밝혔다.익시 드라이빙은 내년 1월 출시 예정인 KG모빌리티(KGM) 신형 렉스턴의 플러그인 하이브리드(PHEV)에 처음 탑재된다. 운전자와 대화로 차량 제어부터 생활 정보 검색까지 다양한 차량용 인포테인먼트(IVI) 기능을 지원한다.운전자가 \"아이가 잠들었어. 음악 끄고 길 안내 소리랑 화면 밝기 줄여줘\"라고 말하면 의도와 맥락을 파악해 복합 명령을 한 번에 처리한다. 좌석별 발화 위치를 구분해 전 좌석에서 음성 제어가 가",
-   "source": "AI Times Korea",
-   "source_id": "aitimes-kr",
-   "region": "KR",
-   "group": "news",
-   "lang": "ko",
-   "published": "2026-12-23T11:34:02+00:00",
-   "topics": []
-  },
-  {
-   "id": "917a676b8bc1",
-   "title": "Gemini’s new Google Messages integration can search and summarize your texts",
-   "url": "https://www.androidauthority.com/google-messages-gemini-connector-search-summarize-3749582/",
-   "summary": "This new connector is in beta and limited to Android users in the US, and only in English.",
-   "source": "Android Authority",
-   "source_id": "androidauthority",
-   "region": "US",
-   "group": "mobile",
-   "lang": "en",
-   "published": "2026-12-23T11:32:35+00:00",
-   "topics": [
-    "closed",
-    "usa",
-    "mobile"
-   ]
-  },
-  {
-   "id": "3a9489be2fcb",
-   "title": "Anthropic's AI agents are chaotic, paranoid, and maybe a risk to human control—or maybe not",
-   "url": "https://the-decoder.com/anthropics-ai-agents-are-chaotic-paranoid-and-maybe-a-risk-to-human-control-or-maybe-not/",
-   "summary": "Independent auditors at METR spent more than 10 weeks examining Anthropic's internal AI systems and sifting through more than 100 million work logs. They found no serious safety risk, but plenty of chaos: paranoid agents, made-up restrictions, and some 600,000 words of unsolicited confessions. As AI systems get harder …",
-   "source": "The Decoder",
-   "source_id": "decoder",
-   "region": "EU",
-   "group": "news",
-   "lang": "en",
-   "published": "2026-12-23T11:25:58+00:00",
-   "topics": [
-    "usa",
-    "agents"
-   ]
-  },
-  {
-   "id": "70d294fb66b5",
-   "title": "Nothing teases upcoming launches, including a laptop and foldable",
-   "url": "https://www.gsmarena.com/nothing_teases_upcoming_launches_including_a_laptop_and_foldable-news-76033.php",
-   "summary": "Nothing recently unveiled its Ear (note) earbuds and is tipped to launch a new smartphone before the end of the year. The company has now shared a new promotional video for the earbuds, which may have also hinted at its upcoming product launches. The promotional video for the Ear (note), shared on X, shows the AI-power…",
-   "source": "GSMArena",
-   "source_id": "gsmarena",
-   "region": "EU",
-   "group": "mobile",
-   "lang": "en",
-   "published": "2026-12-23T11:19:03+00:00",
-   "topics": [
-    "mobile"
-   ]
-  },
-  {
-   "id": "08975cee07d0",
-   "title": "Jensen Huang und Nvidia: Nun gibt es eine Notfalllösung - statt fixer Nachfolgeregelung",
-   "url": "https://t3n.de/news/jensen-huang-und-nvidia-nun-gibt-es-eine-notfallloesung-statt-fixer-nachfolgeregelung-1779927/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
-   "summary": "Nvidia-Chef Jensen Huang ist bekannt dafür, eine Nachfolgeplanung beim Chip-Konzern abzulehnen. Nach den Turbulenzen um den Mitgründer gibt es nun zumindest eine Notfalllösung. weiterlesen auf t3n.de",
-   "source": "t3n",
-   "source_id": "t3n-de",
-   "region": "EU",
-   "group": "news",
-   "lang": "de",
-   "published": "2026-12-23T11:15:55+00:00",
-   "topics": [
-    "nvidia"
-   ]
-  },
-  {
-   "id": "ef0a5bf41309",
-   "title": "농진청, 영농형 태양광 기술개발에 380억원 투입…작물별 표준 재배 기술 마련",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218819",
-   "summary": "농촌진흥청이 내년부터 5년간 380억원을 투입해 영농형 태양광 시설에 적합한 작물별 표준 재배 기술과 한국형 발전시설 구조를 개발한다. 한국에너지공단과 협력해 연구·실증 성과를 발전시설 시공 기준과 보급 지원사업에 반영하는 방안도 검토한다.농촌진흥청은 지난 17일 서울 한국프레스센터에서 한국에너지공단과 영농형 태양광 기술개발 및 보급 활성화를 위한 업무협약을 체결했다고 밝혔다.이번 협약은 17일 시행된 '영농형 태양광 발전사업의 활성화 및 지원에 관한 법률'에 맞춰 농업 생산 기반을 유지하면서 재생에너지 보급을 확대하기 위해 마련됐",
-   "source": "AI Times Korea",
-   "source_id": "aitimes-kr",
-   "region": "KR",
-   "group": "news",
-   "lang": "ko",
-   "published": "2026-12-23T11:10:00+00:00",
-   "topics": []
-  },
-  {
-   "id": "231abc015341",
-   "title": "索尼新专利曝光：让手柄提前预判玩家操作，降低输入延迟",
-   "url": "https://www.ithome.com/1/046/497.htm",
-   "summary": "IT之家 12 月 23 日消息，据科技媒体 TechPower Up 今天报道，索尼近日提交《多传感器手柄按键系统》专利申请，旨在通过多种传感器和 AI，预测玩家的按键输入操作， 让玩家无需完全按下按键 ， 就能触发输入信号 。 IT之家从原报道获悉，这项专利的基本思路是利用磁传感器（TMR 或霍尔技术）监测玩家动作，并在按键壳体底部安装磁传感器，同步内置小型神经网络，学习玩家的操作习惯。硬件和软件将分析采集数据，判断玩家是否有意按下按键，从而在机械开关实际触发前数毫秒发送输入信号。 传统的机械式按键仍会保留，用来提供按键手感，并充当判断输入正确 / 错误的证据。部分按键的金属表面还将集成电容触摸传感器，通过检测电容变化感知玩家手…",
-   "source": "IT之家",
-   "source_id": "ithome",
-   "region": "CN",
-   "group": "china",
-   "lang": "zh",
-   "published": "2026-12-23T11:05:04+00:00",
-   "topics": [
-    "china"
-   ]
-  },
-  {
-   "id": "8ea1c501c914",
-   "title": "Bite Size Town angespielt: OpenAI lässt die KI bauen und uns zubeißen",
-   "url": "https://www.golem.de/news/bite-size-town-angespielt-openai-laesst-die-ki-bauen-und-uns-zubeissen-2612-216690.html",
-   "summary": "In zwei Wochen hat OpenAI mit GPT-Ada und Epic Games ein 3D-Spiel entwickelt. Wir haben uns durch die erstaunlich schöne Spielwelt gefressen. Ein Hands-on von Peter Steinlechner ( Spiele-Entwicklung , KI )",
-   "source": "Golem.de",
-   "source_id": "golem-de",
-   "region": "EU",
-   "group": "news",
-   "lang": "de",
-   "published": "2026-12-23T11:02:02+00:00",
-   "topics": [
-    "usa"
-   ]
-  },
-  {
-   "id": "5798012d92f1",
-   "title": "让 ChatGPT 给你写一封年终信，可能是今年最流行的赛博算命",
-   "url": "https://www.ifanr.com/1704107?utm_source=rss&utm_medium=rss&utm_campaign",
-   "summary": "这个年末，AI 有话对你说 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-   "source": "爱范儿 ifanr",
-   "source_id": "ifanr",
-   "region": "CN",
-   "group": "china",
-   "lang": "zh",
-   "published": "2026-12-23T11:01:20+00:00",
-   "topics": [
-    "closed",
-    "china"
-   ]
-  },
-  {
-   "id": "f4e2e55a474d",
-   "title": "Vom Lärm der Drohnen bis zu extrem gefährlicher KI: Auf diese Technologien hätten wir 2026 gern verzichtet",
-   "url": "https://t3n.de/news/vom-laerm-der-drohnen-bis-zu-extrem-gefaehrlicher-ki-auf-diese-technologien-haetten-wir-dieses-jahr-gern-verzichtet-1779660/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
-   "summary": "Zum Abschluss küren wir die Technologien, die sich das Jahr 2026 hätte sparen können. Davon gab es so einige. Hier kommen unsere Top 6.Pünktlich zum Jahresende weiterlesen auf t3n.de",
-   "source": "t3n",
-   "source_id": "t3n-de",
-   "region": "EU",
-   "group": "news",
-   "lang": "de",
-   "published": "2026-12-23T11:00:46+00:00",
-   "topics": []
-  },
-  {
-   "id": "79787a0c9e47",
-   "title": "NVIDIAのジェンスン・フアンCEOが「なぜオープンソースがAIサイバーセキュリティに重要なのか」を語る、不倫騒動の後悔と教訓も",
-   "url": "https://gigazine.net/news/20261223-jensen-huang-nvidia-no-priors/",
-   "summary": "NVIDIAのジェンスン・フアンCEOがポッドキャスト番組「No Priors」に出演し、「不倫騒動についての後悔や教訓」「NVIDIAと国家安全保障」「なぜオープンソースがAIサイバーセキュリティにおいて重要なのか」などについて語りました。 続きを読む...",
-   "source": "GIGAZINE",
-   "source_id": "gigazine-jp",
-   "region": "JP",
-   "group": "news",
-   "lang": "ja",
-   "published": "2026-12-23T11:00:00+00:00",
-   "topics": [
-    "nvidia"
-   ]
-  },
-  {
-   "id": "7cbee2703f37",
-   "title": "アメリカ軍への攻撃に使用されたイラン製ドローンの残骸からNVIDIA製AIチップ発見",
-   "url": "https://gigazine.net/news/20261223-iranian-drones-nvidia-chips/",
-   "summary": "中東地域にあるアメリカ軍施設の攻撃に用いられたイラン製ドローンの残骸を調査したところ、NVIDIA製AIチップファミリーの「Jetson Orin」や「Jetson Thor」が搭載されていたことがわかりました。 続きを読む...",
-   "source": "GIGAZINE",
-   "source_id": "gigazine-jp",
-   "region": "JP",
-   "group": "news",
-   "lang": "ja",
-   "published": "2026-12-23T10:50:00+00:00",
-   "topics": [
-    "nvidia"
-   ]
-  },
-  {
-   "id": "165b7d93824f",
-   "title": "Креативная команда OpenAI наняла астролога для анализа сотрудников по знакам зодиака",
-   "url": "https://habr.com/ru/articles/1124104/?utm_campaign=1124104&utm_source=habrahabr&utm_medium=rss",
-   "summary": "Осенью этого года креативная команда OpenAI наняла астролога Эми Анджело для анализа сотрудников по знакам зодиака, пишет Business Insider со ссылкой на сотрудника американской компании. По его словам, разработчик ChatGPT потратил около 20 минут на совещание по планированию на 2027 год, обсуждая выводы Анджело. Помимо …",
-   "source": "Habr AI",
-   "source_id": "habr-ru",
-   "region": "RU",
-   "group": "news",
-   "lang": "ru",
-   "published": "2026-12-23T10:46:39+00:00",
-   "topics": [
-    "closed",
-    "usa"
-   ]
-  },
-  {
-   "id": "ff9723ab3572",
-   "title": "前理想“智驾一号位”郎咸朋已加盟？新石器回应：不予置评",
-   "url": "https://www.ithome.com/1/046/464.htm",
-   "summary": "IT之家 12 月 23 日消息，今日有传闻称，前理想汽车自动驾驶高级副总裁、被称为理想汽车“智驾一号位”的郎咸朋已在本月入职 L4 级无人配送头部企业新石器，获合伙人级别待遇。 据《上海证券报》报道，新石器内部人士表示， 对此“不予置评” 。 IT之家查询互联网公开资料获悉，郎咸朋本科毕业于沈阳化工学院，2010 年获得沈阳自动化所博士学位，后曾在方正集团和百度任职。2018 年 1 月作为智能驾驶部门首位员工加入理想汽车，主导搭建从 0 到 1 的智能驾驶自研体系。 在 2024 年智能汽车科技大会上，郎咸朋系统阐述了理想汽车自动驾驶的三阶段技术路线（有图 / 轻图 → 无图 NOA → 端到端 +VLM），并提出 AI 时代汽…",
-   "source": "IT之家",
-   "source_id": "ithome",
-   "region": "CN",
-   "group": "china",
-   "lang": "zh",
-   "published": "2026-12-23T10:44:03+00:00",
-   "topics": [
-    "china"
-   ]
-  },
-  {
-   "id": "74598437c993",
-   "title": "This $99 phone has a vibe-codable OS",
-   "url": "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os",
-   "summary": "Using AI to code your own custom apps is slowly taking off, and now there's a phone that lets you vibe-code almost all of its software. The $99 Violet Phone from Immortal Protocols is designed to offer an alternative to established operating systems like iOS, Android, and Linux, and instead ships with an open-source Vi…",
-   "source": "The Verge AI",
-   "source_id": "verge-ai",
-   "region": "US",
-   "group": "news",
-   "lang": "en",
-   "published": "2026-12-23T10:39:56+00:00",
-   "topics": [
-    "open",
-    "mobile"
-   ]
-  },
-  {
-   "id": "c6649938ac09",
-   "title": "宇树 G1-D 双臂人形机器人在汽配产线落地，承担多个工件上料与下料作业",
-   "url": "https://www.ithome.com/1/046/462.htm",
-   "summary": "IT之家 12 月 23 日消息，宇树科技今日宣布，前段时间，宇树科技成功将 G1-D 双臂人形机器人 部署到汽配工厂，承担汽车零部件生产中的 多任务多个工件上料与下料作业 。 官方表示，针对汽配生产中工件形态多、换产调试时间紧的特点，宇树科技依托 自研具身模型能力及具身工业解决方案 ， 在上下料技能跨工位复用方面取得突破 。结合少量数采数据和仿真与真机自进化能力，团队在较短时间内完成了多个上下料场景的部署与验证。 ▲ G1-D 从边缘提起柔性片材，夹持位置和抬升方向共同影响片材姿态 据介绍，宇树将 Code Agent 与宇树具身模型 结合，让机器人既能按流程作业，也能根据现场变化灵活调整动作。 Code Agent 采用 Cod…",
-   "source": "IT之家",
-   "source_id": "ithome",
-   "region": "CN",
-   "group": "china",
-   "lang": "zh",
-   "published": "2026-12-23T10:36:26+00:00",
-   "topics": [
-    "agents",
-    "robotics",
-    "china"
-   ]
-  },
-  {
-   "id": "30ec9f4a266d",
-   "title": "История о том, как Claude добавил 500 МГц RTX 3050",
-   "url": "https://habr.com/ru/companies/x-com/articles/1124096/?utm_campaign=1124096&utm_source=habrahabr&utm_medium=rss",
-   "summary": "Три года назад в сети писали про то, как один оверклокер поставил на GeForce RTX 3050 водоблок, доработал питание и поднял напряжение на графическом ядре. Интересно было то, что в 3DMark частота немного выросла, а в FurMark та же видеокарта стала работать даже медленнее. И чем выше поднимали напряжение, тем сильнее про…",
-   "source": "Habr AI",
-   "source_id": "habr-ru",
-   "region": "RU",
-   "group": "news",
-   "lang": "ru",
-   "published": "2026-12-23T10:34:17+00:00",
-   "topics": [
-    "closed"
-   ]
-  },
-  {
-   "id": "9947faaa0157",
-   "title": "Обзор 10 таск-трекеров для управления задачами в 2027 году: тестируем AI",
-   "url": "https://habr.com/ru/companies/yougile/articles/1124046/?utm_campaign=1124046&utm_source=habrahabr&utm_medium=rss",
-   "summary": "Что будет, если попросить AI организовать работу целой редакции? Одни сервисы за пару минут собрали рабочую доску с задачами и дедлайнами, другие заставили пожалеть, что не сделала всё сама. Разобралась, что умеет AI в десяти популярных таск-трекерах, что работает бесплатно и где пока проще обойтись без нейросетей. Чит…",
-   "source": "Habr AI",
-   "source_id": "habr-ru",
-   "region": "RU",
-   "group": "news",
-   "lang": "ru",
-   "published": "2026-12-23T10:33:22+00:00",
-   "topics": []
-  },
-  {
-   "id": "3ec07d0194f3",
-   "title": "物原科技发布 TensorAxiom，推动工业仿真迈入通用物理基础模型时代",
-   "url": "https://www.qbitai.com/2026/12/519067.html",
-   "summary": "TensorAxiom 探索物理 AI 全新的 Scaling 方向，在 12 个领域的 30 项仿真任务中达到工业级精度",
-   "source": "量子位 QbitAI",
-   "source_id": "qbitai",
-   "region": "CN",
-   "group": "china",
-   "lang": "zh",
-   "published": "2026-12-23T10:32:35+00:00",
-   "topics": [
-    "china"
-   ]
-  },
-  {
-   "id": "38eeaf914e6d",
-   "title": "Arbeit an Cyberabwehr: Hoster All-inkl.com warnt vor möglichen Ausfällen",
-   "url": "https://www.golem.de/news/arbeit-an-cyberabwehr-hoster-all-inkl-com-warnt-vor-moeglichen-ausfaellen-2612-216689.html",
-   "summary": "All-inkl.com implementiert aufgrund der angespannten Cyberbedrohungslage neue Schutzmaßnahmen. Die Kundschaft muss mit Einschränkungen rechnen. ( Cloud-Dienste , KI )",
-   "source": "Golem.de",
-   "source_id": "golem-de",
-   "region": "EU",
-   "group": "news",
-   "lang": "de",
-   "published": "2026-12-23T10:32:01+00:00",
-   "topics": []
-  },
-  {
-   "id": "08c83fbb6053",
-   "title": "A Former Student Tricked Me for a New York Times Story About AI. He Missed the Point",
-   "url": "https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/",
-   "summary": "The conversation around artificial intelligence and higher education shouldn’t just be about cheating.",
-   "source": "WIRED AI",
-   "source_id": "wired-ai",
-   "region": "US",
-   "group": "news",
-   "lang": "en",
-   "published": "2026-12-23T10:30:00+00:00",
-   "topics": []
-  },
-  {
-   "id": "e4a469378150",
-   "title": "Quoting Boris Cherny",
-   "url": "https://simonwillison.net/2026/Dec/23/boris-cherny/",
-   "summary": "When Claude Code launched in February 2025, Claude wrote a low single-digit percentage of the code merged at Anthropic. Fifteen months later, it wrote more than 80%. Today it’s nearly 100% , and I haven’t written a line by hand in over a year. [...] When I started the Claude Code team, we built six-month roadmaps to pl…",
-   "source": "Simon Willison",
-   "source_id": "simonw",
-   "region": "US",
-   "group": "insight",
-   "lang": "en",
-   "published": "2026-12-23T10:29:47+00:00",
-   "topics": [
-    "closed",
-    "usa",
-    "agents"
-   ]
-  },
-  {
-   "id": "1f0ecfb61239",
-   "title": "Устал учить пользователя задавать вопросы — сделай агента. Как мы собрали агентский поиск в ARAG",
-   "url": "https://habr.com/ru/companies/alfa/articles/1122470/?utm_campaign=1122470&utm_source=habrahabr&utm_medium=rss",
-   "summary": "Вокруг RAG который год идёт спор: нужен ли он вообще, если у моделей появились огромные контекстные окна и агенты, которые сами ходят по файлам. Создатель Claude Code Борис Черни рассказывал, что в ранних версиях пробовали RAG с локальной векторной базой, но обычные glob и grep в руках агента сработали лучше: есть выпу…",
-   "source": "Habr AI",
-   "source_id": "habr-ru",
-   "region": "RU",
-   "group": "news",
-   "lang": "ru",
-   "published": "2026-12-23T10:22:29+00:00",
-   "topics": [
-    "closed",
-    "agents"
-   ]
-  },
-  {
-   "id": "49416e7ebb88",
-   "title": "Apple im Jahresrückblick: Von Top-Hardware bis zum KI-Dilemma | Mac & i-Podcast",
-   "url": "https://www.heise.de/news/Apple-im-Jahresrueckblick-Von-Top-Hardware-bis-zum-KI-Dilemma-Mac-i-Podcast-11569895.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "summary": "Von Neo über Duo bis zum Touch-Mac: Spannende neue Hardware kollidiert mit einer hinterherhechelnden Siri AI. Wir blicken zurück auf das Apple-Jahr.",
-   "source": "heise online",
-   "source_id": "heise-de",
-   "region": "EU",
-   "group": "news",
-   "lang": "de",
-   "published": "2026-12-23T10:22:00+00:00",
-   "topics": [
-    "usa",
-    "mobile"
-   ]
-  },
-  {
-   "id": "86ca8dca4d54",
-   "title": "Token 支出暴涨约 6 倍，麦肯锡高管联系高用量员工、探讨削减空间",
-   "url": "https://www.ithome.com/1/046/457.htm",
-   "summary": "IT之家 12 月 23 日消息，据金融时报报道，麦肯锡正在限制其咨询顾问在 AI 方面的支出。目前，企业正采取措施遏制对这一技术的浪费性使用，以应对飙升的成本。 麦肯锡首席财务官尤瓦尔 · 阿茨蒙（Yuval Atsmon）和全球技术负责人凯特 · 斯马杰（Kate Smaje）已与公司内人工智能使用量最高的前 1% 的员工取得联系， 讨论其使用情况，并探讨是否有削减空间 。 该公司还开发了一个仪表盘，员工可以在其中查看自己消耗的“Token”数量及其对应成本，并将其与同事的使用基准进行对比。 其中一位知情人士表示，今年 1 月至 9 月间，麦肯锡的人工智能 Token 消耗量增长了 30 倍。在此期间， 相关的 Token 支出…",
-   "source": "IT之家",
-   "source_id": "ithome",
-   "region": "CN",
-   "group": "china",
-   "lang": "zh",
-   "published": "2026-12-23T10:19:26+00:00",
-   "topics": [
-    "china"
-   ]
-  },
-  {
-   "id": "7bd6485be6ce",
-   "title": "SpaceX 计划 2027 年采购约 2500 亿美元英伟达芯片，占后者预期销售额约三分之一",
-   "url": "https://www.ithome.com/1/046/455.htm",
-   "summary": "IT之家 12 月 23 日消息，据《纽约时报》今日报道，SpaceX 计划 2027 年采购价值约 2,500 亿美元 （IT之家注：现汇率约合 1.68 万亿元人民币） 的英伟达 AI 芯片。 知情人士称，这笔采购规模约相当于英伟达预计的 7,000 亿美元 （现汇率约合 4.7 万亿元人民币） 年度销售额的三分之一，显示 SpaceX 对英伟达 AI 芯片的依赖程度。 《纽约时报》指出，SpaceX 的人工智能业务高度依赖英伟达芯片，这些芯片主要用于建设和扩充 AI 数据中心。据知情人士透露，该公司旗下 AI 部门近期更名为 SpaceX Super Intelligence，其数据中心拥有约 200 万颗英伟达先进芯片。Sp…",
-   "source": "IT之家",
-   "source_id": "ithome",
-   "region": "CN",
-   "group": "china",
-   "lang": "zh",
-   "published": "2026-12-23T10:17:10+00:00",
-   "topics": [
-    "nvidia",
-    "china"
-   ]
-  },
-  {
-   "id": "a034b3c28ceb",
-   "title": "«Айтишник нам больше не нужен, у нас ИИ есть»: кейс о проблемах «вайб‑подхода» и роли Аналитика‑оператора ИИ",
-   "url": "https://habr.com/ru/articles/1124054/?utm_campaign=1124054&utm_source=habrahabr&utm_medium=rss",
-   "summary": "Привет, Хабр! Это моя первая статья, и в ней хочу поделиться кейсом из личного опыта «вайб‑подхода» в программировании и бизнесе, как я разгребал последствия и что я предпринял, чтобы такого не повторялось ни у кого! Меня зовут Дмитрий и уже почти 10 лет я работаю в аналитике бизнес‑процессов в Логистике, E‑com и Разра…",
-   "source": "Habr AI",
-   "source_id": "habr-ru",
-   "region": "RU",
-   "group": "news",
-   "lang": "ru",
-   "published": "2026-12-23T10:11:31+00:00",
-   "topics": []
-  },
-  {
-   "id": "f664986d559f",
-   "title": "我国重点行业 AI 整体渗透率突破 80%，已有 1245 款生成式人工智能服务完成备案",
-   "url": "https://www.ithome.com/1/046/453.htm",
-   "summary": "IT之家 12 月 23 日消息，今天，中国互联网络信息中心发布第 58 次《中国互联网络发展状况统计报告》。今年以来，我国人工智能产业延续高速增长态势， 重点行业的人工智能整体渗透率突破 80% 。 截至 2026 年 10 月，我国累计有 1245 款生成式人工智能服务完成备案 ，955 款生成式人工智能应用或功能完成登记。报告显示，截至 2026 年 9 月，我国生成式人工智能用户规模达 7.11 亿人，较 2025 年 12 月增长 1.09 亿人， 生成式人工智能普及率达 50.6% 。 IT之家从《报告》获悉，2026 年 1—9 月，我国网络消费规模稳步扩大，“人工智能 + 消费”加快培育消费新增长点。 网络购物用户规…",
-   "source": "IT之家",
-   "source_id": "ithome",
-   "region": "CN",
-   "group": "china",
-   "lang": "zh",
-   "published": "2026-12-23T10:10:57+00:00",
-   "topics": [
-    "china"
-   ]
-  },
-  {
-   "id": "faf98e20019f",
-   "title": "MWS Cloud Platform: Security Center, новые мощные LLM в Model Hub и другие обновления",
-   "url": "https://habr.com/ru/companies/mws/articles/1123756/?utm_campaign=1123756&utm_source=habrahabr&utm_medium=rss",
-   "summary": "Привет, Хабр! В декабре мы добавили две модели в GPT Model Hub, выпустили в общий доступ Network Load Balancer, запустили в Preview сервис Security Center. И это ещё не всё. Подробнее рассказываем далее. Читать далее",
-   "source": "Habr AI",
-   "source_id": "habr-ru",
-   "region": "RU",
-   "group": "news",
-   "lang": "ru",
-   "published": "2026-12-23T10:06:25+00:00",
-   "topics": []
-  },
-  {
-   "id": "0132484a4de1",
-   "title": "« Nous pensons qu’il y a bien pire » : après avoir passé au crible plus de 100 millions de sessions d’IA chez Anthropic, des évaluateurs admettent ne pas savoir si elles sont dignes de confiance",
-   "url": "https://www.numerama.com/tech/2406941-nous-pensons-quil-y-a-bien-pire-apres-avoir-passe-au-crible-plus-de-100-millions-de-sessions-dia-chez-anthropic-des-evaluateurs-admettent-ne-pas-savoir-si-elles-sont-dignes-de-con.html",
-   "summary": "Pendant deux mois et demi, les évaluateurs de METR ont eu accès aux coulisses d’Anthropic, presque comme des salariés. Ils ont lu ce que les IA se disent entre elles et glissé plus de 1 600 fausses attaques dans le système de surveillance, pour voir si quelqu’un s’en apercevrait. Malgré une immense quantité de données …",
-   "source": "Numerama",
-   "source_id": "numerama-fr",
-   "region": "EU",
-   "group": "news",
-   "lang": "fr",
-   "published": "2026-12-23T10:05:20+00:00",
-   "topics": [
-    "usa"
-   ]
-  },
-  {
-   "id": "21b463995901",
-   "title": "AI companies are raising billions for products few want",
-   "url": "https://sifted.eu/articles/ai-companies-are-raising-billions-for-products-nobody-wants/",
-   "summary": "",
-   "source": "Sifted",
-   "source_id": "sifted",
-   "region": "EU",
-   "group": "business",
-   "lang": "en",
-   "published": "2026-12-23T10:00:30+00:00",
-   "topics": []
-  },
-  {
-   "id": "7c2066b3106b",
-   "title": "Dieses Spiel wurde zu 99 Prozent von KI entwickelt – und ist ein Hit auf Steam",
-   "url": "https://t3n.de/news/spiel-99-prozent-ki-entwickelt-hit-auf-steam-1779882/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
-   "summary": "Auf Steam wird aktuell ein Spiel gefeiert, das zahlreiche Gamer:innen normalerweise verurteilen würden. Denn der Verantwortliche dahinter hat größtenteils KI für sein Spiel genutzt. Warum viele dennoch davon begeistert sind. weiterlesen auf t3n.de",
-   "source": "t3n",
-   "source_id": "t3n-de",
-   "region": "EU",
-   "group": "news",
-   "lang": "de",
-   "published": "2026-12-23T10:00:23+00:00",
-   "topics": []
-  },
-  {
-   "id": "8a3f8f7cfa59",
-   "title": "Most of you would buy a new NVIDIA Shield TV tomorrow, with one catch",
-   "url": "https://www.androidauthority.com/nvidia-shield-tv-poll-results-3749065/",
-   "summary": "Seven years of waiting, and Shield fans are still as keen as ever.",
-   "source": "Android Authority",
-   "source_id": "androidauthority",
-   "region": "US",
-   "group": "mobile",
-   "lang": "en",
-   "published": "2026-12-23T10:00:10+00:00",
-   "topics": [
-    "nvidia"
-   ]
-  },
-  {
-   "id": "20c17f5d04de",
-   "title": "Nvidia: Jensen Huang will keinen designierten Nachfolger benennen",
-   "url": "https://www.golem.de/news/nvidia-jensen-huang-will-keinen-designierten-nachfolger-benennen-2612-216687.html",
-   "summary": "Ein neues Führungsteam soll im Ernstfall bei Nvidia den Betrieb fortführen. Einen Nachfolger will Jensen Huang allerdings nicht bestimmen. ( Nvidia , KI )",
-   "source": "Golem.de",
-   "source_id": "golem-de",
-   "region": "EU",
-   "group": "news",
-   "lang": "de",
-   "published": "2026-12-23T09:59:01+00:00",
-   "topics": [
-    "nvidia"
-   ]
-  },
-  {
-   "id": "7e4d8df38dad",
-   "title": "« Époque formidable » ou « slop » : Anthropic publie d’un seul coup 222 notes de Claude sur la cryptographie et laisse les experts démêler le vrai du flou",
-   "url": "https://www.numerama.com/cyberguerre/2406947-epoque-formidable-ou-slop-anthropic-publie-dun-seul-coup-222-notes-de-claude-sur-la-cryptographie-et-laisse-les-experts-demeler-le-vrai-du-flou.html",
-   "summary": "Anthropic a publié d'un bloc des travaux signés par son IA Claude. Leur volume dépasse ce que les spécialistes peuvent relire à court terme.",
-   "source": "Numerama",
-   "source_id": "numerama-fr",
-   "region": "EU",
-   "group": "news",
-   "lang": "fr",
-   "published": "2026-12-23T09:56:42+00:00",
-   "topics": [
-    "closed",
-    "usa"
-   ]
-  },
-  {
-   "id": "ab9b2982e02b",
-   "title": "火山引擎 FORCE 观察：从好莱坞片场到中国农场，AI 落地的几笔经济账",
-   "url": "https://www.leiphone.com/category/industrynews/0x00iT69rM6gUiTf.html",
-   "summary": "这两天，2026 火山引擎 FORCE 原动力大会上，火山引擎披露了一组数据，2026 年，平台上年消耗超过万亿 Token 的企业已超过 500 家，是上一年的 5 倍。 为什么要用万亿 Token 来衡量企业 AI 的落地程度？ 在会后的群访中，火山引擎总裁谭待解释，单看 Token 消耗总量，很难判断增长究竟来自少数几家互联网大厂，还是来自更多行业、更多企业。而万亿 Token 俱乐部成员数量的增长，则能反映出有多少企业真正开始大规模使用 AI。 “企业都是非常精明的，他愿意付费而且付这么多，就说明大概率这些Tokens已经对他产生了价值。” 但并非所有企业都感受到了这份价值，眼下市场还有另外一番景象，一些企业因为迟迟看不到与…",
-   "source": "雷峰网 Leiphone",
-   "source_id": "leiphone",
-   "region": "CN",
-   "group": "china",
-   "lang": "zh",
-   "published": "2026-12-23T09:56:00+00:00",
-   "topics": [
-    "china"
    ]
   }
  ]
