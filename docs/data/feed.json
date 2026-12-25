@@ -1,7 +1,56 @@
 {
- "generated": "2026-12-25T18:54:10.639343+00:00",
- "count": 520,
+ "generated": "2026-12-25T21:54:27.459801+00:00",
+ "count": 494,
  "items": [
+  {
+   "id": "6041cb5cdd20",
+   "title": "Маршрутизатор, который сам чинит сеть: как я встроил ИИ-агента в свой продукт и написал для него свой харнес",
+   "url": "https://habr.com/ru/articles/1125370/?utm_campaign=1125370&utm_source=habrahabr&utm_medium=rss",
+   "summary": "Сначала поржать: отчёт агента о его первом рабочем дне . 126 обращений, пять языков. Пишешь ему «сайт открывается через раз» — и он идёт разбираться. Сам лезет в настройки, читает логи, гоняет проверки, находит причину и чинит. А потом ещё перепроверяет, что починил. Работает это на телефоне, на компьютере и на роутере…",
+   "source": "Habr AI",
+   "source_id": "habr-ru",
+   "region": "RU",
+   "group": "news",
+   "lang": "ru",
+   "published": "2026-12-25T20:38:28+00:00",
+   "topics": []
+  },
+  {
+   "id": "b7050c1b4b4e",
+   "title": "Список MCP серверов для подключения к Claude / ChatGPT",
+   "url": "https://habr.com/ru/articles/1125366/?utm_campaign=1125366&utm_source=habrahabr&utm_medium=rss",
+   "summary": "На Reddit наткнулся на интересный пост сооснователя ApyHub, который поделился подборкой из 25 MCP-интеграций, используемых им в повседневной работе. Напомню, MCP (Model Context Protocol) - протокол, позволяющий ИИ взаимодействовать с внешними сервисами, получать данные и выполнять действия в них. Читать далее",
+   "source": "Habr AI",
+   "source_id": "habr-ru",
+   "region": "RU",
+   "group": "news",
+   "lang": "ru",
+   "published": "2026-12-25T20:19:56+00:00",
+   "topics": [
+    "closed",
+    "agents"
+   ]
+  },
+  {
+   "id": "83e13fbf3dd8",
+   "title": "FlashCUA is a fast, open-source alternative to OpenAI's Skydive for computer use",
+   "url": "https://the-decoder.com/flashcua-is-a-fast-open-source-alternative-to-openais-skydive-for-computer-use/",
+   "summary": "Researchers at Carnegie Mellon University have unveiled FlashCUA, an open-source toolkit that turns open models into AI agents that can operate a computer in real time without specialized training. With FlashCUA, Qwen4-35B-A3B responds in about 100 milliseconds per step on a single B300 GPU, roughly twice as fast as Op…",
+   "source": "The Decoder",
+   "source_id": "decoder",
+   "region": "EU",
+   "group": "news",
+   "lang": "en",
+   "published": "2026-12-25T19:35:47+00:00",
+   "topics": [
+    "open",
+    "usa",
+    "china",
+    "nvidia",
+    "agents",
+    "research"
+   ]
+  },
   {
    "id": "794e3416a805",
    "title": "아마존, 600억원 들인 '알트먼 영화' 배급 포기...재시 CEO가 관람 후 논의",
@@ -3153,7 +3202,7 @@
   },
   {
    "id": "de973cd584e5",
-   "title": "Hey Mint",
+   "title": "HeyMint",
    "url": "https://www.producthunt.com/products/hey-mint",
    "summary": "Open-source voice assistant that lives in your Mac's notch Discussion | Link",
    "source": "Product Hunt AI",
@@ -7373,509 +7422,6 @@
    "topics": [
     "monetization"
    ]
-  },
-  {
-   "id": "fc24e1294db8",
-   "title": "Seattle’s inaugural AWS Quick User Group: smarter workdays with agentic AI",
-   "url": "https://aws.amazon.com/blogs/machine-learning/seattles-inaugural-aws-quick-user-group-smarter-workdays-with-agentic-ai/",
-   "summary": "A recap of the inaugural Seattle AWS Quick User Group meetup, where more than 120 attendees learned and built with agentic AI using AWS Quick, including a personal \"second brain\" that runs on your calendar and email and an app built and published in a single session.",
-   "source": "AWS Machine Learning",
-   "source_id": "aws-ml",
-   "region": "US",
-   "group": "lab",
-   "lang": "en",
-   "published": "2026-12-23T21:52:19+00:00",
-   "topics": [
-    "agents"
-   ]
-  },
-  {
-   "id": "1ee1ebed2a19",
-   "title": "[Перевод] Мы хотели добавить ИИ в клиентский чат, а в итоге разработали собственный мессенджер и сократили расходы на 73%",
-   "url": "https://habr.com/ru/articles/1124436/?utm_campaign=1124436&utm_source=habrahabr&utm_medium=rss",
-   "summary": "Привет, Хабр! Представьте, что вы продаёте светотехнику. Клиент пишет вам в чат на сайте с вопросом об освещении для своего проекта. Присылает чертёж в PDF и спецификацию в Excel. Вам нужно что-то уточнить у инженера, задать вопрос поставщику и вернуться к клиенту с коммерческим предложением. Где-то в середине разговор…",
-   "source": "Habr AI",
-   "source_id": "habr-ru",
-   "region": "RU",
-   "group": "news",
-   "lang": "ru",
-   "published": "2026-12-23T21:28:57+00:00",
-   "topics": []
-  },
-  {
-   "id": "20419c04c8cb",
-   "title": "AI-агент написал код, а сервис отвечает 503: как связать Git-дифф, health-check и логи",
-   "url": "https://habr.com/ru/articles/1124440/?utm_campaign=1124440&utm_source=habrahabr&utm_medium=rss",
-   "summary": "Когда AI-агент закончил задачу, зелёный статус контейнера ещё ничего не говорит об успехе деплоя. Разберём воспроизводимую схему диагностики 503: от HTTP-запроса до проверяемой гипотезы, не меняя продакшн вслепую. Читать далее",
-   "source": "Habr AI",
-   "source_id": "habr-ru",
-   "region": "RU",
-   "group": "news",
-   "lang": "ru",
-   "published": "2026-12-23T21:19:00+00:00",
-   "topics": []
-  },
-  {
-   "id": "70a5300718cf",
-   "title": "Anthropic: KI-Agenten entziehen sich der Überprüfung durch Menschen und KI-Modelle",
-   "url": "https://t3n.de/news/anthropic-ki-agenten-metr-1779960/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
-   "summary": "Eine Prüfung der KI-Modelle von Anthropic hat ergeben, dass sich KI-Agenten der Kontrolle durch Menschen und andere KI-Tools zunehmend entziehen könnten. Anthropic spielt die potenzielle Gefahr herunter, will aber Gegenmaßnahmen prüfen. weiterlesen auf t3n.de",
-   "source": "t3n",
-   "source_id": "t3n-de",
-   "region": "EU",
-   "group": "news",
-   "lang": "de",
-   "published": "2026-12-23T20:59:31+00:00",
-   "topics": [
-    "usa"
-   ]
-  },
-  {
-   "id": "a1e74513a2d2",
-   "title": "Anthropic's \"shadow company\" of AI agents shows just how weird the future of work could get",
-   "url": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/",
-   "summary": "No Anthropic employee has written their own code in months, says Samuel Marks, the company's head of scalable oversight. Instead, a vast fleet of agents handles most of the work. The agents exchange more messages among themselves each day than Reddit gets in comments, invent their own jargon, and enforce self-made rule…",
-   "source": "The Decoder",
-   "source_id": "decoder",
-   "region": "EU",
-   "group": "news",
-   "lang": "en",
-   "published": "2026-12-23T20:23:10+00:00",
-   "topics": [
-    "usa",
-    "agents"
-   ]
-  },
-  {
-   "id": "742468d06378",
-   "title": "Fastdive",
-   "url": "https://www.producthunt.com/products/fastdive",
-   "summary": "Talk to your Mac: it sees your screen and does the work Discussion | Link",
-   "source": "Product Hunt AI",
-   "source_id": "producthunt",
-   "region": "US",
-   "group": "launch",
-   "lang": "en",
-   "published": "2026-12-23T20:16:52+00:00",
-   "topics": []
-  },
-  {
-   "id": "169b7e9c9edf",
-   "title": "Офис агентов: как я заставил ИИ‑сотрудников сдавать работу с доказательствами",
-   "url": "https://habr.com/ru/articles/1124408/?utm_campaign=1124408&utm_source=habrahabr&utm_medium=rss",
-   "summary": "В прошлой статье я показывал нижний слой своей агентной инфраструктуры: локальный RAG на 72 тысячах чанков в SQLite и MCP-сервер, через который агент ходит за знаниями. Сегодня речь про слой повыше. Кто берёт задачу, кому её отдавать, сколько токенов на это ушло и как убедиться, что работа действительно сделана. Мне 22…",
-   "source": "Habr AI",
-   "source_id": "habr-ru",
-   "region": "RU",
-   "group": "news",
-   "lang": "ru",
-   "published": "2026-12-23T19:33:38+00:00",
-   "topics": [
-    "agents"
-   ]
-  },
-  {
-   "id": "e15dca39f1c8",
-   "title": "Как я проверял свой локальный AI на уязвимости и что нашёл",
-   "url": "https://habr.com/ru/articles/1124402/?utm_campaign=1124402&utm_source=habrahabr&utm_medium=rss",
-   "summary": "После статьи про локальный AI-контур (та, что прошла модерацию 6 ноября) мне в личку написали человек 10. Вопрос один: “А как ты проверяешь, что твой Ollama не утечёт?” Честный ответ: никак не проверял. Просто верил, что “раз на 127.0.0.1 — значит безопасно”. Потом я прочитал OWASP AI Testing Guide (Хакер #321) и понял…",
-   "source": "Habr AI",
-   "source_id": "habr-ru",
-   "region": "RU",
-   "group": "news",
-   "lang": "ru",
-   "published": "2026-12-23T19:09:58+00:00",
-   "topics": [
-    "open"
-   ]
-  },
-  {
-   "id": "02e7db959b85",
-   "title": "Gemini users report a strange voice change when setting alarms",
-   "url": "https://www.androidauthority.com/gemini-voice-alarm-3749812/",
-   "summary": "What is behind this unexpected voice change?",
-   "source": "Android Authority",
-   "source_id": "androidauthority",
-   "region": "US",
-   "group": "mobile",
-   "lang": "en",
-   "published": "2026-12-23T19:04:34+00:00",
-   "topics": [
-    "closed"
-   ]
-  },
-  {
-   "id": "d1631d21f53e",
-   "title": "Knowledge Distillation as Conditional Generation",
-   "url": "https://huggingface.co/papers/2507.14503",
-   "summary": "Knowledge distillation (KD) typically transfers knowledge by matching paired teacher and student representations or predictions, overlooking potential variations in the predictability of teacher knowledge from student representations. In this paper, we reformulate KD as a conditional generative problem and propose Cond…",
-   "source": "HF Daily Papers",
-   "source_id": "hf-papers",
-   "region": "US",
-   "group": "research",
-   "lang": "en",
-   "published": "2026-12-23T19:00:00+00:00",
-   "topics": [
-    "github",
-    "image",
-    "research"
-   ],
-   "points": 1
-  },
-  {
-   "id": "d2ad3d264883",
-   "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
-   "url": "https://huggingface.co/papers/2612.41450",
-   "summary": "Recursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats the process. As agent harnesses increasingly shape how language models use context, tools, and feedback, evolving those harnesses offers a plausible near-term way to realize this loop. But can today's…",
-   "source": "HF Daily Papers",
-   "source_id": "hf-papers",
-   "region": "US",
-   "group": "research",
-   "lang": "en",
-   "published": "2026-12-23T19:00:00+00:00",
-   "topics": [
-    "agents",
-    "closed",
-    "open",
-    "research"
-   ],
-   "points": 26
-  },
-  {
-   "id": "a858e89cd5e5",
-   "title": "Do LLM Reviewers Favor LLM-Rewritten Papers? Evidence from Neutral and Acceptance-Maximizing Rewrites",
-   "url": "https://huggingface.co/papers/2612.41229",
-   "summary": "LLMs increasingly help both write and review scientific papers. This overlap raises a fairness question: do LLM reviewers favor LLM-rewritten manuscripts over human-written versions of the same work? Such a preference could disadvantage authors who do not use LLMs, even when the science is unchanged. A deeper concern i…",
-   "source": "HF Daily Papers",
-   "source_id": "hf-papers",
-   "region": "US",
-   "group": "research",
-   "lang": "en",
-   "published": "2026-12-23T19:00:00+00:00",
-   "topics": [
-    "business",
-    "closed",
-    "research"
-   ],
-   "points": 3
-  },
-  {
-   "id": "357fbcb31d2d",
-   "title": "World2Code: Rethinking the Role of Video Diffusion in Code World Models",
-   "url": "https://huggingface.co/papers/2612.41084",
-   "summary": "Video world models leverage video diffusion models to generate dynamic and interactive virtual worlds, yet struggle to maintain persistent world states and causal consistency. Code World Models (CWMs) address these challenges through executable code and explicit 3D proxies. However, their reliance on detailed geometric…",
-   "source": "HF Daily Papers",
-   "source_id": "hf-papers",
-   "region": "US",
-   "group": "research",
-   "lang": "en",
-   "published": "2026-12-23T19:00:00+00:00",
-   "topics": [
-    "agents",
-    "image",
-    "research",
-    "video"
-   ],
-   "points": 1
-  },
-  {
-   "id": "709df0bd3d79",
-   "title": "What Drives On-Policy Self-Distillation? From Privileged Information to Epistemic Contrast",
-   "url": "https://huggingface.co/papers/2612.40749",
-   "summary": "On-Policy Self-Distillation (OPSD) offers an appealing approach to improving the reasoning capabilities of large language models by leveraging privileged context, such as reference solutions or environment feedback. However, recent studies show that such context does not reliably improve reasoning and can even degrade …",
-   "source": "HF Daily Papers",
-   "source_id": "hf-papers",
-   "region": "US",
-   "group": "research",
-   "lang": "en",
-   "published": "2026-12-23T19:00:00+00:00",
-   "topics": [
-    "policy",
-    "research"
-   ],
-   "points": 5
-  },
-  {
-   "id": "42963276d2ab",
-   "title": "From Policies to Systems: Characterizing and Optimizing Embodied AI Execution with EmbodiedPerf",
-   "url": "https://huggingface.co/papers/2612.40954",
-   "summary": "Embodied AI policies are increasingly capable, but their growing computational demands strain robots' limited onboard compute and energy budgets. Improving efficiency requires a systematic understanding of execution costs and bottlenecks. Yet existing evaluations (1) lack comparable measurement, (2) overlook co-executi…",
-   "source": "HF Daily Papers",
-   "source_id": "hf-papers",
-   "region": "US",
-   "group": "research",
-   "lang": "en",
-   "published": "2026-12-23T19:00:00+00:00",
-   "topics": [
-    "business",
-    "github",
-    "nvidia",
-    "policy",
-    "research",
-    "robotics"
-   ],
-   "points": 3
-  },
-  {
-   "id": "b320e92be7bb",
-   "title": "The 2KB Token: Attending Directly to a Shared Cross-Layer KV Cache",
-   "url": "https://huggingface.co/papers/2612.40502",
-   "summary": "Long-context LLM inference is bottlenecked by the KV cache. On Qwen3-4B, storing one token's keys and values in bf16 takes 147 KB, so a 24 GB GPU runs out of memory at just four concurrent 32k-token sequences (and at two on Llama-3.1-8B). We compress all layers' keys and values of a token 64-72x into a single shared 2 …",
-   "source": "HF Daily Papers",
-   "source_id": "hf-papers",
-   "region": "US",
-   "group": "research",
-   "lang": "en",
-   "published": "2026-12-23T19:00:00+00:00",
-   "topics": [
-    "china",
-    "nvidia",
-    "open",
-    "research"
-   ],
-   "points": 8
-  },
-  {
-   "id": "26aa350856be",
-   "title": "Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning",
-   "url": "https://huggingface.co/papers/2612.41432",
-   "summary": "Large language models (LLMs) can explain an algorithm far better than they can execute it themselves in text. Instead, we ask the LLM to write a single step of the algorithm into the weights of a block, and a looped transformer repeats the block as many times as the input needs. We call this looped weight-space program…",
-   "source": "HF Daily Papers",
-   "source_id": "hf-papers",
-   "region": "US",
-   "group": "research",
-   "lang": "en",
-   "published": "2026-12-23T19:00:00+00:00",
-   "topics": [
-    "github",
-    "research"
-   ],
-   "points": 7
-  },
-  {
-   "id": "ccaf457a9037",
-   "title": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
-   "url": "https://huggingface.co/papers/2612.41291",
-   "summary": "Coding agents can now turn natural language descriptions into playable 3D games. Over many turns of dialogue, users add new requirements and revise or withdraw earlier ones. Testing the latest request can miss a broken feature. Reusing every earlier test can penalize a change the user requested. We introduce 3DGameAgen…",
-   "source": "HF Daily Papers",
-   "source_id": "hf-papers",
-   "region": "US",
-   "group": "research",
-   "lang": "en",
-   "published": "2026-12-23T19:00:00+00:00",
-   "topics": [
-    "agents",
-    "research"
-   ],
-   "points": 92
-  },
-  {
-   "id": "d366370c32a9",
-   "title": "WEDex: Can Frontier Models Control Two Dexterous Hands in the Real World?",
-   "url": "https://huggingface.co/papers/2612.40532",
-   "summary": "We present WEDex, a real-world benchmark in which frontier models control a bimanual robot with two five-fingered hands. Every model uses the same harness: at each decision it sees three camera images and a text state report and answers with tool calls that locate points, move the arms and shape the hands. We evaluate …",
-   "source": "HF Daily Papers",
-   "source_id": "hf-papers",
-   "region": "US",
-   "group": "research",
-   "lang": "en",
-   "published": "2026-12-23T19:00:00+00:00",
-   "topics": [
-    "closed",
-    "github",
-    "research",
-    "robotics"
-   ],
-   "points": 3
-  },
-  {
-   "id": "d074e8e3f9e4",
-   "title": "RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents",
-   "url": "https://huggingface.co/papers/2612.41368",
-   "summary": "Reliable execution of long-horizon LLM agents in complex tool-use environments depends decisively on the surrounding agent harness - the scaffold governing prompts, planning, tools, memory, and context engineering. We address this in RSI-Galaxy (Evolve, Scale and Internalize Harness for General Agents), a recursive sel…",
-   "source": "HF Daily Papers",
-   "source_id": "hf-papers",
-   "region": "US",
-   "group": "research",
-   "lang": "en",
-   "published": "2026-12-23T19:00:00+00:00",
-   "topics": [
-    "agents",
-    "china",
-    "mobile",
-    "open",
-    "research"
-   ],
-   "points": 30
-  },
-  {
-   "id": "6b3ccf03c6d0",
-   "title": "DreamTamer: From Lucky Samples to Reliable Futures in Action Conditioned World Models",
-   "url": "https://huggingface.co/papers/2612.39173",
-   "summary": "Action-conditioned world models (ACWMs) predict future observations from past frames and robot actions, and are increasingly used in place of real-world interaction for policy learning, planning, and evaluation. In these settings, a prediction is useful only if it faithfully reflects the consequences of the given actio…",
-   "source": "HF Daily Papers",
-   "source_id": "hf-papers",
-   "region": "US",
-   "group": "research",
-   "lang": "en",
-   "published": "2026-12-23T19:00:00+00:00",
-   "topics": [
-    "business",
-    "github",
-    "policy",
-    "research",
-    "robotics"
-   ],
-   "points": 4
-  },
-  {
-   "id": "f9e4ce18613c",
-   "title": "CADFlow: Evaluating Multimodal Agents on Productivity Tasks via Professional CAD Workflows",
-   "url": "https://huggingface.co/papers/2612.41332",
-   "summary": "Multimodal large language models are increasingly deployed as agents for professional work, making it essential to evaluate whether advances in their capabilities translate into reliable completion of workflows traditionally carried out by human experts. We study this question through computer-aided design (CAD), a rep…",
-   "source": "HF Daily Papers",
-   "source_id": "hf-papers",
-   "region": "US",
-   "group": "research",
-   "lang": "en",
-   "published": "2026-12-23T19:00:00+00:00",
-   "topics": [
-    "agents",
-    "business",
-    "research"
-   ],
-   "points": 8
-  },
-  {
-   "id": "2be061ea3290",
-   "title": "State in Plain Words: How Language Reshapes Work Across LLM Agent Handoffs",
-   "url": "https://huggingface.co/papers/2612.40097",
-   "summary": "LLM agents build on prior work, whether resuming their own tasks or collaborating with others. Natural language offers a flexible way to carry working state across stages. Yet even an agent with a perfect understanding of the past must decide what to carry forward before it knows what will matter next. Each handoff sel…",
-   "source": "HF Daily Papers",
-   "source_id": "hf-papers",
-   "region": "US",
-   "group": "research",
-   "lang": "en",
-   "published": "2026-12-23T19:00:00+00:00",
-   "topics": [
-    "agents",
-    "research"
-   ],
-   "points": 9
-  },
-  {
-   "id": "b2d19bbb6081",
-   "title": "Can Video Models Retake Dynamic Scenes from Extreme Viewpoints?",
-   "url": "https://huggingface.co/papers/2612.41441",
-   "summary": "Camera redirection aims to replay a monocular source video along a target trajectory. Recent video models generate plausible redirected videos, but evaluations miss clear failures. A generated video may ignore the trajectory, distort the moving subject, or misplace it in the target view. Reliable evaluation needs refer…",
-   "source": "HF Daily Papers",
-   "source_id": "hf-papers",
-   "region": "US",
-   "group": "research",
-   "lang": "en",
-   "published": "2026-12-23T19:00:00+00:00",
-   "topics": [
-    "business",
-    "research"
-   ],
-   "points": 12
-  },
-  {
-   "id": "0c5ad0ca17c2",
-   "title": "WAM Beats VLA on Most Tasks in a Controlled Comparison",
-   "url": "https://huggingface.co/papers/2612.41454",
-   "summary": "Comparisons between vision-language-action models (VLAs) and world action models (WAMs) usually conflate differences in pretrained backbones, action experts, and training data. We present a controlled comparison built on two pretrained backbones of comparable scale: Qwen3-VL-8B, and Wan2.2-TI2V-5B with its frozen 5.7B …",
-   "source": "HF Daily Papers",
-   "source_id": "hf-papers",
-   "region": "US",
-   "group": "research",
-   "lang": "en",
-   "published": "2026-12-23T19:00:00+00:00",
-   "topics": [
-    "business",
-    "china",
-    "github",
-    "research",
-    "robotics",
-    "video"
-   ],
-   "points": 12
-  },
-  {
-   "id": "ece5925190a1",
-   "title": "PixRenderer: VAE-Free Streaming Generative Reference Rendering",
-   "url": "https://huggingface.co/papers/2612.41443",
-   "summary": "Generative reference renderers turn the rough output of a game engine or simulator into photorealistic video. Interactive use asks for efficiency, since each chunk must appear with little delay, and for controllability, since a reference can be anything from a precise depth map to a few coarse boxes. The 3D VAE in curr…",
-   "source": "HF Daily Papers",
-   "source_id": "hf-papers",
-   "region": "US",
-   "group": "research",
-   "lang": "en",
-   "published": "2026-12-23T19:00:00+00:00",
-   "topics": [
-    "nvidia",
-    "research"
-   ],
-   "points": 24
-  },
-  {
-   "id": "091103a2166f",
-   "title": "Nesterov Policy Optimization",
-   "url": "https://huggingface.co/papers/2612.41057",
-   "summary": "Reinforcement learning (RL) with verifiable rewards substantially improves the reasoning ability of large language models (LLMs), yet realistic off-policy training, characterized by asynchronous rollouts, policy staleness, and training-inference mismatch, exposes a sharp trade-off between advancing task-specific capabi…",
-   "source": "HF Daily Papers",
-   "source_id": "hf-papers",
-   "region": "US",
-   "group": "research",
-   "lang": "en",
-   "published": "2026-12-23T19:00:00+00:00",
-   "topics": [
-    "agents",
-    "github",
-    "policy",
-    "research"
-   ],
-   "points": 9
-  },
-  {
-   "id": "e0a82b505d38",
-   "title": "MoRA-World: A World Robots Can Practice In",
-   "url": "https://huggingface.co/papers/2612.40964",
-   "summary": "Robot learning depends on environments in which to collect data, train policies, and evaluate their performance. On real robots, hardware costs and repeated scene resets make it difficult to run many trials in parallel. We present MoRA-World, a hybrid neural simulator that combines video generation with explicit 3D gui…",
-   "source": "HF Daily Papers",
-   "source_id": "hf-papers",
-   "region": "US",
-   "group": "research",
-   "lang": "en",
-   "published": "2026-12-23T19:00:00+00:00",
-   "topics": [
-    "agents",
-    "business",
-    "china",
-    "policy",
-    "research",
-    "robotics",
-    "video"
-   ],
-   "points": 14
-  },
-  {
-   "id": "42776e00fb78",
-   "title": "Organizational AGI: From Autonomous Agents to Self-Evolving Organizations",
-   "url": "https://huggingface.co/papers/2612.31967",
-   "summary": "Human civilization achieves major breakthroughs in science, engineering, and global commerce not through isolated individuals, but through lasting organizations whose clear roles, shared memory, and operating rules outlive any single member. By contrast, modern AI research still concentrates capability inside standalon…",
-   "source": "HF Daily Papers",
-   "source_id": "hf-papers",
-   "region": "US",
-   "group": "research",
-   "lang": "en",
-   "published": "2026-12-23T19:00:00+00:00",
-   "topics": [
-    "agents",
-    "business",
-    "research"
-   ],
-   "points": 59
   }
  ]
 }
