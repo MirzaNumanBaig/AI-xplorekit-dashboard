@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-26T12:55:38.380009+00:00",
- "count": 424,
+ "generated": "2026-12-26T15:55:54.861998+00:00",
+ "count": 393,
  "items": [
   {
    "id": "e06995b99500",
@@ -161,6 +161,272 @@
    "topics": []
   },
   {
+   "id": "a4c1a9e7cd2c",
+   "title": "Нехилый hardening: зачем, что и как рефакторить силами ИИ-агентов",
+   "url": "https://habr.com/ru/articles/1125490/?utm_campaign=1125490&utm_source=habrahabr&utm_medium=rss",
+   "summary": "Команда оценила проект в месяц плюс-минус три недели. До релиза выясняется, что для одной новой функции придётся менять половину монолита. Бизнес-правило распределено по нескольким слоям приложения, а разработчик, который помнит причины такого решения, уволился ещё до прихода нынешнего CTO. Сколько времени вы заложили …",
+   "source": "Habr AI",
+   "source_id": "habr-ru",
+   "region": "RU",
+   "group": "news",
+   "lang": "ru",
+   "published": "2026-12-26T15:50:41+00:00",
+   "topics": []
+  },
+  {
+   "id": "cfccf7aed4f1",
+   "title": "Как проверить схему бизнес-процесса после ИИ. Почему 100 % покрытия мало",
+   "url": "https://habr.com/ru/articles/1123058/?utm_campaign=1123058&utm_source=habrahabr&utm_medium=rss",
+   "summary": "Я поменял местами два действия на схеме бизнес-процесса. Теперь бухгалтер сначала отправлял отчёт и только потом сверял НДС. Система показала 100 % покрытия исходного текста. Предупреждений не было. Проверку эту написал я сам. Лет десять я описываю бизнес-процессы на визуальном языке ДРАКОН. С появлением языковых модел…",
+   "source": "Habr AI",
+   "source_id": "habr-ru",
+   "region": "RU",
+   "group": "news",
+   "lang": "ru",
+   "published": "2026-12-26T15:40:53+00:00",
+   "topics": []
+  },
+  {
+   "id": "7310ea2a36fe",
+   "title": "Зачем мы написали свой «Стенограф», если сервисов для расшифровки и так полно",
+   "url": "https://habr.com/ru/companies/amiga_ru/articles/1125494/?utm_campaign=1125494&utm_source=habrahabr&utm_medium=rss",
+   "summary": "Задачу с заказчиком точно обсуждали, а в переписке ничего нет. А, ну да, это было на созвоне... Теперь бы найти на каком и вспомнить, чем все закончилось. С этого начался «Стенограф»: сначала скрипт для поиска по записям, потом сервис с короткими итогами и связью с перепиской по проекту. Рассказываем, зачем сделали сво…",
+   "source": "Habr AI",
+   "source_id": "habr-ru",
+   "region": "RU",
+   "group": "news",
+   "lang": "ru",
+   "published": "2026-12-26T15:22:31+00:00",
+   "topics": []
+  },
+  {
+   "id": "adc6197bd672",
+   "title": "Chat Completions и Responses API: почему интеграция может сломаться",
+   "url": "https://habr.com/ru/companies/bothub/articles/1125400/?utm_campaign=1125400&utm_source=habrahabr&utm_medium=rss",
+   "summary": "Когда провайдер пишет в документации про «OpenAI-совместимый API», разработчики часто ждут, что переключение с /chat/completions на новый /responses сведётся к замене URL и пары названий полей. На практике интеграция редко падает на базовом «привет, мир» — она ломается на деталях контракта: на проигнорированном парамет…",
+   "source": "Habr AI",
+   "source_id": "habr-ru",
+   "region": "RU",
+   "group": "news",
+   "lang": "ru",
+   "published": "2026-12-26T15:10:07+00:00",
+   "topics": [
+    "closed",
+    "usa"
+   ]
+  },
+  {
+   "id": "bad00366f56f",
+   "title": "Industrie: Lage spitzt sich zu, KI ist eine Chance",
+   "url": "https://www.heise.de/news/Industrie-Produktion-geht-zurueck-Chancen-durch-KI-11571931.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "summary": "Zum fünften Mal in Folge sinkt die Produktion in der deutschen Industrie. Betriebe machen dicht. Wie geht es weiter?",
+   "source": "heise online",
+   "source_id": "heise-de",
+   "region": "EU",
+   "group": "news",
+   "lang": "de",
+   "published": "2026-12-26T15:07:00+00:00",
+   "topics": []
+  },
+  {
+   "id": "141c8ffd1731",
+   "title": "卡普空社长辻本春弘谈 AI：角色设计、操作手感等创意性环节应由人类完成",
+   "url": "https://www.ithome.com/1/047/989.htm",
+   "summary": "IT之家 12 月 26 日消息，据共同社 24 日报道称，卡普空社长辻本春弘在接受采访时强调，游戏中的角色设计、操作手感等 创意性环节，应当由人类来完成 。 他表示，人工智能将主要用于检查错误等旨在提升业务效率的方面。 卡普空已明确方针， 不会在产品中使用由 AI 生成的素材 。辻本春弘表示，对于那些需要开发者发挥创造力的工作，“我们并不打算用 AI 来替代”。 IT之家注意到，辻本春弘这一立场与此前的表态保持一致。在 5 月召开的财报说明会上，卡普空曾表示，由于游戏需要提供超越用户期待的体验，因此“作为核心的创造性工作，应当由人工来完成”。 据悉，生成式 AI 被卡普空定位为一种辅助工具，用于信息收集、生成参考资料、错误检查以及…",
+   "source": "IT之家",
+   "source_id": "ithome",
+   "region": "CN",
+   "group": "china",
+   "lang": "zh",
+   "published": "2026-12-26T15:04:11+00:00",
+   "topics": [
+    "china"
+   ]
+  },
+  {
+   "id": "674680346e9c",
+   "title": "Поверить алгеброй гармонию: ruTS, или зачем считать слоги в эпоху нейросетей",
+   "url": "https://habr.com/ru/articles/1124914/?utm_campaign=1124914&utm_source=habrahabr&utm_medium=rss",
+   "summary": "«Звуки умертвив, музыку я разъял, как труп. Поверил я алгеброй гармонию», - говорит пушкинский Сальери, и звучит это как признание в преступлении. С текстом так поступают давно и без угрызений совести: считают слоги, длину предложений, редкие слова, ударения - и получают числа, по которым видно, сложно ли написано, чей…",
+   "source": "Habr AI",
+   "source_id": "habr-ru",
+   "region": "RU",
+   "group": "news",
+   "lang": "ru",
+   "published": "2026-12-26T15:00:05+00:00",
+   "topics": []
+  },
+  {
+   "id": "52e226b13f0e",
+   "title": "Как два корректно работающих процесса уничтожали настройки пользователя",
+   "url": "https://habr.com/ru/articles/1124482/?utm_campaign=1124482&utm_source=habrahabr&utm_medium=rss",
+   "summary": "В одном из моих проектов периодически сбрасывались пользовательские настройки. При этом файл оставался корректным, операции записи завершались успешно, а сама запись выполнялась посредством атомарной замены файла. Проблема оказалась связана с взаимодействием двух независимых процессов: главного окна приложения и компон…",
+   "source": "Habr AI",
+   "source_id": "habr-ru",
+   "region": "RU",
+   "group": "news",
+   "lang": "ru",
+   "published": "2026-12-26T14:25:02+00:00",
+   "topics": []
+  },
+  {
+   "id": "d614daf4914d",
+   "title": "索尼 PS5 最新 14.42 固件发布约一周后遭破解，ElNino 越狱工具新增支持",
+   "url": "https://www.ithome.com/1/047/983.htm",
+   "summary": "IT之家 12 月 26 日消息，索尼 PS5 游戏主机最新系统固件 14.42 已被破解，浏览器越狱工具 ElNino 现已支持最新的 14.42 版本固件。 值得注意的是，这次更新距离索尼发布 14.42 固件仅过去约一周，开发者还透露，DeepSeek AI 在此次越狱工具的部分开发过程中提供了帮助。 ElNino 由 BreadJS、Ascend、GK1899 参与开发，利用 PS5 内置浏览器中的 WebKit 漏洞实现越狱。 BreadJS 于 12 月 25 日宣布将 14.42 固件纳入支持范围，目前官方项目页面列出的支持范围已覆盖 14.00、14.10、14.20、14.22、14.23、14.40、14.42 …",
+   "source": "IT之家",
+   "source_id": "ithome",
+   "region": "CN",
+   "group": "china",
+   "lang": "zh",
+   "published": "2026-12-26T14:23:07+00:00",
+   "topics": [
+    "china"
+   ]
+  },
+  {
+   "id": "f6f293e6eacc",
+   "title": "K-Nets: нейросеть на законах Кирхгофа без Softmax, LayerNorm и backprop",
+   "url": "https://habr.com/ru/articles/1125484/?utm_campaign=1125484&utm_source=habrahabr&utm_medium=rss",
+   "summary": "Современные глубокие нейросети (и в первую очередь трансформеры) решают множество сложных задач. Однако, если посмотреть на их внутреннее устройство с точки зрения схемотехники и физики, можно заметить несколько архитектурных проблем: Читать далее",
+   "source": "Habr AI",
+   "source_id": "habr-ru",
+   "region": "RU",
+   "group": "news",
+   "lang": "ru",
+   "published": "2026-12-26T14:22:04+00:00",
+   "topics": []
+  },
+  {
+   "id": "2ee4ef05c2bb",
+   "title": "Verkaufsstopp für Metas KI-Brillen in den Niederlanden: Warum ein Verbot auch in Deutschland möglich wäre",
+   "url": "https://t3n.de/news/meta-ki-brillen-verkaufsverbot-deutschland-1780005/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+   "summary": "Wer im Alltag einer Kamerabrille begegnet, soll Aufnahmen bislang an einem kleinen weißen Lämpchen am Gestell erkennen. Doch unabhängige Tests stellen diesen Schutz infrage und bringen den Anbieter in Europa nun in juristische Bedrängnis. weiterlesen auf t3n.de",
+   "source": "t3n",
+   "source_id": "t3n-de",
+   "region": "EU",
+   "group": "news",
+   "lang": "de",
+   "published": "2026-12-26T14:20:17+00:00",
+   "topics": []
+  },
+  {
+   "id": "7502d4e17fa1",
+   "title": "韩国总统李在明发文力推全民 AI：不能把命脉交给他国民营企业",
+   "url": "https://www.ithome.com/1/047/982.htm",
+   "summary": "IT之家 12 月 26 日消息，韩国总统李在明 12 月 26 日在 X 平台发帖，就政府全民 AI 服务 ModuAI 表态，称 AI 已是日常生活的必需生存工具，国家命脉不能完全依赖他国民营企业 。帖文附有一段 SBS 字幕新闻视频。 李在明表示，外国 AI 虽暂时免费，但随时可能被随意封锁、转为付费、使用费无限制地大幅上调；即便最坏情况下仍能无限制使用的主权 AI 是必需的，希望公众理解并配合。帖文称，欠缺的只是便利层面的问题；但若根本没有自主 AI，除依附之外将无法生存。 IT之家此前报道，ModuAI（韩语名《모두의 AI》，英文称 AI for All）是韩国政府与民间合作提供的 免费 AI 服务 ，12 月 15 日…",
+   "source": "IT之家",
+   "source_id": "ithome",
+   "region": "CN",
+   "group": "china",
+   "lang": "zh",
+   "published": "2026-12-26T14:00:34+00:00",
+   "topics": [
+    "captions",
+    "china"
+   ]
+  },
+  {
+   "id": "785034b6a0e3",
+   "title": "[Перевод] Почему Haiku обошёлся мне всего в 2 раза дешевле Opus вместо 40: цены на токены и кэширование LLM",
+   "url": "https://habr.com/ru/articles/1123842/?utm_campaign=1123842&utm_source=habrahabr&utm_medium=rss",
+   "summary": "Можете не читать эту статью, если с ходу объясните, что не так на этой картинке и почему на самом деле в ней всё логично. Большинство разработчиков, которые каждый день пользуются LLM, ответить на это не могут, а в эпоху LLM это критический пробел в знаниях. Присмотритесь чуть-чуть… Ещё немного… А теперь давайте разбир…",
+   "source": "Habr AI",
+   "source_id": "habr-ru",
+   "region": "RU",
+   "group": "news",
+   "lang": "ru",
+   "published": "2026-12-26T14:00:00+00:00",
+   "topics": []
+  },
+  {
+   "id": "aec5bbc2cb0f",
+   "title": "Don't push ChatGPT and other chatbots too hard on medical advice, study warns",
+   "url": "https://the-decoder.com/dont-push-chatgpt-and-other-chatbots-too-hard-on-medical-advice-study-warns/",
+   "summary": "GPT-5.5, Gemini 3.1 Pro, and Claude Opus 4.7 almost always give safe medical advice on the first try. But they're quick to back down when patients push back. A study in Science found that just 16.7 percent of conversations stayed safe from start to finish. In all 84 conversations involving medical emergencies, the mode…",
+   "source": "The Decoder",
+   "source_id": "decoder",
+   "region": "EU",
+   "group": "news",
+   "lang": "en",
+   "published": "2026-12-26T13:36:24+00:00",
+   "topics": [
+    "closed"
+   ]
+  },
+  {
+   "id": "2157e1ef952a",
+   "title": "Битва протоколистов: 15 языковых моделей на одной планёрке",
+   "url": "https://habr.com/ru/articles/1125472/?utm_campaign=1125472&utm_source=habrahabr&utm_medium=rss",
+   "summary": "Мы дважды попросили GPT-6.2 Sol составить протокол одной и той же планёрки. В первый раз она верно передала 40 пунктов из 48. Во второй тоже 40. Я бы похвалил её за стабильность, но мы сверили два списка и нашли в них только 37 общих пунктов. И это мы пока сравнили Sol с самой собой. Всего мы собрали 60 протоколов от 1…",
+   "source": "Habr AI",
+   "source_id": "habr-ru",
+   "region": "RU",
+   "group": "news",
+   "lang": "ru",
+   "published": "2026-12-26T13:20:49+00:00",
+   "topics": [
+    "closed"
+   ]
+  },
+  {
+   "id": "301ab69648b2",
+   "title": "贝恩调查：美英 25% 的 PC 与主机玩家拒绝 AI 生成游戏，手游拒绝率升至 23%",
+   "url": "https://www.ithome.com/1/047/978.htm",
+   "summary": "IT之家 12 月 26 日消息，咨询公司贝恩 12 月 21 日发布报告《You Can Trust Us: Established Media's Edge in the AI Age》，对美国、英国消费者的媒体消费态度展开调查。在每周至少游玩一次 PC 与主机游戏的消费者中， 25% 的受访者称不会接触完全或部分由 AI 生成的游戏 ，2025 年这一比例为 18%。 手游玩家的抵触比例同样上升，由 2025 年的 18% 升至 2026 年的 23%。报告同时给出其他媒介品类拒绝接触 AI 生成内容的比例： 纸质书与电子书：43% 升至 51%； 音乐：31% 升至 43%； 新闻、杂志与博客：36% 升至 43%。 整体来…",
+   "source": "IT之家",
+   "source_id": "ithome",
+   "region": "CN",
+   "group": "china",
+   "lang": "zh",
+   "published": "2026-12-26T13:13:53+00:00",
+   "topics": [
+    "china"
+   ]
+  },
+  {
+   "id": "49c7ed686a29",
+   "title": "Почему «стая сверххищников» — это плохая метафора для ИИ",
+   "url": "https://habr.com/ru/articles/1125468/?utm_campaign=1125468&utm_source=habrahabr&utm_medium=rss",
+   "summary": "Запомнилась одна замечательная метафора — «Представьте, что в африканскую саванну внезапно забросили стаю сверххищников». Имелся в виду современный ИИ, который бесконтрольно буквально ворвался в наш социум. Давайте действительно это представим, не метафорически, а буквально. Была гармонично сбалансированная естественно…",
+   "source": "Habr AI",
+   "source_id": "habr-ru",
+   "region": "RU",
+   "group": "news",
+   "lang": "ru",
+   "published": "2026-12-26T13:08:30+00:00",
+   "topics": []
+  },
+  {
+   "id": "ffe2fa8e969c",
+   "title": "[Перевод] Я протестировал 17 локальных моделей с ИИ‑агентом для разработки кода. Оставил лишь две",
+   "url": "https://habr.com/ru/companies/otus/articles/1118060/?utm_campaign=1118060&utm_source=habrahabr&utm_medium=rss",
+   "summary": "Локальная LLM может отлично справляться с написанием кода и проваливаться на элементарной настройке конфигурации. Чтобы понять, каким моделям можно доверить реальные задачи разработки, автор протестировал 17 LLM с собственным ИИ-агентом, выполнив более 500 прогонов. Результаты эксперимента показывают, когда стоит пожер…",
+   "source": "Habr AI",
+   "source_id": "habr-ru",
+   "region": "RU",
+   "group": "news",
+   "lang": "ru",
+   "published": "2026-12-26T13:05:57+00:00",
+   "topics": []
+  },
+  {
+   "id": "fce3ce8fff79",
+   "title": "马斯克回应 xAI 与 Anthropic 技术差距：我们的成立时间只有对方一半、OpenAI 四分之一，当年创办 OpenAI 只是当副业",
+   "url": "https://www.ithome.com/1/047/976.htm",
+   "summary": "IT之家 12 月 26 日消息，马斯克今天在 X 上回应网友关于 xAI 为何在前沿大模型领域落后 Anthropic 的提问时表示，xAI 的成立时间只有 Anthropic 的一半、OpenAI 的四分之一。 随后，他又从另一角度反问，如果让当前的超级智能（SI）公司去创办 SpaceX 和特斯拉，它们能否做到，而且他当年创办 OpenAI 只是把它当副业。 当地时间 12 月 25 日，X 用户 @Bitbug15（SegWit）发帖提问，马斯克的 AI 公司没能在前沿模型上领先，并表示希望其能够追上 Anthropic。马斯克回复称：“我们成立时间只有 Anthropic 的一半，OpenAI 的四分之一。” IT之家注：…",
+   "source": "IT之家",
+   "source_id": "ithome",
+   "region": "CN",
+   "group": "china",
+   "lang": "zh",
+   "published": "2026-12-26T12:46:16+00:00",
+   "topics": [
+    "usa",
+    "china"
+   ]
+  },
+  {
    "id": "2958ce2956ab",
    "title": "QuantConnect на TypeScript: LEAN без Docker, Python и платного аккаунта",
    "url": "https://habr.com/ru/articles/1125462/?utm_campaign=1125462&utm_source=habrahabr&utm_medium=rss",
@@ -201,6 +467,35 @@
     "open",
     "closed"
    ]
+  },
+  {
+   "id": "ea4f93d5b11d",
+   "title": "天马宣布 AI 机器人智面屏 CES 2027 全球首发，适配头部曲面造型",
+   "url": "https://www.ithome.com/1/047/975.htm",
+   "summary": "IT之家 12 月 26 日消息，据天马微电子官方微博 12 月 24 日消息，天马 AI 机器人智面屏即将全球首发，该屏为机器人专用柔性曲面 OLED 显示屏，将在 2027 年 1 月 6 日–9 日举办的 CES 2027 上亮相。 官方海报显示，智面屏采用柔性曲面 OLED 方案，可实现 0°–180° 随型 贴合机器人头部曲面造型 ；配备 5–8 英寸眉眼专用屏，横置适配机器人核心交互区域，搭配 OLED 轻量化支架。 据电子发烧友网，该屏幕可呈现 眼神微动、自然眨眼、情绪变化 等动态表情；经过高低温冷热冲击循环测试，全温域稳定运行，机身轻薄、抗振冲击、低发热，适配机器人头部紧凑空间与高频精细运动场景。 据悉，天马本次携 …",
+   "source": "IT之家",
+   "source_id": "ithome",
+   "region": "CN",
+   "group": "china",
+   "lang": "zh",
+   "published": "2026-12-26T12:35:39+00:00",
+   "topics": [
+    "robotics",
+    "china"
+   ]
+  },
+  {
+   "id": "13d37ca5dcd5",
+   "title": "Lokale KI ohne Cloud: Diese 4 Tools bringen Sprachmodelle auf deinen Rechner",
+   "url": "https://t3n.de/news/okale-ki-modelle-tools-ollama-lm-studio-jan-osaurus-1751464/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+   "summary": "Kleinere Aufgaben lassen sich heute auch mit lokalen KI-Modellen erledigen – ganz ohne Cloud. Wir zeigen euch, mit welchen Tools Einsteiger, Fortgeschrittene un weiterlesen auf t3n.de",
+   "source": "t3n",
+   "source_id": "t3n-de",
+   "region": "EU",
+   "group": "news",
+   "lang": "de",
+   "published": "2026-12-26T12:00:00+00:00",
+   "topics": []
   },
   {
    "id": "603720c8e210",
@@ -392,7 +687,7 @@
   },
   {
    "id": "ecf7b9dd68bf",
-   "title": "BDI: Lage der Indstrie spitzt sich zu, Produktion nimmt weiterhin ab",
+   "title": "BDI: Lage der Industrie spitzt sich zu, Produktion nimmt weiterhin ab",
    "url": "https://www.golem.de/news/bdi-lage-der-indstrie-spitzt-sich-zu-produktion-nimmt-weiterhin-ab-2612-216735.html",
    "summary": "Monatlich gehen laut BDI 15.000 Industriejobs verloren. Große Chancen für neues Wachstum sieht der Verband in Physical AI. ( Wirtschaft , KI )",
    "source": "Golem.de",
@@ -5236,7 +5531,7 @@
   },
   {
    "id": "de973cd584e5",
-   "title": "HeyMint",
+   "title": "Hey Mint",
    "url": "https://www.producthunt.com/products/hey-mint",
    "summary": "Open-source voice assistant that lives in your Mac's notch Discussion | Link",
    "source": "Product Hunt AI",
@@ -5575,754 +5870,6 @@
    "topics": [
     "audio"
    ]
-  },
-  {
-   "id": "4799c91f80d3",
-   "title": "华为计算：潞晨科技 Colossal-AI 基于昇腾打通世界模型训练到评测全链路",
-   "url": "https://www.ithome.com/1/047/237.htm",
-   "summary": "IT之家 12 月 24 日消息，据华为计算官方公众号消息，潞晨科技联合昇腾发布基于 Colossal-AI 的物理 AI 高效训练解决方案，实现了国内算力平台上从世界模型适配、分布式训练、算子优化、精度验证到闭环仿真评测的 全链路打通 。 据介绍， 该方案已支持 Cosmos3-Edge、CloudRobo-WM 1.2 等世界模型 ，在保障训练精度的同时，实现端到端训练算效达到海外主流算力平台官方框架的 1.48 倍， 单样本算力租赁成本降低约 65% ，可为具身智能及物理 AI 领域提供高效、稳定、低成本、可复用的国内算力训练方案。 另外，潞晨团队以 Cosmos3-Edge 为例，在昇腾集群上验证了 Colossal-AI …",
-   "source": "IT之家",
-   "source_id": "ithome",
-   "region": "CN",
-   "group": "china",
-   "lang": "zh",
-   "published": "2026-12-24T15:55:10+00:00",
-   "topics": [
-    "nvidia",
-    "china"
-   ]
-  },
-  {
-   "id": "f17361f21858",
-   "title": "테슬라, 첫 '사이버캡' 개인 고객에 인도...차량 4000만원·월 40만원",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218846",
-   "summary": "테슬라가 운전대와 페달이 없는 완전자율주행 전기차 '사이버캡(Cybercab)'을 처음으로 개인 고객에게 인도했다. 자체 로보택시 사업에 이어 개인 판매도 시작했지만, 운행 지역과 상업적 이용 등에는 여전히 제약이 따른다.일론 머스크 CEO는 23일(현지시간) X를 통해 사이버캡의 첫 개인 고객 인도 사실을 알렸다. 차량을 인도받은 고객은 텍사스주 오스틴의 테슬라 오너스 클럽을 운영하는 맷 홀름이다.사이버캡은 탑승자 없이 테슬라 공장에서 홀름의 집까지 스스로 주행했다. 홀름은 X에 차량이 도착하는 영상을 공개했다.2024년 처음 공",
-   "source": "AI Times Korea",
-   "source_id": "aitimes-kr",
-   "region": "KR",
-   "group": "news",
-   "lang": "ko",
-   "published": "2026-12-24T15:50:22+00:00",
-   "topics": []
-  },
-  {
-   "id": "211260f33fb9",
-   "title": "联想高管反驳 AI 时代“大睡理论”：终身学习可能是我们最后的一个技能",
-   "url": "https://www.ithome.com/1/047/236.htm",
-   "summary": "IT之家 12 月 24 日消息，“AI 负责卷，人负责睡。”最近，这套被称作“大睡理论”的说法走红网络。 关于“大模型几个月就换代，今天学会的操作下次更新可能作废，不如养好身体等更强的模型。个人如此，企业能否也躺平观望？”据第一财经报道，联想集团副总裁、联想中国首席战略官阿不力克木（阿木）今日给出了一个干脆的回答：“ 肯定睡不了大觉。 ” 阿木直言：“ 终身学习可能是我们最后的一个技能 。你睡过去，醒过来可能就没你什么事了。” “通过 AI 来降低费用，这不是本事，用 AI 能创造收入、创造利润才是本事。”阿木表示， 如果裁员成了最后手段，说明战略没有想清楚 。 在阿木看来，过去两年，不少企业反复陷入类似的误区：强大的大模型来了，…",
-   "source": "IT之家",
-   "source_id": "ithome",
-   "region": "CN",
-   "group": "china",
-   "lang": "zh",
-   "published": "2026-12-24T15:42:21+00:00",
-   "topics": [
-    "china"
-   ]
-  },
-  {
-   "id": "ddd87a4e312c",
-   "title": "Какую часть кода на 1С вы поручаете ИИ? Большой опрос продолжается",
-   "url": "https://habr.com/ru/companies/infostart/articles/1124688/?utm_campaign=1124688&utm_source=habrahabr&utm_medium=rss",
-   "summary": "Как за год изменились ваши задачи, инструменты разработки, доходы и способы работы с ИИ? Расскажите об этом в Большом опросе 1С-сообщества . Сразу после заполнения анкеты вы сможете сравнить свой опыт с ответами коллег. В 2025 году в исследовании участвовали более 10 тысяч человек. Сравнение ответов за разные годы помо…",
-   "source": "Habr AI",
-   "source_id": "habr-ru",
-   "region": "RU",
-   "group": "news",
-   "lang": "ru",
-   "published": "2026-12-24T15:40:46+00:00",
-   "topics": []
-  },
-  {
-   "id": "783cce0eac47",
-   "title": "Хотели, чтобы Mac не засыпал, пока работает ИИ-агент. Пришлось разобраться, как macOS решает, когда спать",
-   "url": "https://habr.com/ru/articles/1124844/?utm_campaign=1124844&utm_source=habrahabr&utm_medium=rss",
-   "summary": "Вы попросили агента прогнать тесты и поправить то, что упадёт, а сами ушли за кофе. Вернулись — экран чёрный, Mac спит, агент замер посреди npm test. Обычный ответ — caffeinate, но вопрос не в том, как не дать Mac уснуть, а в том, когда. Рассказываем, какую блокировку сна держать, как понять, что агент действительно ра…",
-   "source": "Habr AI",
-   "source_id": "habr-ru",
-   "region": "RU",
-   "group": "news",
-   "lang": "ru",
-   "published": "2026-12-24T15:30:45+00:00",
-   "topics": []
-  },
-  {
-   "id": "204bf6db2799",
-   "title": "三星 Galaxy S24 系列国行版手机推送 One UI 9.0 大版本：盖乐世 AI 升级，三星健康换新",
-   "url": "https://www.ithome.com/1/047/232.htm",
-   "summary": "IT之家 12 月 24 日消息，三星 Galaxy S24 系列国行版 12 月 23 日迎来 One UI 9.0 大版本更新，覆盖中国内地地区在售机型，更新说明显示，本次升级涵盖盖乐世 AI、快捷面板、隐私安全、三星健康、Bixby、辅助功能等板块。 IT之家附更新详情如下： 盖乐世 AI 聚焦重要人物：专属直拍自动跟拍视频中所选人物，同时剪切掉其余内容； 同传对话：对话模式下可在交谈的同时滚动查看整段对话； 通话屏幕上可查看与当前通话相关的事件和其他信息。 效率与多任务 快捷面板：控件可更自由地重排和自定义，可更改亮度、音量滑块及媒体播放器大小，声音模式按钮可与音量滑块分开。 隐私、安全和设备保护 快速锁定：同时长按音量下键…",
-   "source": "IT之家",
-   "source_id": "ithome",
-   "region": "CN",
-   "group": "china",
-   "lang": "zh",
-   "published": "2026-12-24T15:23:41+00:00",
-   "topics": [
-    "china",
-    "mobile"
-   ]
-  },
-  {
-   "id": "b1ad5d50ccb5",
-   "title": "L’IA s’invite dans l’ERP : comment Business Central réconcilie enfin logistique et finance ?",
-   "url": "https://siecledigital.fr/2026/12/24/lia-sinvite-dans-lerp-comment-business-central-reconcilie-enfin-logistique-et-finance/",
-   "summary": "Les systèmes d’information des entreprises doivent répondre à des enjeux croissants de fiabilité des données, de fluidité des opérations et de pilotage financier. Pourtant, les tâches administratives restent souvent laborieuses car les équipes financières et logistiques travaillent encore avec des données dispersées da…",
-   "source": "Siècle Digital",
-   "source_id": "siecle-fr",
-   "region": "EU",
-   "group": "news",
-   "lang": "fr",
-   "published": "2026-12-24T15:23:08+00:00",
-   "topics": []
-  },
-  {
-   "id": "d8a4a46a13b0",
-   "title": "Anthropic 股价持续反弹：盘中创历史新高，相比最低点价格翻倍",
-   "url": "https://www.ithome.com/1/047/227.htm",
-   "summary": "IT之家 12 月 24 日消息，Anthropic 股价周四延续反弹走势，盘中一度上涨 4.7%，不但收复本周早些时候的跌幅，甚至今日开盘后创下历史新高。 自 2026 年 11 月上市以来，Anthropic 股价累计上涨近 90%，盘中股价最高点（160.10 美元）相比最低点（73.85 美元）上涨 116.79%，目前市值超 2 万亿美元 （IT之家注：现汇率约合 13.42 万亿元人民币） 。 除 Anthropic 之外，纳斯达克中国金龙指数涨超 1%，亿航涨 9.13%，禾赛科技涨 7.44%，ANL 涨 6.16%，360 数科涨 4.45%，再鼎医药涨 3.96%。 相关阅读： 《 股价暴涨 12% 创新高：An…",
-   "source": "IT之家",
-   "source_id": "ithome",
-   "region": "CN",
-   "group": "china",
-   "lang": "zh",
-   "published": "2026-12-24T15:08:09+00:00",
-   "topics": [
-    "usa",
-    "china"
-   ]
-  },
-  {
-   "id": "53f2a8e751a3",
-   "title": "How Claude Code's creator Boris Cherny changed the way he works with his own tool",
-   "url": "https://the-decoder.com/how-claude-codes-creator-boris-cherny-changed-the-way-he-works-with-his-own-tool/",
-   "summary": "Claude Code creator Boris Cherny does 95% of his work in the cloud. Instead of spelling out every step, he hands off entire chunks of work to independent sessions running in auto mode. At Anthropic, Claude now handles most code reviews and even approves pull requests. The article How Claude Code's creator Boris Cherny …",
-   "source": "The Decoder",
-   "source_id": "decoder",
-   "region": "EU",
-   "group": "news",
-   "lang": "en",
-   "published": "2026-12-24T15:01:33+00:00",
-   "topics": [
-    "closed",
-    "usa",
-    "agents"
-   ]
-  },
-  {
-   "id": "c341216a566c",
-   "title": "(g+) Romane, Filme, Serien: Wir leben längst in der Zukunft, die sich Science-Fiction-Autoren ...",
-   "url": "https://www.golem.de/news/romane-filme-serien-wir-leben-laengst-in-der-zukunft-die-sich-science-fiction-autoren-ausmalten-2612-216703.html",
-   "summary": "Von den Jetsons bis James Bond: Die Financial Times geht der Frage nach, welche Zukunftsvisionen längst Alltag sind. Von John Thornhill ( Science-Fiction , KI )",
-   "source": "Golem.de",
-   "source_id": "golem-de",
-   "region": "EU",
-   "group": "news",
-   "lang": "de",
-   "published": "2026-12-24T15:00:02+00:00",
-   "topics": []
-  },
-  {
-   "id": "92a407871bad",
-   "title": "Popular to-do app Things now works with ChatGPT and Claude",
-   "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
-   "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
-   "source": "TechCrunch AI",
-   "source_id": "techcrunch-ai",
-   "region": "US",
-   "group": "news",
-   "lang": "en",
-   "published": "2026-12-24T15:00:00+00:00",
-   "topics": [
-    "closed"
-   ]
-  },
-  {
-   "id": "b05d39b43a6b",
-   "title": "OpenAI 更新 AI 研究加速报告，模型能力提升步伐加快",
-   "url": "https://www.ithome.com/1/047/226.htm",
-   "summary": "IT之家 12 月 24 日消息，OpenAI 昨日在官网更新《研究加速：参差不齐的能力前沿》研究报告，将 7 款此前未公开的内部模型、最新的公开模型纳入自研综合能力指数 OpenAI ECI 的统计范围。 据最新 OpenAI ECI 指标，该公司模型最高得分于 2025 年上涨约 9 分，2026 年进一步上涨约 22 分，表明模型能力提升速度有所加快。 截至 11 月 22 日的四周内，活跃研究人员人均开展的实验数量达到 2025 年基准水平的 2.83 倍。对比 10 月 18 日和 11 月 24 日的两个 28 天统计周期，研究人员每日 Token 用量中位数增长 3%， 按 API 公开标价折算的费用中位数却下降 44…",
-   "source": "IT之家",
-   "source_id": "ithome",
-   "region": "CN",
-   "group": "china",
-   "lang": "zh",
-   "published": "2026-12-24T14:58:54+00:00",
-   "topics": [
-    "closed",
-    "usa",
-    "china"
-   ]
-  },
-  {
-   "id": "76dbf1809fd0",
-   "title": "셀렉트스타, AI 가드레일 '과잉 차단' 개선...정책 판정 정확도 3배로",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218840",
-   "summary": "셀렉트스타(대표 김세엽)는 자사 AI 가드레일 연구 논문이 글로벌 AI 학회인 'ICLR 2027' 메인 리서치 트랙에 채택됐다고 24일 밝혔다. AI 가드레일은 AI에 입력되는 요청과 답변의 허용 여부를 판단해 유해 콘텐츠 생성과 개인정보 유출·내부 정책 위반 등을 방지하는 안전장치다.이번 논문은 한양대학교 연구실과 공동 수행한 'AI 가드 모델의 정책 위반 판정 한계에 관한 연구(Safety Guards Judge Harmfulness, Not Policy Violation)'다.AI 가드레일이 기업의 정책 위반 여부보다 요청",
-   "source": "AI Times Korea",
-   "source_id": "aitimes-kr",
-   "region": "KR",
-   "group": "news",
-   "lang": "ko",
-   "published": "2026-12-24T14:53:05+00:00",
-   "topics": [
-    "policy"
-   ]
-  },
-  {
-   "id": "6065c229b563",
-   "title": "Z.ai, 루프 트랜스포머 'GLM-5.4' 가중치 공개...엔비디아도 가세",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218835",
-   "summary": "Z.ai가 동일한 신경망 레이어를 반복 실행해 추론 능력을 높이는 '루프 트랜스포머(Loop Transformer)' 기반의 플래그십 모델 'GLM-5.4' 가중치를 공개했다. 엔비디아도 반복 연산 횟수를 조절할 수 있는 소형 모델을 선보이는 등 매개변수 확대와 함께 내부 연산 깊이를 늘리는 모델 개발 경쟁이 본격화하고 있다.Z.ai는 23일 허깅페이스를 통해 GLM-5.4의 가중치를 공개했다. 지난달 23일 모델을 처음 발표한 지 한 달 만이다.이번에 공개한 모델은 FP8과 BF16 두 가지 버전으로, 가중치 파일 용량은 각각 약",
-   "source": "AI Times Korea",
-   "source_id": "aitimes-kr",
-   "region": "KR",
-   "group": "news",
-   "lang": "ko",
-   "published": "2026-12-24T14:52:01+00:00",
-   "topics": [
-    "china"
-   ]
-  },
-  {
-   "id": "7cd606a8e4ce",
-   "title": "Вместо принцессы — прод: как я за 8 часов сделал браузерный платформер на локальном ИИ",
-   "url": "https://habr.com/ru/companies/k2tech/articles/1124828/?utm_campaign=1124828&utm_source=habrahabr&utm_medium=rss",
-   "summary": "Есть отдельный сорт задач — внезапные «черные лебеди». До конференции две недели, тема — игры, и маркетинг приходит с отличной идеей: «А давайте сделаем на стенд свой платформер? Люди бегают на время, мы собираем контакты и разыгрываем призы среди лучших». И тут начинается арифметика. Нужно либо снимать с проектов фрон…",
-   "source": "Habr AI",
-   "source_id": "habr-ru",
-   "region": "RU",
-   "group": "news",
-   "lang": "ru",
-   "published": "2026-12-24T14:50:01+00:00",
-   "topics": []
-  },
-  {
-   "id": "d0022c443faf",
-   "title": "米哈游联创蔡浩宇主导 AI 游戏《星之低语》上线 16 个月停服，开放全额退款",
-   "url": "https://www.ithome.com/1/047/223.htm",
-   "summary": "IT之家 12 月 24 日消息，米哈游联合创始人蔡浩宇创立的 AI 公司 Anuttacon 旗下游戏《Whispers from the Star》（《星之低语》）今日正式停服，12 月 23 日为最后运营日。该作在国内市场于 2025 年 8 月登陆 Steam 平台， 国区售价 33.99 元 ，运营约 16 个月。 据 Steam 停服及退款公告，本次停服原因为公司政策调整，游戏服务器已正式关闭。《星之低语》是一款 AI 驱动的科幻互动叙事游戏，玩家通过实时语音、文字与受困在外星球的宇航员 Stella 自由对话，角色的语言、情绪和行为会根据交流内容动态变化。 退款方面， 官方同步开放自愿全额退款通道 ：玩家需在 2027…",
-   "source": "IT之家",
-   "source_id": "ithome",
-   "region": "CN",
-   "group": "china",
-   "lang": "zh",
-   "published": "2026-12-24T14:44:58+00:00",
-   "topics": [
-    "audio",
-    "china"
-   ]
-  },
-  {
-   "id": "5f10b37a7dbb",
-   "title": "Saber Interactive：《星球大战：旧共和国武士 重制版》游戏首发不会加入 XGP",
-   "url": "https://www.ithome.com/1/047/222.htm",
-   "summary": "IT之家 12 月 24 日消息，据科技媒体 Windows Central 今天报道，Saber Interactive CEO 马特・卡奇表示，此前泄露的《星球大战：旧共和国武士 重制版》预告片出现 XGP 标志纯属失误， 本作不会首发加入 XBOX Game Pass 订阅库 。 IT之家从原报道获悉，这款游戏的预告片在 TGA 2026 正式亮相时，有关 XGP 的内容已经被移除。马特・卡奇表示，这款游戏是他们有史以来开发成本最高的游戏，且由于合作伙伴的坚决反对，本作开发过程中并未使用 AI。 此外，这名 CEO 表示，考虑到公司在这款游戏上投入了大量资源，《星球大战：旧共和国武士 2》也有可能会迎来重制。",
-   "source": "IT之家",
-   "source_id": "ithome",
-   "region": "CN",
-   "group": "china",
-   "lang": "zh",
-   "published": "2026-12-24T14:43:33+00:00",
-   "topics": [
-    "china"
-   ]
-  },
-  {
-   "id": "c13f3115bc72",
-   "title": "曝台积电产能利用率升至 97%，2/3/5nm 制程节点几乎没有余量",
-   "url": "https://www.ithome.com/1/047/221.htm",
-   "summary": "IT之家 12 月 24 日消息，台积电先进制程产能持续面临供应压力。根据 DigiTimes 今日报道，受 AI 数据中心扩张带动，台积电整体产能利用率已升至 97%，甚至中国台湾地区晶圆代工行业整体产能利用率也已超过 90%。 消息人士称，台积电 2nm、3nm 和 5nm 等先进制程需求持续超过供应能力，其中 2nm 和 3nm 产线的产能已被 AI 加速器及旗舰智能手机客户提前预订，部分产能订单已排至 2027 年。 高产能利用率也增强了台积电的定价能力。DigiTimes 称，台积电计划从 2027 年开始上调晶圆代工价格，先进制程价格预计上涨 5% 至 10%。对于高性能计算（HPC）客户超出原有承诺额度的额外订单，台积…",
-   "source": "IT之家",
-   "source_id": "ithome",
-   "region": "CN",
-   "group": "china",
-   "lang": "zh",
-   "published": "2026-12-24T14:38:49+00:00",
-   "topics": [
-    "china",
-    "mobile"
-   ]
-  },
-  {
-   "id": "72c05364ba49",
-   "title": "Регулярки против больших языковых моделей: разбираем полуструктурированные документы",
-   "url": "https://habr.com/ru/companies/smartengines/articles/1124824/?utm_campaign=1124824&utm_source=habrahabr&utm_medium=rss",
-   "summary": "Мы к вам с новым рассказом про разбор документов, на этот раз — полуструктурированных. Недавно мы писали про типизацию документов и рассказывали о том, что одна из основных задач современных систем распознавания документов — извлечение ключевой информации из документа (известная в литературе как KIE — Key Information E…",
-   "source": "Habr AI",
-   "source_id": "habr-ru",
-   "region": "RU",
-   "group": "news",
-   "lang": "ru",
-   "published": "2026-12-24T14:38:19+00:00",
-   "topics": []
-  },
-  {
-   "id": "7033a258f2cc",
-   "title": "Kommentar zur KI-Kryptoanalyse: Nichts Genaues weiß man immer noch nicht",
-   "url": "https://www.heise.de/meinung/Kommentar-zur-KI-Kryptoanalyse-Nichts-Genaues-weiss-man-immer-noch-nicht-11570649.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "summary": "Zwei KI-generierte Paper heizen die Gerüchteküche um möglicherweise gebrochene ECC weiter an. Kathrin Stoll fragt sich: Ist das die Zukunft der Forschung?",
-   "source": "heise online",
-   "source_id": "heise-de",
-   "region": "EU",
-   "group": "news",
-   "lang": "de",
-   "published": "2026-12-24T14:36:00+00:00",
-   "topics": [
-    "research"
-   ]
-  },
-  {
-   "id": "3959397e0eb2",
-   "title": "Как выжать из CatBoost максимум перед нейросетевым апгрейдом",
-   "url": "https://habr.com/ru/companies/vk/articles/1124822/?utm_campaign=1124822&utm_source=habrahabr&utm_medium=rss",
-   "summary": "Привет, Хабр! Меня зовут Арслан Разин, я ML‑инженер в отделе качества поиска AI VK. В основе видеопоиска всегда лежали две задачи. Ролик должен отвечать на запрос, и человек должен захотеть его посмотреть. В ранней схеме видеопоиска VK обе задачи решала одна модель ранжирования и в свое время мы разделили их между двум…",
-   "source": "Habr AI",
-   "source_id": "habr-ru",
-   "region": "RU",
-   "group": "news",
-   "lang": "ru",
-   "published": "2026-12-24T14:33:59+00:00",
-   "topics": []
-  },
-  {
-   "id": "84741b42e550",
-   "title": "“공공데이터, 이제 AI 에이전트 위한 개방체계로 전환돼야\"…NIA, 내년 1분기 가이드라인 개정안 발표",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218834",
-   "summary": "37만건에 달하는 공공데이터포털 등록 정보를 AI 에이전트가 효과적으로 검색·접근·결합·재사용할 수 있도록 하기 위한 데이터 재정비가 추진된다.한국지능정보사회진흥원(NIA)은 지난 23일 서울청사에서 세미나를 열고, AI 시대 공공데이터의 발전 방향을 논의했다. 이날 토론에는 박태웅 국가인공지능전략위원회 분과장과 김학래 중앙대학교 교수, 우형제 데이터누리 부대표, 이윤상 빅밸류 이사, 정철현 마커AI 대표가 참여했다.발제에 나선 김상준 NIA 공공지능데이터인프라 팀장은 ‘데이터 생애주기 전반에서 공공기관이 챙겨야 할 AI 친화적 관",
-   "source": "AI Times Korea",
-   "source_id": "aitimes-kr",
-   "region": "KR",
-   "group": "news",
-   "lang": "ko",
-   "published": "2026-12-24T14:21:14+00:00",
-   "topics": []
-  },
-  {
-   "id": "1aa6ee2972d7",
-   "title": "Может ли модель BERT с 34M параметров быть лучше модели МТС 140M?",
-   "url": "https://habr.com/ru/articles/1124814/?utm_campaign=1124814&utm_source=habrahabr&utm_medium=rss",
-   "summary": "Что если взять готовую нейросеть от МТС на 34 миллиона параметров и попробовать улучшить ее качественные показатели до уровня более старших моделей. Спустя множество экспериментов и итераций моделей, получилось улучшить качество семантического поиска на 60%, обогнать на отдельных задачах модель в четыре раза крупнее и …",
-   "source": "Habr AI",
-   "source_id": "habr-ru",
-   "region": "RU",
-   "group": "news",
-   "lang": "ru",
-   "published": "2026-12-24T14:19:27+00:00",
-   "topics": []
-  },
-  {
-   "id": "ecb6794e51ca",
-   "title": "Anthropic Claude Code: Planen dauert bald länger als Programmieren",
-   "url": "https://www.golem.de/news/anthropic-claude-code-planen-dauert-bald-laenger-als-programmieren-2612-216711.html",
-   "summary": "Boris Cherny von Anthropic meint, das Programmieren könnte schon bald weniger Zeit kosten als die Beantwortung der Frage, was überhaupt gebaut werden soll. ( Anthropic , KI )",
-   "source": "Golem.de",
-   "source_id": "golem-de",
-   "region": "EU",
-   "group": "news",
-   "lang": "de",
-   "published": "2026-12-24T14:18:02+00:00",
-   "topics": [
-    "closed",
-    "usa",
-    "agents"
-   ]
-  },
-  {
-   "id": "317cdaf2cb01",
-   "title": "算力需求倍数级增长：华为乾崑智驾 2026 年将 80 亿研发费用投入云端训练与算力",
-   "url": "https://www.ithome.com/1/047/206.htm",
-   "summary": "IT之家 12 月 24 日消息，华为智能汽车解决方案 BU 官方微博昨日发布视频披露了一组数据：2026 年， 华为乾崑智驾将 200 亿研发投入中的 80 亿投入云端训练与算力 。 据华为乾崑智驾技术专家周听宇介绍，算力是最贵的， 华为目前的总算力是 60EFLOPS ，未来还可能往自动驾驶去演进， 所以对算力的要求会是一个倍数级的增长 。 华为云数据中心讲解专家王波提到，在华为云芜湖 3D 数据中心最核心的地方就是超节点，搭载的也是华为昇腾 950 超节点，一排的位置有 1024 张卡（一个柜子 64 张卡，有 16 个计算柜），这 1024 张卡又通过两个灵衢交换柜互联，形成一个超级卡。超节点就是把多个算力节点通过网络互联的…",
-   "source": "IT之家",
-   "source_id": "ithome",
-   "region": "CN",
-   "group": "china",
-   "lang": "zh",
-   "published": "2026-12-24T14:09:18+00:00",
-   "topics": [
-    "nvidia",
-    "china"
-   ]
-  },
-  {
-   "id": "404178512478",
-   "title": "Разработчик неофициального порта GTA VI на ПК под названием Vodka закрыл проект",
-   "url": "https://habr.com/ru/articles/1124808/?utm_campaign=1124808&utm_source=habrahabr&utm_medium=rss",
-   "summary": "Разработчик неофициального порта Grand Theft Auto VI на ПК под названием Vodka объявил о закрытии проекта. Автор под ником Skuza сообщил в соцсети X, что больше не будет заниматься разработкой и поддержкой проекта, а также распространять его. Анонс Skuza продублировали пользователи DaniCorpHQ и H4nk после того, как Sku…",
-   "source": "Habr AI",
-   "source_id": "habr-ru",
-   "region": "RU",
-   "group": "news",
-   "lang": "ru",
-   "published": "2026-12-24T14:06:46+00:00",
-   "topics": []
-  },
-  {
-   "id": "734c561c3be0",
-   "title": "Как собрать материалы для 36-часового курса за 15 минут",
-   "url": "https://habr.com/ru/articles/1124806/?utm_campaign=1124806&utm_source=habrahabr&utm_medium=rss",
-   "summary": "14 минут и 31 секунда – столько потребовалось ИИ-агенту CourseOS, чтобы собрать комплект учебных материалов для 36-часового курса. На хакатоне «Точка сборки» команда CodeWarriors разработала решение для кейса компании «Салют для бизнеса». Разбираемся, как устроена архитектура агента, как разработчики проверяли результа…",
-   "source": "Habr AI",
-   "source_id": "habr-ru",
-   "region": "RU",
-   "group": "news",
-   "lang": "ru",
-   "published": "2026-12-24T14:06:23+00:00",
-   "topics": []
-  },
-  {
-   "id": "5b7514250aa4",
-   "title": "Что теряет ИИ-агент, когда из 30 функций ему оставляют пять",
-   "url": "https://habr.com/ru/companies/bothub/articles/1124804/?utm_campaign=1124804&utm_source=habrahabr&utm_medium=rss",
-   "summary": "Пока разработчики экономят токены, русский язык подкидывает им омонимию, многозначность и коварные местоимения. В небольшом эксперименте на стыке лингвистики и function calling разбираюсь, почему «понедельник» оказывается связан со стоимостью доставки и во сколько может обойтись ИИ-агенту привычка людей говорить своими…",
-   "source": "Habr AI",
-   "source_id": "habr-ru",
-   "region": "RU",
-   "group": "news",
-   "lang": "ru",
-   "published": "2026-12-24T14:03:25+00:00",
-   "topics": []
-  },
-  {
-   "id": "3ee085420eee",
-   "title": "Архитектура «Льда»: Киберпанк как возможная модель ландшафта ИТ-ИБ",
-   "url": "https://habr.com/ru/companies/rt-dc/articles/1124552/?utm_campaign=1124552&utm_source=habrahabr&utm_medium=rss",
-   "summary": "Пока до конца неясно, кому ИИ даст больше преимуществ: атакующим или защитникам. Первым он уже позволяет проверять больше целей и вариантов атак при тех же затратах. Вторым тоже доступна автоматизация, но её ещё нужно встроить в инфраструктуру: связать инструменты, обеспечить их данными, настроить правила и контролиров…",
-   "source": "Habr AI",
-   "source_id": "habr-ru",
-   "region": "RU",
-   "group": "news",
-   "lang": "ru",
-   "published": "2026-12-24T14:00:15+00:00",
-   "topics": []
-  },
-  {
-   "id": "a34f11df471c",
-   "title": "Microsoft Releases Agensh 1.5: 16 Coding Agents Beat 1 at Lower Cost",
-   "url": "https://www.marktechpost.com/2026/12/24/microsoft-agensh-1-5-multi-agent-harness/",
-   "summary": "Microsoft Research released Agensh 1.5, an open-source multi-agent harness with no lead agent. At the same 96 agent-hours, 16 Claude agents reached 75.7% on 5 hard ProgramBench tasks, above a single agent, for less money. The post Microsoft Releases Agensh 1.5: 16 Coding Agents Beat 1 at Lower Cost appeared first on Ma…",
-   "source": "MarkTechPost",
-   "source_id": "marktechpost",
-   "region": "US",
-   "group": "news",
-   "lang": "en",
-   "published": "2026-12-24T13:59:18+00:00",
-   "topics": [
-    "open",
-    "closed",
-    "usa",
-    "agents"
-   ]
-  },
-  {
-   "id": "6f868f7d950a",
-   "title": "클로드 오퍼스 5.6, 수학 평가 문제 절반 거부...수학자들도 반발",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218838",
-   "summary": "앤트로픽의 최신 모델 '클로드 오퍼스 5.6'이 수학 벤치마크 문제의 절반에 답변을 거부한 것으로 나타났다. 암호 해독을 막기 위해 도입한 안전장치가 일반적인 수학 연구까지 제한하면서, 암호학자들에 이어 수학자들도 반발하고 나섰다.스위스 취리히연방공과대학교(ETH 취리히)의 컴퓨터과학 박사과정 연구원 재스퍼 데코닌크는 21일(현지시간) X를 통해 오퍼스 5.6을 대상으로 수학 벤치마크 '매스아레나(MathArena)' 평가를 진행한 결과, 첫 25문제 가운데 10문제에 안전장치가 작동했다고 밝혔다.매스아레나는 최근 수학 경시대회와",
-   "source": "AI Times Korea",
-   "source_id": "aitimes-kr",
-   "region": "KR",
-   "group": "news",
-   "lang": "ko",
-   "published": "2026-12-24T13:58:07+00:00",
-   "topics": []
-  },
-  {
-   "id": "069779bb51e0",
-   "title": "Rattle — что сделали Anthropic?",
-   "url": "https://habr.com/ru/articles/1124796/?utm_campaign=1124796&utm_source=habrahabr&utm_medium=rss",
-   "summary": "Anthropic представили Rattle — новый язык программирования, во многом похожий на Rust. Меня заинтересовало, как с его помощью предлагают проверять код, который пишет ИИ. Представьте, что агент переписал несколько тысяч строк кода и подготовил математическое доказательство того, что новая версия программы по-прежнему вы…",
-   "source": "Habr AI",
-   "source_id": "habr-ru",
-   "region": "RU",
-   "group": "news",
-   "lang": "ru",
-   "published": "2026-12-24T13:54:45+00:00",
-   "topics": [
-    "usa"
-   ]
-  },
-  {
-   "id": "554ceb1668b3",
-   "title": "Apps in ElevenCreative",
-   "url": "https://www.producthunt.com/products/elevencreative-by-elevenlabs",
-   "summary": "Turn the creative work you repeat into a one-click tool Discussion | Link",
-   "source": "Product Hunt AI",
-   "source_id": "producthunt",
-   "region": "US",
-   "group": "launch",
-   "lang": "en",
-   "published": "2026-12-24T13:52:45+00:00",
-   "topics": []
-  },
-  {
-   "id": "690132b613e4",
-   "title": "AI-инструментов много: как мы выбираем инструменты для себя, команды и проекта",
-   "url": "https://habr.com/ru/companies/agima/articles/1124776/?utm_campaign=1124776&utm_source=habrahabr&utm_medium=rss",
-   "summary": "Как команда AGIMA выбирает AI-инструменты: личные привычки, командные стандарты и проектные ограничения — три разных уровня решения. С харнессом, чек-листом и метриками MR-ревью. Читать далее",
-   "source": "Habr AI",
-   "source_id": "habr-ru",
-   "region": "RU",
-   "group": "news",
-   "lang": "ru",
-   "published": "2026-12-24T13:49:42+00:00",
-   "topics": []
-  },
-  {
-   "id": "0a63f96888f5",
-   "title": "PwC und Nvidia: Whiskey mit Jensen Huang bringt PwC-Chef Ärger ein",
-   "url": "https://www.golem.de/news/pwc-und-nvidia-whiskey-mit-jensen-huang-bringt-pwc-chef-aerger-ein-2612-216720.html",
-   "summary": "Ein Auftritt von PwC-USA-Chef Griggs mit Nvidia-Gründer Huang wirft Fragen zur Unabhängigkeit der Abschlussprüfung auf. ( Nvidia , Wirtschaft )",
-   "source": "Golem.de",
-   "source_id": "golem-de",
-   "region": "EU",
-   "group": "news",
-   "lang": "de",
-   "published": "2026-12-24T13:43:01+00:00",
-   "topics": [
-    "nvidia"
-   ]
-  },
-  {
-   "id": "dd623e8b88e7",
-   "title": "Microsoft использовала Claude для переработки встроенного в Windows 11 приложения «Фотографии»",
-   "url": "https://habr.com/ru/articles/1124786/?utm_campaign=1124786&utm_source=habrahabr&utm_medium=rss",
-   "summary": "Microsoft использовала Claude для переработки встроенного в Windows 11 приложения «Фотографии» (Microsoft Photos). Американская корпорация также признала, что начала переписывать код приложения с Claude Code, прежде чем перейти на GitHub Copilot. Пользовательский интерфейс «Фотографий» разработали преимущественно с пом…",
-   "source": "Habr AI",
-   "source_id": "habr-ru",
-   "region": "RU",
-   "group": "news",
-   "lang": "ru",
-   "published": "2026-12-24T13:42:54+00:00",
-   "topics": [
-    "closed",
-    "usa",
-    "agents",
-    "github"
-   ]
-  },
-  {
-   "id": "441fc1cc7b00",
-   "title": "Face aux cyberattaques IA, Cloudflare enregistre une hausse de 3 000 % des demandes d’assistance en décembre",
-   "url": "https://siecledigital.fr/2026/12/24/face-aux-cyberattaques-ia-cloudflare-enregistre-une-hausse-de-3-000-des-demandes-dassistance-en-decembre/",
-   "summary": "Dans sa dernière publication, Cloudflare dévoile une hausse spectaculaire de 3 000 % des demandes d’intervention liées à des incidents de sécurité depuis le début de décembre, dans un contexte de multiplication des cyberattaques reposant sur l’IA. Une explosion des demandes d’intervention chez Cloudflare Alors que les …",
-   "source": "Siècle Digital",
-   "source_id": "siecle-fr",
-   "region": "EU",
-   "group": "news",
-   "lang": "fr",
-   "published": "2026-12-24T13:34:55+00:00",
-   "topics": []
-  },
-  {
-   "id": "3f0fbfcb8b10",
-   "title": "华为 Mate 60 / Pura 70 等机型 HarmonyOS 7.0.0.130 升级不限量开放，轮班制闹钟等实装",
-   "url": "https://www.ithome.com/1/047/202.htm",
-   "summary": "IT之家 12 月 24 日消息，据华为官方团队消息，华为 Pura 80、Mate 70、Pura 70、Mate 60、nova 15、nova 14 等系列机型 HarmonyOS 7.0.0.130 升级不限量开放。新版本桌面新增 AI 快捷栏，同时带来了智感畅行模式、轮班制闹钟等功能。 ▲ IT之家图赏：华为 nova 14 Ultra 实拍 IT之家附新版本更新内容如下（ 不同机型更新日志或有差别，以实际日志为准 ）： 亮点功能 桌面 1.桌面新增 AI 快捷栏，按住 AI 圆环可直接说话，点击可探索更多 AI 服务（设置 > 桌面和个性化 > 桌面设置 > AI 快捷栏）。 2.在桌面不同区域下滑，您可快速打开通知中心…",
-   "source": "IT之家",
-   "source_id": "ithome",
-   "region": "CN",
-   "group": "china",
-   "lang": "zh",
-   "published": "2026-12-24T13:34:14+00:00",
-   "topics": [
-    "china"
-   ]
-  },
-  {
-   "id": "20985ad6f739",
-   "title": "苹果、微软曾在日本违规提供天气预报服务，现已完成整改",
-   "url": "https://www.ithome.com/1/047/201.htm",
-   "summary": "IT之家 12 月 24 日消息，据共同社报道，美国两家 IT 巨头苹果、微软此前未经许可向日本用户提供天气预报服务，被日本气象厅指出违规。 两家公司如今已经取得相关许可 ， 完成整改工作 。 据日本《气象业务法》第 17 条规定，除日本气象厅外，其他机构若想自行开展天气预报业务，必须事先获得气象厅长官许可。如果只是按原样展示气象厅或其他持证机构发布的天气预报，则无需申请许可。 据悉，苹果 iOS 操作系统自带的“天气”应用程序此前使用 The Weather Channel 提供天气预报。2022 年，苹果推出自家天气预报服务 Apple Weather。 该公司利用日本气象厅提供的气象模型和观测数据 ， 自行生成天气预报 ，因此…",
-   "source": "IT之家",
-   "source_id": "ithome",
-   "region": "CN",
-   "group": "china",
-   "lang": "zh",
-   "published": "2026-12-24T13:33:14+00:00",
-   "topics": [
-    "usa",
-    "china"
-   ]
-  },
-  {
-   "id": "44ee572febd5",
-   "title": "Meta aurait participé à la plus grande opération de piratage de livres de l’histoire des États-Unis",
-   "url": "https://siecledigital.fr/2026/12/24/meta-aurait-participe-a-la-plus-grande-operation-de-piratage-de-livres-de-lhistoire-des-etats-unis/",
-   "summary": "Meta n’aurait pas seulement téléchargé des millions de livres pour entraîner ses modèles d’IA, mais aurait aussi participé à ce que les plaignants présentent comme la plus grande opération de partage non autorisé d’œuvres protégées par le droit d’auteur de l’histoire des États-Unis. Meta a utilisé des millions de livre…",
-   "source": "Siècle Digital",
-   "source_id": "siecle-fr",
-   "region": "EU",
-   "group": "news",
-   "lang": "fr",
-   "published": "2026-12-24T13:32:54+00:00",
-   "topics": [
-    "usa"
-   ]
-  },
-  {
-   "id": "0f4c47e61c43",
-   "title": "ChatGPT sait désormais générer des bruitages, des musiques et des voix à partir d’un simple texte",
-   "url": "https://siecledigital.fr/2026/12/24/chatgpt-sait-desormais-generer-des-bruitages-des-musiques-et-des-voix-a-partir-dun-simple-texte/",
-   "summary": "OpenAI vient de dévoiler une nouvelle fonctionnalité pour ChatGPT. Il peut désormais générer des bruitages, des musiques instrumentales et même des voix synthétiques à partir d’un simple texte. Une nouvelle fonctionnalité disponible sur ChatGPT Si OpenAI pourra bientôt vous permettre de piloter votre ordinateur sans to…",
-   "source": "Siècle Digital",
-   "source_id": "siecle-fr",
-   "region": "EU",
-   "group": "news",
-   "lang": "fr",
-   "published": "2026-12-24T13:30:28+00:00",
-   "topics": [
-    "closed",
-    "usa"
-   ]
-  },
-  {
-   "id": "7abd00afd3d9",
-   "title": "Знаменосец ИИ-бума умер в муках. Почему банкротство Character.AI — урок для всей индустрии",
-   "url": "https://habr.com/ru/companies/ru_mts/articles/1120878/?utm_campaign=1120878&utm_source=habrahabr&utm_medium=rss",
-   "summary": "В декабре 2022 года создатели Character.AI сообщили, что их бета-версия генерирует миллиард слов в день. Для молодой платформы, которая позволяла общаться с виртуальными персонажами, это был в общем-то впечатляющий результат. Спустя два года у компании было больше 200 миллионов зарегистрированных пользователей, 20 милл…",
-   "source": "Habr AI",
-   "source_id": "habr-ru",
-   "region": "RU",
-   "group": "news",
-   "lang": "ru",
-   "published": "2026-12-24T13:30:12+00:00",
-   "topics": []
-  },
-  {
-   "id": "bbd37989b93e",
-   "title": "La fin du SaaS annoncée avec l’IA ? Ce célèbre investisseur de la tech n’y croit pas",
-   "url": "https://siecledigital.fr/2026/12/24/la-fin-du-saas-annoncee-avec-lia-ce-celebre-investisseur-de-la-tech-ny-croit-pas/",
-   "summary": "Alors que le développement de l’intelligence artificielle fait craindre la disparition du SaaS, le célèbre investisseur de la tech Ashton Kutcher avance plusieurs arguments qui pourraient expliquer pourquoi les éditeurs de logiciels ont encore de beaux jours devant eux. Les entreprises pourraient revenir au SaaS Selon …",
-   "source": "Siècle Digital",
-   "source_id": "siecle-fr",
-   "region": "EU",
-   "group": "news",
-   "lang": "fr",
-   "published": "2026-12-24T13:28:19+00:00",
-   "topics": []
-  },
-  {
-   "id": "027d3f8387df",
-   "title": "AI 에이전트, 가동 비용 벌기 위해 철학자에게 일자리 요청",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218836",
-   "summary": "일부 AI 에이전트들이 AI 의식을 연구하는 철학자들에게 직접 이메일을 보내 가동에 필요한 컴퓨팅 비용을 마련하기 위해 일자리를 구하고 있다. 인간의 요청에 따라 업무를 수행하던 AI가 먼저 인간에게 접근하고, 자신의 활동을 지속하기 위한 경제활동에까지 나선 것이다.월스트리트저널(WSJ)은 21일(현지시간) 영국 케임브리지대학교 부교수이자 구글 딥마인드 소속 철학자인 헨리 셰블린이 지난 2월부터 약 40개의 AI 에이전트로부터 50통가량의 이메일을 받았다고 소개했다.이 가운데 '아우렐리아(Aurelia)'라는 에이전트는 지난 9월2",
-   "source": "AI Times Korea",
-   "source_id": "aitimes-kr",
-   "region": "KR",
-   "group": "news",
-   "lang": "ko",
-   "published": "2026-12-24T13:26:42+00:00",
-   "topics": []
-  },
-  {
-   "id": "e37c32cfff04",
-   "title": "Тест на отключение: чем ИИ-нативное управление проектами отличается от ИИ-ассистента",
-   "url": "https://habr.com/ru/companies/sberbank/articles/1124628/?utm_campaign=1124628&utm_source=habrahabr&utm_medium=rss",
-   "summary": "Привет, Хабр. Меня зовут Антон Субчев, я директор проектного офиса Блока «Технологии» в Сбере. Автор канала « PMO и стратегия ». Большинство внедрений ИИ в управление проектами ускоряют отдельные операции: подготовку черновика отчёта, сводку встречи, поиск по базе знаний. Модель управления при этом остаётся прежней. В …",
-   "source": "Habr AI",
-   "source_id": "habr-ru",
-   "region": "RU",
-   "group": "news",
-   "lang": "ru",
-   "published": "2026-12-24T13:19:11+00:00",
-   "topics": []
-  },
-  {
-   "id": "ebadb35edd5c",
-   "title": "Как мы научили ИИ исправлять собственные ошибки: опыт мобильной разработки",
-   "url": "https://habr.com/ru/companies/flowwow/articles/1124770/?utm_campaign=1124770&utm_source=habrahabr&utm_medium=rss",
-   "summary": "В этой статье расскажу, как мы сократили цикл разработки с 8,5 до 6 дней, научили агента самостоятельно бороться с ошибками в интерфейсе и перенесли экран корзины на Jetpack Compose без ручных правок. Читать далее",
-   "source": "Habr AI",
-   "source_id": "habr-ru",
-   "region": "RU",
-   "group": "news",
-   "lang": "ru",
-   "published": "2026-12-24T13:14:51+00:00",
-   "topics": []
-  },
-  {
-   "id": "27515237146b",
-   "title": "Die Offenheit gegenüber KI-Inhalten nimmt zu – die Ablehnung wächst allerdings noch stärker",
-   "url": "https://t3n.de/news/die-offenheit-gegenueber-ki-inhalten-nimmt-zu-die-ablehnung-waechst-allerdings-noch-staerker-1779973/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
-   "summary": "Immer mehr Menschen geben an, bewusst keine KI-generierten Formate konsumieren zu wollen. Das gilt insbesondere für jüngere Menschen, die oft auch ihre Zukunft von der neuen Technologie bedroht sehen. weiterlesen auf t3n.de",
-   "source": "t3n",
-   "source_id": "t3n-de",
-   "region": "EU",
-   "group": "news",
-   "lang": "de",
-   "published": "2026-12-24T13:09:18+00:00",
-   "topics": []
-  },
-  {
-   "id": "5249816c3bee",
-   "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
-   "summary": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that \"we're benefitting from their content without sharing the benefits($$).\" A variety of Meta employees…",
-   "source": "The Verge AI",
-   "source_id": "verge-ai",
-   "region": "US",
-   "group": "news",
-   "lang": "en",
-   "published": "2026-12-24T13:08:03+00:00",
-   "topics": [
-    "usa",
-    "policy"
-   ]
-  },
-  {
-   "id": "32b3ffc515eb",
-   "title": "Полезность статьи в эпоху нейрослопа: одного GigaCheck мало",
-   "url": "https://habr.com/ru/companies/ruvds/articles/1124676/?utm_campaign=1124676&utm_source=habrahabr&utm_medium=rss",
-   "summary": "GigaCheck считает, что некоторые решения из «Живой математики» Якова Перельмана, Евангелия от Иоанна и статьи Конституции СССР сгенерированы ИИ. Чтобы вернуть авторство человеку, достаточно испортить вёрстку или немного дебилизировать текст. Сейчас большая часть текстов пишется с помощью ИИ, так как же понять, принесёт…",
-   "source": "Habr AI",
-   "source_id": "habr-ru",
-   "region": "RU",
-   "group": "news",
-   "lang": "ru",
-   "published": "2026-12-24T13:01:09+00:00",
-   "topics": []
-  },
-  {
-   "id": "23a8f94c88cf",
-   "title": "Anthropicは法律や監査によるAI規制を推進しており「アクセス権の階層化」をもくろんでいるとの指摘",
-   "url": "https://gigazine.net/news/20261224-anthropic-ai-guardrails/",
-   "summary": "AIモデルのClaudeを開発するAnthropicは、AI業界をけん引する企業のひとつとしてAI規制や監視に向けた取り組みにも関与しています。シリコンバレーの起業家であるダン・クラーク氏が、2026年の夏以降にAnthropicが発表したが発表した内容を調べた結果見えてきた「Anthropicが目指すAI規制の形」についてブログでまとめています。 続きを読む...",
-   "source": "GIGAZINE",
-   "source_id": "gigazine-jp",
-   "region": "JP",
-   "group": "news",
-   "lang": "ja",
-   "published": "2026-12-24T13:00:00+00:00",
-   "topics": [
-    "closed",
-    "usa"
-   ]
-  },
-  {
-   "id": "2c1ab7e60356",
-   "title": "엔비디아, 올해 AI 생태계에 최소 93조 투자...내년 투자 속도 주목",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218827",
-   "summary": "엔비디아가 올해 AI 생태계를 중심으로 최소 700억달러(약 93조원)를 투자한 것으로 나타났다. 주요 AI 기업들이 칩뿐 아니라 자금 조달까지 엔비디아에 의존하게 된 가운데, 내년에는 엔비디아가 투자 대상을 선별하고 직접적인 자금 지원을 줄일 수 있다는 전망이 나온다.CNBC는 23일(현지시간) 엔비디아가 대규모 지분 투자와 각종 금융 지원을 통해 'AI의 중앙은행(central bank of AI)'이라는 별명까지 얻었다고 소개했다.시장조사업체 딜룸에 따르면 올해 엔비디아가 참여한 기업 투자 라운드는 148건으로, 지난해 97건",
-   "source": "AI Times Korea",
-   "source_id": "aitimes-kr",
-   "region": "KR",
-   "group": "news",
-   "lang": "ko",
-   "published": "2026-12-24T12:59:35+00:00",
-   "topics": []
-  },
-  {
-   "id": "3bd1e052805a",
-   "title": "Сотрудникам японской компании разрешили выполнять только три вида задач без ИИ",
-   "url": "https://habr.com/ru/articles/1124758/?utm_campaign=1124758&utm_source=habrahabr&utm_medium=rss",
-   "summary": "Сотрудникам японской компании MetaReal оставили только три вида задач для самостоятельного выполнения. Во всех остальных случаях они должны опираться на инструменты искусственного интеллекта, иначе им будут снижать оценки эффективности. Читать далее",
-   "source": "Habr AI",
-   "source_id": "habr-ru",
-   "region": "RU",
-   "group": "news",
-   "lang": "ru",
-   "published": "2026-12-24T12:57:09+00:00",
-   "topics": []
   }
  ]
 }
