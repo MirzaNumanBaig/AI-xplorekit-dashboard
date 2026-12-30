@@ -1,7 +1,65 @@
 {
- "generated": "2026-12-30T19:05:36.926562+00:00",
- "count": 557,
+ "generated": "2026-12-30T22:05:36.996217+00:00",
+ "count": 552,
  "items": [
+  {
+   "id": "cb1105784cac",
+   "title": "스페이스X, '클로드'로 그록 몰래 학습...앤트로픽 항의에 중단",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=219036",
+   "summary": "일론 머스크 CEO의 스페이스X가 1년 넘게 앤트로픽의 '클로드'로 자체 AI 모델 '그록'을 몰래 학습시켜 온 것으로 알려졌다. 앤트로픽의 항의로 수백명이 참여한 프로젝트가 중단됐으며, 머스크 CEO는 그록 학습에 사용된 클로드 데이터가 극소량에 불과하다고 반박했다.뉴욕타임스(NYT)는 30일(현지시간) 스페이스X 전현직 직원 10여명을 인용, 스페이스X가 앤트로픽의 접속 차단을 여러 차례 우회하며 클로드의 응답을 그록 학습에 활용했다고 전했다.이는 '증류(distillation)'로 불리는 기술이다. 다른 AI 모델의 응답을 학",
+   "source": "AI Times Korea",
+   "source_id": "aitimes-kr",
+   "region": "KR",
+   "group": "news",
+   "lang": "ko",
+   "published": "2026-12-31T06:25:09+00:00",
+   "topics": []
+  },
+  {
+   "id": "a0a4912d2cac",
+   "title": "Code-Diebstahl bei Google: Warum der Konzern bei Gemini 4 die entscheidende Frage offenlässt",
+   "url": "https://t3n.de/news/google-gemini-4-code-diebstahl-1780261/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+   "summary": "Erst im November erklärte Google in einem Bericht, wie er seine KI-Modelle vor Diebstahl schützt. Wenige Wochen später musste das Unternehmen wegen eines Vorfalls die Behörden einschalten. weiterlesen auf t3n.de",
+   "source": "t3n",
+   "source_id": "t3n-de",
+   "region": "EU",
+   "group": "news",
+   "lang": "de",
+   "published": "2026-12-30T20:14:34+00:00",
+   "topics": [
+    "closed",
+    "usa"
+   ]
+  },
+  {
+   "id": "0c748dd4cbf0",
+   "title": "Morgenbriefing statt Meeting: So organisiert ein Chef sein Team mit einem KI-gestützten Wissenssystem",
+   "url": "https://t3n.de/news/morgenbriefing-statt-meeting-1771451/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+   "summary": "Führungskräfte setzen auf das Second Brain, ein KI-gestütztes Wissenssystem, um sich die Arbeitsorganisation zu erleichtern. Gleichzeitig kann ein solches Syste weiterlesen auf t3n.de",
+   "source": "t3n",
+   "source_id": "t3n-de",
+   "region": "EU",
+   "group": "news",
+   "lang": "de",
+   "published": "2026-12-30T19:30:00+00:00",
+   "topics": []
+  },
+  {
+   "id": "14dd74c5332e",
+   "title": "How Senpex built a logistics MCP server on Amazon Bedrock AgentCore",
+   "url": "https://aws.amazon.com/blogs/machine-learning/how-senpex-built-a-logistics-mcp-server-on-amazon-bedrock-agentcore/",
+   "summary": "Senpex, a last-mile delivery platform across the US and Canada, built a self-serve logistics agent on Amazon Bedrock AgentCore. Dispatchers now query live operational data in plain language, often in under 60 seconds, and driver performance reports generate automatically. See how New Math Data built the MCP server.",
+   "source": "AWS Machine Learning",
+   "source_id": "aws-ml",
+   "region": "US",
+   "group": "lab",
+   "lang": "en",
+   "published": "2026-12-30T19:26:23+00:00",
+   "topics": [
+    "usa",
+    "agents"
+   ]
+  },
   {
    "id": "033acca7feaf",
    "title": "AI 에이전트, 토큰 사용량의 79% 차지...오픈 모델 비중도 78%로",
@@ -54,6 +112,23 @@
    "published": "2026-12-30T18:17:47+00:00",
    "topics": [
     "policy"
+   ]
+  },
+  {
+   "id": "8db42e1c50b7",
+   "title": "Google Cloud Open-Sources SpannerCG, a Code Graph for Coding Agents",
+   "url": "https://www.marktechpost.com/2026/12/30/google-cloud-spannercg-code-graph-ai-coding-agents/",
+   "summary": "SpannerCG is an open-source code graph from Google Cloud that AI coding agents query over MCP instead of searching files. Google claims up to 50% fewer tokens, but outside tests are mixed. The post Google Cloud Open-Sources SpannerCG, a Code Graph for Coding Agents appeared first on MarkTechPost .",
+   "source": "MarkTechPost",
+   "source_id": "marktechpost",
+   "region": "US",
+   "group": "news",
+   "lang": "en",
+   "published": "2026-12-30T18:15:29+00:00",
+   "topics": [
+    "open",
+    "usa",
+    "agents"
    ]
   },
   {
@@ -335,6 +410,23 @@
    "topics": [
     "china",
     "agents"
+   ]
+  },
+  {
+   "id": "818c6a950f3f",
+   "title": "iPhone 上五分钟自制 App，OpenAI 想让你告别应用商店",
+   "url": "http://www.geekpark.net/news/376182",
+   "summary": "一直以来，关于 AI 手机的构想有很多，但其中有一个非常经典的，也是最古老的构想是，现有的应用商店，这套范式将不复存在，取而代之的是， AI 将根据每个人的需求，一句话帮你生成 App 。 这种看似乌托邦的设想，其实一直有一个假设前提，手机厂商会主动开放生态给 AI 能力供应商。现实也确实卡在了这一点，目前，手机厂商对于第三方侧载应用基本上都处于严防死守的状态，尤其是素有封闭生态花园之称的 iOS 与 App Store 生态，这一点直接决定了几乎所有 iOS 用户都不可能体验到类似安卓上那样快速构建 APP、快速迭代的体验；用手机直接编辑、生成自己独属的 APP，更是天方夜谭。 但这一点随着 OpenAI 的新功能发布，似乎迎来了…",
+   "source": "极客公园 GeekPark",
+   "source_id": "geekpark",
+   "region": "CN",
+   "group": "china",
+   "lang": "zh",
+   "published": "2026-12-30T16:40:55+00:00",
+   "topics": [
+    "usa",
+    "mobile",
+    "china"
    ]
   },
   {
@@ -1191,7 +1283,7 @@
   },
   {
    "id": "c3f3b83b1a22",
-   "title": "Локальная модель не спасёт: как компаниям контролировать ИИ-агентов",
+   "title": "Локальная модель не спасёт: как компаниям контролировать ИИ‑агентов",
    "url": "https://habr.com/ru/companies/infowatch/articles/1127076/?utm_campaign=1127076&utm_source=habrahabr&utm_medium=rss",
    "summary": "Привет, Хабр! Меня зовут Андрей Калинин, я директор по искусственному интеллекту группы компаний InfoWatch. Недавно меня приглашали на подкаст «Рукотворный код», где мы обсуждали ИИ в целом, а еще возможности и угрозы от применения ИИ-агентов. Беседа вышла довольно интересной, так что мы решили подготовить для вас и те…",
    "source": "Habr AI",
@@ -8228,169 +8320,6 @@
    "lang": "en",
    "published": "2026-12-28T22:30:28+00:00",
    "topics": []
-  },
-  {
-   "id": "93cda3a3a13e",
-   "title": "ダイキン「問い合わせ仕分け」に限界 年間4000件をオラクルのAIでどうさばく？",
-   "url": "https://kn.itmedia.co.jp/kn/article/2612/29/2000004436/",
-   "summary": "ダイキン工業の化学事業部には、海外から年間約4000件の問い合わせが寄せられる。翻訳や要約、企業調査にかかる作業をAIで効率化し、関連工数を月間約75時間削減した。",
-   "source": "ITmedia AI+",
-   "source_id": "itmedia-ai-jp",
-   "region": "JP",
-   "group": "news",
-   "lang": "ja",
-   "published": "2026-12-28T22:00:00+00:00",
-   "topics": []
-  },
-  {
-   "id": "ec0890c5b071",
-   "title": "Я заставил ИИ сделать мое приложение популярным, что я получил за 2 дня",
-   "url": "https://habr.com/ru/articles/1126400/?utm_campaign=1126400&utm_source=habrahabr&utm_medium=rss",
-   "summary": "Меня всегда интересовало, каким образом некоторые разработчики выкладывают свой пет проект на GitHub, а спустя пару дней обнаруживают у себя несколько тысяч звезд. Недавно я закончил разработку собственного Open Source SSH-клиента и решил провести небольшой эксперимент. А что, если заставить ИИ самостоятельно заниматьс…",
-   "source": "Habr AI",
-   "source_id": "habr-ru",
-   "region": "RU",
-   "group": "news",
-   "lang": "ru",
-   "published": "2026-12-28T21:49:39+00:00",
-   "topics": [
-    "open",
-    "github"
-   ]
-  },
-  {
-   "id": "826dcbe249df",
-   "title": "What Is a Token Factory? How It Works, Costs and Limits",
-   "url": "https://www.marktechpost.com/2026/12/28/what-is-a-token-factory/",
-   "summary": "A token factory is computing infrastructure that turns power and prompts into AI tokens at volume. The name covers data centers, hosted APIs and software for GPU operators. This guide explains how one works, what tokens cost to make and buy, and how to test a provider. The post What Is a Token Factory? How It Works, Co…",
-   "source": "MarkTechPost",
-   "source_id": "marktechpost",
-   "region": "US",
-   "group": "news",
-   "lang": "en",
-   "published": "2026-12-28T21:47:17+00:00",
-   "topics": [
-    "nvidia"
-   ]
-  },
-  {
-   "id": "63be7485678c",
-   "title": "Как ИИ освоил бюрократию",
-   "url": "https://habr.com/ru/articles/1126396/?utm_campaign=1126396&utm_source=habrahabr&utm_medium=rss",
-   "summary": "Зачем выбирать между Claude Code, Codex и OpenCode, если можно заставить их работать вместе? Я объединил разные агентные среды и подписки в одну систему, где ИИ-агенты сами распределяют задачи, общаются, передают контекст и подменяют друг друга при исчерпании лимитов. Рассказываю, как устроен этот workflow, насколько д…",
-   "source": "Habr AI",
-   "source_id": "habr-ru",
-   "region": "RU",
-   "group": "news",
-   "lang": "ru",
-   "published": "2026-12-28T21:42:53+00:00",
-   "topics": [
-    "closed",
-    "agents"
-   ]
-  },
-  {
-   "id": "25bb7aaa7797",
-   "title": "Can a word-guessing game keep AI under control?",
-   "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
-   "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
-   "source": "TechCrunch AI",
-   "source_id": "techcrunch-ai",
-   "region": "US",
-   "group": "news",
-   "lang": "en",
-   "published": "2026-12-28T21:27:00+00:00",
-   "topics": []
-  },
-  {
-   "id": "3352176bbec7",
-   "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
-   "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
-   "summary": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
-   "source": "TechCrunch AI",
-   "source_id": "techcrunch-ai",
-   "region": "US",
-   "group": "news",
-   "lang": "en",
-   "published": "2026-12-28T20:33:01+00:00",
-   "topics": [
-    "business",
-    "usa"
-   ]
-  },
-  {
-   "id": "9364f02d88c7",
-   "title": "Suchen ohne KI-Texte: So einfach können Google und Bing sein",
-   "url": "https://www.heise.de/news/Suchen-ohne-KI-Texte-So-einfach-koennen-Google-und-Bing-sein-11562277.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "summary": "Die großen Suchmaschinen stellen Suchergebnisse inzwischen hinten an, Ausgaben großer Sprachmodelle kommen zuerst. Das muss so nicht sein.",
-   "source": "heise online",
-   "source_id": "heise-de",
-   "region": "EU",
-   "group": "news",
-   "lang": "de",
-   "published": "2026-12-28T19:42:00+00:00",
-   "topics": [
-    "usa"
-   ]
-  },
-  {
-   "id": "a3c5a8e13757",
-   "title": "Model Protocols: инженерное введение в обучение и трансформацию моделей",
-   "url": "https://habr.com/ru/articles/1126352/?utm_campaign=1126352&utm_source=habrahabr&utm_medium=rss",
-   "summary": "Disclaimer: Я этот “курс” сделал для себя. Делаю на его базе прототипы. Но, самое главное, использую его для разговоров с инженерами клиента. Инженеры предпочитают видеть код и его результаты, а не молоть языком. Уже не знаю, как без него я смогу QLoRA показать и не сойти с ума :) Современная AI-инженерия редко терпит …",
-   "source": "Habr AI",
-   "source_id": "habr-ru",
-   "region": "RU",
-   "group": "news",
-   "lang": "ru",
-   "published": "2026-12-28T19:38:02+00:00",
-   "topics": []
-  },
-  {
-   "id": "93591a556adc",
-   "title": "ChatGPT, Claude und Gemini: Mit diesem Prompt erfährst du, was die KI über dich weiß",
-   "url": "https://t3n.de/news/chatgpt-gemini-claude-gespeicherte-daten-loeschen-prompt-1755252/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
-   "summary": "Chatbots wissen eine Menge über ihre Nutzer:innen. Wie du selbst herausfinden kannst, was ChatGPT, Claude und Gemini von dir wissen – und ob du das Wissen auch wieder löschen kannst. weiterlesen auf t3n.de",
-   "source": "t3n",
-   "source_id": "t3n-de",
-   "region": "EU",
-   "group": "news",
-   "lang": "de",
-   "published": "2026-12-28T19:30:00+00:00",
-   "topics": [
-    "closed"
-   ]
-  },
-  {
-   "id": "3ed9f427e4a6",
-   "title": "Apple wins document order against OpenAI, but must narrow its searches",
-   "url": "https://9to5mac.com/2026/12/28/apple-wins-document-order-against-openai-but-must-narrow-its-searches/",
-   "summary": "U.S. District Judge Edward J. Davila has partially granted Apple’s request to compel OpenAI and former Apple executive Tang Tan to turn over documents related to their ongoing trade secret theft lawsuit, but has also ordered Apple to narrow its proposed search terms. Here are the details. more…",
-   "source": "9to5Mac",
-   "source_id": "9to5mac",
-   "region": "US",
-   "group": "mobile",
-   "lang": "en",
-   "published": "2026-12-28T19:29:00+00:00",
-   "topics": [
-    "usa",
-    "policy"
-   ]
-  },
-  {
-   "id": "46e20c113bd6",
-   "title": "Claude’s desktop app had a hidden tool capable of collecting extensive details about your PC",
-   "url": "https://www.androidauthority.com/claude-desktop-hidden-device-scanner-removed-3750308/",
-   "summary": "The tool was reportedly intended to catch account farms and Claude access resellers.",
-   "source": "Android Authority",
-   "source_id": "androidauthority",
-   "region": "US",
-   "group": "mobile",
-   "lang": "en",
-   "published": "2026-12-28T19:11:05+00:00",
-   "topics": [
-    "closed"
-   ]
   }
  ]
 }
