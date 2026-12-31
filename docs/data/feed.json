@@ -1,7 +1,24 @@
 {
- "generated": "2026-12-31T18:42:00.248122+00:00",
- "count": 469,
+ "generated": "2026-12-31T19:07:25.150101+00:00",
+ "count": 450,
  "items": [
+  {
+   "id": "cc29d2aa4a16",
+   "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+   "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+   "summary": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
+   "source": "TechCrunch AI",
+   "source_id": "techcrunch-ai",
+   "region": "US",
+   "group": "news",
+   "lang": "en",
+   "published": "2026-12-31T18:30:00+00:00",
+   "topics": [
+    "business",
+    "usa",
+    "mobile"
+   ]
+  },
   {
    "id": "6fede921355b",
    "title": "CMU’s Latent Space Programming Lifts MiniMax-H3 to 64.9% on Physics-IQ",
@@ -6317,6 +6334,21 @@
    ]
   },
   {
+   "id": "51f128507924",
+   "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+   "url": "https://huggingface.co/blog/agentic-resource-discovery",
+   "summary": "",
+   "source": "Hugging Face Blog",
+   "source_id": "hf-blog",
+   "region": "US",
+   "group": "lab",
+   "lang": "en",
+   "published": "2026-12-30T00:00:00+00:00",
+   "topics": [
+    "agents"
+   ]
+  },
+  {
    "id": "08b57755b817",
    "title": "派早报：摩尔线程发布 MTT S180 显卡等多款新品、2027 年两新政策公布等",
    "url": "https://sspai.com/post/121914",
@@ -6761,393 +6793,6 @@
    "topics": [
     "usa"
    ]
-  },
-  {
-   "id": "74afc8eb544b",
-   "title": "Someone may have proved part of the \"grand unified theory of mathematics\" with AI",
-   "url": "https://the-decoder.com/someone-may-have-proved-part-of-the-grand-unified-theory-of-mathematics-with-ai/",
-   "summary": "An anonymous author has posted a proposed AI-assisted proof of part of the Langlands program on GitHub. It spans 18 million lines of code and nearly 100 gigabytes of data. Some suspect Anthropic mathematician Levent Alpöge is behind it. The article Someone may have proved part of the \"grand unified theory of mathematic…",
-   "source": "The Decoder",
-   "source_id": "decoder",
-   "region": "EU",
-   "group": "news",
-   "lang": "en",
-   "published": "2026-12-29T19:06:07+00:00",
-   "topics": [
-    "usa",
-    "github"
-   ]
-  },
-  {
-   "id": "6b46ba691352",
-   "title": "ByteHand: How Many Bytes Do We Need for 2D Hand Pose Estimation?",
-   "url": "https://huggingface.co/papers/2612.47693",
-   "summary": "Hand pose estimation enables users to interact with wearable devices such as smart glasses through gestures. As more vision tasks run locally on these devices, the storage available to each task becomes limited. While compact networks reduce the number of learned parameters, the space required to decode the weights and…",
-   "source": "HF Daily Papers",
-   "source_id": "hf-papers",
-   "region": "US",
-   "group": "research",
-   "lang": "en",
-   "published": "2026-12-29T19:00:00+00:00",
-   "topics": [
-    "open",
-    "research"
-   ],
-   "points": 0
-  },
-  {
-   "id": "35852edac1bb",
-   "title": "Asking or Confirming? How People and Simulated Users Answer AI Agents' Clarifying Questions",
-   "url": "https://huggingface.co/papers/2612.49042",
-   "summary": "AI agents built on large language models (LLMs) stop to ask clarifying questions when a request is underspecified. Often the question is a multiple-choice menu. The agent writes the options itself, usually puts its favourite first, and may mark it as recommended. So is the agent asking or confirming? We study the answe…",
-   "source": "HF Daily Papers",
-   "source_id": "hf-papers",
-   "region": "US",
-   "group": "research",
-   "lang": "en",
-   "published": "2026-12-29T19:00:00+00:00",
-   "topics": [
-    "agents",
-    "business",
-    "closed",
-    "research"
-   ],
-   "points": 0
-  },
-  {
-   "id": "b3e9d77fd2ed",
-   "title": "Image Generation Is Not Pixel Reconstruction",
-   "url": "https://huggingface.co/papers/2612.49053",
-   "summary": "Most latent image generators model representations learned for pixel reconstruction, preserving image-specific fine details. Yet image generation is not pixel reconstruction, as many realizations of these details remain plausible once global scene structure is established. Leaving fine details unspecified allows a gene…",
-   "source": "HF Daily Papers",
-   "source_id": "hf-papers",
-   "region": "US",
-   "group": "research",
-   "lang": "en",
-   "published": "2026-12-29T19:00:00+00:00",
-   "topics": [
-    "github",
-    "image",
-    "mobile",
-    "research"
-   ],
-   "points": 2
-  },
-  {
-   "id": "96a48ae7b864",
-   "title": "The Data Foundations of Multimodal Intelligence: Part 2 Constructing Speech, Audio-Visual, and Embodied Data for Pretraining and Mid-training",
-   "url": "https://huggingface.co/papers/2612.47699",
-   "summary": "A transcript records what was said but may not identify the speaker. A robot action can be ambiguous without its coordinate frame. This survey compares speech, audio-visual and embodied data for pretraining and mid-training by asking what each sample retains, what the model predicts and how the target can be checked. F…",
-   "source": "HF Daily Papers",
-   "source_id": "hf-papers",
-   "region": "US",
-   "group": "research",
-   "lang": "en",
-   "published": "2026-12-29T19:00:00+00:00",
-   "topics": [
-    "audio",
-    "business",
-    "captions",
-    "research",
-    "robotics"
-   ],
-   "points": 4
-  },
-  {
-   "id": "7d653488b88e",
-   "title": "DofiAvatar: Towards Cost-Efficient and Deployable Real-Time Avatar Generation",
-   "url": "https://huggingface.co/papers/2612.47762",
-   "summary": "Recent advances in avatar generation have improved visual quality and motion control, but real-time deployment remains computationally expensive. To solve this problem, we present DofiAvatar, a multimodal framework that combines strong generation quality with low deployment cost. It supports audio-driven animation and …",
-   "source": "HF Daily Papers",
-   "source_id": "hf-papers",
-   "region": "US",
-   "group": "research",
-   "lang": "en",
-   "published": "2026-12-29T19:00:00+00:00",
-   "topics": [
-    "audio",
-    "business",
-    "china",
-    "image",
-    "lipsync",
-    "open",
-    "research"
-   ],
-   "points": 6
-  },
-  {
-   "id": "4c28b200998a",
-   "title": "ENCORE: Training-Free Few-Step Diffusion Sampling with Terminal Moment Correction",
-   "url": "https://huggingface.co/papers/2612.47778",
-   "summary": "Diffusion models achieve state-of-the-art quality in visual and audio generation, but sampling requires many evaluations of an expensive denoising network, and fewer steps severely degrade sample quality. Existing approaches either design fast ODE solvers or rely on auxiliary trained networks for post-hoc refinement. W…",
-   "source": "HF Daily Papers",
-   "source_id": "hf-papers",
-   "region": "US",
-   "group": "research",
-   "lang": "en",
-   "published": "2026-12-29T19:00:00+00:00",
-   "topics": [
-    "audio",
-    "business",
-    "github",
-    "image",
-    "mobile",
-    "research"
-   ],
-   "points": 1
-  },
-  {
-   "id": "cc244a7f2d81",
-   "title": "R-DiT: Recursive Diffusion Transformers",
-   "url": "https://huggingface.co/papers/2612.48479",
-   "summary": "Diffusion models have primarily scaled along two axes: increasing the number of model estimations and increasing the capacity of the denoiser. The former exhibits diminishing returns as sampling depth grows, while the latter improves generation at the cost of increasingly large parameter and memory footprints. We intro…",
-   "source": "HF Daily Papers",
-   "source_id": "hf-papers",
-   "region": "US",
-   "group": "research",
-   "lang": "en",
-   "published": "2026-12-29T19:00:00+00:00",
-   "topics": [
-    "image",
-    "research"
-   ],
-   "points": 23
-  },
-  {
-   "id": "40852ddeab15",
-   "title": "Youtu-VL-GUI: A Compact GUI-Only Agent Toward High-Performance Computer Use",
-   "url": "https://huggingface.co/papers/2612.48633",
-   "summary": "We present Youtu-VL-GUI, an open GUI-only computer-use agent that uses a compact model and controls macOS, Windows, and Ubuntu through screenshots, a mouse, and a keyboard alone. Large language models are increasingly asked not only to answer questions but to operate computers, and existing efforts follow two routes: C…",
-   "source": "HF Daily Papers",
-   "source_id": "hf-papers",
-   "region": "US",
-   "group": "research",
-   "lang": "en",
-   "published": "2026-12-29T19:00:00+00:00",
-   "topics": [
-    "agents",
-    "business",
-    "open",
-    "research"
-   ],
-   "points": 41
-  },
-  {
-   "id": "fb3639c7e76d",
-   "title": "PAMPA: Photos And Multilingual Polygon Annotations",
-   "url": "https://huggingface.co/papers/2612.48898",
-   "summary": "Vision-language models (VLMs) are gaining traction across many computer vision applications, including remote sensing (RS). However, most existing geocoded text datasets used for RS-VLMs stem from either captions of very high resolution imagery or land cover maps, limiting their vocabulary and geographic coverage. We i…",
-   "source": "HF Daily Papers",
-   "source_id": "hf-papers",
-   "region": "US",
-   "group": "research",
-   "lang": "en",
-   "published": "2026-12-29T19:00:00+00:00",
-   "topics": [
-    "captions",
-    "research"
-   ],
-   "points": 7
-  },
-  {
-   "id": "8a831681c6d8",
-   "title": "SkyCUA: Towards Real-Time Computer-Use Agents",
-   "url": "https://huggingface.co/papers/2612.48821",
-   "summary": "Computer-use agents rely on vision-language models to map screenshots to actions. Generating a reasoning trace before every click delays execution. We introduce SkyCUA, a dual-speed framework that learns direct action prediction while preserving explicit reasoning on a shared frozen backbone. First, learned thinking sl…",
-   "source": "HF Daily Papers",
-   "source_id": "hf-papers",
-   "region": "US",
-   "group": "research",
-   "lang": "en",
-   "published": "2026-12-29T19:00:00+00:00",
-   "topics": [
-    "agents",
-    "policy",
-    "research"
-   ],
-   "points": 47
-  },
-  {
-   "id": "052d8e1f7c3f",
-   "title": "CineLong: Consistent Long-Horizon Multi-Shot Audio-Visual Generation",
-   "url": "https://huggingface.co/papers/2612.48799",
-   "summary": "Generating coherent long-form audio-visual narratives requires preserving character and scene identities while maintaining the continuity of motion and sound across shots. This calls for training data annotations that connect local events across a narrative and a memory mechanism that retrieves useful context from an e…",
-   "source": "HF Daily Papers",
-   "source_id": "hf-papers",
-   "region": "US",
-   "group": "research",
-   "lang": "en",
-   "published": "2026-12-29T19:00:00+00:00",
-   "topics": [
-    "agents",
-    "audio",
-    "research"
-   ],
-   "points": 7
-  },
-  {
-   "id": "a510ba1c014a",
-   "title": "Learning Motion Correspondence for Generative Line-Art Inbetweening",
-   "url": "https://huggingface.co/papers/2612.47616",
-   "summary": "Generating intermediate frames from keyframes can reduce the manual workload of hand-drawn animation, but it requires preserving clean lines during the transition to support downstream applications. Sparse line structures make reliable endpoint correspondence challenging, and even correctly matched endpoints leave the …",
-   "source": "HF Daily Papers",
-   "source_id": "hf-papers",
-   "region": "US",
-   "group": "research",
-   "lang": "en",
-   "published": "2026-12-29T19:00:00+00:00",
-   "topics": [
-    "research"
-   ],
-   "points": 19
-  },
-  {
-   "id": "be36f1d606ea",
-   "title": "VisionCoder: Reinforcing Physical Understanding by Reconstructing the World as Executable Code",
-   "url": "https://huggingface.co/papers/2612.48731",
-   "summary": "Current approaches to reinforcing physical understanding in multimodal large language models (MLLMs) follow two tracks: physical question answering (QA) training and agentic robot training. The former scales easily but lacks physical interaction; the latter enables physical interaction, yet couples supervision to speci…",
-   "source": "HF Daily Papers",
-   "source_id": "hf-papers",
-   "region": "US",
-   "group": "research",
-   "lang": "en",
-   "published": "2026-12-29T19:00:00+00:00",
-   "topics": [
-    "agents",
-    "china",
-    "research",
-    "robotics"
-   ],
-   "points": 14
-  },
-  {
-   "id": "2e45df0e954c",
-   "title": "Omni Agents' Last Exam",
-   "url": "https://huggingface.co/papers/2612.48994",
-   "summary": "While multimodal foundation models and autonomous agents advance rapidly in joint audio-visual perception and tool execution, their ability to independently complete real-world professional audio-visual workflows remains largely unexplored. Existing benchmarks focus mainly on audio-visual question answering, software t…",
-   "source": "HF Daily Papers",
-   "source_id": "hf-papers",
-   "region": "US",
-   "group": "research",
-   "lang": "en",
-   "published": "2026-12-29T19:00:00+00:00",
-   "topics": [
-    "agents",
-    "audio",
-    "closed",
-    "nvidia",
-    "research"
-   ],
-   "points": 85
-  },
-  {
-   "id": "cf2639d3c8b7",
-   "title": "WeaveWAM: Weaving Public Human and Robotic Data into a Causal World Action Model",
-   "url": "https://huggingface.co/papers/2612.48085",
-   "summary": "Scaling generalist world action models (WAMs) has outgrown robot teleoperation alone, making public human, handheld, and robotic videos a compelling foundation. Yet weaving them faces moving head versus fixed robot cameras, unstructured narrations and articulated hands versus grippers and heterogeneous actions, and fut…",
-   "source": "HF Daily Papers",
-   "source_id": "hf-papers",
-   "region": "US",
-   "group": "research",
-   "lang": "en",
-   "published": "2026-12-29T19:00:00+00:00",
-   "topics": [
-    "business",
-    "captions",
-    "closed",
-    "open",
-    "research",
-    "robotics"
-   ],
-   "points": 10
-  },
-  {
-   "id": "4e39feb3225b",
-   "title": "Multi-Turn FlowBalance: Outcome-Grounded Self-Improvement for Interactive Agents",
-   "url": "https://huggingface.co/papers/2612.48151",
-   "summary": "Multi-turn reasoning agents must coordinate information gathering and action execution to complete a task. Learning from their own interactions requires preserving episode-level feedback across long histories that mix policy actions with environment observations. We introduce Multi-Turn FlowBalance and Multi-Turn FlowR…",
-   "source": "HF Daily Papers",
-   "source_id": "hf-papers",
-   "region": "US",
-   "group": "research",
-   "lang": "en",
-   "published": "2026-12-29T19:00:00+00:00",
-   "topics": [
-    "agents",
-    "policy",
-    "research"
-   ],
-   "points": 6
-  },
-  {
-   "id": "df7af3bd127d",
-   "title": "TOWER: A Physically Grounded Benchmark for Contact-Rich, Long-Horizon Bimanual Manipulation",
-   "url": "https://huggingface.co/papers/2612.47800",
-   "summary": "Complex robotic manipulation requires interpreting visual scenes and reasoning over physical interactions whose consequences compound across steps, yet existing benchmarks largely focus on short-horizon skills where actions remain weakly coupled. We introduce TOWER, a physically grounded benchmark for contact-rich, lon…",
-   "source": "HF Daily Papers",
-   "source_id": "hf-papers",
-   "region": "US",
-   "group": "research",
-   "lang": "en",
-   "published": "2026-12-29T19:00:00+00:00",
-   "topics": [
-    "business",
-    "policy",
-    "research",
-    "robotics"
-   ],
-   "points": 4
-  },
-  {
-   "id": "da36ddee605e",
-   "title": "Learning the dynamics of clinical trajectories during hospitalization",
-   "url": "https://huggingface.co/papers/2612.47620",
-   "summary": "Modern healthcare generates vast amounts of heterogeneous clinical data, yet integrating these data into unified patient representations that generalize across clinical tasks remains a fundamental challenge. During hospitalization, this challenge is compounded by the high temporal density and irregular timing of divers…",
-   "source": "HF Daily Papers",
-   "source_id": "hf-papers",
-   "region": "US",
-   "group": "research",
-   "lang": "en",
-   "published": "2026-12-29T19:00:00+00:00",
-   "topics": [
-    "research"
-   ],
-   "points": 60
-  },
-  {
-   "id": "b71a819001bd",
-   "title": "OCR Without Neural Nets",
-   "url": "https://huggingface.co/papers/2612.47867",
-   "summary": "Deep learning has transformed optical character recognition (OCR), yet much of the process by which a machine reads remains hidden inside a black box. OCR Without Neural Nets is an ambitious experiment in making the entire act of reading open to inspection. We return to classical image processing to explore how far we …",
-   "source": "HF Daily Papers",
-   "source_id": "hf-papers",
-   "region": "US",
-   "group": "research",
-   "lang": "en",
-   "published": "2026-12-29T19:00:00+00:00",
-   "topics": [
-    "captions",
-    "research"
-   ],
-   "points": 7
-  },
-  {
-   "id": "a339aebd4ca8",
-   "title": "DECAF: Cost-based Dynamic Agentic Planning under Budget Constraints",
-   "url": "https://huggingface.co/papers/2612.47551",
-   "summary": "Searching for a cheaper plan can consume the budget needed to execute it. DECAF coordinates three decisions on a plan graph under one budget. It reserves funds for execution before expanding the graph, prices feasible paths, and requests repairs when progress falls sufficiently short of predictions. On five benchmarks,…",
-   "source": "HF Daily Papers",
-   "source_id": "hf-papers",
-   "region": "US",
-   "group": "research",
-   "lang": "en",
-   "published": "2026-12-29T19:00:00+00:00",
-   "topics": [
-    "agents",
-    "business",
-    "research"
-   ],
-   "points": 1
   }
  ]
 }
