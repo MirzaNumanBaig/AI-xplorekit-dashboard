@@ -1,7 +1,38 @@
 {
- "generated": "2026-12-31T16:07:19.860817+00:00",
- "count": 492,
+ "generated": "2026-12-31T18:42:00.248122+00:00",
+ "count": 469,
  "items": [
+  {
+   "id": "6fede921355b",
+   "title": "CMU’s Latent Space Programming Lifts MiniMax-H3 to 64.9% on Physics-IQ",
+   "url": "https://www.marktechpost.com/2026/12/31/cmu-latent-space-programming-minimax-h3/",
+   "summary": "Carnegie Mellon researchers introduce Latent Space Programming, a training-free method where an LLM edits a frozen generative model's latents. The authors report MiniMax-H3 rising from 39.8% to 64.9% on Physics-IQ Verified. The post CMU’s Latent Space Programming Lifts MiniMax-H3 to 64.9% on Physics-IQ appeared first o…",
+   "source": "MarkTechPost",
+   "source_id": "marktechpost",
+   "region": "US",
+   "group": "news",
+   "lang": "en",
+   "published": "2026-12-31T17:58:14+00:00",
+   "topics": [
+    "china",
+    "research"
+   ]
+  },
+  {
+   "id": "931eedec8a1a",
+   "title": "Reduce block storage costs with Amazon EBS Adaptive Volumes and AWS Transform",
+   "url": "https://aws.amazon.com/blogs/machine-learning/reduce-block-storage-costs-with-amazon-ebs-adaptive-volumes-and-aws-transform/",
+   "summary": "Amazon EBS Adaptive Volumes (gp3a and io2a) bill storage on the data you store, not the capacity you provision, so migrated volumes can keep their on-premises sizes without paying for empty space. AWS Transform recommends the right EBS volume type for each workload during a migration assessment and migrates it onto ada…",
+   "source": "AWS Machine Learning",
+   "source_id": "aws-ml",
+   "region": "US",
+   "group": "lab",
+   "lang": "en",
+   "published": "2026-12-31T17:56:15+00:00",
+   "topics": [
+    "usa"
+   ]
+  },
   {
    "id": "a65f065ef021",
    "title": "MS 개발자, 앱 개발을 '잔디 깎기'에 비유...\"코딩 기술 거의 쓸모없어\"",
@@ -40,6 +71,21 @@
    "lang": "ko",
    "published": "2026-12-31T16:28:32+00:00",
    "topics": []
+  },
+  {
+   "id": "9a4dbc25cba3",
+   "title": "iCloud+ has new perk in iOS 27 if you pay for more storage",
+   "url": "https://9to5mac.com/2026/12/31/icloud-has-new-perk-in-ios-27-if-you-pay-for-more-storage/",
+   "summary": "The tentpole feature of iCloud+ is cloud storage, but Apple keeps improving and expanding the service to include other perks too. And in iOS 27, iCloud+ has a new benefit for high-storage tiers: AI features for HomeKit cameras. more…",
+   "source": "9to5Mac",
+   "source_id": "9to5mac",
+   "region": "US",
+   "group": "mobile",
+   "lang": "en",
+   "published": "2026-12-31T16:07:38+00:00",
+   "topics": [
+    "usa"
+   ]
   },
   {
    "id": "f71db84c0f4d",
@@ -675,7 +721,7 @@
   },
   {
    "id": "c9ae63ec7a21",
-   "title": "57 Sekunden: KI hat 15 Jahre alten Weltrekord in Super Mario Bros. geknackt",
+   "title": "57 Sekunden: KI knackt 15 Jahre alten Weltrekord in Super Mario Bros.",
    "url": "https://www.golem.de/news/57-sekunden-ki-hat-15-jahre-alten-weltrekord-in-super-mario-bros-geknackt-2612-216856.html",
    "summary": "Der TAS-Speedrun in Super Mario Bros. von 4:54:032 Minuten wurde nicht nur unterboten, sondern fiel auf 57 Sekunden. ( Claude , KI )",
    "source": "Golem.de",
@@ -6733,6 +6779,42 @@
    ]
   },
   {
+   "id": "6b46ba691352",
+   "title": "ByteHand: How Many Bytes Do We Need for 2D Hand Pose Estimation?",
+   "url": "https://huggingface.co/papers/2612.47693",
+   "summary": "Hand pose estimation enables users to interact with wearable devices such as smart glasses through gestures. As more vision tasks run locally on these devices, the storage available to each task becomes limited. While compact networks reduce the number of learned parameters, the space required to decode the weights and…",
+   "source": "HF Daily Papers",
+   "source_id": "hf-papers",
+   "region": "US",
+   "group": "research",
+   "lang": "en",
+   "published": "2026-12-29T19:00:00+00:00",
+   "topics": [
+    "open",
+    "research"
+   ],
+   "points": 0
+  },
+  {
+   "id": "35852edac1bb",
+   "title": "Asking or Confirming? How People and Simulated Users Answer AI Agents' Clarifying Questions",
+   "url": "https://huggingface.co/papers/2612.49042",
+   "summary": "AI agents built on large language models (LLMs) stop to ask clarifying questions when a request is underspecified. Often the question is a multiple-choice menu. The agent writes the options itself, usually puts its favourite first, and may mark it as recommended. So is the agent asking or confirming? We study the answe…",
+   "source": "HF Daily Papers",
+   "source_id": "hf-papers",
+   "region": "US",
+   "group": "research",
+   "lang": "en",
+   "published": "2026-12-29T19:00:00+00:00",
+   "topics": [
+    "agents",
+    "business",
+    "closed",
+    "research"
+   ],
+   "points": 0
+  },
+  {
    "id": "b3e9d77fd2ed",
    "title": "Image Generation Is Not Pixel Reconstruction",
    "url": "https://huggingface.co/papers/2612.49053",
@@ -6769,7 +6851,7 @@
     "research",
     "robotics"
    ],
-   "points": 3
+   "points": 4
   },
   {
    "id": "7d653488b88e",
@@ -6829,7 +6911,7 @@
     "image",
     "research"
    ],
-   "points": 22
+   "points": 23
   },
   {
    "id": "40852ddeab15",
@@ -6848,7 +6930,7 @@
     "open",
     "research"
    ],
-   "points": 39
+   "points": 41
   },
   {
    "id": "fb3639c7e76d",
@@ -7066,398 +7148,6 @@
     "research"
    ],
    "points": 1
-  },
-  {
-   "id": "a49790fb18e7",
-   "title": "트럼프 전 AI 고문 \"앤트로픽은 가장 위험한 AI 기업\"...견제 촉구",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218988",
-   "summary": "도널드 트럼프 미국 대통령의 AI 정책을 총괄했던 데이비드 색스가 앤트로픽을 가장 위험한 AI 기업으로 지목하며 정부의 견제를 촉구했다. AI 안전성을 강조해 온 앤트로픽이 정작 가장 위험한 기술 개발에 앞장서면서 규제를 통해 경쟁 업체의 성장을 막고 있다는 주장이다.색스는 27일(현지시간) X를 통해 \"어떤 객관적인 기준으로 봐도 앤트로픽은 가장 위험한 초지능 기업\"이라고 비판했다.실리콘밸리의 대표적인 벤처 투자자인 그는 트럼프 행정부의 AI·암호화폐 특별고문을 지냈으며, 현재는 대통령 과학기술자문위원회(PCAST) 공동위원장을",
-   "source": "AI Times Korea",
-   "source_id": "aitimes-kr",
-   "region": "KR",
-   "group": "news",
-   "lang": "ko",
-   "published": "2026-12-29T18:28:15+00:00",
-   "topics": []
-  },
-  {
-   "id": "6925ddd26bcd",
-   "title": "Итоги 2026 года в ИИ",
-   "url": "https://habr.com/ru/articles/1126808/?utm_campaign=1126808&utm_source=habrahabr&utm_medium=rss",
-   "summary": "2026 год, безусловно, можно считать прорывным в сфере ИИ. Мы получили в свое распоряжение модели, которые могут работать часами и помогать в решении сложнейших задач с переднего края науки. Ниже подборка итогов этого года по мнению автора в десяти номинациях (в комментариях можете оставлять свои версии, аргументированн…",
-   "source": "Habr AI",
-   "source_id": "habr-ru",
-   "region": "RU",
-   "group": "news",
-   "lang": "ru",
-   "published": "2026-12-29T18:13:44+00:00",
-   "topics": []
-  },
-  {
-   "id": "b58ffa21d365",
-   "title": "Firecrawl People Search",
-   "url": "https://www.producthunt.com/products/extract-by-firecrawl",
-   "summary": "Search 250M+ people directly in ChatGPT and Claude Discussion | Link",
-   "source": "Product Hunt AI",
-   "source_id": "producthunt",
-   "region": "US",
-   "group": "launch",
-   "lang": "en",
-   "published": "2026-12-29T18:03:33+00:00",
-   "topics": [
-    "closed"
-   ]
-  },
-  {
-   "id": "56538a5b8ee9",
-   "title": "앤트로픽, 클로드로 PC·스마트폰 정보 수집...논란 일자 중단",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218953",
-   "summary": "앤트로픽이 '클로드' 앱에 사용자 기기 정보를 수집하는 비공개 기능을 탑재했다가 논란이 일자 시험을 중단하고 수집한 데이터를 삭제 중이다. 계정 대량 생성과 재판매를 막기 위한 것이었다는 설명이지만, PC뿐 아니라 스마트폰 앱에서도 유사한 시험을 진행한 것으로 드러났다.앤트로픽은 29일 공식 홈페이지를 통해 지난 15~27일 클로드 데스크톱 앱을 사용하는 무료·프로·맥스·울트라 계정의 10% 미만을 대상으로 부정 이용 방지 시험을 진행했다고 밝혔다. 팀과 엔터프라이즈 요금제 및 API 이용자는 대상에서 제외됐다.앞서 개발자 와일드",
-   "source": "AI Times Korea",
-   "source_id": "aitimes-kr",
-   "region": "KR",
-   "group": "news",
-   "lang": "ko",
-   "published": "2026-12-29T18:00:04+00:00",
-   "topics": [
-    "closed"
-   ]
-  },
-  {
-   "id": "f8ca1a88cefc",
-   "title": "리만 가설 증명 코드로 AI 학습...큐원 수학 증명 성공률 39%→70%",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218984",
-   "summary": "'클로드'가 리만 가설을 증명하는 과정에서 생성한 방대한 수학 코드를 활용해 다른 AI의 수학 능력을 크게 향상하는 데 성공했다. AI가 만들어낸 수학 연구 성과를 다른 AI의 학습 교재로 활용한 것으로, 문제 해결 능력은 물론 연산 효율까지 높인 것으로 나타났다.중국 상하이교통대학교와 선전대학교 등의 공동 연구진은 지난 19일 아카이브를 통해 리만 가설 증명 코드를 활용한 AI 학습 데이터셋 '리만-8K(Riemann-8K)'를 공개했다.앞서 앤트로픽의 수학자 레벤트 알푀게는 지난달 20일 클로드와 함께 소수의 분포에 관한 167",
-   "source": "AI Times Korea",
-   "source_id": "aitimes-kr",
-   "region": "KR",
-   "group": "news",
-   "lang": "ko",
-   "published": "2026-12-29T18:00:00+00:00",
-   "topics": []
-  },
-  {
-   "id": "1aa0ff72cfa6",
-   "title": "Итоги года: гонка ИИ ускорилась в 3,5 раза",
-   "url": "https://habr.com/ru/articles/1126800/?utm_campaign=1126800&utm_source=habrahabr&utm_medium=rss",
-   "summary": "Есть ощущение, что следить за развитием искусственного интеллекта становится физически невозможно. Пока разбираешься с возможностями одной модели, на завтра уже выходит следующая. Но действительно ли индустрия ускоряется? Или мы просто стали больше читать об искусственном интеллекте? Мы решили попробовать измерить это …",
-   "source": "Habr AI",
-   "source_id": "habr-ru",
-   "region": "RU",
-   "group": "news",
-   "lang": "ru",
-   "published": "2026-12-29T17:48:22+00:00",
-   "topics": []
-  },
-  {
-   "id": "6440f15b3214",
-   "title": "Anzeige: Ein lokales KI-Labor für IT und Cybersecurity einrichten",
-   "url": "https://www.golem.de/news/anzeige-ein-lokales-ki-labor-fuer-it-und-cybersecurity-einrichten-2612-216803.html",
-   "summary": "Ein lokales KI-Labor braucht passende Hardware und Modelle. Ein Online-Workshop zeigt die Einrichtung mit Ollama und Open WebUI. ( Golem Karrierewelt , Server-Applikationen )",
-   "source": "Golem.de",
-   "source_id": "golem-de",
-   "region": "EU",
-   "group": "news",
-   "lang": "de",
-   "published": "2026-12-29T17:45:01+00:00",
-   "topics": [
-    "open"
-   ]
-  },
-  {
-   "id": "8f7ff1a4cfa4",
-   "title": "수년 걸려 만든 앱도 AI가 순식간에 복제...개발자들 '소프트웨어 종말론'",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218963",
-   "summary": "AI로 기존 소프트웨어의 기능을 빠르게 재현할 수 있게 되면서 개발자들 사이에서 소프트웨어 산업의 경쟁 구조가 무너질 것이라는 전망이 나오고 있다. 수년간 공들여 개발한 기능을 경쟁사가 단시간에 복제할 수 있게 된 만큼, 기술적 차별화만으로 경쟁력을 유지하기는 어렵다는 것이다.애플 생태계의 유명 독립 앱 개발자인 스티브 트로튼-스미스는 24일(현지시간) 개인 블로그에 올린 '한 시대의 종말(End Of An Era)'이라는 글에서 \"우리가 알던 소프트웨어의 종말을 애도하고 있다\"라고 밝혔다.그는 1990년대 말부터 소프트웨어를 개발",
-   "source": "AI Times Korea",
-   "source_id": "aitimes-kr",
-   "region": "KR",
-   "group": "news",
-   "lang": "ko",
-   "published": "2026-12-29T17:42:55+00:00",
-   "topics": []
-  },
-  {
-   "id": "03132e930991",
-   "title": "Hacker steals code from two of Google's Gemini AI models",
-   "url": "https://the-decoder.com/hacker-steals-code-from-two-of-googles-gemini-ai-models/",
-   "summary": "Google says an attacker exploited a vulnerability involving an employee's credentials to break into a testing environment on December 24 and 25, 2026, and steal code from Gemini 4 Hydrogen and Gemini 4 Carbon. The company found no signs that the attacker accessed user data. With other AI companies facing similar threat…",
-   "source": "The Decoder",
-   "source_id": "decoder",
-   "region": "EU",
-   "group": "news",
-   "lang": "en",
-   "published": "2026-12-29T17:35:23+00:00",
-   "topics": [
-    "closed",
-    "usa"
-   ]
-  },
-  {
-   "id": "020144b88e2f",
-   "title": "오픈AI, 아이폰에서 아이폰 앱 제작·테스트...맥 없이 가능",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218955",
-   "summary": "오픈AI가 '코덱스'에 아이폰과 아이패드용 앱을 제작하고 실시간으로 테스트할 수 있는 기능을 추가했다. 별도의 맥이나 개발 도구 없이 스마트폰만으로 앱을 만들고 작동 여부를 확인하며 수정할 수 있게 됐다.오픈AI는 28일(현지시간) X를 통해 코덱스 클라우드에 iOS 앱 실시간 미리보기 기능을 도입했다고 밝혔다.앞서 오픈AI는 지난 5월 모바일 챗GPT에 코덱스를 통합했다. 당시에는 PC 등 원격 개발 환경에서 진행 중인 코딩 작업을 스마트폰으로 확인하고 제어하는 것이 중심이었다.이번에는 별도의 개발용 맥이나 애플의 개발 도구인 X",
-   "source": "AI Times Korea",
-   "source_id": "aitimes-kr",
-   "region": "KR",
-   "group": "news",
-   "lang": "ko",
-   "published": "2026-12-29T17:28:10+00:00",
-   "topics": []
-  },
-  {
-   "id": "4de6ee7f2e01",
-   "title": "나델라 \"AI가 정말 사람들의 삶을 개선할지 의문\"...1년째 실질적 성과 강조",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218985",
-   "summary": "사티아 나델라 마이크로소프트(MS) CEO가 급속한 AI 발전이 실제로 사람들의 삶을 개선할 수 있을지 의문을 제기했다. 지난해 말 2026년을 AI 기술의 가능성을 실제 성과로 연결하는 중요한 해로 전망했지만, 1년이 지난 시점에서 기술 발전이 인간의 삶에 어떤 변화를 가져왔는지 되돌아봐야 한다고 강조했다.나델라 CEO는 27일(현지시간) 개인 블로그에 올린 '살아 있는 사람들을 위한 황금기(A Golden Age for the Living)'라는 글에서 르네상스 시대를 예로 들며 AI 시대의 의미를 짚었다.그는 역사학자 에이다",
-   "source": "AI Times Korea",
-   "source_id": "aitimes-kr",
-   "region": "KR",
-   "group": "news",
-   "lang": "ko",
-   "published": "2026-12-29T17:21:31+00:00",
-   "topics": []
-  },
-  {
-   "id": "b1a1dc711ef2",
-   "title": "iOS, iPadOS, Android: Claude baut Home Screen Widgets",
-   "url": "https://www.heise.de/news/iOS-iPadOS-Android-Claude-baut-Home-Screen-Widgets-11568942.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "summary": "Die mobile Claude-App kommt mit einer neuen Funktion, die per Prompting eigene Widgets baut. Diese können dann sofort verwendet werden.",
-   "source": "heise online",
-   "source_id": "heise-de",
-   "region": "EU",
-   "group": "news",
-   "lang": "de",
-   "published": "2026-12-29T17:19:00+00:00",
-   "topics": [
-    "closed",
-    "mobile"
-   ]
-  },
-  {
-   "id": "1694b6ebe266",
-   "title": "Anthropic’s device screening controversy extends to Claude’s Android and iOS apps",
-   "url": "https://www.androidauthority.com/claude-device-snooping-3750704/",
-   "summary": "Claude’s Android and iOS apps had device screening code too, and Anthropic is removing it.",
-   "source": "Android Authority",
-   "source_id": "androidauthority",
-   "region": "US",
-   "group": "mobile",
-   "lang": "en",
-   "published": "2026-12-29T17:10:19+00:00",
-   "topics": [
-    "closed",
-    "usa",
-    "mobile"
-   ]
-  },
-  {
-   "id": "113f3c8ab115",
-   "title": "오픈AI, 챗GPT 대화창서 음악 전체 재생 추진...스포티파이 연동 확대",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218981",
-   "summary": "오픈AI가 '챗GPT' 대화창에서 스포티파이 음악을 직접 재생할 수 있는 내장형 음악 플레이어를 개발 중인 것으로 알려졌다. 기존에는 음악을 추천받거나 일부 구간을 미리 들을 수 있었지만, 앞으로는 스포티파이 앱을 열지 않고도 곡 전체를 감상할 수 있게 될 전망이다.앱 분석가 니마 오우지는 27일(현지시간) X를 통해 오픈AI가 챗GPT에 스포티파이 음악 플레이어를 내장하는 기능을 개발 중이라고 밝혔다.공개한 화면에는 사용자가 늦은 저녁에 듣기 좋은 잔잔한 음악을 요청하자 챗GPT가 곡을 추천하고, 답변 바로 아래에 음악 플레이어를",
-   "source": "AI Times Korea",
-   "source_id": "aitimes-kr",
-   "region": "KR",
-   "group": "news",
-   "lang": "ko",
-   "published": "2026-12-29T17:10:00+00:00",
-   "topics": []
-  },
-  {
-   "id": "6818cf1e642e",
-   "title": "샤오미, 영상 속 3D 공간 실시간 이해하는 40억 매개변수 AI 공개",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218979",
-   "summary": "샤오미가 영상을 보면서 주변 환경을 3차원 공간으로 파악하고 물체의 거리와 방향을 실시간으로 추론하는 AI 모델을 공개했다. 별도의 3D 공간 재구성 시스템 없이 하나의 AI 모델로 초당 약 30프레임의 공간 정보를 처리할 수 있는 것이 특징이다.샤오미와 중국 화중과학기술대학교 공동 연구진은 24일 아카이브를 통해 영상 속 3D 공간 재구성과 공간 추론 기능을 통합한 멀티모달 모델 '유스페이스(Uspace)'를 공개했다.기존 멀티모달 AI는 영상 속 물체를 식별하고 상황을 설명할 수 있지만, 물체 사이의 정확한 거리나 위치, 카메라",
-   "source": "AI Times Korea",
-   "source_id": "aitimes-kr",
-   "region": "KR",
-   "group": "news",
-   "lang": "ko",
-   "published": "2026-12-29T17:06:37+00:00",
-   "topics": []
-  },
-  {
-   "id": "71be4d6a1cb1",
-   "title": "Claude: Anthropic zieht Überwachungsfunktion nach Spyware-Vorwürfen zurück",
-   "url": "https://www.heise.de/news/Claude-Anthropic-zieht-Ueberwachungsfunktion-nach-Spyware-Vorwuerfen-zurueck-11573129.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "summary": "Nutzer entdeckten ein mutmaßliches Überwachungsprogramm im Code von Claude Desktop. Anthropic räumt Fehler ein und entfernt die Funktion per Update.",
-   "source": "heise online",
-   "source_id": "heise-de",
-   "region": "EU",
-   "group": "news",
-   "lang": "de",
-   "published": "2026-12-29T17:04:00+00:00",
-   "topics": [
-    "closed",
-    "usa"
-   ]
-  },
-  {
-   "id": "7efa3e4c455f",
-   "title": "(g+) Security: Wie KI das Kräfteverhältnis zwischen Banken und Hackern verändert",
-   "url": "https://www.golem.de/news/security-wie-ki-das-kraefteverhaeltnis-zwischen-banken-und-hackern-veraendert-2612-216810.html",
-   "summary": "Die Financial Times hat mit Bankmanagern und Sicherheitsexperten über Systemausfälle und überlastete IT-Teams gesprochen. Unsere Leseempfehlung. Von Tabby Kinder ( Security , Bitcoin )",
-   "source": "Golem.de",
-   "source_id": "golem-de",
-   "region": "EU",
-   "group": "news",
-   "lang": "de",
-   "published": "2026-12-29T17:00:01+00:00",
-   "topics": []
-  },
-  {
-   "id": "38583b652f0a",
-   "title": "미국·유럽 시민들 AI 기업 불신...과반 \"개발 속도 늦춰야\"",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218986",
-   "summary": "미국과 유럽 6개국 시민 10명 중 6명 이상이 AI 기업들이 기술을 책임 있게 개발할 것이라고 믿지 않는다는 조사 결과가 나왔다. 모든 조사 대상 국가에서 과반이 AI 개발 속도를 늦춰야 한다고 답했으며, AI를 자주 사용하는 사람들도 규제 강화와 속도 조절을 지지했다.영국 가디언은 26일(현지시간) 여론조사 기관 유거브(YouGov)가 덴마크, 프랑스, 독일, 이탈리아, 영국, 미국 등 6개국 시민을 대상으로 실시한 AI 인식 조사 결과를 공개했다.AI가 사회에 미칠 영향을 비관적으로 보는 응답자는 국가별로 39~53%로, 낙관",
-   "source": "AI Times Korea",
-   "source_id": "aitimes-kr",
-   "region": "KR",
-   "group": "news",
-   "lang": "ko",
-   "published": "2026-12-29T16:52:46+00:00",
-   "topics": []
-  },
-  {
-   "id": "fc6d44bcc16c",
-   "title": "Reuse Layer: What compounds when AI engineers leave the room",
-   "url": "https://aws.amazon.com/blogs/machine-learning/reuse-layer-what-compounds-when-ai-engineers-leave-the-room/",
-   "summary": "When forward-deployed AI engineers rotate off, the prompts, pipelines, and reviews they tuned leave with them. This post lays out the architecture of a Reuse Layer, a governed catalog that ingests, enriches, and surfaces validated building blocks by intent, so both engineers and AI agents can find, trust, and reuse wha…",
-   "source": "AWS Machine Learning",
-   "source_id": "aws-ml",
-   "region": "US",
-   "group": "lab",
-   "lang": "en",
-   "published": "2026-12-29T16:52:04+00:00",
-   "topics": [
-    "agents"
-   ]
-  },
-  {
-   "id": "9db49e5d044c",
-   "title": "No human, no browser, no problem: governed model access with Amazon Bedrock AgentCore",
-   "url": "https://aws.amazon.com/blogs/machine-learning/no-human-no-browser-no-problem-governed-model-access-with-amazon-bedrock-agentcore/",
-   "summary": "Coding agents increasingly run unattended, with no human present to complete a browser sign-in. This post shows how to give each agent its own short-lived, revocable machine identity and governed access to models through Amazon Bedrock AgentCore gateway inference targets, using the OAuth 2.0 client credentials grant.",
-   "source": "AWS Machine Learning",
-   "source_id": "aws-ml",
-   "region": "US",
-   "group": "lab",
-   "lang": "en",
-   "published": "2026-12-29T16:50:05+00:00",
-   "topics": [
-    "usa",
-    "agents"
-   ]
-  },
-  {
-   "id": "09821e0e69da",
-   "title": "소니, 플레이스테이션 개인정보 AI 학습에 활용 명시...별도 거부 설정 없어",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218987",
-   "summary": "소니가 플레이스테이션 이용자의 개인정보를 AI 모델 학습에 활용할 수 있도록 개인정보 보호정책을 개정한 사실이 뒤늦게 알려졌다. 정책이 발효된 지 약 3개월 만에 일부 이용자들에게 이를 이메일로 알렸으며, AI 학습을 별도로 거부할 수 있는 설정도 마련하지 않았다.소니 인터랙티브 엔터테인먼트(SIE)의 글로벌 개인정보 보호정책에 따르면 개인정보 활용 목적에 AI 및 머신러닝 모델의 개발과 학습이 추가됐다.소니는 사용자 인터페이스와 게임 성능을 개선하고 새로운 기술을 개발하는 데 개인정보를 사용할 수 있으며, 여기에는 AI 모델의 개",
-   "source": "AI Times Korea",
-   "source_id": "aitimes-kr",
-   "region": "KR",
-   "group": "news",
-   "lang": "ko",
-   "published": "2026-12-29T16:45:21+00:00",
-   "topics": []
-  },
-  {
-   "id": "241669b9a26f",
-   "title": "미 법원, 오픈AI에 애플 영업비밀 소송 관련 문서 제출 명령",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218983",
-   "summary": "미국 연방법원이 애플과의 영업비밀 침해 소송에 휘말린 오픈AI에 내년 1월4일까지 관련 문서를 제출하라고 명령했다. 그러나 애플이 요구한 일부 자료의 검색 범위가 지나치게 넓다는 오픈AI의 주장도 받아들였다.미국 캘리포니아 북부 연방법원의 에드워드 다빌라 판사는 24일(현지시간) 명령문을 통해 오픈AI와 io 프로덕츠, 전 애플 임원 탕 탄에 대한 애플의 문서 제출 요구를 일부 받아들였다.애플은 영업비밀 침해와 관련해 82개 정보 유형과 399개의 문서를 특정하고, 관련 자료를 확보하기 위해 56개의 검색어를 제안했다.법원은 이 가",
-   "source": "AI Times Korea",
-   "source_id": "aitimes-kr",
-   "region": "KR",
-   "group": "news",
-   "lang": "ko",
-   "published": "2026-12-29T16:34:07+00:00",
-   "topics": []
-  },
-  {
-   "id": "3ac94af5a1dd",
-   "title": "고객 대신 환불·해지 요청하는 AI...인간 상담원은 더 바빠졌다",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218982",
-   "summary": "소비자를 대신해 환불이나 구독 해지, 요금 협상 등을 처리하는 개인용 AI 에이전트가 인간 상담원들의 새로운 골칫거리로 떠올랐다. 특히 고객이 번거로운 절차를 견디지 못하고 포기하기를 기대했던 기업들은 지치지 않고 문의를 반복하는 AI 때문에 오히려 업무 부담이 늘어나고 있다.블룸버그는 28일(현지시간) 개인용 AI 에이전트가 기업의 고객센터에 직접 전화를 걸거나 채팅으로 문의하는 사례가 늘고 있다고 보도했다.고객 상담 서비스 업체 TTEC에서는 환자의 보험 적용 여부를 문의하던 전화에서 상대방이 의료기관의 고유 식별번호를 제대로",
-   "source": "AI Times Korea",
-   "source_id": "aitimes-kr",
-   "region": "KR",
-   "group": "news",
-   "lang": "ko",
-   "published": "2026-12-29T16:27:11+00:00",
-   "topics": []
-  },
-  {
-   "id": "7249de7af52d",
-   "title": "GPU 메모리당 문서 저장 3배↑...노타, ICLR 논문 채택",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218975",
-   "summary": "노타(대표 채명수)는 자사 연구진이 참여한 논문 2편이 머신러닝 학회 'ICLR 2027'에 채택됐다고 29일 밝혔다.두 연구는 AI 에이전트 확산으로 늘어난 GPU 메모리 수요에 대응해 모델 구동에 필요한 메모리 사용량을 줄이는 데 초점을 맞췄다.노타 연구진이 공동 1저자와 교신저자로 참여한 '리캡-KV(RECAP-KV)'는 AI가 문서를 처음 읽을 때 원문 복원에 중요한 정보를 추정해 선별 저장하는 기술이다. 같은 GPU 메모리에 더 많은 문서 정보를 담을 수 있다.이를 통해 문서가 길어질수록 문서 분석 결과를 담는 'KV 캐시",
-   "source": "AI Times Korea",
-   "source_id": "aitimes-kr",
-   "region": "KR",
-   "group": "news",
-   "lang": "ko",
-   "published": "2026-12-29T16:19:17+00:00",
-   "topics": [
-    "nvidia"
-   ]
-  },
-  {
-   "id": "fd8a84204378",
-   "title": "아스테로모프, AI 논문 검색 모델 '아스테로랭크' 개발",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218977",
-   "summary": "아스테로모프(대표 이민형)는 연구 맥락에 맞춰 문헌 검색 결과를 재정렬하는 AI 문헌 검색 모델 '아스테로랭크(AsteroRank)'를 개발했다고 29일 밝혔다.아스테로랭크는 '맥락 기반 리랭킹(Context Reranking)' 방식을 적용했다. 검색어와 별도로 탐색 의도를 담은 맥락 정보를 입력받아 후보 문헌의 관련성을 판단한다. AI 연구 에이전트가 조사 대상·실험 환경·작용 기전 등을 자연어로 전달하면 연구 목적에 맞는 문헌을 우선 선별해 근거로 활용 가능한 선행 연구를 찾는 방식이다.모델은 활용 목적과 요구 성능에 따라 ▲",
-   "source": "AI Times Korea",
-   "source_id": "aitimes-kr",
-   "region": "KR",
-   "group": "news",
-   "lang": "ko",
-   "published": "2026-12-29T16:18:54+00:00",
-   "topics": []
-  },
-  {
-   "id": "c13b20c2fcc9",
-   "title": "이 대통령 \"찾아가서 AI 가르치면 어떨까\"...'모두의 AI' 방문교육 제안",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218980",
-   "summary": "이재명 대통령이 경로당과 학교, 동호회 등을 직접 찾아가 정부의 대국민 AI 서비스 '모두의 AI(약칭 모두아이)' 활용법을 가르칠 인력을 일자리 사업으로 양성해 배치하는 방안을 제안했다.이 대통령은 29일 청와대에서 주재한 제56회 국무회의에서 \"국민들께서 갖춰진 시스템을 찾아가서 배우는 것도 해야 될 일인데, 찾아가서 가르쳐 드리는 건 어떨까\"라며 이른바 풀뿌리 AI 교육을 제안했다. 대학·대학원이나 전문 교육기관의 인재 양성은 계획대로 추진하되, 그런 기회를 누리지 못하는 국민에게는 직접 찾아가는 교육이 필요하다는 취지이다.교",
-   "source": "AI Times Korea",
-   "source_id": "aitimes-kr",
-   "region": "KR",
-   "group": "news",
-   "lang": "ko",
-   "published": "2026-12-29T16:18:24+00:00",
-   "topics": []
-  },
-  {
-   "id": "5ea77293c178",
-   "title": "Left on README",
-   "url": "https://www.producthunt.com/products/left-on-readme",
-   "summary": "See how you treat your coding agents, and what they cost Discussion | Link",
-   "source": "Product Hunt AI",
-   "source_id": "producthunt",
-   "region": "US",
-   "group": "launch",
-   "lang": "en",
-   "published": "2026-12-29T16:17:36+00:00",
-   "topics": [
-    "agents"
-   ]
-  },
-  {
-   "id": "8c94028fd369",
-   "title": "Начните думать, пока не поздно",
-   "url": "https://habr.com/ru/articles/1126414/?utm_campaign=1126414&utm_source=habrahabr&utm_medium=rss",
-   "summary": "В скольких областях, которыми ты занимаешься, ты всё ещё умнее ИИ? И когда ты в последний раз это проверял? Я проверил не только это, но и одно старое убеждение о себе. Об истерии вокруг нейронок, единственной гипотезе Эрдёша и о том, почему думать пока не поздно. Читать далее",
-   "source": "Habr AI",
-   "source_id": "habr-ru",
-   "region": "RU",
-   "group": "news",
-   "lang": "ru",
-   "published": "2026-12-29T16:17:09+00:00",
-   "topics": []
   }
  ]
 }
